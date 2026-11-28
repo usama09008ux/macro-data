@@ -1,8 +1,8 @@
 # News Pack — Trading Day 28 Nov 2026
 
 - Trading day: **28 Nov 03:00 -> 29 Nov 02:59 PKT**
-- Aakhri update: **28 Nov 22:41 PKT**
-- Kul khabrein: **223**
+- Aakhri update: **29 Nov 03:57 PKT**
+- Kul khabrein: **287**
 - Feeds: 31/39 OK
 
 ---
@@ -37,6 +37,11 @@ SILVER News Kitco
 
 **From bonds to gold: UBS outlines how to build resilient portfolios for 2027**
 `28 Nov 17:20 PKT` · pehli baar dekhi `28 Nov 22:41` · investing_commodities
+
+**Gold Rebound Faces Fresh Threat as HSBC Warns $3,400 Support Could Break - https://ascendants.in/**
+`28 Nov 17:18 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_fed
+
+Gold Rebound Faces Fresh Threat as HSBC Warns $3,400 Support Could Break https://ascendants.in/
 
 **Gold and Silver Crash? Mark Thornton Says the Fed Will Blink - Medium**
 `28 Nov 16:31 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
@@ -75,6 +80,11 @@ Gold rebounds from 15-month low to gain nearly 3% for the week 联合早报
 
 Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises Nation Thailand
 
+**Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Mining.com**
+`28 Nov 04:42 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_fed
+
+Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks Mining.com
+
 **Is it the right time to buy gold? - The Financial Express**
 `28 Nov 04:35 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
@@ -101,6 +111,11 @@ Gold and silver bounce from 15-month lows, but Fed risks loom large Kitco
 Gold may get a relief rally following the Fed, but Warsh's tone could still hammer prices lower – BubbleBubble Report's Colombo Kitco
 
 ### USD
+
+**Steady US Job Growth Set to Keep the Fed's Focus on Inflation - Bloomberg**
+`29 Nov 02:00 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_fed
+
+Steady US Job Growth Set to Keep the Fed's Focus on Inflation Bloomberg
 
 **Daniel Lacalle Says December Fed Hike Would Ignore Inflation Signals - www.tokenpost.com**
 `28 Nov 21:58 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
@@ -318,15 +333,16 @@ The decision paves the way for a rating downgrade as mounting public debt and po
 
 ### GBP
 
+**Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations - VT Markets**
+`28 Nov 22:29 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_centralbanks · **2 feeds mein**
+
+Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations VT Markets
+  - `28 Nov 18:33` *gnews_centralbanks* — Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations - VT Markets
+
 **BOE's Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are - WSJ**
 `28 Nov 20:02 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
 
 BOE's Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are WSJ
-
-**Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations - VT Markets**
-`28 Nov 18:33 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
-
-Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations VT Markets
 
 **GBP/USD Weekly Outlook**
 `28 Nov 17:05 PKT` · pehli baar dekhi `28 Nov 22:41` · actionforex · **2 feeds mein**
@@ -340,9 +356,10 @@ GBP/USD recovered just ahead of 1.3008 key support last week. Initial bias remai
 QNB: Bank of England Unlikely to Follow Full Tightening Cycle on Energy Shock - News and Statistics IndexBox
 
 **QNB rules out chances BOE could enter tightening cycle - The Peninsula Qatar**
-`28 Nov 16:24 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+`28 Nov 16:24 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks · **2 feeds mein**
 
 QNB rules out chances BOE could enter tightening cycle The Peninsula Qatar
+  - `28 Nov 12:40` *gnews_centralbanks* — QNB Rules Out Chances BOE Could Enter Tightening Cycle - Menafn
 
 **Pound Sterling Cast as "Key Underperformer" in 2027 by Morgan Stanley - Pound Sterling Live**
 `28 Nov 15:04 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
@@ -350,9 +367,10 @@ QNB rules out chances BOE could enter tightening cycle The Peninsula Qatar
 Pound Sterling Cast as "Key Underperformer" in 2027 by Morgan Stanley Pound Sterling Live
 
 **HMRC late payment interest rates rise to 8% after Bank of England base rate update - Nottingham Post**
-`28 Nov 11:03 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_centralbanks
+`28 Nov 11:03 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_centralbanks · **2 feeds mein**
 
 HMRC late payment interest rates rise to 8% after Bank of England base rate update Nottingham Post
+  - `28 Nov 11:00` *gnews_centralbanks* — HMRC late payment interest rates rise to 8% after Bank of England base rate update - Lincolnshire Live
 
 **Will banks pass the bank tax rise on to customers? Andrew Bailey says some may try - Nacionale**
 `28 Nov 10:27 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
@@ -426,15 +444,78 @@ India limp to 116-6 at stumps on day two of the second Test, in reply to the Bla
 
 ### OIL
 
+**Guns for oil: China's plan to control West Asian energy supplies in a crisis - The Sunday Guardian**
+`29 Nov 02:12 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Guns for oil: China's plan to control West Asian energy supplies in a crisis The Sunday Guardian
+
+**US denies Iran's naval claims as Strait of Hormuz tensions lift oil prices - Beinsure**
+`29 Nov 01:59 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+US denies Iran's naval claims as Strait of Hormuz tensions lift oil prices Beinsure
+
+**Argentina's bid to stop UK oil activity near Falklands rejected by international court**
+`29 Nov 01:54 PKT` · pehli baar dekhi `29 Nov 03:57` · investing_news
+
+**U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle**
+`29 Nov 01:00 PKT` · pehli baar dekhi `29 Nov 03:57` · oilprice
+
+Since coming into office, President Trump has pushed to develop the world's first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications.
+
+**Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign**
+`28 Nov 23:00 PKT` · pehli baar dekhi `29 Nov 03:57` · oilprice
+
+The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year.
+
+**"Oil Supply Outlook Is Overly Optimistic," Warnings Mount - 파이낸셜뉴스**
+`28 Nov 22:55 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+"Oil Supply Outlook Is Overly Optimistic," Warnings Mount 파이낸셜뉴스
+
+**Who was flying over Hormuz? Iran claims it downed enemy reconnaissance drone - Business Upturn**
+`28 Nov 21:05 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Who was flying over Hormuz? Iran claims it downed enemy reconnaissance drone Business Upturn
+
 **New York Bets $228 Million on the Future of Offshore Wind**
 `28 Nov 21:00 PKT` · pehli baar dekhi `28 Nov 22:41` · oilprice
 
 New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind. Preparing the region's ports will help facilitate offshore wind activities in the future. In November, New York's Governor Kathy Hochul announced that the state would be investing more than $228 million in five projects to strengthen maritime infrastructure. Improvements to New York's ports are expected to facilitate offshore wind development across several ports.
 
+**IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met - EnergyNow**
+`28 Nov 19:30 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met EnergyNow
+
+**Crude oil prices drop 20% in November as Middle East exports recover, risking a market surplus. - Pluang**
+`28 Nov 19:25 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Crude oil prices drop 20% in November as Middle East exports recover, risking a market surplus. Pluang
+
 **Court rejects Argentina's request to stop UK oil activity near Falklands**
 `28 Nov 18:24 PKT` · pehli baar dekhi `28 Nov 22:41` · aljazeera
 
 An international tribunal refuses Buenos Aires&#039;s application, giving the green light to the project off the disputed region.
+
+**Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally - EnergyNow.com**
+`28 Nov 17:58 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally EnergyNow.com
+
+**Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say - EnergyNow.com**
+`28 Nov 17:56 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say EnergyNow.com
+
+**RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com**
+`28 Nov 17:52 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank EnergyNow.com
+
+**Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply - EnergyNow.com**
+`28 Nov 17:39 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply EnergyNow.com
 
 **Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says - EnergyNow.com**
 `28 Nov 17:38 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
@@ -451,10 +532,25 @@ Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats Energ
 
 Brent Crude Oil Price Jumps After Attack on Iran's South Pars Field EnergyNow.com
 
+**TACO CONFIRMED: Oil Markets Bet Trump Would Chicken Out on Iran. They Won: Bousso - EnergyNow.com**
+`28 Nov 17:04 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+TACO CONFIRMED: Oil Markets Bet Trump Would Chicken Out on Iran. They Won: Bousso EnergyNow.com
+
+**Oil Market Could be Underpricing Risks, Vitol's Bahrain Chief Says - EnergyNow.com**
+`28 Nov 17:04 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil Market Could be Underpricing Risks, Vitol's Bahrain Chief Says EnergyNow.com
+
 **Crude Oil Records First Weekly Gain in November on Supply Fears | - Business Post Nigeria**
 `28 Nov 15:42 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
 
 Crude Oil Records First Weekly Gain in November on Supply Fears | Business Post Nigeria
+
+**Oil notches first weekly gain in November on supply fears - Hawaii Tribune-Herald**
+`28 Nov 15:05 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil notches first weekly gain in November on supply fears Hawaii Tribune-Herald
 
 **Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks - Investing.com**
 `28 Nov 11:57 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics · **2 feeds mein**
@@ -462,10 +558,20 @@ Crude Oil Records First Weekly Gain in November on Supply Fears | Business Post 
 Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks Investing.com
   - `28 Nov 11:52` *investing_news* — Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks
 
+**Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion - EnergyNow.com**
+`28 Nov 08:36 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion EnergyNow.com
+
 **Iran's Azadegan oil field boosts output by 5,000 bpd after pump upgrade - Trend News Agency**
 `28 Nov 08:34 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics
 
 Iran's Azadegan oil field boosts output by 5,000 bpd after pump upgrade Trend News Agency
+
+**OPEC+ set to keep oil production targets steady: Report - ET EnergyWorld**
+`28 Nov 07:28 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+OPEC+ set to keep oil production targets steady: Report ET EnergyWorld
 
 **OPEC+ set to keep oil output targets steady amid Iran war uncertainty - Iran International**
 `28 Nov 06:11 PKT` · pehli baar dekhi `28 Nov 06:26` · gnews_geopolitics
@@ -487,10 +593,25 @@ As the scale and reach of variable renewable energies expand around the world, m
 
 The Ibovespa pared earlier gains to trade near 177,000 points on Friday, after jumping at the opening as initial euphoria over the appointment of Luiz Carlos Trabuco, chairman of Bradesco's board, as Finance Minister faded. Petrobras weighed on the benchmark, dropping more than 3% as oil prices turned lower on worries about a looming supply surplus and continued strong crude flows through the Strait of Hormuz.
 
+**WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? - EnergyNow**
+`28 Nov 04:39 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? EnergyNow
+
 **Oil Heads for First Weekly Gain in Three as US-Iran Tensions Rise - EnergyNow**
 `28 Nov 04:38 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
 
 Oil Heads for First Weekly Gain in Three as US-Iran Tensions Rise EnergyNow
+
+**Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says - EnergyNow**
+`28 Nov 04:14 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says EnergyNow
+
+**Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks - EnergyNow**
+`28 Nov 04:08 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks EnergyNow
 
 **Oil Jumps 5% as Iran Escalates Attacks on Gulf Shipping - EnergyNow.com**
 `28 Nov 03:00 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics
@@ -498,6 +619,11 @@ Oil Heads for First Weekly Gain in Three as US-Iran Tensions Rise EnergyNow
 Oil Jumps 5% as Iran Escalates Attacks on Gulf Shipping EnergyNow.com
 
 ### CRYPTO
+
+**Federal Reserve flags more than $3 trillion in Big Tech AI commitments - Crypto Briefing**
+`29 Nov 00:05 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_fed
+
+Federal Reserve flags more than $3 trillion in Big Tech AI commitments Crypto Briefing
 
 **Trump-backed World Liberty crypto token falls around 50% overnight**
 `28 Nov 21:48 PKT` · pehli baar dekhi `28 Nov 22:41` · investing_news
@@ -542,11 +668,37 @@ Need to know what happened in crypto today? Here is the latest news on daily tre
 
 ### RISK
 
+**Russia stocks lower at close of trade; MOEX Russia Index unchanged**
+`29 Nov 02:20 PKT` · pehli baar dekhi `29 Nov 03:57` · investing_news
+
+**Saab wins €450M radar order from Ukraine**
+`28 Nov 23:52 PKT` · pehli baar dekhi `29 Nov 03:57` · investing_news
+
+**Iran War Drives Shift to 'Just-in-Case' Supply Chains - Newsmax**
+`28 Nov 23:26 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iran War Drives Shift to 'Just-in-Case' Supply Chains Newsmax
+
+**Russia and Ukraine strike energy infrastructure, as attacks kill 10**
+`28 Nov 23:06 PKT` · pehli baar dekhi `29 Nov 03:57` · aljazeera
+
+Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
+
 **Ukraine says it hit Russian refinery, Transneft pipeline units in fresh strikes**
 `28 Nov 21:53 PKT` · pehli baar dekhi `28 Nov 22:41` · investing_news
 
 **Where does last week's selloff stand in history, and what's driven bigger ones?**
 `28 Nov 20:34 PKT` · pehli baar dekhi `28 Nov 22:41` · investing_news
+
+**Oil surplus forecasts face renewed threat from Iran war disruptions - Rich Picks Daily**
+`28 Nov 20:00 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil surplus forecasts face renewed threat from Iran war disruptions Rich Picks Daily
+
+**Oil market surplus outlook faces Iran war risk - Traders Union**
+`28 Nov 19:11 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Oil market surplus outlook faces Iran war risk Traders Union
 
 **The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC**
 `28 Nov 18:50 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
@@ -568,10 +720,25 @@ Russian President Vladimir Putin attended the commissioning of the nuclear-power
 
 A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.
 
+**How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil - EnergyNow.com**
+`28 Nov 18:00 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil EnergyNow.com
+
 **Norse Atlantic ends flights: How Iran war continues to batter aviation**
 `28 Nov 17:56 PKT` · pehli baar dekhi `28 Nov 22:41` · aljazeera
 
 The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.
+
+**World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks - EnergyNow.com**
+`28 Nov 17:51 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks EnergyNow.com
+
+**Iran's Winter Gas Crisis Exposes Years of Neglect, Waste, and Mismanagement - Iran News Update**
+`28 Nov 17:00 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iran's Winter Gas Crisis Exposes Years of Neglect, Waste, and Mismanagement Iran News Update
 
 **The perfect storm behind Congo's deadliest Ebola outbreak**
 `28 Nov 16:27 PKT` · pehli baar dekhi `28 Nov 22:41` · aljazeera
@@ -583,6 +750,11 @@ Patients and health workers pay a staggering cost as war and a failing health sy
 
 Private sector puts $265M into Iran's associated gas projects Trend News Agency
 
+**Iran Restores South Pars Gas Units Amid Winter Deficit - https://streamlinefeed.co.ke/**
+`28 Nov 15:19 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iran Restores South Pars Gas Units Amid Winter Deficit https://streamlinefeed.co.ke/
+
 **U.S. military repelled drones at UK airbase, Iran suspected of involvement - FT**
 `28 Nov 14:01 PKT` · pehli baar dekhi `28 Nov 14:21` · investing_news
 
@@ -593,6 +765,11 @@ Private sector puts $265M into Iran's associated gas projects Trend News Agency
 `28 Nov 11:57 PKT` · pehli baar dekhi `28 Nov 14:21` · aljazeera
 
 Even a Democratic administration may struggle to reverse tariffs that help finance Trump&#039;s tax cuts.
+
+**Iran rial hits record low of 2.9 million per dollar amid US sanctions - scanx.trade**
+`28 Nov 08:46 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+Iran rial hits record low of 2.9 million per dollar amid US sanctions scanx.trade
 
 **A Handgun on His Hip, Colombia's New President Turns Drug War Into Theater**
 `28 Nov 08:00 PKT` · pehli baar dekhi `28 Nov 14:21` · wsj_world
@@ -624,19 +801,40 @@ The US military says it disabled a commercial ship after it left an Iranian port
 
 Iran's Homa gas gathering center ready to help boost gas supply Trend News Agency
 
+**COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso - EnergyNow**
+`28 Nov 04:02 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+
+COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso EnergyNow
+
 **US military says it disabled merchant ship trying to breach Iran blockade**
 `28 Nov 03:22 PKT` · pehli baar dekhi `28 Nov 06:26` · aljazeera
 
 The US military says it disabled the Palau-flagged ship's propulsion but its crew was unharmed.
 
-### BINA TAG (84)
+### BINA TAG (105)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `29 Nov 02:34` **aljazeera** — Two people die as hundreds of migrants reach Greek islands in 48 hours
+- `29 Nov 02:33` **gnews_fed** — Sen. Rand Paul Says His "Dad Was Right About the Forever Wars" as He Reaffirms His Father's Positions on Federal Spending and the Federal Reserve - NewsBreak: Local News & Alerts
+- `29 Nov 02:01` **investing_news** — Taiwan's ruling party gains ground in local elections watched by China
+- `29 Nov 01:47` **aljazeera** — Will Spain vote in the right wing for the first time in 50 years?
+- `29 Nov 01:41` **aljazeera** — Afghan school rocked by deadly blast
+- `29 Nov 00:54` **investing_news** — 5.0 earthquake strikes near Los Angeles, no major damage reported
+- `29 Nov 00:43` **kitco_general** — COMMODITIES News - Kitco
+- `29 Nov 00:40` **investing_news** — Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact
+- `29 Nov 00:17` **investing_news** — Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports
+- `29 Nov 00:17` **aljazeera** — Former minister arrested in Paraguay's latest Ueno Bank failure fallout
+- `28 Nov 23:48` **aljazeera** — Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+- `28 Nov 23:27` **aljazeera** — US civil rights group challenges ICE subpoenas as attack on speech
+- `28 Nov 23:15` **mw_topstories** — My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who's right?
+- `28 Nov 23:10` **gnews_fed** — Federal Reserve Flags Nearly $1 Trillion in U.S. Bank AI Exposure - www.tokenpost.com
 - `28 Nov 22:41` **instaforex** — S&P Raises South Africa's Rating
+- `28 Nov 22:29` **aljazeera** — Dozens reported killed in series of Myanmar air attacks
 - `28 Nov 22:07` **aljazeera** — Pakistan vs Sri Lanka: ACC Men's Asia Cup Rising Stars 2026 – teams, start time
 - `28 Nov 22:05` **aljazeera** — Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed
 - `28 Nov 22:00` **aljazeera** — Brentford thrash Manchester United 4-0 as Pochettino has horror home debut
+- `28 Nov 21:58` **gnews_fed** — Federal Reserve Reports Higher Retirement Plan Participation - Demokratis.co.id
 - `28 Nov 21:43` **aljazeera** — Advertisement urging end of US military aid to Israel dropped by NBC: Reports
 - `28 Nov 21:04` **investing_news** — EU set to delay plug-in hybrid emissions rating update until 2030
 - `28 Nov 20:59` **aljazeera** — Video shows aftermath of deadly air strike at Myanmar wedding venue
@@ -647,9 +845,13 @@ The US military says it disabled the Palau-flagged ship's propulsion but its cre
 - `28 Nov 20:22` **aljazeera** — US environmental agency says no rise in contamination after Iowa detonation
 - `28 Nov 20:16` **gnews_fed** — U.S. Data and Nvidia Hearings Set Next Week's Market Calendar - www.tokenpost.com
 - `28 Nov 20:05` **bbc_business** — Being scammed is 'such a challenge to overcome'
+- `28 Nov 20:00` **mw_topstories** — I'm in my 70s and buying a new BMW X1. Should I put my only son on the title?
 - `28 Nov 19:57` **aljazeera** — Violence erupts at anti-government protests in Albania
 - `28 Nov 19:50` **aljazeera** — Albania police, protesters clash as thousands rally against the government
+- `28 Nov 19:43` **kitco_general** — Mining News, Mining Stocks, Junior Mining - Kitco
 - `28 Nov 19:27` **mw_topstories** — What's the most tax-efficient way to donate to charity?
+- `28 Nov 19:01` **mw_topstories** — My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?
+- `28 Nov 18:46` **gnews_geopolitics** — Shafaq News..Mosul pipeline spill threatens drinking water supplies - شفق نيوز
 - `28 Nov 18:28` **cointelegraph** — Justin Sun calls for Trump family-linked WLFI token to be delisted
 - `28 Nov 17:44` **kitco_general** — OPINION News - Kitco
 - `28 Nov 17:36` **aljazeera** — Taiwan opposition party wins re-election in Taipei mayoral race
@@ -660,6 +862,7 @@ The US military says it disabled the Palau-flagged ship's propulsion but its cre
 - `28 Nov 17:06` **aljazeera** — Manchester United 4-0 Brentford LIVE: Premier League
 - `28 Nov 17:02` **wsj_world** — Americans Have More Riding on the Stock Market Than Ever
 - `28 Nov 17:02` **wsj_markets** — Americans Have More Riding on the Stock Market Than Ever
+- `28 Nov 16:52` **gnews_geopolitics** — Türkiye Extends Iranian Gas Deal Through 2032 Despite U.S. Pressure - teleSUR English
 - `28 Nov 16:30` **aljazeera** — Security tries to remove Palestinian flag at Selfridges on Black Friday
 - `28 Nov 16:29` **aljazeera** — Israel unity government talks stall: What happens now?
 - `28 Nov 16:00` **wsj_world** — News Quiz for Nov. 28, 2026
@@ -720,11 +923,11 @@ The US military says it disabled the Palau-flagged ship's propulsion but its cre
 
 ---
 
-## Shor — 11 khabrein hatai gayin
+## Shor — 14 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (11)
+investing_news (14)
 
 ---
 
@@ -734,50 +937,51 @@ investing_news (11)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 1.0 |
+| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 1.2 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 11 | 9 | 0 | 0.2 |
-| marketpulse | OK | 3 | 2 | 0 | 2 | 1 | 1.2 |
-| instaforex | OK | 25 | 25 | 2 | 23 | 0 | -0.1 |
-| wsj_economy | OK | 36 | 4 | 0 | 4 | 32 | 1.2 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.0 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 3.0 |
-| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 1.0 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.0 |
-| cme_daily_commentary | OK | 10 | 3 | 0 | 3 | 7 | 1.0 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.0 |
-| kitco_general | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
-| gnews_fed | OK | 52 | 52 | 25 | 27 | 0 | 0.0 |
-| gnews_geopolitics | OK | 57 | 57 | 16 | 41 | 0 | 0.2 |
-| gnews_centralbanks | OK | 40 | 40 | 27 | 13 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 3.9 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.2 |
-| ecb_press | OK | 15 | 3 | 0 | 3 | 12 | 0.4 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.1 |
-| boj_whatsnew | OK | 47 | 2 | 0 | 2 | 45 | 1.5 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.7 |
-| mining_com | OK | 36 | 10 | 0 | 10 | 26 | 0.8 |
-| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
-| ing_think | OK | 10 | 9 | 0 | 9 | 1 | 1.2 |
-| bbc_business | OK | 53 | 14 | 3 | 11 | 39 | 0.1 |
-| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.8 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.3 |
-| eia_energy | OK | 32 | 1 | 0 | 1 | 31 | 1.2 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.2 |
-| wsj_world | OK | 72 | 23 | 2 | 21 | 49 | 0.2 |
-| wsj_markets | OK | 60 | 24 | 2 | 22 | 36 | 0.2 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| actionforex | OK | 20 | 18 | 0 | 18 | 2 | 0.4 |
+| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 1.4 |
+| instaforex | OK | 25 | 7 | 0 | 7 | 18 | 0.1 |
+| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 1.4 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.3 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.3 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.2 |
+| kitco_general | OK | 7 | 7 | 2 | 5 | 0 | 0.1 |
+| gnews_fed | OK | 31 | 31 | 7 | 24 | 0 | 0.1 |
+| gnews_geopolitics | OK | 49 | 49 | 29 | 20 | 0 | 0.1 |
+| gnews_centralbanks | OK | 17 | 17 | 3 | 14 | 0 | 0.2 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.2 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.4 |
+| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.6 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.3 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 1.7 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.0 |
+| mining_com | OK | 36 | 0 | 0 | 0 | 36 | 1.1 |
+| oilprice | OK | 15 | 5 | 3 | 2 | 10 | 0.0 |
+| investing_commodities | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
+| ing_think | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| bbc_business | OK | 53 | 4 | 0 | 4 | 49 | 0.3 |
+| aljazeera | OK | 25 | 25 | 10 | 15 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.5 |
+| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 1.4 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.4 |
+| wsj_world | OK | 72 | 6 | 0 | 6 | 66 | 0.5 |
+| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.5 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.1 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 21 | 2 | 19 | 9 | 0.2 |
+| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 4 | 0 | 4 | 26 | 0.4 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
+- cme_fx_video — STALE, cadence 1d, magar 3d purana
 - cme_energy_video — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 79d purana
 - yahoo_finance — FAIL, HTTP 404
