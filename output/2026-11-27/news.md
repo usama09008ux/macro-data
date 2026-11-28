@@ -1,8 +1,8 @@
 # News Pack — Trading Day 27 Nov 2026
 
 - Trading day: **27 Nov 03:00 -> 28 Nov 02:59 PKT**
-- Aakhri update: **28 Nov 14:21 PKT**
-- Kul khabrein: **614**
+- Aakhri update: **28 Nov 22:41 PKT**
+- Kul khabrein: **630**
 - Feeds: 31/39 OK
 
 ---
@@ -145,6 +145,11 @@ Gold could ride the double tailwind of equities and seasonals higher into the ne
 `28 Nov 01:44 PKT` · pehli baar dekhi `28 Nov 06:26` · gnews_fed
 
 The Fed Has Lost Control: Texas Developer Stops Building, Buys Gold & Silver Before Bonds Collapse SilverTrade
+
+**Gold, silver trade mixed amid hopes Fed may hold interest rates - DD News**
+`27 Nov 23:59 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
+
+Gold, silver trade mixed amid hopes Fed may hold interest rates DD News
 
 **Kazakh banks raise $1.5 billion to fund private takeover of gold miner Altynalmas - Kitco**
 `27 Nov 23:33 PKT` · pehli baar dekhi `28 Nov 06:26` · kitco_general
@@ -641,6 +646,11 @@ Euro-Yen to Test 175 Barrier as ECB Rate Hike Expectations and BOJ Governor Rema
 
 ECB's next rate move will probably meet market expectations, Vujcic tells paper TradingView
 
+**Euro: ECB caution leaves room for a near-term recovery – MUFG - www.tmgm.com**
+`28 Nov 00:55 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+
+Euro: ECB caution leaves room for a near-term recovery – MUFG www.tmgm.com
+
 **USD to EUR Forecast: Can the US Dollar Reach Parity With the Euro in 2027? - Coinpaper**
 `28 Nov 00:30 PKT` · pehli baar dekhi `28 Nov 06:26` · gnews_fed
 
@@ -650,6 +660,21 @@ USD to EUR Forecast: Can the US Dollar Reach Parity With the Euro in 2027? Coinp
 `27 Nov 23:08 PKT` · instaforex
 
 European stocks closed sharply higher on Friday, extending the previous session's rebound as a recovery in AI-related trades improved global equity sentiment. The Euro STOXX 50 gained 1.3% to finish at 6,090, while the STOXX Europe 600 advanced 1.2% to 644. AI-focused companies rallied for a second consecutive session as investors reassessed the risk of low returns from surging sector investment. The shift in sentiment boosted ASML by 2.3%, while Infineon and Nokia both climbed more than 3.5%.
+
+**Euro: Could a cautious ECB support a short-term rebound? – MUFG - www.tmgm.com**
+`27 Nov 23:07 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+
+Euro: Could a cautious ECB support a short-term rebound? – MUFG www.tmgm.com
+
+**Euro: Scope for short-term rebound as ECB stays cautious – MUFG - FXStreet**
+`27 Nov 22:51 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+
+Euro: Scope for short-term rebound as ECB stays cautious – MUFG FXStreet
+
+**EUR/USD Price Forecast — EUR/USD (1.0951) 1.1100 Upside Target on Soft French CPI and 99% Fed Hike - TradingNEWS**
+`27 Nov 22:47 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+
+EUR/USD Price Forecast — EUR/USD (1.0951) 1.1100 Upside Target on Soft French CPI and 99% Fed Hike TradingNEWS
 
 **DAX Rose As Europe Lined Up The Next ECB President - Finimize**
 `27 Nov 22:26 PKT` · pehli baar dekhi `27 Nov 23:08` · gnews_centralbanks
@@ -1304,10 +1329,20 @@ World Faces Largest-Ever Oil Supply Disruption on Middle East War, IEA Says Ener
 
 U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
 
+**US to Allow Waiver on Iran Oil to Expire, Administration Sources Say - EnergyNow.com**
+`28 Nov 02:49 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+US to Allow Waiver on Iran Oil to Expire, Administration Sources Say EnergyNow.com
+
 **Oil Holds Near Six-Week Highs as U.S.-Iran Conflict Keeps Supply Risk Elevated - EnergyNow**
 `28 Nov 02:45 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics
 
 Oil Holds Near Six-Week Highs as U.S.-Iran Conflict Keeps Supply Risk Elevated EnergyNow
+
+**Oil Prices Rise as Hormuz Stays Shut Ahead of Trump Deadline, Strikes on Iran Intensify - EnergyNow.com**
+`28 Nov 02:39 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Oil Prices Rise as Hormuz Stays Shut Ahead of Trump Deadline, Strikes on Iran Intensify EnergyNow.com
 
 **Oil Prices Jump Over 7% After Trump Says Attacks on Iran Will Continue - EnergyNow.com**
 `28 Nov 02:37 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics
@@ -1318,6 +1353,11 @@ Oil Prices Jump Over 7% After Trump Says Attacks on Iran Will Continue EnergyNow
 `28 Nov 02:30 PKT` · pehli baar dekhi `28 Nov 06:26` · gnews_geopolitics
 
 [International Oil Prices] Fall Around 1%... Brent Crude Rises 3% for the Week 파이낸셜뉴스
+
+**Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com**
+`28 Nov 02:17 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War EnergyNow.com
 
 **Why are families going hungry in northern Yemen even where food is on sale?**
 `28 Nov 02:11 PKT` · pehli baar dekhi `28 Nov 06:26` · aljazeera
@@ -1841,10 +1881,20 @@ Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after conf
 
 ### RISK
 
+**Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? - EnergyNow.com**
+`28 Nov 02:59 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? EnergyNow.com
+
 **Opinion | Vladimir Putin: Grandmaster of Stalemate**
 `28 Nov 02:48 PKT` · pehli baar dekhi `28 Nov 06:26` · wsj_world
 
 The Russian president will make no concessions in Ukraine, even as the war he started destroys his country.
+
+**The Iran War Has Shattered Oil's Price Compass: Bousso - EnergyNow.com**
+`28 Nov 02:47 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+The Iran War Has Shattered Oil's Price Compass: Bousso EnergyNow.com
 
 **Goldman Says US-Iran Escalation Could Slow Recovery in Gulf Oil Supplies - EnergyNow.com**
 `28 Nov 02:44 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_geopolitics · **2 feeds mein**
@@ -1867,15 +1917,31 @@ Iran War Erodes Exxon, Chevron Profits Even as Oil Prices Soar EnergyNow.com
 
 Iran War Anxiety Sends Global Container Shipping Rates Soaring EnergyNow.com
 
+**Trump's Iran War Oil Shield is Cracking: Bousso - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
+`28 Nov 02:23 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Trump's Iran War Oil Shield is Cracking: Bousso - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
+
+**Iran War Disruption Beyond 3-4 Months Poses Systemic Risk to Global Economy, Total CEO Says - EnergyNow.com**
+`28 Nov 02:07 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Iran War Disruption Beyond 3-4 Months Poses Systemic Risk to Global Economy, Total CEO Says EnergyNow.com
+
 **Turkey extends Iran gas deal until 2032 despite US sanctions - Roya News English**
-`28 Nov 01:04 PKT` · pehli baar dekhi `28 Nov 06:26` · gnews_geopolitics
+`28 Nov 01:44 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics · **2 feeds mein**
 
 Turkey extends Iran gas deal until 2032 despite US sanctions Roya News English
+  - `28 Nov 01:04` *gnews_geopolitics* — Turkey extends Iran gas deal until 2032 despite US sanctions - Roya News English
 
 **U.S. Strikes Vessel Attempting Blockade Run Near Iran**
 `28 Nov 00:07 PKT` · pehli baar dekhi `28 Nov 06:26` · wsj_world
 
 President Trump is pressuring Tehran's economy as diplomatic talks hit a wall.
+
+**Iran's central bank chief admits economic squeeze is hurting families - Iran International**
+`27 Nov 23:20 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
+
+Iran's central bank chief admits economic squeeze is hurting families Iran International
 
 **US disables ship trying to leave Iran, as Tehran vows to confront blockade**
 `27 Nov 23:00 PKT` · pehli baar dekhi `27 Nov 23:08` · investing_commodities
@@ -2084,11 +2150,12 @@ Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investme
 
 European equities advanced on Thursday, mirroring the rebound in AI-related stocks in North America as markets reassessed the downside risks from potential cuts in AI spending. The Euro STOXX 50 climbed 2.2% to 6,025, while the STOXX Europe 600 added 1.9% to reach 638. Technology shares led the gains, suggesting that some investors view this week's selloff in AI stocks as excessive.
 
-### BINA TAG (171)
+### BINA TAG (173)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `28 Nov 02:59` **aljazeera** — 'Activists of rhythm': Fighting Spain's far-right through art
+- `28 Nov 02:58` **gnews_centralbanks** — Nationwide launches savings account with 'market leading' 5.3% interest - The Guardian
 - `28 Nov 02:52` **wsj_world** — Opinion | Nvidia and Failing U.S. Export Controls
 - `28 Nov 02:32` **mining_com** — Op-Ed: The global reshuffle – who will control the next era of manganese?
 - `28 Nov 01:50` **mining_com** — Entrée, Mongolia target March 31 for Oyu Tolgoi deal
@@ -2096,6 +2163,7 @@ European equities advanced on Thursday, mirroring the rebound in AI-related stoc
 - `28 Nov 01:40` **aljazeera** — OpenAI countersues Apple over trade secrets as AI race heats up
 - `28 Nov 01:39` **aljazeera** — Putin unveils new Russian nuclear-powered submarine with hypersonic weapons
 - `28 Nov 01:38` **mining_com** — Barrick gives mine managers more say on targets
+- `28 Nov 01:27` **gnews_centralbanks** — News & Analysis - HF Markets
 - `28 Nov 01:18` **aljazeera** — Hamas chief's last surviving son escapes Israeli strike in Gaza
 - `28 Nov 01:18` **gnews_fed** — US Regulators Raise 2027 Higher-Priced Mortgage Loan Appraisal Threshold to $35,500 - FF News
 - `28 Nov 01:10` **aljazeera** — UN Gaza rapporteur Francesca Albanese denied entry into Costa Rica
@@ -2276,48 +2344,50 @@ investing_news (4)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.6 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 1.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 6 | 14 | 0 | 0.0 |
-| marketpulse | OK | 3 | 2 | 0 | 2 | 1 | 0.8 |
-| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 0.3 |
-| wsj_economy | OK | 36 | 4 | 0 | 4 | 32 | 0.8 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
-| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
-| cme_daily_commentary | OK | 10 | 3 | 0 | 3 | 7 | 0.6 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 78.6 |
-| kitco_general | OK | 31 | 31 | 1 | 30 | 0 | 0.1 |
-| gnews_fed | OK | 37 | 37 | 11 | 26 | 0 | 0.0 |
-| gnews_geopolitics | OK | 56 | 56 | 18 | 38 | 0 | 0.1 |
-| gnews_centralbanks | OK | 54 | 54 | 10 | 44 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.9 |
-| ecb_press | OK | 15 | 3 | 1 | 2 | 12 | 0.1 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.8 |
-| boj_whatsnew | OK | 47 | 2 | 0 | 2 | 45 | 1.2 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.4 |
-| mining_com | OK | 36 | 10 | 0 | 10 | 26 | 0.5 |
-| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.4 |
-| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.5 |
-| ing_think | OK | 10 | 9 | 0 | 9 | 1 | 0.8 |
-| bbc_business | OK | 53 | 12 | 1 | 11 | 41 | 0.1 |
-| aljazeera | OK | 25 | 25 | 19 | 6 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.4 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.0 |
-| eia_energy | OK | 32 | 1 | 0 | 1 | 31 | 0.8 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 2.8 |
-| wsj_world | OK | 73 | 21 | 3 | 18 | 52 | 0.3 |
-| wsj_markets | OK | 60 | 24 | 1 | 23 | 36 | 0.3 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 11 | 9 | 0 | 0.2 |
+| marketpulse | OK | 3 | 2 | 0 | 2 | 1 | 1.2 |
+| instaforex | OK | 25 | 25 | 2 | 23 | 0 | -0.1 |
+| wsj_economy | OK | 36 | 4 | 0 | 4 | 32 | 1.2 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.0 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 3.0 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 1.0 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.0 |
+| cme_daily_commentary | OK | 10 | 3 | 0 | 3 | 7 | 1.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.0 |
+| kitco_general | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| gnews_fed | OK | 52 | 52 | 25 | 27 | 0 | 0.0 |
+| gnews_geopolitics | OK | 57 | 57 | 16 | 41 | 0 | 0.2 |
+| gnews_centralbanks | OK | 40 | 40 | 27 | 13 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 3.9 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.2 |
+| ecb_press | OK | 15 | 3 | 0 | 3 | 12 | 0.4 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.1 |
+| boj_whatsnew | OK | 47 | 2 | 0 | 2 | 45 | 1.5 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.7 |
+| mining_com | OK | 36 | 10 | 0 | 10 | 26 | 0.8 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.1 |
+| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
+| ing_think | OK | 10 | 9 | 0 | 9 | 1 | 1.2 |
+| bbc_business | OK | 53 | 14 | 3 | 11 | 39 | 0.1 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.8 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.3 |
+| eia_energy | OK | 32 | 1 | 0 | 1 | 31 | 1.2 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.2 |
+| wsj_world | OK | 72 | 23 | 2 | 21 | 49 | 0.2 |
+| wsj_markets | OK | 60 | 24 | 2 | 22 | 36 | 0.2 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
-| cointelegraph | OK | 30 | 19 | 1 | 18 | 11 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 21 | 2 | 19 | 9 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
+- cme_metals_video — STALE, cadence 1d, magar 3d purana
+- cme_energy_video — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 79d purana
 - yahoo_finance — FAIL, HTTP 404
