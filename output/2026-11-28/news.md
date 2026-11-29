@@ -1,9 +1,9 @@
 # News Pack — Trading Day 28 Nov 2026
 
 - Trading day: **28 Nov 03:00 -> 29 Nov 02:59 PKT**
-- Aakhri update: **29 Nov 03:57 PKT**
-- Kul khabrein: **287**
-- Feeds: 31/39 OK
+- Aakhri update: **29 Nov 08:38 PKT**
+- Kul khabrein: **308**
+- Feeds: 29/39 OK
 
 ---
 
@@ -142,6 +142,11 @@ The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% P
 
 Rising U.S. Debt Could Pressure Fed to Reconsider Policy in 2026 www.tokenpost.com
 
+**Fed Rate-Hike Odds Hit 99% | 28 Nov 2026 - www.tmgm.com**
+`28 Nov 19:12 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Fed Rate-Hike Odds Hit 99% | 28 Nov 2026 www.tmgm.com
+
 **Inflation Eases to 3.4%, Easing Rate Hike Bets - Wisevoter**
 `28 Nov 17:42 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
@@ -151,6 +156,11 @@ Inflation Eases to 3.4%, Easing Rate Hike Bets Wisevoter
 `28 Nov 17:21 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
 What is the relationship between inflation, interest rates, and economic growth, and what does it mean for the new Federal Reserve chair? Equitable Growth
+
+**Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance**
+`28 Nov 17:05 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_fed
+
+Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day Yahoo Finance
 
 **New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Globe and Mail**
 `28 Nov 14:34 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
@@ -166,6 +176,11 @@ Arthur Hayes Says December Fed Meeting Could Shift Market Sentiment www.tokenpos
 `28 Nov 13:38 PKT` · pehli baar dekhi `28 Nov 14:21` · actionforex
 
 Last week's rally was impressive, but it followed November's AI-led selloff and came in a Thanksgiving-shortened week. Only Dow has given an early technical signal that the correction may be over. With a second Fed hike in January increasingly priced, a stronger rally could give the Fed more room to tighten, supporting both Treasury yields and Dollar. The post Good Week in a Bad Month for Stocks: Dow Leads Rebound as Fed Hike Bets and Dollar Strengthen appeared first on ActionForex.
+
+**Kinzey Capital Management Announces Analysis of UK October CPI Release - TradingView**
+`28 Nov 13:24 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Kinzey Capital Management Announces Analysis of UK October CPI Release TradingView
 
 **US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations - Forbes Middle East**
 `28 Nov 12:32 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_fed
@@ -239,6 +254,11 @@ Inflation remains uncomfortably high despite a retreat in gas prices as challeng
 
 ### EUR
 
+**Eurozone leaders back Hernández de Cos as next ECB chief, reports say - Malaysia Sun**
+`28 Nov 23:06 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Eurozone leaders back Hernández de Cos as next ECB chief, reports say Malaysia Sun
+
 **S&P Downgrades France's Outlook to Negative**
 `28 Nov 22:41 PKT` · instaforex
 
@@ -252,6 +272,11 @@ S&P Global Ratings has revised France's credit rating outlook to negative, citin
 
 European Stocks 2027 Outlook: STOXX 600 Targets and ECB Intellectia AI
 
+**Eurozone Workers Adopt AI at US-Comparable Rate - Wisevoter**
+`28 Nov 20:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Eurozone Workers Adopt AI at US-Comparable Rate Wisevoter
+
 **Pound-to-Euro Forecast: GBP Recovers but BNY Warns of Reversal Risk - CurrencyNews.co.uk**
 `28 Nov 20:16 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
 
@@ -261,6 +286,11 @@ Pound-to-Euro Forecast: GBP Recovers but BNY Warns of Reversal Risk CurrencyNews
 `28 Nov 19:00 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
 
 The 'new' ECB sticks to Lagarde's 'old' line. And the interest rate conundrum la Repubblica
+
+**ECB Reports Comparable AI Usage Levels in Europe and the US - ForkLog**
+`28 Nov 18:01 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+ECB Reports Comparable AI Usage Levels in Europe and the US ForkLog
 
 **ECB's Vujcic says markets are likely right to bet on a December hike - MLQ.ai**
 `28 Nov 17:31 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
@@ -276,10 +306,25 @@ EUR/USD recovered after dipping to 1.0879 last week. Initial bias remains neutra
   - `28 Nov 16:28` *actionforex* — EUR/AUD Weekly Outlook
   - `28 Nov 16:23` *actionforex* — EUR/CHF Weekly Outlook
 
+**EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive - VT Markets**
+`28 Nov 15:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive VT Markets
+
+**EUR/USD Pressured as Hawkish Fed, Equity Swings and Eurozone Politics Shift Dollar Support - VT Markets**
+`28 Nov 15:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+EUR/USD Pressured as Hawkish Fed, Equity Swings and Eurozone Politics Shift Dollar Support VT Markets
+
 **DAX, EUR/GBP Forecast: Two trades to watch - StoneX**
 `28 Nov 14:22 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
 
 DAX, EUR/GBP Forecast: Two trades to watch StoneX
+
+**ECB officials back euro area resilience, digital euro and deeper banking integration - Traders Union**
+`28 Nov 13:21 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+ECB officials back euro area resilience, digital euro and deeper banking integration Traders Union
 
 **Euro zone inflation expectations jump, strengthening case for another ECB rate hike - ABNA English**
 `28 Nov 11:13 PKT` · pehli baar dekhi `28 Nov 14:21` · gnews_centralbanks
@@ -338,6 +383,11 @@ The decision paves the way for a rating downgrade as mounting public debt and po
 
 Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations VT Markets
   - `28 Nov 18:33` *gnews_centralbanks* — Sterling ticks higher as Bank of England hawkishness offsets firmer US rate-hike expectations - VT Markets
+
+**Sterling Eyes Weekly Gain as Fed, BoE Rate Hike Bets Keep GBP/USD Volatile - VT Markets**
+`28 Nov 22:27 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Sterling Eyes Weekly Gain as Fed, BoE Rate Hike Bets Keep GBP/USD Volatile VT Markets
 
 **BOE's Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are - WSJ**
 `28 Nov 20:02 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
@@ -399,10 +449,40 @@ Bank of England Warns 6.5 Million UK Homeowners Face Higher Mortgage Bills as Re
 
 Japan's retail sales, factory output and capex data to test case for Bank of Japan tightening VT Markets
 
+**Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking - Yahoo Finance**
+`28 Nov 22:01 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking Yahoo Finance
+
 **USD/JPY Weekly Outlook**
 `28 Nov 17:10 PKT` · pehli baar dekhi `28 Nov 22:41` · actionforex
 
 USD/JPY stayed in range trading below 160.18 last week and outlook is unchanged. Initial bias remains neutral this week and further rally is in favor with 157.65 support intact. On the upside, firm break of 160.38 resistance will target 100% projection of 152.87 to 159.02 from 156.06 at 162.21. However, break of 157.65 will bring [&#8230;] The post USD/JPY Weekly Outlook appeared first on ActionForex.
+
+**Tokyo CPI accelerates as markets price December BoJ rise; yen dips on risk-on and oil strength - VT Markets**
+`28 Nov 15:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Tokyo CPI accelerates as markets price December BoJ rise; yen dips on risk-on and oil strength VT Markets
+
+**Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report - BigGo Finance**
+`28 Nov 13:05 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report BigGo Finance
+
+**Tokyo Inflation Hits 16-Month High, Strengthening Case for December BOJ Rate Hike - Tekedia**
+`28 Nov 10:03 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Tokyo Inflation Hits 16-Month High, Strengthening Case for December BOJ Rate Hike Tekedia
+
+**Euro Faces Downward Pressure Against Dollar and Yen as Intervention Warnings and Stock Weakness Weigh - BigGo Finance**
+`28 Nov 09:35 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Euro Faces Downward Pressure Against Dollar and Yen as Intervention Warnings and Stock Weakness Weigh BigGo Finance
+
+**Japan Home Sales Slow as Rising Mortgage Rates Cool Housing Market - Realty Plus Magazine**
+`28 Nov 08:56 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+
+Japan Home Sales Slow as Rising Mortgage Rates Cool Housing Market Realty Plus Magazine
 
 **USDJPY – Bulls Regain Control and Eye 160 Barrier**
 `28 Nov 07:05 PKT` · pehli baar dekhi `28 Nov 14:21` · actionforex
@@ -417,6 +497,11 @@ USDJPY keeps firm tone and edged higher on Friday, hitting Fibo 61.8% retracemen
 USD/CHF&#8217;s pullback from 0.8443 was little deeper than expected. But still, with recovery from 0.8284, focus is now on 0.8370 minor resistance this week. Firm break there will indicate that the corrective fall has completed, and bring retest of 0.8443 high. However, below 0.8284 will bring deeper fall back towards 0.8125 support instead. In the [&#8230;] The post USD/CHF Weekly Outlook appeared first on ActionForex.
 
 ### CAD
+
+**CANADA IS ONE OF THEM - Half the World's Oil Comes From Just Five Countries - Visual Capitalist - EnergyNow**
+`28 Nov 19:23 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_geopolitics
+
+CANADA IS ONE OF THEM - Half the World's Oil Comes From Just Five Countries - Visual Capitalist EnergyNow
 
 **USD/CAD Weekly Outlook**
 `28 Nov 16:49 PKT` · pehli baar dekhi `28 Nov 22:41` · actionforex
@@ -512,6 +597,11 @@ Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts
 
 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank EnergyNow.com
 
+**Brent Oil Structure Changes to Reflect Mounting Supply Risk as Iran Tensions Flare - EnergyNow.com**
+`28 Nov 17:52 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_geopolitics
+
+Brent Oil Structure Changes to Reflect Mounting Supply Risk as Iran Tensions Flare EnergyNow.com
+
 **Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply - EnergyNow.com**
 `28 Nov 17:39 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
 
@@ -526,6 +616,11 @@ Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Repo
 `28 Nov 17:35 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
 
 Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats EnergyNow.com
+
+**Iran's Main Oil and Gas Production and Infrastructure - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
+`28 Nov 17:24 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_geopolitics
+
+Iran's Main Oil and Gas Production and Infrastructure - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
 
 **Brent Crude Oil Price Jumps After Attack on Iran's South Pars Field - EnergyNow.com**
 `28 Nov 17:22 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
@@ -557,6 +652,11 @@ Oil notches first weekly gain in November on supply fears Hawaii Tribune-Herald
 
 Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks Investing.com
   - `28 Nov 11:52` *investing_news* — Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks
+
+**Oil notches first weekly gain in November on supply fears, Money News - AsiaOne.com**
+`28 Nov 08:48 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_geopolitics
+
+Oil notches first weekly gain in November on supply fears, Money News AsiaOne.com
 
 **Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion - EnergyNow.com**
 `28 Nov 08:36 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
@@ -811,7 +911,7 @@ COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bo
 
 The US military says it disabled the Palau-flagged ship's propulsion but its crew was unharmed.
 
-### BINA TAG (105)
+### BINA TAG (106)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -829,6 +929,7 @@ The US military says it disabled the Palau-flagged ship's propulsion but its cre
 - `28 Nov 23:27` **aljazeera** — US civil rights group challenges ICE subpoenas as attack on speech
 - `28 Nov 23:15` **mw_topstories** — My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who's right?
 - `28 Nov 23:10` **gnews_fed** — Federal Reserve Flags Nearly $1 Trillion in U.S. Bank AI Exposure - www.tokenpost.com
+- `28 Nov 22:59` **gnews_centralbanks** — French economy sinks deeper into gloom - ing think
 - `28 Nov 22:41` **instaforex** — S&P Raises South Africa's Rating
 - `28 Nov 22:29` **aljazeera** — Dozens reported killed in series of Myanmar air attacks
 - `28 Nov 22:07` **aljazeera** — Pakistan vs Sri Lanka: ACC Men's Asia Cup Rising Stars 2026 – teams, start time
@@ -937,45 +1038,45 @@ investing_news (14)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 1.2 |
+| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 1.4 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 18 | 0 | 18 | 2 | 0.4 |
-| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 1.4 |
-| instaforex | OK | 25 | 7 | 0 | 7 | 18 | 0.1 |
-| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 1.4 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.3 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.3 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.2 |
-| kitco_general | OK | 7 | 7 | 2 | 5 | 0 | 0.1 |
-| gnews_fed | OK | 31 | 31 | 7 | 24 | 0 | 0.1 |
-| gnews_geopolitics | OK | 49 | 49 | 29 | 20 | 0 | 0.1 |
-| gnews_centralbanks | OK | 17 | 17 | 3 | 14 | 0 | 0.2 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.4 |
-| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.6 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.3 |
-| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 1.7 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.0 |
-| mining_com | OK | 36 | 0 | 0 | 0 | 36 | 1.1 |
-| oilprice | OK | 15 | 5 | 3 | 2 | 10 | 0.0 |
-| investing_commodities | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
-| ing_think | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| bbc_business | OK | 53 | 4 | 0 | 4 | 49 | 0.3 |
-| aljazeera | OK | 25 | 25 | 10 | 15 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.5 |
-| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 1.4 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.4 |
-| wsj_world | OK | 72 | 6 | 0 | 6 | 66 | 0.5 |
-| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.5 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.1 |
+| actionforex | OK | 20 | 18 | 0 | 18 | 2 | 0.6 |
+| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 1.6 |
+| instaforex | OK | 25 | 7 | 0 | 7 | 18 | 0.3 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.6 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.5 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.4 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.4 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.4 |
+| kitco_general | OK | 1 | 1 | 0 | 1 | 0 | 1.0 |
+| gnews_fed | OK | 28 | 28 | 3 | 25 | 0 | 0.1 |
+| gnews_geopolitics | OK | 26 | 26 | 4 | 22 | 0 | 0.3 |
+| gnews_centralbanks | OK | 41 | 41 | 21 | 20 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
+| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.8 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.5 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 1.9 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.2 |
+| mining_com | OK | 36 | 0 | 0 | 0 | 36 | 1.3 |
+| oilprice | OK | 15 | 5 | 0 | 5 | 10 | 0.2 |
+| investing_commodities | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
+| bbc_business | OK | 53 | 4 | 0 | 4 | 49 | 0.5 |
+| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.2 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.7 |
+| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 1.6 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.6 |
+| wsj_world | OK | 72 | 8 | 2 | 6 | 64 | 0.0 |
+| wsj_markets | OK | 60 | 6 | 0 | 6 | 54 | 0.7 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 4 | 0 | 4 | 26 | 0.4 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.2 |
+| cointelegraph | OK | 30 | 4 | 0 | 4 | 26 | 0.6 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
