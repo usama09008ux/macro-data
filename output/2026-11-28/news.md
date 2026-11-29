@@ -1,9 +1,9 @@
 # News Pack — Trading Day 28 Nov 2026
 
 - Trading day: **28 Nov 03:00 -> 29 Nov 02:59 PKT**
-- Aakhri update: **29 Nov 08:38 PKT**
-- Kul khabrein: **308**
-- Feeds: 29/39 OK
+- Aakhri update: **29 Nov 17:37 PKT**
+- Kul khabrein: **328**
+- Feeds: 25/39 OK
 
 ---
 
@@ -117,6 +117,11 @@ Gold may get a relief rally following the Fed, but Warsh's tone could still hamm
 
 Steady US Job Growth Set to Keep the Fed's Focus on Inflation Bloomberg
 
+**AI stock sell-off and bond yields reshape 2027 US mortgage outlook - Dosya Haber**
+`29 Nov 00:46 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+
+AI stock sell-off and bond yields reshape 2027 US mortgage outlook Dosya Haber
+
 **Daniel Lacalle Says December Fed Hike Would Ignore Inflation Signals - www.tokenpost.com**
 `28 Nov 21:58 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
@@ -131,6 +136,11 @@ Fed Finds 65.1 Percent of Working-Age Families Have Retirement Plans Peradaban.i
 `28 Nov 21:13 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
 XRP, Dogecoin or Cardano: Which Holds Up Best Through a Fed Hike? 24/7 Wall St.
+
+**Fed enters blackout period with December rate h... - Pluang**
+`28 Nov 21:07 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+
+Fed enters blackout period with December rate h... Pluang
 
 **The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In - 24/7 Wall St.**
 `28 Nov 20:47 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
@@ -254,10 +264,22 @@ Inflation remains uncomfortably high despite a retreat in gas prices as challeng
 
 ### EUR
 
+**EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive - VT Markets**
+`29 Nov 01:46 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks · **2 feeds mein**
+
+EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive VT Markets
+  - `28 Nov 15:33` *gnews_centralbanks* — EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive - VT Markets
+
+**Is Allianz (XTRA:ALV) Fully Valued Following ECB And AI Updates? - Simply Wall St**
+`29 Nov 01:07 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks
+
+Is Allianz (XTRA:ALV) Fully Valued Following ECB And AI Updates? Simply Wall St
+
 **Eurozone leaders back Hernández de Cos as next ECB chief, reports say - Malaysia Sun**
-`28 Nov 23:06 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
+`28 Nov 23:06 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks · **2 feeds mein**
 
 Eurozone leaders back Hernández de Cos as next ECB chief, reports say Malaysia Sun
+  - `28 Nov 23:06` *gnews_centralbanks* — Eurozone leaders back Hernández de Cos as next ECB chief, reports say - https://www.irishsun.com/
 
 **S&P Downgrades France's Outlook to Negative**
 `28 Nov 22:41 PKT` · instaforex
@@ -305,11 +327,6 @@ EUR/USD recovered after dipping to 1.0879 last week. Initial bias remains neutra
   - `28 Nov 16:32` *actionforex* — EUR/GBP Weekly Outlook
   - `28 Nov 16:28` *actionforex* — EUR/AUD Weekly Outlook
   - `28 Nov 16:23` *actionforex* — EUR/CHF Weekly Outlook
-
-**EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive - VT Markets**
-`28 Nov 15:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
-
-EUR/USD Slips as Firmer US Data and Yield Gap Keep Dollar Supportive VT Markets
 
 **EUR/USD Pressured as Hawkish Fed, Equity Swings and Eurozone Politics Shift Dollar Support - VT Markets**
 `28 Nov 15:33 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
@@ -444,10 +461,21 @@ Bank of England Warns 6.5 Million UK Homeowners Face Higher Mortgage Bills as Re
 
 ### JPY
 
+**Japan's key services inflation gauge hits 36-year high - Business Recorder**
+`29 Nov 02:20 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks
+
+Japan's key services inflation gauge hits 36-year high Business Recorder
+
+**Bank of Japan Explores Linking Stablecoins and Tokenized Finance to Central Bank Money - PrimeXBT**
+`28 Nov 23:02 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks
+
+Bank of Japan Explores Linking Stablecoins and Tokenized Finance to Central Bank Money PrimeXBT
+
 **Japan's retail sales, factory output and capex data to test case for Bank of Japan tightening - VT Markets**
-`28 Nov 22:27 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks
+`28 Nov 22:27 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_centralbanks · **2 feeds mein**
 
 Japan's retail sales, factory output and capex data to test case for Bank of Japan tightening VT Markets
+  - `28 Nov 18:33` *gnews_centralbanks* — Japan's retail sales, factory output and capex data to test case for Bank of Japan tightening - VT Markets
 
 **Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking - Yahoo Finance**
 `28 Nov 22:01 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_centralbanks
@@ -530,9 +558,10 @@ India limp to 116-6 at stumps on day two of the second Test, in reply to the Bla
 ### OIL
 
 **Guns for oil: China's plan to control West Asian energy supplies in a crisis - The Sunday Guardian**
-`29 Nov 02:12 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
+`29 Nov 02:12 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics · **2 feeds mein**
 
 Guns for oil: China's plan to control West Asian energy supplies in a crisis The Sunday Guardian
+  - `29 Nov 01:58` *gnews_geopolitics* — Guns for oil: China's plan to control West Asian energy supplies in a crisis - The Sunday Guardian
 
 **US denies Iran's naval claims as Strait of Hormuz tensions lift oil prices - Beinsure**
 `29 Nov 01:59 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
@@ -582,15 +611,31 @@ Crude oil prices drop 20% in November as Middle East exports recover, risking a 
 
 An international tribunal refuses Buenos Aires&#039;s application, giving the green light to the project off the disputed region.
 
+**UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins - EnergyNow.com**
+`28 Nov 18:00 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
+
+UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins EnergyNow.com
+
 **Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally - EnergyNow.com**
 `28 Nov 17:58 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
 
 Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally EnergyNow.com
 
+**Attacks Cut Saudi Oil Output and East-West Pipeline Flow, State News Agency Says - EnergyNow.com**
+`28 Nov 17:56 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
+
+Attacks Cut Saudi Oil Output and East-West Pipeline Flow, State News Agency Says EnergyNow.com
+
 **Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say - EnergyNow.com**
 `28 Nov 17:56 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
 
 Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say EnergyNow.com
+
+**WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? - EnergyNow.com**
+`28 Nov 17:52 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics · **2 feeds mein**
+
+WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? EnergyNow.com
+  - `28 Nov 04:39` *gnews_geopolitics* — WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? - EnergyNow
 
 **RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com**
 `28 Nov 17:52 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
@@ -601,6 +646,16 @@ RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Co
 `28 Nov 17:52 PKT` · pehli baar dekhi `29 Nov 08:38` · gnews_geopolitics
 
 Brent Oil Structure Changes to Reflect Mounting Supply Risk as Iran Tensions Flare EnergyNow.com
+
+**US allows Countries to Buy Russian Oil Stranded at Sea for 30 Days - EnergyNow.com**
+`28 Nov 17:42 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
+
+US allows Countries to Buy Russian Oil Stranded at Sea for 30 Days EnergyNow.com
+
+**Occidental Oil Prices Jump as Supply Concerns Lift Crude - EnergyNow.com**
+`28 Nov 17:39 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
+
+Occidental Oil Prices Jump as Supply Concerns Lift Crude EnergyNow.com
 
 **Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply - EnergyNow.com**
 `28 Nov 17:39 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
@@ -693,11 +748,6 @@ As the scale and reach of variable renewable energies expand around the world, m
 
 The Ibovespa pared earlier gains to trade near 177,000 points on Friday, after jumping at the opening as initial euphoria over the appointment of Luiz Carlos Trabuco, chairman of Bradesco's board, as Finance Minister faded. Petrobras weighed on the benchmark, dropping more than 3% as oil prices turned lower on worries about a looming supply surplus and continued strong crude flows through the Strait of Hormuz.
 
-**WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? - EnergyNow**
-`28 Nov 04:39 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
-
-WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? EnergyNow
-
 **Oil Heads for First Weekly Gain in Three as US-Iran Tensions Rise - EnergyNow**
 `28 Nov 04:38 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_geopolitics
 
@@ -720,6 +770,11 @@ Oil Jumps 5% as Iran Escalates Attacks on Gulf Shipping EnergyNow.com
 
 ### CRYPTO
 
+**U.S. Fed's December Rate Hike Priced In at 99%, Real Interest Rate Rise Weighs on Bitcoin and Stocks - Iolite（アイオライト）**
+`29 Nov 01:00 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+
+U.S. Fed's December Rate Hike Priced In at 99%, Real Interest Rate Rise Weighs on Bitcoin and Stocks Iolite（アイオライト）
+
 **Federal Reserve flags more than $3 trillion in Big Tech AI commitments - Crypto Briefing**
 `29 Nov 00:05 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_fed
 
@@ -732,6 +787,16 @@ Federal Reserve flags more than $3 trillion in Big Tech AI commitments Crypto Br
 `28 Nov 19:37 PKT` · pehli baar dekhi `28 Nov 22:41` · gnews_fed
 
 US rising debt may force Fed to reconsider monetary policy in 2026 Crypto Briefing
+
+**Bitcoin Breaks Below $60,000 as $5.8 Billion Flees ETFs; December Rate Hike Looms as Key Variable - BigGo Finance**
+`28 Nov 19:05 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+
+Bitcoin Breaks Below $60,000 as $5.8 Billion Flees ETFs; December Rate Hike Looms as Key Variable BigGo Finance
+
+**Bitcoin, gold steady after sell-off as markets brace for December Fed rate rise - VT Markets**
+`28 Nov 18:33 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+
+Bitcoin, gold steady after sell-off as markets brace for December Fed rate rise VT Markets
 
 **ASEAN+3 agrees on initiative to explore crypto payments cooperation**
 `28 Nov 15:31 PKT` · pehli baar dekhi `28 Nov 22:41` · cointelegraph
@@ -794,6 +859,11 @@ Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniver
 `28 Nov 20:00 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
 
 Oil surplus forecasts face renewed threat from Iran war disruptions Rich Picks Daily
+
+**Iran Vows to Respond to US Strikes, Says US Energy Companies' Facilities are 'Exposed' - EnergyNow**
+`28 Nov 19:53 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
+
+Iran Vows to Respond to US Strikes, Says US Energy Companies' Facilities are 'Exposed' EnergyNow
 
 **Oil market surplus outlook faces Iran war risk - Traders Union**
 `28 Nov 19:11 PKT` · pehli baar dekhi `29 Nov 03:57` · gnews_geopolitics
@@ -911,7 +981,7 @@ COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bo
 
 The US military says it disabled the Palau-flagged ship's propulsion but its crew was unharmed.
 
-### BINA TAG (106)
+### BINA TAG (108)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -951,7 +1021,9 @@ The US military says it disabled the Palau-flagged ship's propulsion but its cre
 - `28 Nov 19:50` **aljazeera** — Albania police, protesters clash as thousands rally against the government
 - `28 Nov 19:43` **kitco_general** — Mining News, Mining Stocks, Junior Mining - Kitco
 - `28 Nov 19:27` **mw_topstories** — What's the most tax-efficient way to donate to charity?
+- `28 Nov 19:09` **gnews_fed** — How Much Money Would You Need to Never Worry About an Unexpected Bill Again? - https://www.irishsun.com/
 - `28 Nov 19:01` **mw_topstories** — My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?
+- `28 Nov 18:47` **gnews_geopolitics** — Shafaq News..Mosul pipeline spill threatens drinking water supplies - شفق نيوز
 - `28 Nov 18:46` **gnews_geopolitics** — Shafaq News..Mosul pipeline spill threatens drinking water supplies - شفق نيوز
 - `28 Nov 18:28` **cointelegraph** — Justin Sun calls for Trump family-linked WLFI token to be delisted
 - `28 Nov 17:44` **kitco_general** — OPINION News - Kitco
@@ -1038,51 +1110,52 @@ investing_news (14)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 1.4 |
+| investinglive | WARN | 25 | 0 | 0 | 0 | 25 | 1.8 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 18 | 0 | 18 | 2 | 0.6 |
-| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 1.6 |
-| instaforex | OK | 25 | 7 | 0 | 7 | 18 | 0.3 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.6 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.5 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.4 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.4 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.4 |
-| kitco_general | OK | 1 | 1 | 0 | 1 | 0 | 1.0 |
-| gnews_fed | OK | 28 | 28 | 3 | 25 | 0 | 0.1 |
-| gnews_geopolitics | OK | 26 | 26 | 4 | 22 | 0 | 0.3 |
-| gnews_centralbanks | OK | 41 | 41 | 21 | 20 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
-| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.8 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.5 |
-| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 1.9 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.2 |
-| mining_com | OK | 36 | 0 | 0 | 0 | 36 | 1.3 |
-| oilprice | OK | 15 | 5 | 0 | 5 | 10 | 0.2 |
-| investing_commodities | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
-| bbc_business | OK | 53 | 4 | 0 | 4 | 49 | 0.5 |
-| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.2 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.7 |
-| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 1.6 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 3.6 |
-| wsj_world | OK | 72 | 8 | 2 | 6 | 64 | 0.0 |
-| wsj_markets | OK | 60 | 6 | 0 | 6 | 54 | 0.7 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| actionforex | OK | 20 | 18 | 0 | 18 | 2 | 1.0 |
+| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.0 |
+| instaforex | OK | 25 | 7 | 0 | 7 | 18 | 0.6 |
+| wsj_economy | OK | 36 | 1 | 1 | 0 | 35 | 0.1 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.8 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.7 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.8 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 79.7 |
+| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_fed | OK | 51 | 51 | 34 | 17 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 52 | 29 | 23 | 0 | 0.0 |
+| gnews_centralbanks | OK | 40 | 40 | 21 | 19 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.7 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.0 |
+| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 1.2 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.9 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.3 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.5 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 1.6 |
+| oilprice | OK | 15 | 5 | 0 | 5 | 10 | 0.6 |
+| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.9 |
+| bbc_business | OK | 54 | 9 | 4 | 5 | 45 | 0.1 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.1 |
+| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 1.9 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 4.0 |
+| wsj_world | OK | 71 | 9 | 1 | 8 | 62 | 0.1 |
+| wsj_markets | OK | 60 | 8 | 2 | 6 | 52 | 0.1 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.1 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 4 | 0 | 4 | 26 | 0.6 |
+| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 7 | 3 | 4 | 23 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_metals_video — STALE, cadence 1d, magar 3d purana
-- cme_fx_video — STALE, cadence 1d, magar 3d purana
-- cme_energy_video — STALE, cadence 1d, magar 3d purana
-- cme_risk_management — STALE, cadence 10d, magar 79d purana
+- cme_metals_video — STALE, cadence 1d, magar 4d purana
+- cme_fx_video — STALE, cadence 1d, magar 4d purana
+- cme_energy_video — STALE, cadence 1d, magar 4d purana
+- cme_risk_management — STALE, cadence 10d, magar 80d purana
+- kitco_general — FAIL, koi item nahi
 - yahoo_finance — FAIL, HTTP 404
