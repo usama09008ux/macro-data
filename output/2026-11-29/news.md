@@ -1,9 +1,9 @@
 # News Pack — Trading Day 29 Nov 2026
 
 - Trading day: **29 Nov 03:00 -> 30 Nov 02:59 PKT**
-- Aakhri update: **30 Nov 01:54 PKT**
-- Kul khabrein: **249**
-- Feeds: 26/39 OK
+- Aakhri update: **30 Nov 07:31 PKT**
+- Kul khabrein: **275**
+- Feeds: 28/39 OK
 
 ---
 
@@ -38,10 +38,27 @@ Gold prices today: Nov 29, 2026 samaa tv
 
 ### USD
 
+**The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance**
+`30 Nov 02:05 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_fed · **2 feeds mein**
+
+The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. Yahoo Finance
+  - `30 Nov 01:45` *gnews_fed* — The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool
+
+**Bond Traders Look to Jobs Data for Clues on Fed's Rate-Hike Path - Bloomberg.com**
+`30 Nov 01:00 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_fed
+
+Bond Traders Look to Jobs Data for Clues on Fed's Rate-Hike Path Bloomberg.com
+
 **US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times - Hindustan Times**
-`30 Nov 00:05 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_fed
+`30 Nov 00:05 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_fed · **2 feeds mein**
 
 US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times Hindustan Times
+  - `30 Nov 00:05` *gnews_fed* — US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times - Hindustan Times
+
+**The Fed Has Exposed A $3 Trillion Risk In AI Stocks - Forbes**
+`29 Nov 23:11 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_fed
+
+The Fed Has Exposed A $3 Trillion Risk In AI Stocks Forbes
 
 **Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id**
 `29 Nov 22:49 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_fed
@@ -67,6 +84,11 @@ US Fed enters quiet period as policymakers see inflation broadening www.thenatio
 `29 Nov 21:55 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_fed
 
 Stock-Market Bottom May Be Forming, Though Fed Path Clouds Outlook Dosya Haber
+
+**'Revolution': Fed Chair Kevin Warsh says US likely 'big winner' in AI race - ABC News - Breaking News, Latest News and Videos**
+`29 Nov 21:55 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_fed
+
+'Revolution': Fed Chair Kevin Warsh says US likely 'big winner' in AI race ABC News - Breaking News, Latest News and Videos
 
 **How the Fed Sets Rates: EFFR, IORB, ON RRP and SOFR - MLQ.ai**
 `29 Nov 20:48 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_fed
@@ -137,6 +159,11 @@ Prediction Markets Price 95% Odds of December Fed Hike Wisevoter
 
 Polymarket Prices a 95% Chance of a December Fed Rate Hike www.tokenpost.com
 
+**Trump's baffling Fed threat could be gift to Warsh - Awani International**
+`29 Nov 11:48 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_fed
+
+Trump's baffling Fed threat could be gift to Warsh Awani International
+
 **The Fed's Balance Sheet under Burns, Miller, Volcker, Greenspan, and the Bloated Mess Warsh now Faces - Wolf Street**
 `29 Nov 09:26 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
 
@@ -201,9 +228,10 @@ ECB leadership reshuffle seen policy-neutral as rate spreads hint at EUR/USD reb
 Week Ahead: Spanish Election Results; Cyber Monday; RBI Meeting; U.S. and Canada Jobs Reports; Eurozone and SK CPIs; China PMIs; NVDA Hearing; OECD Economic Outlook www.christophe-barraud.com
 
 **ECB Survey: Euro Area One-Year Inflation Expectations Rise To 3.5% In October - MENAFN.com**
-`29 Nov 14:05 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks
+`29 Nov 14:05 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks · **2 feeds mein**
 
 ECB Survey: Euro Area One-Year Inflation Expectations Rise To 3.5% In October MENAFN.com
+  - `29 Nov 13:08` *gnews_centralbanks* — ECB survey: euro area one-year inflation expectations rise to 3.5% in October - ValueWalk
 
 **ECB Survey: AI Enters the Workplace, but Gains Remain Uneven - tovima.com**
 `29 Nov 12:02 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_centralbanks
@@ -300,6 +328,11 @@ The opposition Liberal-National coalition wins at least 49 seats in the 88-membe
 
 ### OIL
 
+**OPEC+ delays production capacity decision amid oil market uncertainty - Howl.Link**
+`30 Nov 01:32 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+OPEC+ delays production capacity decision amid oil market uncertainty Howl.Link
+
 **Iran says oil tanker caught fire after striking naval mine near Strait of Hormuz - Business Upturn**
 `30 Nov 01:24 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
 
@@ -314,6 +347,11 @@ Iran Backs OPEC+ Agreements on Oil Stability Wisevoter
 `30 Nov 01:00 PKT` · pehli baar dekhi `30 Nov 01:54` · oilprice
 
 The United Kingdom and Argentina have reignited a long-standing dispute over the Falkland Islands following the announcement of an Israeli-U.K. venture to conduct oil exploration off the island's coast. Argentina has launched legal action against the project over environmental concerns related to the development.
+
+**Major OPEC+ members end meeting without disclosing 2027 production targets - AP News**
+`30 Nov 00:52 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Major OPEC+ members end meeting without disclosing 2027 production targets AP News
 
 **OPEC+ Delays Oil Output Decision Until Next Year as Oversupply Concerns Mount - 아시아경제**
 `30 Nov 00:21 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
@@ -336,9 +374,10 @@ The conflict is testing the group's cohesion over sustainable production as memb
 OPEC+ fails to make progress on key 2027 decisions as rifts emerge The Detroit News
 
 **OPEC+ Postpones Decision on Oil Production Capacity Levels amid Global Uncertainty - Kurdistan24**
-`29 Nov 21:55 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
+`29 Nov 21:55 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics · **2 feeds mein**
 
 OPEC+ Postpones Decision on Oil Production Capacity Levels amid Global Uncertainty Kurdistan24
+  - `29 Nov 21:55` *gnews_geopolitics* — OPEC+ Postpones Decision on Oil Production Capacity Levels amid Global Uncertainty - Kurdistan24
 
 **Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices? - Livemint**
 `29 Nov 21:36 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
@@ -364,6 +403,16 @@ Opec+ set to keep oil output unchanged as Iran war, capacity rifts persist Free 
 
 An international tribunal has refused Argentina's request to stop a US-Israeli oil drilling project.
 
+**Iran readies tankers to challenge US oil blockade, raising Gulf risk - scanx.trade**
+`29 Nov 19:40 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Iran readies tankers to challenge US oil blockade, raising Gulf risk scanx.trade
+
+**UKMTO warns of further tanker attacks in Strait of Hormuz - Iran International**
+`29 Nov 19:15 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+UKMTO warns of further tanker attacks in Strait of Hormuz Iran International
+
 **Hormuz oil flows remain near half pre-war levels nine months into Iran war - سانا**
 `29 Nov 19:11 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
 
@@ -373,6 +422,16 @@ Hormuz oil flows remain near half pre-war levels nine months into Iran war سا�
 `29 Nov 18:39 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
 
 OPEC+ Holds Oil Output as Iran War Disrupts Gulf Supply SuaraGarut.ID
+
+**IRAN'S "CROWN JEWEL" – Kharg Island, Struck by US, is Key Hub for Iran Oil Exports - EnergyNow**
+`29 Nov 18:11 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+IRAN'S "CROWN JEWEL" – Kharg Island, Struck by US, is Key Hub for Iran Oil Exports EnergyNow
+
+**Iran's Main Oil and Gas Production and Infrastructure - EnergyNow**
+`29 Nov 18:03 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Iran's Main Oil and Gas Production and Infrastructure EnergyNow
 
 **Hegseth says don't 'worry' about Strait of Hormuz, but US needs time to counter Iran's stranglehold - ABC News - Breaking News, Latest News and Videos**
 `29 Nov 17:24 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
@@ -488,9 +547,10 @@ Fed Rate Decision December 9: 5 Reports This Week Could Shake BTC? CoinGabbar
 `29 Nov 11:15 PKT` · pehli baar dekhi `29 Nov 17:37` · investing_news
 
 **Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin 'Opportunity' - TradingView**
-`29 Nov 10:47 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed
+`29 Nov 10:47 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_fed · **2 feeds mein**
 
 Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin 'Opportunity' TradingView
+  - `29 Nov 10:47` *gnews_fed* — Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin 'Opportunity' - TradingView
 
 ### RATES
 
@@ -500,6 +560,16 @@ Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Ma
 Timber levels with just seven minutes left as Arsenal defender&#039;s goal survives VAR check for handball and possible foul.
 
 ### RISK
+
+**Turkey Extends Iran Gas Contract to 2032 - Wisevoter**
+`30 Nov 02:38 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Turkey Extends Iran Gas Contract to 2032 Wisevoter
+
+**'Patently false': SpaceX denies claims that Iran used Starlink to attack US**
+`30 Nov 02:14 PKT` · pehli baar dekhi `30 Nov 07:31` · aljazeera
+
+The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.
 
 **Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My**
 `30 Nov 01:27 PKT` · pehli baar dekhi `30 Nov 01:54` · wsj_markets
@@ -529,6 +599,11 @@ Nikki Haley urges Trump to 'finish' Iran war, rejects further negotiations Iran 
 **OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war**
 `29 Nov 22:21 PKT` · pehli baar dekhi `30 Nov 01:54` · investing_commodities
 
+**Tax cuts, school holidays: How countries are fighting high gas prices amid the Iran war - ABC News - Breaking News, Latest News and Videos**
+`29 Nov 20:59 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Tax cuts, school holidays: How countries are fighting high gas prices amid the Iran war ABC News - Breaking News, Latest News and Videos
+
 **Iran's urban inflation hits 74.5%, goods prices more than double - Iran International**
 `29 Nov 19:01 PKT` · pehli baar dekhi `30 Nov 01:54` · gnews_geopolitics
 
@@ -554,6 +629,11 @@ The Washington Post reports Iran used the Starlink satellite internet service in
 
 Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?
 
+**Iran's year-on-year inflation hits 85.8%, central bank says - Iran International**
+`29 Nov 16:09 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Iran's year-on-year inflation hits 85.8%, central bank says Iran International
+
 **Russian strikes on Ukraine kill three as Moscow claims to capture village**
 `29 Nov 15:50 PKT` · pehli baar dekhi `29 Nov 17:37` · aljazeera
 
@@ -568,6 +648,11 @@ Will the US-Iran ceasefire bring down gas prices? ABC News - Breaking News, Late
 `29 Nov 15:37 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics
 
 Iran warns US escorts cannot guarantee safe passage after two tankers reportedly hit mines Business Upturn
+
+**Key takeaways from the 14-point memorandum of understanding between US, Iran - ABC News - Breaking News, Latest News and Videos**
+`29 Nov 15:29 PKT` · pehli baar dekhi `30 Nov 07:31` · gnews_geopolitics
+
+Key takeaways from the 14-point memorandum of understanding between US, Iran ABC News - Breaking News, Latest News and Videos
 
 **Can Iran afford to keep burning billions of cubic metres of natural gas as winter shortages threaten households and industries? - Business Upturn**
 `29 Nov 14:42 PKT` · pehli baar dekhi `29 Nov 17:37` · gnews_geopolitics · **2 feeds mein**
@@ -643,10 +728,13 @@ Iran's rial nears 3 million to the US dollar as families struggle to get by Iran
 
 Iran fuel crisis deepens amid war and sanctions DW.com
 
-### BINA TAG (106)
+### BINA TAG (111)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `30 Nov 02:13` **aljazeera** — Egypt football fans pay tribute to victims of road tragedy
+- `30 Nov 02:00` **gnews_fed** — US Markets Outlook Next Week: Jobs Data, Earnings Focus - RS Web Solutions
+- `30 Nov 01:55` **aljazeera** — Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?
 - `30 Nov 01:47` **kitco_general** — United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets - Kitco
 - `30 Nov 01:26` **wsj_world** — Opinion | Is Mexico Serious About Fighting Cartels?
 - `30 Nov 01:23` **wsj_markets** — Opinion | Jensen Huang Bails Out Zohran Mamdani
@@ -661,6 +749,7 @@ Iran fuel crisis deepens amid war and sanctions DW.com
 - `30 Nov 00:32` **aljazeera** — Where things stand after Eisenkot-Netanyahu coalition talks
 - `30 Nov 00:25` **aljazeera** — Over 1,000 migrants rescued off Greek coast
 - `30 Nov 00:20` **aljazeera** — Vote counting underway after polls close across Spain
+- `30 Nov 00:00` **mw_topstories** — I hate that Jensen Huang is back at Nvidia, but I love what it's done for my 401(k). Am I a hypocrite?
 - `29 Nov 23:51` **gnews_fed** — U.S. Bank Routing Number: ACH, Wire and SWIFT Codes - OneSafe
 - `29 Nov 23:27` **aljazeera** — Spain election results live: Votes counted as polls indicate close result
 - `29 Nov 23:15` **wsj_world** — Opinion | Our New 'Genocide' Standard
@@ -681,6 +770,7 @@ Iran fuel crisis deepens amid war and sanctions DW.com
 - `29 Nov 19:01` **gnews_fed** — Navy Federal Routing Number for ACH, Wires and Direct Deposit - OneSafe
 - `29 Nov 19:01` **gnews_fed** — PNC Routing Number: ACH, Wire and SWIFT Codes - OneSafe
 - `29 Nov 18:20` **gnews_fed** — Education, Agriculture Grads Post Lowest Unemployment - Wisevoter
+- `29 Nov 17:36` **mw_topstories** — How to spot online shopping scams like 'bogus boutiques' and AI-generated product images
 - `29 Nov 17:29` **gnews_centralbanks** — Santander mortgage change now in force after November 17 shake-up - Birmingham Live
 - `29 Nov 17:26` **mw_topstories** — Salesforce earnings will give a status check on how software stocks are coping with AI turmoil
 - `29 Nov 17:15` **aljazeera** — Spanish Prime Minister Pedro Sanchez votes in snap election
@@ -770,45 +860,45 @@ investing_news (11)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | WARN | 25 | 0 | 0 | 0 | 25 | 2.1 |
+| investinglive | OK | 25 | 2 | 2 | 0 | 23 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 0 | 0 | 0 | 20 | 1.4 |
-| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.3 |
-| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 1.0 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.5 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 80.1 |
-| kitco_general | OK | 1 | 1 | 1 | 0 | 0 | 0.0 |
-| gnews_fed | OK | 52 | 51 | 28 | 23 | 1 | 0.0 |
-| gnews_geopolitics | OK | 40 | 39 | 21 | 18 | 1 | 0.0 |
-| gnews_centralbanks | OK | 25 | 25 | 4 | 21 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 5.1 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.5 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.2 |
-| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.7 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 23.9 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.0 |
-| oilprice | OK | 15 | 4 | 3 | 1 | 11 | 0.0 |
-| investing_commodities | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| bbc_business | OK | 55 | 6 | 0 | 6 | 49 | 0.3 |
-| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.9 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.5 |
-| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 2.3 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 4.3 |
-| wsj_world | OK | 72 | 7 | 4 | 3 | 65 | 0.0 |
-| wsj_markets | OK | 60 | 6 | 4 | 2 | 54 | 0.0 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| actionforex | OK | 20 | 1 | 1 | 0 | 19 | 0.1 |
+| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.5 |
+| instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 2 | 1 | 1 | 34 | 0.0 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.4 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.3 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.4 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.4 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 80.3 |
+| kitco_general | OK | 1 | 1 | 0 | 1 | 0 | 0.2 |
+| gnews_fed | OK | 55 | 55 | 14 | 41 | 0 | 0.0 |
+| gnews_geopolitics | OK | 45 | 45 | 15 | 30 | 0 | 0.0 |
+| gnews_centralbanks | OK | 24 | 24 | 16 | 8 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 5.3 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.5 |
+| boj_whatsnew | OK | 49 | 2 | 2 | 0 | 47 | 0.0 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 24.1 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
+| oilprice | OK | 15 | 7 | 3 | 4 | 8 | 0.1 |
+| investing_commodities | OK | 10 | 4 | 2 | 2 | 6 | 0.0 |
+| ing_think | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
+| bbc_business | OK | 46 | 9 | 2 | 7 | 37 | 0.1 |
+| aljazeera | OK | 25 | 25 | 17 | 8 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 4.1 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.7 |
+| eia_energy | OK | 32 | 0 | 0 | 0 | 32 | 2.5 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 4.5 |
+| wsj_world | OK | 73 | 11 | 4 | 7 | 62 | 0.0 |
+| wsj_markets | OK | 60 | 12 | 6 | 6 | 48 | 0.0 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 5 | 1 | 4 | 25 | 0.3 |
+| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 6 | 1 | 5 | 24 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
