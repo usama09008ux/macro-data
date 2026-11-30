@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "30 Nov 2026 08:40",
+  "generated_pkt": "30 Nov 2026 22:15",
   "trading_day": "2026-11-30",
   "feed_sources": {
     "thisweek": "live"
@@ -273,9 +273,9 @@
       "previous": "5.8B",
       "url": "https://www.forexfactory.com/calendar/343-uk-net-lending-to-individuals-mm",
       "all_day": false,
-      "utc": "2026-11-30T09:30Z",
-      "pkt": "30 Nov 14:30",
-      "pkt_iso": "2026-11-30T14:30:00+05:00",
+      "utc": "2026-11-30T09:32Z",
+      "pkt": "30 Nov 14:32",
+      "pkt_iso": "2026-11-30T14:32:00+05:00",
       "trading_day": "2026-11-30"
     },
     {
