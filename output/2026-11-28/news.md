@@ -1,7 +1,7 @@
 # News Pack — Trading Day 28 Nov 2026
 
 - Trading day: **28 Nov 03:00 -> 29 Nov 02:59 PKT**
-- Aakhri update: **01 Dec 07:33 PKT**
+- Aakhri update: **02 Dec 00:53 PKT**
 - Kul khabrein: **328**
 - Feeds: 33/39 OK
 
@@ -1110,48 +1110,48 @@ investing_news (14)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 13 | 7 | 0 | 0.0 |
-| marketpulse | WARN | 3 | 0 | 0 | 0 | 3 | 3.5 |
+| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.2 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.3 |
 | instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 7 | 5 | 2 | 29 | 0.0 |
-| cme_metals_video | OK | 10 | 2 | 2 | 0 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 8 | 3 | 5 | 2 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 81.3 |
-| kitco_general | OK | 37 | 37 | 35 | 2 | 0 | 0.0 |
-| gnews_fed | OK | 100 | 100 | 82 | 18 | 0 | 0.0 |
-| gnews_geopolitics | OK | 58 | 58 | 27 | 31 | 0 | 0.1 |
-| gnews_centralbanks | OK | 35 | 35 | 14 | 21 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 6.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 5.6 |
-| ecb_press | OK | 15 | 2 | 1 | 1 | 13 | 0.5 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 49 | 3 | 0 | 3 | 46 | 0.8 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 25.1 |
-| mining_com | OK | 36 | 12 | 12 | 0 | 24 | 0.1 |
-| oilprice | OK | 15 | 15 | 15 | 0 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
-| ing_think | OK | 10 | 9 | 4 | 5 | 1 | 0.4 |
-| bbc_business | OK | 56 | 18 | 4 | 14 | 38 | 0.0 |
+| wsj_economy | OK | 36 | 12 | 6 | 6 | 24 | 0.0 |
+| cme_metals_video | OK | 10 | 3 | 1 | 2 | 7 | 0.1 |
+| cme_fx_video | OK | 10 | 3 | 0 | 3 | 7 | 0.1 |
+| cme_rates_video | OK | 10 | 3 | 0 | 3 | 7 | 0.1 |
+| cme_energy_video | OK | 10 | 4 | 1 | 3 | 6 | 0.0 |
+| cme_daily_commentary | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 82.0 |
+| kitco_general | OK | 45 | 43 | 22 | 21 | 2 | 0.0 |
+| gnews_fed | OK | 63 | 63 | 53 | 10 | 0 | 0.0 |
+| gnews_geopolitics | OK | 35 | 35 | 23 | 12 | 0 | 0.1 |
+| gnews_centralbanks | OK | 47 | 47 | 45 | 2 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 7.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 6.3 |
+| ecb_press | OK | 15 | 3 | 1 | 2 | 12 | 0.5 |
+| boe_news | OK | 50 | 2 | 1 | 1 | 48 | 0.3 |
+| boj_whatsnew | OK | 43 | 6 | 3 | 3 | 37 | 0.5 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 25.8 |
+| mining_com | OK | 36 | 19 | 7 | 12 | 17 | 0.2 |
+| oilprice | OK | 15 | 15 | 15 | 0 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 10 | 0 | 0 | 0.2 |
+| bbc_business | OK | 55 | 26 | 11 | 15 | 29 | 0.0 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 3 | 0 | 3 | 17 | 0.7 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 14.7 |
-| eia_energy | OK | 33 | 1 | 1 | 0 | 32 | 0.5 |
-| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 5.5 |
-| wsj_world | OK | 73 | 18 | 11 | 7 | 55 | 0.0 |
-| wsj_markets | OK | 61 | 30 | 20 | 10 | 31 | 0.0 |
+| snb_press | OK | 20 | 4 | 1 | 3 | 16 | 0.3 |
+| boc_press | OK | 10 | 1 | 1 | 0 | 9 | 0.4 |
+| eia_energy | OK | 13 | 2 | 1 | 1 | 11 | 0.2 |
+| bea_releases | OK | 50 | 0 | 0 | 0 | 50 | 6.3 |
+| wsj_world | OK | 70 | 31 | 14 | 17 | 39 | 0.0 |
+| wsj_markets | OK | 61 | 35 | 14 | 21 | 26 | 0.0 |
 | investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 7 | 3 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 20 | 11 | 9 | 10 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 13 | 17 | 0 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 81d purana
+- cme_risk_management — STALE, cadence 10d, magar 82d purana
 - yahoo_finance — FAIL, HTTP 404
