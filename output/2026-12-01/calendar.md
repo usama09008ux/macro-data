@@ -1,6 +1,6 @@
 # Calendar — Trading Day 01 Dec 2026
 
-- Banaya gaya: **01 Dec 2026 05:42 PKT**
+- Banaya gaya: **01 Dec 2026 12:26 PKT**
 - Trading day: **01 Dec 03:00 -> 02 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,9 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 06:45 | CNY | low | RatingDog Manufacturing PMI | 51.4 | 52.0 |
-| 10:30 | AUD | low | Commodity Prices y/y | - | 12.5% |
-| 12:00 | GBP | low | Nationwide HPI m/m | -0.2% | 0.0% |
 | 12:30 | CHF | low | Retail Sales y/y | 1.8% | 1.6% |
 | 13:15 | AUD | **HIGH** | RBA Gov Bullock Speaks | - | - |
 | 13:15 | EUR | low | Spanish Manufacturing PMI | 52.5 | 52.2 |
@@ -43,6 +40,7 @@
 | **02 Dec** 02:45 | NZD | low | Overseas Trade Index q/q | 3.1% | -9.0% |
 | **02 Dec** 04:50 | JPY | low | Monetary Base y/y | -11.2% | -13.6% |
 | **02 Dec** 05:30 | AUD | **HIGH** | GDP q/q | 0.5% | 0.4% |
+| **02 Dec** 10:00 | JPY | low | Consumer Confidence | 34.6 | 35.0 |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
