@@ -491,6 +491,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/899-uk-mpc-member-breeden-speaks]]></url>
 	</event>
 	<event>
+		<title>GDT Price Index</title>
+		<country>NZD</country>
+		<date><![CDATA[12-01-2026]]></date>
+		<time><![CDATA[2:13pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[0.0%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/602-nz-gdt-price-index]]></url>
+	</event>
+	<event>
 		<title>Manufacturing PMI</title>
 		<country>CAD</country>
 		<date><![CDATA[12-01-2026]]></date>
@@ -564,7 +574,7 @@
 		<title>RCM/TIPP Economic Optimism</title>
 		<country>USD</country>
 		<date><![CDATA[12-01-2026]]></date>
-		<time><![CDATA[3:10pm]]></time>
+		<time><![CDATA[3:02pm]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast><![CDATA[49.3]]></forecast>
 		<previous><![CDATA[48.5]]></previous>
@@ -579,16 +589,6 @@
 		<forecast><![CDATA[15.8M]]></forecast>
 		<previous><![CDATA[15.5M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/828-us-omdia-total-vehicle-sales]]></url>
-	</event>
-	<event>
-		<title>GDT Price Index</title>
-		<country>NZD</country>
-		<date><![CDATA[12-01-2026]]></date>
-		<time><![CDATA[3:50pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[0.0%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/602-nz-gdt-price-index]]></url>
 	</event>
 	<event>
 		<title>API Weekly Statistical Bulletin</title>
@@ -736,7 +736,7 @@
 		<date><![CDATA[12-02-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[1.0M]]></forecast>
 		<previous><![CDATA[1.1M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
 	</event>
@@ -896,7 +896,7 @@
 		<date><![CDATA[12-03-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[190K]]></forecast>
+		<forecast><![CDATA[192K]]></forecast>
 		<previous><![CDATA[189K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
 	</event>
@@ -906,7 +906,7 @@
 		<date><![CDATA[12-03-2026]]></date>
 		<time><![CDATA[2:45pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[54.8]]></forecast>
+		<forecast><![CDATA[54.7]]></forecast>
 		<previous><![CDATA[54.7]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/584-us-final-services-pmi]]></url>
 	</event>
@@ -936,7 +936,7 @@
 		<date><![CDATA[12-03-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-21B]]></forecast>
 		<previous><![CDATA[-24B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
 	</event>
@@ -1016,7 +1016,7 @@
 		<date><![CDATA[12-04-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[94K]]></forecast>
+		<forecast><![CDATA[92K]]></forecast>
 		<previous><![CDATA[165K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/66-us-non-farm-employment-change]]></url>
 	</event>
