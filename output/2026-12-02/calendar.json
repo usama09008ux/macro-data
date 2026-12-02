@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "02 Dec 2026 19:14",
+  "generated_pkt": "02 Dec 2026 22:47",
   "trading_day": "2026-12-02",
   "feed_sources": {
     "thisweek": "live"
@@ -1218,7 +1218,7 @@
       "title": "Natural Gas Storage",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B",
       "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
       "all_day": false,
@@ -1397,5 +1397,20 @@
       "trading_day": "2026-12-04"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US November ADP employment +76K vs +80K expected",
+      "actual_raw": "+76K",
+      "forecast_raw": "+80K",
+      "beat": false,
+      "raw_diff": "-4.0K",
+      "sign_flip": false,
+      "diff_pct": -5.0,
+      "when_pkt": "02 Dec 18:15",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }

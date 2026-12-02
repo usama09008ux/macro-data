@@ -1,6 +1,6 @@
 # Calendar — Trading Day 02 Dec 2026
 
-- Banaya gaya: **02 Dec 2026 19:14 PKT**
+- Banaya gaya: **02 Dec 2026 22:47 PKT**
 - Trading day: **02 Dec 03:00 -> 03 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,7 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 20:30 | USD | low | Crude Oil Inventories | 1.0M | 1.1M |
 | **03 Dec** 05:00 | NZD | low | ANZ Commodity Prices m/m | - | 0.6% |
 | **03 Dec** 05:30 | AUD | low | Goods Trade Balance | 1.55B | 2.83B |
 | **03 Dec** 06:45 | CNY | low | RatingDog Services PMI | 50.7 | 50.8 |
@@ -29,6 +28,10 @@
 | **03 Dec** 15:30 | USD | low | Challenger Job Cuts y/y | - | -71.3% |
 | **03 Dec** 18:30 | CAD | low | Labor Productivity q/q | -0.3% | 1.0% |
 | **03 Dec** 18:30 | USD | low | Unemployment Claims | 192K | 189K |
+| **03 Dec** 19:45 | USD | low | Final Services PMI | 54.7 | 54.7 |
+| **03 Dec** 20:00 | USD | MED | ISM Services PMI | 54.6 | 54.5 |
+| **03 Dec** 20:00 | USD | low | Factory Orders m/m | 0.4% | 1.8% |
+| **03 Dec** 20:30 | USD | low | Natural Gas Storage | -22B | -24B |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
@@ -38,7 +41,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **03 Dec** 20:00 | USD | MED | ISM Services PMI | 54.6 | 54.5 |
 | **04 Dec** 18:30 | CAD | **HIGH** | Employment Change | 19.2K | -4.7K |
 | **04 Dec** 18:30 | CAD | **HIGH** | Unemployment Rate | 6.7% | 6.7% |
 | **04 Dec** 18:30 | USD | **HIGH** | Average Hourly Earnings m/m | 0.3% | 0.4% |
@@ -51,5 +53,9 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 02 Dec 18:15 | US November ADP employment | +76K | +80K | -4.0K (-5%) | neeche |
 
