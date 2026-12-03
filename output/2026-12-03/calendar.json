@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "03 Dec 2026 19:11",
+  "generated_pkt": "03 Dec 2026 23:33",
   "trading_day": "2026-12-03",
   "feed_sources": {
     "thisweek": "live"
@@ -1384,5 +1384,37 @@
       "trading_day": "2026-12-04"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "ISM US November services PMI 55.8 vs 54.5 expected",
+      "actual_raw": "55.8",
+      "forecast_raw": "54.5",
+      "beat": true,
+      "raw_diff": "+1.30",
+      "sign_flip": false,
+      "diff_pct": 2.4,
+      "when_pkt": "03 Dec 20:00",
+      "source": "investinglive",
+      "tags": [
+        "usd",
+        "risk",
+        "oil",
+        "rates"
+      ]
+    },
+    {
+      "title": "US weekly initial jobless claims 181K vs 195K expected",
+      "actual_raw": "181K",
+      "forecast_raw": "195K",
+      "beat": false,
+      "raw_diff": "-14.0K",
+      "sign_flip": false,
+      "diff_pct": -7.2,
+      "when_pkt": "03 Dec 18:31",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }
