@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "03 Dec 2026 10:25",
+  "generated_pkt": "03 Dec 2026 19:11",
   "trading_day": "2026-12-03",
   "feed_sources": {
     "thisweek": "live"
@@ -1121,19 +1121,6 @@
       "utc": "2026-12-03T10:00Z",
       "pkt": "03 Dec 15:00",
       "pkt_iso": "2026-12-03T15:00:00+05:00",
-      "trading_day": "2026-12-03"
-    },
-    {
-      "title": "French 10-y Bond Auction",
-      "ccy": "EUR",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "url": "https://www.forexfactory.com/calendar/523-fr-10-y-bond-auction",
-      "all_day": false,
-      "utc": "2026-12-03T10:18Z",
-      "pkt": "03 Dec 15:18",
-      "pkt_iso": "2026-12-03T15:18:00+05:00",
       "trading_day": "2026-12-03"
     },
     {
