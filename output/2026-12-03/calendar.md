@@ -1,6 +1,6 @@
 # Calendar — Trading Day 03 Dec 2026
 
-- Banaya gaya: **03 Dec 2026 23:33 PKT**
+- Banaya gaya: **04 Dec 2026 02:45 PKT**
 - Trading day: **03 Dec 03:00 -> 04 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,19 +12,19 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **04 Dec** 12:45 | EUR | low | French Industrial Production m/m | 0.2% | -0.5% |
-| **04 Dec** 14:30 | GBP | low | Construction PMI | 44.2 | 43.6 |
-| **04 Dec** 15:00 | EUR | low | Italian Retail Sales m/m | 0.1% | 0.1% |
-| **04 Dec** 15:00 | EUR | low | Retail Sales m/m | 0.3% | -0.7% |
-| **04 Dec** 18:30 | CAD | **HIGH** | Employment Change | 19.2K | -4.7K |
-| **04 Dec** 18:30 | CAD | **HIGH** | Unemployment Rate | 6.7% | 6.7% |
-| **04 Dec** 18:30 | USD | **HIGH** | Average Hourly Earnings m/m | 0.3% | 0.4% |
-| **04 Dec** 18:30 | USD | **HIGH** | Non-Farm Employment Change | 92K | 165K |
-| **04 Dec** 18:30 | USD | **HIGH** | Unemployment Rate | 4.1% | 4.1% |
-| **04 Dec** 19:30 | EUR | low | German Buba President Nagel Speaks | - | - |
-| **04 Dec** 20:00 | CAD | low | Ivey PMI | 57.5 | 58.3 |
-| **04 Dec** 20:00 | USD | MED | Prelim UoM Consumer Sentiment | 53.4 | 51.0 |
-| **04 Dec** 20:00 | USD | MED | Prelim UoM Inflation Expectations | - | 4.3% |
+| 12:45 | EUR | low | French Industrial Production m/m | 0.2% | -0.5% |
+| 14:30 | GBP | low | Construction PMI | 44.2 | 43.6 |
+| 15:00 | EUR | low | Italian Retail Sales m/m | 0.1% | 0.1% |
+| 15:00 | EUR | low | Retail Sales m/m | 0.3% | -0.7% |
+| 18:30 | CAD | **HIGH** | Employment Change | 19.2K | -4.7K |
+| 18:30 | CAD | **HIGH** | Unemployment Rate | 6.7% | 6.7% |
+| 18:30 | USD | **HIGH** | Average Hourly Earnings m/m | 0.3% | 0.4% |
+| 18:30 | USD | **HIGH** | Non-Farm Employment Change | 92K | 165K |
+| 18:30 | USD | **HIGH** | Unemployment Rate | 4.1% | 4.1% |
+| 19:30 | EUR | low | German Buba President Nagel Speaks | - | - |
+| 20:00 | CAD | low | Ivey PMI | 57.5 | 58.3 |
+| 20:00 | USD | MED | Prelim UoM Consumer Sentiment | 53.4 | 51.0 |
+| 20:00 | USD | MED | Prelim UoM Inflation Expectations | - | 4.3% |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
