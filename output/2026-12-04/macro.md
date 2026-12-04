@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 04 Dec 2026
 
-- Banaya gaya: **04 Dec 2026 11:22 PKT**
+- Banaya gaya: **05 Dec 2026 01:53 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -11,7 +11,7 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| Fed funds target (upper) <br>`DFEDTARU` | **4.00%** | 0.0 | 0.0 | 0.0 | 25 | 2026-12-03 |
+| Fed funds target (upper) <br>`DFEDTARU` | **4.00%** | 0.0 | 0.0 | 0.0 | 25 | 2026-12-04 |
 | US 2Y yield <br>`DGS2` | **4.86%** | +0.02 | +0.23 | +0.27 | 95 | 2026-12-02 |
 | US 10Y yield <br>`DGS10` | **5.07%** | +0.01 | +0.16 | +0.16 | 97 | 2026-12-02 |
 | US 30Y yield <br>`DGS30` | **5.42%** | +0.01 | +0.12 | +0.14 | 97 | 2026-12-02 |
@@ -36,8 +36,8 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| VIX <br>`VIXCLS` | **18.38** | -0.88 | -9.91 | +1.77 | 70 | 2026-12-02 |
-| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.48%** | -0.03 | -0.29 | +0.16 | 90 | 2026-12-02 |
+| VIX <br>`VIXCLS` | **18.46** | +0.08 | -8.34 | -9.72 | 71 | 2026-12-03 |
+| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.48%** | 0.0 | -0.29 | 0.0 | 90 | 2026-12-03 |
 | Financial stress index <br>`STLFSI4` | **-0.14** | -0.0736 | +0.4402 | +0.7386 | 97 | 2026-11-27 |
 
 ---
@@ -57,9 +57,9 @@
 
 | Series | Aaj | MoM % | YoY % | 1w | 4w | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|---|
-| Nonfarm payrolls <br>`PAYEMS` | **159,293k** | +0.1 | +0.56 |  |  | 97 | 2026-10-01 |
-| Unemployment rate <br>`UNRATE` | **4.10%** | -2.38 | -6.82 |  |  | 23 | 2026-10-01 |
-| Average hourly earnings <br>`CES0500000003` | **38.00$** | +0.37 | +3.12 |  |  | 97 | 2026-10-01 |
+| Nonfarm payrolls <br>`PAYEMS` | **159,209k** | -0.0 | +0.48 |  |  | 95 | 2026-11-01 |
+| Unemployment rate <br>`UNRATE` | **4.00%** | -2.44 | -11.11 |  |  | 19 | 2026-11-01 |
+| Average hourly earnings <br>`CES0500000003` | **38.10$** | +0.21 | +2.97 |  |  | 97 | 2026-11-01 |
 | Initial jobless claims <br>`ICSA` | **181,000** |  |  | -10000.0 | -10000.0 | 0 | 2026-11-28 |
 
 ---

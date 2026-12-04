@@ -1,10 +1,10 @@
 {
-  "generated_pkt": "04 Dec 2026 11:22",
+  "generated_pkt": "05 Dec 2026 01:53",
   "trading_day": "2026-12-04",
   "series": {
     "DFEDTARU": {
       "latest": 4.0,
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "n_obs": 1105,
       "changes": {
         "1d": 0.0,
@@ -124,24 +124,24 @@
       "percentile": 82
     },
     "VIXCLS": {
-      "latest": 18.38,
-      "latest_date": "2026-12-02",
-      "n_obs": 779,
+      "latest": 18.46,
+      "latest_date": "2026-12-03",
+      "n_obs": 780,
       "changes": {
-        "1d": -0.88,
-        "5d": -9.91,
-        "20d": 1.77
+        "1d": 0.08,
+        "5d": -8.34,
+        "20d": -9.72
       },
-      "percentile": 70
+      "percentile": 71
     },
     "BAMLH0A0HYM2": {
       "latest": 3.48,
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "n_obs": 786,
       "changes": {
-        "1d": -0.03,
+        "1d": 0.0,
         "5d": -0.29,
-        "20d": 0.16
+        "20d": 0.0
       },
       "percentile": 90
     },
@@ -197,39 +197,39 @@
       "percentile": 97
     },
     "PAYEMS": {
-      "latest": 159293.0,
-      "latest_date": "2026-10-01",
-      "n_obs": 36,
+      "latest": 159209.0,
+      "latest_date": "2026-11-01",
+      "n_obs": 37,
       "changes": {
-        "MoM %": 0.1,
-        "YoY %": 0.56
+        "MoM %": -0.0,
+        "YoY %": 0.48
       },
-      "percentile": 97
+      "percentile": 95
     },
     "UNRATE": {
-      "latest": 4.1,
-      "latest_date": "2026-10-01",
-      "n_obs": 35,
-      "changes": {
-        "MoM %": -2.38,
-        "YoY %": -6.82
-      },
-      "percentile": 23
-    },
-    "CES0500000003": {
-      "latest": 38.0,
-      "latest_date": "2026-10-01",
+      "latest": 4.0,
+      "latest_date": "2026-11-01",
       "n_obs": 36,
       "changes": {
-        "MoM %": 0.37,
-        "YoY %": 3.12
+        "MoM %": -2.44,
+        "YoY %": -11.11
+      },
+      "percentile": 19
+    },
+    "CES0500000003": {
+      "latest": 38.1,
+      "latest_date": "2026-11-01",
+      "n_obs": 37,
+      "changes": {
+        "MoM %": 0.21,
+        "YoY %": 2.97
       },
       "percentile": 97
     },
     "ICSA": {
       "latest": 181000.0,
       "latest_date": "2026-11-28",
-      "n_obs": 158,
+      "n_obs": 157,
       "changes": {
         "1w": -10000.0,
         "4w": -10000.0
