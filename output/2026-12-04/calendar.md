@@ -1,6 +1,6 @@
 # Calendar — Trading Day 04 Dec 2026
 
-- Banaya gaya: **04 Dec 2026 16:13 PKT**
+- Banaya gaya: **05 Dec 2026 01:07 PKT**
 - Trading day: **04 Dec 03:00 -> 05 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -10,25 +10,7 @@
 
 ## Aane wale 24 ghante
 
-| Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
-|---|---|---|---|---|---|
-| 18:30 | CAD | **HIGH** | Employment Change | 19.2K | -4.7K |
-| 18:30 | CAD | **HIGH** | Unemployment Rate | 6.7% | 6.7% |
-| 18:30 | USD | **HIGH** | Average Hourly Earnings m/m | 0.3% | 0.4% |
-| 18:30 | USD | **HIGH** | Non-Farm Employment Change | 92K | 165K |
-| 18:30 | USD | **HIGH** | Unemployment Rate | 4.1% | 4.1% |
-| 19:30 | EUR | low | German Buba President Nagel Speaks | - | - |
-| 20:00 | CAD | low | Ivey PMI | 57.5 | 58.3 |
-| 20:00 | USD | MED | Prelim UoM Consumer Sentiment | 53.4 | 51.0 |
-| 20:00 | USD | MED | Prelim UoM Inflation Expectations | - | 4.3% |
-
-**NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
-
-- `04 Dec 18:30` **CAD Employment Change**
-- `04 Dec 18:30` **CAD Unemployment Rate**
-- `04 Dec 18:30` **USD Average Hourly Earnings m/m**
-- `04 Dec 18:30` **USD Non-Farm Employment Change**
-- `04 Dec 18:30` **USD Unemployment Rate**
+*Agle 24 ghante mein kuch nahi.*
 
 ---
 
@@ -42,5 +24,11 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 04 Dec 20:00 | US December UMich prelim consumer sentiment | 55.7 | 53.0 | +2.70 (+5%) | upar |
+| 04 Dec 18:32 | Canada Employment change for November | 23.9K | 20K | +3.9K (+20%) | upar |
+| 04 Dec 18:30 | US November non-farm payrolls | -6K | +90K | -96.0K | **RUKH PALAT GAYA** |
 

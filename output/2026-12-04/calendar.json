@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "04 Dec 2026 16:13",
+  "generated_pkt": "05 Dec 2026 01:07",
   "trading_day": "2026-12-04",
   "feed_sources": {
     "thisweek": "live"
@@ -1384,5 +1384,50 @@
       "trading_day": "2026-12-04"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+      "actual_raw": "55.7",
+      "forecast_raw": "53.0",
+      "beat": true,
+      "raw_diff": "+2.70",
+      "sign_flip": false,
+      "diff_pct": 5.1,
+      "when_pkt": "04 Dec 20:00",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "Canada Employment change for November 23.9K vs 20K estimate",
+      "actual_raw": "23.9K",
+      "forecast_raw": "20K",
+      "beat": true,
+      "raw_diff": "+3.9K",
+      "sign_flip": false,
+      "diff_pct": 19.5,
+      "when_pkt": "04 Dec 18:32",
+      "source": "investinglive",
+      "tags": [
+        "cad"
+      ]
+    },
+    {
+      "title": "US November non-farm payrolls -6K vs +90K expected",
+      "actual_raw": "-6K",
+      "forecast_raw": "+90K",
+      "beat": false,
+      "raw_diff": "-96.0K",
+      "sign_flip": true,
+      "diff_pct": null,
+      "when_pkt": "04 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd",
+        "jpy",
+        "gold"
+      ]
+    }
+  ]
 }
