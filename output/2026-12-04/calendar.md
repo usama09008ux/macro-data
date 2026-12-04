@@ -1,6 +1,6 @@
 # Calendar — Trading Day 04 Dec 2026
 
-- Banaya gaya: **04 Dec 2026 11:12 PKT**
+- Banaya gaya: **04 Dec 2026 16:13 PKT**
 - Trading day: **04 Dec 03:00 -> 05 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,10 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 12:45 | EUR | low | French Industrial Production m/m | 0.2% | -0.5% |
-| 14:30 | GBP | low | Construction PMI | 44.2 | 43.6 |
-| 15:00 | EUR | low | Italian Retail Sales m/m | 0.1% | 0.1% |
-| 15:00 | EUR | low | Retail Sales m/m | 0.3% | -0.7% |
 | 18:30 | CAD | **HIGH** | Employment Change | 19.2K | -4.7K |
 | 18:30 | CAD | **HIGH** | Unemployment Rate | 6.7% | 6.7% |
 | 18:30 | USD | **HIGH** | Average Hourly Earnings m/m | 0.3% | 0.4% |
