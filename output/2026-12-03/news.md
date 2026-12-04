@@ -1,8 +1,8 @@
 # News Pack — Trading Day 03 Dec 2026
 
 - Trading day: **03 Dec 03:00 -> 04 Dec 02:59 PKT**
-- Aakhri update: **04 Dec 14:36 PKT**
-- Kul khabrein: **465**
+- Aakhri update: **04 Dec 23:21 PKT**
+- Kul khabrein: **469**
 - Feeds: 33/39 OK
 
 ---
@@ -600,6 +600,11 @@ CHECKS AND ELECTRONIC TRANSFERS—Fed finalizes rule permitting intermediary ban
 
 British Pound to Euro Forecast: GBP Tests 1.20 as ECB Hike Doubts Grow CurrencyNews.co.uk
 
+**ECB's Stournaras: High probability for December ECB hike - Forex Factory**
+`04 Dec 00:06 PKT` · pehli baar dekhi `04 Dec 23:21` · gnews_centralbanks
+
+ECB's Stournaras: High probability for December ECB hike Forex Factory
+
 **European Stock Indices Inch Higher**
 `03 Dec 23:00 PKT` · instaforex
 
@@ -927,6 +932,11 @@ Mongolia's mining boom offsets a retreat in Australia, while emerging ironmaking
 AUD/USD is staying in consolidations above 0.6558 and intraday bias stays neutral. Stronger recovery might be seen, but upside should be limited well below 0.6893 support turned resistance to being another fall. Below 0.6558 will target 161.8% projection of 0.7237 to 0.6893 from 0.7067 at 0.6510. In the bigger picture, up trend from 0.5913 (2025 [&#8230;] The post AUD/USD Daily Report appeared first on ActionForex.
 
 ### OIL
+
+**North Dakota Crude Output to Rise as Operators Eye High Oil Prices - EnergyNow.com**
+`04 Dec 02:49 PKT` · pehli baar dekhi `04 Dec 23:21` · gnews_geopolitics
+
+North Dakota Crude Output to Rise as Operators Eye High Oil Prices EnergyNow.com
 
 **US Intercepts Three Iranian Oil Tankers in Asian Waters, Sources Say - EnergyNow.com**
 `04 Dec 02:23 PKT` · pehli baar dekhi `04 Dec 14:36` · gnews_geopolitics
@@ -1463,6 +1473,11 @@ European Central Bank's Lane Says December Rate Hike Would Be Wise Forextraders.
 
 How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil EnergyNow.com
 
+**Iran War Hands OPEC's Swing Producer Crown to America: Bousso - EnergyNow**
+`04 Dec 02:01 PKT` · pehli baar dekhi `04 Dec 23:21` · gnews_geopolitics
+
+Iran War Hands OPEC's Swing Producer Crown to America: Bousso EnergyNow
+
 **Rubio told NATO Russia isn't serious about Ukraine peace talks, WSJ reports**
 `03 Dec 23:02 PKT` · pehli baar dekhi `04 Dec 14:36` · investinglive
 
@@ -1558,7 +1573,7 @@ Oil's Long View Darkens as Iran War Refuses to End: Bousso EnergyNow.com
 
 Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says EnergyNow.com
 
-### BINA TAG (138)
+### BINA TAG (139)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1573,6 +1588,7 @@ Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says Ene
 - `04 Dec 00:16` **mining_com** — Cleveland-Cliffs CEO hands reins to son
 - `04 Dec 00:07` **bbc_business** — Scottish Budget 2027-28: What could you be paying in tax?
 - `03 Dec 23:58` **gnews_fed** — FedNow Opens Up to Cross-Border Payments - PaymentsJournal
+- `03 Dec 23:57` **kitco_general** — TAG: encryption risks - Kitco
 - `03 Dec 23:53` **bbc_business** — China seeks to regulate relationships between humans and robots
 - `03 Dec 23:21` **mining_com** — Chile's environmental regulator files five charges against BHP's Cerro Colorado
 - `03 Dec 23:00` **instaforex** — US Stocks Pare Losses
@@ -1709,45 +1725,45 @@ Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says Ene
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 23 | 2 | 0 | 0.1 |
+| investinglive | OK | 25 | 25 | 18 | 7 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.0 |
-| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.0 |
+| actionforex | OK | 20 | 20 | 13 | 7 | 0 | 0.1 |
+| marketpulse | OK | 1 | 0 | 0 | 0 | 1 | 2.4 |
 | instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 7 | 1 | 6 | 29 | 0.0 |
-| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.5 |
-| cme_fx_video | OK | 10 | 1 | 1 | 0 | 9 | 0.5 |
-| cme_rates_video | OK | 10 | 1 | 1 | 0 | 9 | 0.5 |
-| cme_energy_video | OK | 10 | 1 | 1 | 0 | 9 | 0.5 |
-| cme_daily_commentary | OK | 10 | 7 | 3 | 4 | 3 | 0.5 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 84.6 |
-| kitco_general | OK | 36 | 35 | 11 | 24 | 1 | 0.2 |
-| gnews_fed | OK | 100 | 100 | 84 | 16 | 0 | 0.0 |
-| gnews_geopolitics | OK | 32 | 32 | 23 | 9 | 0 | 0.0 |
-| gnews_centralbanks | OK | 42 | 42 | 29 | 13 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.6 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 8.9 |
-| ecb_press | OK | 15 | 1 | 1 | 0 | 14 | 0.1 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.8 |
-| boj_whatsnew | OK | 46 | 2 | 1 | 1 | 44 | 0.1 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 28.4 |
-| mining_com | OK | 36 | 11 | 6 | 5 | 25 | 0.6 |
-| oilprice | OK | 15 | 15 | 12 | 3 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
-| ing_think | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| bbc_business | OK | 51 | 24 | 8 | 16 | 27 | 0.0 |
+| wsj_economy | OK | 36 | 14 | 7 | 7 | 22 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.8 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 85.0 |
+| kitco_general | OK | 44 | 43 | 28 | 15 | 1 | 0.0 |
+| gnews_fed | OK | 100 | 100 | 78 | 22 | 0 | 0.0 |
+| gnews_geopolitics | OK | 32 | 32 | 10 | 22 | 0 | 0.1 |
+| gnews_centralbanks | OK | 23 | 23 | 14 | 9 | 0 | 0.1 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
+| ecb_press | OK | 15 | 2 | 1 | 1 | 13 | 0.2 |
+| boe_news | OK | 50 | 1 | 1 | 0 | 49 | 0.3 |
+| boj_whatsnew | OK | 46 | 2 | 0 | 2 | 44 | 0.5 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 28.8 |
+| mining_com | OK | 36 | 15 | 4 | 11 | 21 | 0.2 |
+| oilprice | OK | 15 | 15 | 14 | 1 | 0 | 0.1 |
+| investing_commodities | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 8 | 2 | 0 | 0.2 |
+| bbc_business | OK | 54 | 31 | 8 | 23 | 23 | 0.0 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.8 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.2 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 15 | 1 | 0 | 1 | 14 | 0.8 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.8 |
-| wsj_world | OK | 73 | 24 | 9 | 15 | 49 | 0.0 |
-| wsj_markets | OK | 61 | 38 | 15 | 23 | 23 | 0.0 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| eia_energy | OK | 15 | 1 | 0 | 1 | 14 | 1.2 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.2 |
+| wsj_world | OK | 74 | 28 | 5 | 23 | 46 | 0.0 |
+| wsj_markets | OK | 61 | 43 | 10 | 33 | 18 | 0.0 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 8 | 2 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 24 | 11 | 13 | 6 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 9 | 21 | 0 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
