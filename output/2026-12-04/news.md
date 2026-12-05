@@ -1,9 +1,9 @@
 # News Pack — Trading Day 04 Dec 2026
 
 - Trading day: **04 Dec 03:00 -> 05 Dec 02:59 PKT**
-- Aakhri update: **05 Dec 14:06 PKT**
-- Kul khabrein: **687**
-- Feeds: 32/39 OK
+- Aakhri update: **05 Dec 22:56 PKT**
+- Kul khabrein: **713**
+- Feeds: 31/39 OK
 
 ---
 
@@ -171,6 +171,11 @@ Gold's recovery faces a critical test as the Fed and inflation take center stage
 
 Price volatility boosts Perth Mint gold, silver sales in November Kitco
 
+**FX Summary: Payrolls Drop 6K, Dollar and Gold Whipsaw - FinanceFeeds**
+`05 Dec 00:58 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+FX Summary: Payrolls Drop 6K, Dollar and Gold Whipsaw FinanceFeeds
+
 **Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?**
 `04 Dec 22:50 PKT` · pehli baar dekhi `04 Dec 23:21` · investinglive
 
@@ -276,6 +281,11 @@ The US Treasury's order restricting transfers involving MEXC will now take effec
 
 Fed Approves First Bancorp Application Mirage News
 
+**Fed Approves First Bancorp Application to Acquire Carolina Bank & Trust - TOKENPOST**
+`05 Dec 02:32 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Fed Approves First Bancorp Application to Acquire Carolina Bank & Trust TOKENPOST
+
 **Fed interest rate outlook set to test US stocks' fragile rebound By Reuters - Investing.com**
 `05 Dec 02:32 PKT` · pehli baar dekhi `05 Dec 14:06` · gnews_fed
 
@@ -312,6 +322,26 @@ Banks drop Fed stress test lawsuit in response to reforms American Banker
 `05 Dec 01:17 PKT` · pehli baar dekhi `05 Dec 14:06` · gnews_fed
 
 November jobs miss deepens Fed dilemma on December rate hike Scotsman Guide
+
+**Dollar Weakens on Disappointing Jobs Data, but Remains on Track for 6th Consecutive Weekly Gain - Sada Elbalad English**
+`05 Dec 01:08 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Dollar Weakens on Disappointing Jobs Data, but Remains on Track for 6th Consecutive Weekly Gain Sada Elbalad English
+
+**Brooks Urges Fed to Hold Rates Steady - Wisevoter**
+`05 Dec 00:40 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Brooks Urges Fed to Hold Rates Steady Wisevoter
+
+**Quarter-Point Fed Rate Hike Expected Next Week - Newsmax**
+`05 Dec 00:32 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Quarter-Point Fed Rate Hike Expected Next Week Newsmax
+
+**Minneapolis Fed Names William Otteson General Counsel - Wisevoter**
+`05 Dec 00:32 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Minneapolis Fed Names William Otteson General Counsel Wisevoter
 
 **Jobs market does about-face just ahead of Fed meeting - Deseret News**
 `05 Dec 00:28 PKT` · pehli baar dekhi `05 Dec 06:09` · gnews_fed
@@ -352,6 +382,11 @@ Average hourly earnings in the United States grew 3.0% year-over-year in Novembe
 `04 Dec 23:30 PKT` · pehli baar dekhi `04 Dec 23:21` · instaforex
 
 Average hourly earnings growth in the United States slowed in November 2026, signaling a moderation in wage pressures across the economy. The month-over-month increase eased to 0.2% in November from 0.4% in October, according to data updated on 4 December 2026. The figures compare the change in wages each month to the previous month. In October 2026, wages rose 0.4% versus September, while November's 0.2% gain reflects a weaker pace of growth compared with October.
+
+**Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms - The Armchair Trader**
+`04 Dec 23:25 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms The Armchair Trader
 
 **U.S. 5-Year Inflation Expectations Edge Down to 3.2% in December**
 `04 Dec 23:21 PKT` · instaforex
@@ -1027,15 +1062,70 @@ Trump says Federal Reserve chair Warsh reached out to praise economic growth Boz
 
 ### EUR
 
+**Lagarde lands Davos top job before she's even left the ECB - Il Politico Web**
+`05 Dec 02:00 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Lagarde lands Davos top job before she's even left the ECB Il Politico Web
+
 **Outgoing ECB President Lagarde picked to head World Economic Forum**
 `05 Dec 01:19 PKT` · pehli baar dekhi `05 Dec 06:09` · aljazeera
 
 Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.
 
+**Lagarde Takes World Economic Forum Chair Position - Demokratis.co.id**
+`05 Dec 00:54 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Lagarde Takes World Economic Forum Chair Position Demokratis.co.id
+
+**WEF offers chair role to outgoing ECB President Christine Lagarde - Financial Nigeria**
+`05 Dec 00:49 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+WEF offers chair role to outgoing ECB President Christine Lagarde Financial Nigeria
+
+**WEF Board Offers Christine Lagarde Chair Role, Proposes March 2027 Start - Forbes Middle East**
+`05 Dec 00:29 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+WEF Board Offers Christine Lagarde Chair Role, Proposes March 2027 Start Forbes Middle East
+
 **Outgoing ECB president Christine Lagarde named next World Economic Forum chair - Gulf News**
 `05 Dec 00:22 PKT` · pehli baar dekhi `05 Dec 06:09` · gnews_centralbanks
 
 Outgoing ECB president Christine Lagarde named next World Economic Forum chair Gulf News
+
+**Lagarde to take helm of Davos forum after leaving top job at ECB - Yahoo Finance**
+`05 Dec 00:04 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Lagarde to take helm of Davos forum after leaving top job at ECB Yahoo Finance
+
+**What is Christine Lagarde's new job? She will chair the World Economic Forum after leaving the ECB - Nacionale**
+`04 Dec 23:30 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+What is Christine Lagarde's new job? She will chair the World Economic Forum after leaving the ECB Nacionale
+
+**ECB Vice President: AI Adoption Could Lift Eurozone Productivity by 0.4% a Year, Urges Europe to Build Its Own Infrastructure - BigGo Finance**
+`04 Dec 23:25 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+ECB Vice President: AI Adoption Could Lift Eurozone Productivity by 0.4% a Year, Urges Europe to Build Its Own Infrastructure BigGo Finance
+
+**Dollar Retreats After Surprise U.S. Job Losses Lift the Euro and Pound While Easing Yen Pressure - TipRanks**
+`04 Dec 23:22 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Dollar Retreats After Surprise U.S. Job Losses Lift the Euro and Pound While Easing Yen Pressure TipRanks
+
+**25 years of euro cash – Call for papers - European Central Bank**
+`04 Dec 23:08 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+25 years of euro cash – Call for papers European Central Bank
+
+**ECB's Lagarde is heading to Davos - POLITICO.eu**
+`04 Dec 23:07 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+ECB's Lagarde is heading to Davos POLITICO.eu
+
+**Lagarde Named World Economic Forum Chief as Greece Steers Race to Replace Her - Greek City Times**
+`04 Dec 22:57 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Lagarde Named World Economic Forum Chief as Greece Steers Race to Replace Her Greek City Times
 
 **World Economic Forum Selects Christine Lagarde as Next Chair**
 `04 Dec 22:54 PKT` · pehli baar dekhi `04 Dec 23:21` · wsj_world
@@ -1220,6 +1310,16 @@ New ECB leadership, old problems Mezha.net
 US NFP payrolls and three ECB speakers await a Euro on a six-day slide www.tmgm.com
 
 ### GBP
+
+**UK inflation to hit 4.5% next year as energy bills jump, OECD warns - GB News**
+`05 Dec 00:30 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+UK inflation to hit 4.5% next year as energy bills jump, OECD warns GB News
+
+**Bank of England urges lenders to speed up security updates as AI threatens encryption - The Telegraph**
+`05 Dec 00:07 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
+
+Bank of England urges lenders to speed up security updates as AI threatens encryption The Telegraph
 
 **Bank of England reappoints Nathanaël Benjamin to Financial Policy Committee for second term - ABC Money**
 `04 Dec 21:49 PKT` · pehli baar dekhi `05 Dec 06:09` · gnews_centralbanks
@@ -1529,6 +1629,13 @@ September quarter's softer-than-expected national accounts should help dispel tw
 `04 Dec 07:24 PKT` · pehli baar dekhi `04 Dec 14:36` · actionforex
 
 Key insights from the week that was. Australia's Q3 GDP came in well below expectations, the economy expanding just 0.3% in the quarter and 1.9% over the year. Business investment continues to hold up aggregate growth, capital expenditure rising 6.3% (14%yr) on the rapid build-out of data centres, renewables and related infrastructure. Household consumption meanwhile [&#8230;] The post Cliff Notes: Byte-Sized Growth appeared first on ActionForex.
+
+### NZD
+
+**NZD/USD Falls Below 0.5400 on Fed Tightening Bets - Wisevoter**
+`05 Dec 02:05 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+NZD/USD Falls Below 0.5400 on Fed Tightening Bets Wisevoter
 
 ### OIL
 
@@ -1930,6 +2037,11 @@ The thing about an asset with no underlying value, like cashflows or assets, is 
 
 SIFMA, ISDA and FIA press the Fed to rethink stablecoin capital rules Cryptonews.net
 
+**Trade Groups Urge Fed To Recalibrate Stablecoin Capital Treatment For Banks - OneBullEx**
+`04 Dec 23:43 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
+
+Trade Groups Urge Fed To Recalibrate Stablecoin Capital Treatment For Banks OneBullEx
+
 **Bitcoin dips $50,000**
 `04 Dec 23:04 PKT` · pehli baar dekhi `04 Dec 23:21` · investing_news
 
@@ -2193,7 +2305,7 @@ Iran Demands Debt Repayment from Syria, Sparking Financial Dispute المنتص�
 
 A popular uprising against the Islamic regime came close succeeding. It took a crackdown far deadlier than Tiananmen Square to stop it.
 
-### BINA TAG (207)
+### BINA TAG (211)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2221,6 +2333,8 @@ A popular uprising against the Islamic regime came close succeeding. It took a c
 - `05 Dec 01:29` **aljazeera** — Nidal Hasan execution to proceed after US Supreme Court denies appeal
 - `05 Dec 01:21` **aljazeera** — Can Gadi Eisenkot replace Netanyahu as Israel's leader?
 - `05 Dec 01:06` **gnews_fed** — What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos
+- `05 Dec 00:45` **gnews_centralbanks** — S&P 500 Forecast: SPX rebounds amid revived AI enthusiasm - FOREX.com
+- `05 Dec 00:40` **gnews_centralbanks** — FTSE 100 Opens Higher While DAX and CAC 40 Slip Into the Red - 24/7 Wall St.
 - `05 Dec 00:34` **aljazeera** — Pakistani female squash star: 'Turn your deafness into a strength'
 - `05 Dec 00:29` **bbc_business** — State pension and child maintenance sites back online after cyber-attack
 - `05 Dec 00:28` **aljazeera** — Why is Jared Kushner suing over a book about his Middle East dealings?
@@ -2228,7 +2342,9 @@ A popular uprising against the Islamic regime came close succeeding. It took a c
 - `05 Dec 00:23` **mining_com** — Militants attack Barrick Mining's Reko Diq project in Pakistan
 - `05 Dec 00:21` **mining_com** — When Congress comes calling for critical minerals companies
 - `05 Dec 00:10` **kitco_general** — TAG: US national security systems - Kitco
+- `05 Dec 00:04` **gnews_centralbanks** — FTSE 100 Closes Up 0.92%, Outpacing DAX and CAC 40 - 24/7 Wall St.
 - `04 Dec 23:58` **wsj_markets** — Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says
+- `04 Dec 23:56` **gnews_fed** — US Employers Cut 6,000 Jobs; Unemployment Dips - Wisevoter
 - `04 Dec 23:53` **aljazeera** — US judge says Kennedy Center can close in bump for Trump
 - `04 Dec 23:47` **gnews_fed** — The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance
 - `04 Dec 23:43` **wsj_world** — The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel
@@ -2421,49 +2537,50 @@ investing_news (4)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.5 |
+| investinglive | OK | 25 | 25 | 1 | 24 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 5 | 15 | 0 | 0.0 |
-| marketpulse | OK | 2 | 1 | 1 | 0 | 1 | 0.7 |
-| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 0.3 |
-| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.6 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| cme_daily_commentary | OK | 10 | 10 | 0 | 10 | 0 | 0.5 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 85.6 |
-| kitco_general | OK | 33 | 33 | 0 | 33 | 0 | 0.2 |
-| gnews_fed | OK | 100 | 100 | 17 | 83 | 0 | 0.0 |
-| gnews_geopolitics | OK | 62 | 62 | 24 | 38 | 0 | 0.1 |
-| gnews_centralbanks | OK | 33 | 33 | 3 | 30 | 0 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 10.6 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.9 |
-| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.8 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
-| boj_whatsnew | OK | 46 | 1 | 0 | 1 | 45 | 1.1 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 29.4 |
-| mining_com | OK | 36 | 11 | 0 | 11 | 25 | 0.4 |
-| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.4 |
-| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
-| ing_think | OK | 10 | 10 | 0 | 10 | 0 | 0.8 |
-| bbc_business | OK | 54 | 22 | 2 | 20 | 32 | 0.1 |
-| aljazeera | OK | 25 | 25 | 21 | 4 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 3.8 |
+| actionforex | OK | 20 | 20 | 10 | 10 | 0 | 0.3 |
+| marketpulse | OK | 2 | 1 | 0 | 1 | 1 | 1.1 |
+| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 0.7 |
+| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 1.0 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_daily_commentary | OK | 10 | 10 | 0 | 10 | 0 | 0.8 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 86.0 |
+| kitco_general | OK | 13 | 13 | 1 | 12 | 0 | 0.2 |
+| gnews_fed | OK | 66 | 66 | 43 | 23 | 0 | 0.0 |
+| gnews_geopolitics | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_centralbanks | OK | 50 | 50 | 44 | 6 | 0 | 0.1 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.2 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 1.2 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 1.2 |
+| boj_whatsnew | OK | 46 | 1 | 0 | 1 | 45 | 1.5 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 29.8 |
+| mining_com | OK | 36 | 12 | 1 | 11 | 24 | 0.1 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.1 |
+| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.7 |
+| ing_think | OK | 10 | 10 | 0 | 10 | 0 | 1.1 |
+| bbc_business | OK | 54 | 22 | 1 | 21 | 32 | 0.2 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 4.2 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.8 |
-| wsj_world | OK | 72 | 24 | 2 | 22 | 48 | 0.3 |
-| wsj_markets | OK | 61 | 32 | 3 | 29 | 29 | 0.3 |
+| eia_energy | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.2 |
+| wsj_world | OK | 71 | 27 | 3 | 24 | 44 | 0.1 |
+| wsj_markets | OK | 61 | 34 | 3 | 31 | 27 | 0.2 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 23 | 1 | 22 | 7 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 25 | 2 | 23 | 5 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 86d purana
+- gnews_geopolitics — FAIL, HTTP 429
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
