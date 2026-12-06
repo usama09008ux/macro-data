@@ -1,9 +1,9 @@
 # News Pack — Trading Day 05 Dec 2026
 
 - Trading day: **05 Dec 03:00 -> 06 Dec 02:59 PKT**
-- Aakhri update: **06 Dec 12:11 PKT**
-- Kul khabrein: **384**
-- Feeds: 29/39 OK
+- Aakhri update: **06 Dec 21:25 PKT**
+- Kul khabrein: **397**
+- Feeds: 21/39 OK
 
 ---
 
@@ -317,6 +317,16 @@ EUR JPY maintains strength ahead of BoJ ECB FOREX.com
 **Mercedes-Benz seals €7 bln German investment deal with unions**
 `05 Dec 22:33 PKT` · pehli baar dekhi `05 Dec 22:56` · investing_news
 
+**DAX Will a dovish ECB trigger EU stocks rally - FOREX.com**
+`05 Dec 22:02 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_centralbanks
+
+DAX Will a dovish ECB trigger EU stocks rally FOREX.com
+
+**ECB recap damp squib - FOREX.com**
+`05 Dec 22:00 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_centralbanks
+
+ECB recap damp squib FOREX.com
+
 **ECB could turn SNB old one twenty floor into new ceiling for EURCHF - FOREX.com**
 `05 Dec 21:35 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_centralbanks
 
@@ -562,6 +572,21 @@ The world's oceans hold an unfathomably vast amount of energy potential. At a ti
 
 TACO CONFIRMED: Oil Markets Bet Trump Would Chicken Out on Iran. They Won: Bousso EnergyNow.com
 
+**Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says - EnergyNow.com**
+`05 Dec 22:50 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says EnergyNow.com
+
+**Oil Touches Pre-War Levels on Rising Middle East Supply - EnergyNow.com**
+`05 Dec 22:27 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Oil Touches Pre-War Levels on Rising Middle East Supply EnergyNow.com
+
+**Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com**
+`05 Dec 22:26 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts EnergyNow.com
+
 **Trump to Invoke Emergency Law for California Oil Producer Sable, Bloomberg News Reports - EnergyNow.com**
 `05 Dec 22:23 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
@@ -597,10 +622,35 @@ Fed's Logan Warns US Oil Production Won't Fill Global Supply Gap EnergyNow.com
 
 Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March EnergyNow.com
 
+**UAE Will Double Oil Export Capacity Bypassing Hormuz by 2027 - EnergyNow.com**
+`05 Dec 22:06 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+UAE Will Double Oil Export Capacity Bypassing Hormuz by 2027 EnergyNow.com
+
 **BlackRock CEO Fink Warns of 'Global Recession' if Oil Goes to $150, BBC Reports - EnergyNow.com**
 `05 Dec 22:01 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
 BlackRock CEO Fink Warns of 'Global Recession' if Oil Goes to $150, BBC Reports EnergyNow.com
+
+**Oil Jumps 10% on Iran Conflict and Could Spike to $100 a Barrel, Analysts Say - EnergyNow.com**
+`05 Dec 22:00 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Oil Jumps 10% on Iran Conflict and Could Spike to $100 a Barrel, Analysts Say EnergyNow.com
+
+**Goldman Sachs Flags Upside Risks to Oil Prices in Near Term and Into 2027 - EnergyNow.com**
+`05 Dec 21:59 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Goldman Sachs Flags Upside Risks to Oil Prices in Near Term and Into 2027 EnergyNow.com
+
+**Why $100 Oil is No Longer Spooking Equity Markets - EnergyNow.com**
+`05 Dec 21:58 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Why $100 Oil is No Longer Spooking Equity Markets EnergyNow.com
+
+**Rising Imports of Oil by China Pose Another Risk to the Price of Crude - EnergyNow.com**
+`05 Dec 21:58 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Rising Imports of Oil by China Pose Another Risk to the Price of Crude EnergyNow.com
 
 **Trump's Solar Crackdown Sparks Growing Republican Opposition**
 `05 Dec 21:00 PKT` · pehli baar dekhi `05 Dec 22:56` · oilprice
@@ -922,6 +972,11 @@ Preserving strategic market amid sanctions, regional rivalry Iran Daily
 
 Student List members tell Palestinian ambassador they will advocate a policy classifying Israel's Gaza war as genocide.
 
+**Here's a List of Gulf Energy Infrastructure Damaged in Iran War - EnergyNow.com**
+`05 Dec 22:43 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
+
+Here's a List of Gulf Energy Infrastructure Damaged in Iran War EnergyNow.com
+
 **War in Iran is Reshaping the Global Gas Market for Years to Come - EnergyNow.com**
 `05 Dec 22:41 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
 
@@ -1048,7 +1103,7 @@ How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyN
 
 The West may seek 'coexistence' with Russia's current leader, but that isn't the way to achieve peace.
 
-### BINA TAG (146)
+### BINA TAG (148)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1121,6 +1176,7 @@ The West may seek 'coexistence' with Russia's current leader, but that isn't the
 - `05 Dec 16:47` **gnews_fed** — Da-hyun and Federal Reserve Receive the Grand Presence of K-pop Award: "A Meaningful and Precious Honor" [AAA 2026] - 스타뉴스
 - `05 Dec 16:11` **aljazeera** — Qatar PM calls for dialogue 'to save lives' in Middle East and beyond
 - `05 Dec 16:00` **wsj_world** — News Quiz for Dec. 5, 2026
+- `05 Dec 15:59` **bbc_business** — Keep AI under human control or risk extinction, Anthropic investor warns
 - `05 Dec 15:34` **gnews_fed** — Trending mortgage rates - firsttuesday Journal
 - `05 Dec 14:56` **gnews_centralbanks** — UK Banks Raise External Liabilities by $119.5bn - Wisevoter
 - `05 Dec 14:48` **gnews_fed** — Shanaka Anslem Perera (@shanakaanslemperera) - Substack
@@ -1152,6 +1208,7 @@ The West may seek 'coexistence' with Russia's current leader, but that isn't the
 - `05 Dec 09:25` **gnews_centralbanks** — Tokyo Used Condo Prices Enter Downtrend; Harumi Tower Flagship Shows Signs of Distress Selling - BigGo Finance
 - `05 Dec 08:53` **gnews_fed** — 5 world market themes for the week ahead - The Economic Times
 - `05 Dec 08:48` **aljazeera** — In closed-door testimony, Nvidia's Hung said 'I don't know' 122 times
+- `05 Dec 08:44` **bbc_business** — Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
 - `05 Dec 08:04` **aljazeera** — Pilot films anti-government leaflet drop stunt over Cuban capital
 - `05 Dec 07:31` **gnews_geopolitics** — Nationwide Gas Station Fuel Prices Fall for 29th Consecutive Week - 조선일보
 - `05 Dec 07:27` **aljazeera** — ICC hears testimony linking ex-Philippines president to death squads
@@ -1215,49 +1272,50 @@ investing_news (21)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
+| investinglive | OK | 25 | 2 | 1 | 1 | 23 | 0.3 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 16 | 0 | 16 | 4 | 0.8 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.7 |
-| instaforex | OK | 25 | 23 | 0 | 23 | 2 | 1.2 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.5 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 86.5 |
-| kitco_general | WARN | 2 | 0 | 0 | 0 | 2 | 2.2 |
-| gnews_fed | OK | 70 | 70 | 28 | 42 | 0 | 0.0 |
-| gnews_geopolitics | OK | 60 | 60 | 20 | 40 | 0 | 0.0 |
-| gnews_centralbanks | OK | 37 | 37 | 11 | 26 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.5 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.8 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.8 |
-| boj_whatsnew | OK | 45 | 0 | 0 | 0 | 45 | 2.0 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 30.3 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.6 |
-| oilprice | OK | 15 | 6 | 1 | 5 | 9 | 0.3 |
-| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 1.3 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
-| bbc_business | OK | 54 | 7 | 2 | 5 | 47 | 0.3 |
-| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 4.7 |
+| actionforex | OK | 20 | 16 | 0 | 16 | 4 | 1.2 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.0 |
+| instaforex | WARN | 25 | 23 | 0 | 23 | 2 | 1.6 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.9 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 1.8 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 86.9 |
+| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_fed | OK | 100 | 100 | 66 | 34 | 0 | 0.0 |
+| gnews_geopolitics | OK | 61 | 61 | 26 | 35 | 0 | 0.1 |
+| gnews_centralbanks | OK | 40 | 40 | 29 | 11 | 0 | 0.1 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.9 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.2 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.1 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.2 |
+| boj_whatsnew | OK | 43 | 0 | 0 | 0 | 43 | 2.4 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 30.7 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.0 |
+| oilprice | OK | 15 | 7 | 1 | 6 | 8 | 0.0 |
+| investing_commodities | WARN | 10 | 2 | 0 | 2 | 8 | 1.7 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
+| bbc_business | OK | 54 | 14 | 7 | 7 | 40 | 0.1 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 5.1 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.7 |
-| wsj_world | OK | 70 | 14 | 1 | 13 | 56 | 0.2 |
-| wsj_markets | OK | 61 | 14 | 3 | 11 | 47 | 0.3 |
+| eia_energy | WARN | 15 | 0 | 0 | 0 | 15 | 3.1 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.1 |
+| wsj_world | OK | 70 | 14 | 0 | 14 | 56 | 0.3 |
+| wsj_markets | OK | 61 | 18 | 7 | 11 | 43 | 0.0 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
-| cointelegraph | OK | 30 | 5 | 0 | 5 | 25 | 0.7 |
+| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 9 | 4 | 5 | 21 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 87d purana
+- kitco_general — FAIL, koi item nahi
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
