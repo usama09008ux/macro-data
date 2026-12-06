@@ -1,9 +1,9 @@
 # News Pack — Trading Day 05 Dec 2026
 
 - Trading day: **05 Dec 03:00 -> 06 Dec 02:59 PKT**
-- Aakhri update: **06 Dec 04:56 PKT**
-- Kul khabrein: **361**
-- Feeds: 32/39 OK
+- Aakhri update: **06 Dec 12:11 PKT**
+- Kul khabrein: **384**
+- Feeds: 29/39 OK
 
 ---
 
@@ -86,6 +86,11 @@ Physical gold can't be hacked Kitco
 
 ### USD
 
+**US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus - Dosya Haber**
+`06 Dec 02:29 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_fed
+
+US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus Dosya Haber
+
 **Fed and Bank of Canada Expected to Raise Rates as Inflation Persists - www.tokenpost.com**
 `06 Dec 02:11 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_fed
 
@@ -111,10 +116,16 @@ Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will
 
 Fed Expected to Continue Tightening, with Some Projections Pointing to Three Hikes Through Next March news.sbs.co.kr
 
+**Coverage: Fed survey flags AI as a financial-stability risk - Digg**
+`05 Dec 23:21 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_fed
+
+Coverage: Fed survey flags AI as a financial-stability risk Digg
+
 **The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Black Hills Pioneer**
-`05 Dec 21:00 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed · **4 feeds mein**
+`05 Dec 21:00 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed · **5 feeds mein**
 
 The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week Black Hills Pioneer
+  - `05 Dec 21:00` *gnews_fed* — The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Cherokee Tribune
   - `05 Dec 21:00` *gnews_fed* — The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - AP News
   - `05 Dec 21:00` *gnews_fed* — The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - TelegraphHerald.com
   - `05 Dec 20:00` *gnews_fed* — The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Eagle-Tribune
@@ -128,6 +139,11 @@ Fed December Preview: Warsh-Led FOMC Weighs Rate Hike After Soft Jobs Data kalki
 `05 Dec 19:39 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
 
 Mexican Peso Ends the Week Lower Ahead of Fed Decision Puerto Vallarta News
+
+**How Will US Stocks Perform If the Fed Hikes? Three Major Indexes Fell Then Rose After Last Rate Hike - TradingKey**
+`05 Dec 18:26 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_fed
+
+How Will US Stocks Perform If the Fed Hikes? Three Major Indexes Fell Then Rose After Last Rate Hike TradingKey
 
 **Global central banks to announce policy decisions next week, with focus on the Fed and CPI data - KuCoin**
 `05 Dec 17:44 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
@@ -430,6 +446,12 @@ Japan Week Ahead: BOJ Board Members Seeking Further Rate Hike as Wage Growth Sta
 
 From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.
 
+**USD/JPY Forecast: Focus Returns to the 160 Level - FOREX.com**
+`05 Dec 18:27 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_centralbanks · **2 feeds mein**
+
+USD/JPY Forecast: Focus Returns to the 160 Level FOREX.com
+  - `05 Dec 03:27` *gnews_centralbanks* — USD/JPY Forecast: Focus Returns to the 160 Level - StoneX
+
 **USD/JPY Weekly Outlook**
 `05 Dec 16:34 PKT` · pehli baar dekhi `05 Dec 22:56` · actionforex
 
@@ -459,11 +481,6 @@ Speculative positioning in the Japanese yen has retreated notably, with CFTC JPY
 `05 Dec 05:25 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
 
 Yen risks further slide after U.S.-Japan talks as jobs data looms The Japan Times
-
-**USD/JPY Forecast: Focus Returns to the 160 Level - StoneX**
-`05 Dec 03:27 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
-
-USD/JPY Forecast: Focus Returns to the 160 Level StoneX
 
 ### CHF
 
@@ -540,6 +557,11 @@ Iran Braces for a Winter of Blackouts and Gas Shortages Crude Oil Prices Today |
 
 The world's oceans hold an unfathomably vast amount of energy potential. At a time when the world's energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic development, tapping into that energy via tidal and wave energy technologies could be an essential strategy for energy security as well as climate change mitigation.
 
+**TACO CONFIRMED: Oil Markets Bet Trump Would Chicken Out on Iran. They Won: Bousso - EnergyNow.com**
+`05 Dec 22:52 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+TACO CONFIRMED: Oil Markets Bet Trump Would Chicken Out on Iran. They Won: Bousso EnergyNow.com
+
 **Trump to Invoke Emergency Law for California Oil Producer Sable, Bloomberg News Reports - EnergyNow.com**
 `05 Dec 22:23 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
@@ -550,15 +572,30 @@ Trump to Invoke Emergency Law for California Oil Producer Sable, Bloomberg News 
 
 Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows EnergyNow.com
 
+**Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption - EnergyNow.com**
+`05 Dec 22:22 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption EnergyNow.com
+
 **US Crude and Fuel Exports Surge to Record Highs, But it's Not Enough: Russell - EnergyNow.com**
 `05 Dec 22:14 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
 US Crude and Fuel Exports Surge to Record Highs, But it's Not Enough: Russell EnergyNow.com
 
+**ADNOC Sells at Least 30 Million Barrels Crude in Supply Boost, Sources Say - EnergyNow.com**
+`05 Dec 22:13 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+ADNOC Sells at Least 30 Million Barrels Crude in Supply Boost, Sources Say EnergyNow.com
+
 **Fed's Logan Warns US Oil Production Won't Fill Global Supply Gap - EnergyNow.com**
 `05 Dec 22:11 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_fed
 
 Fed's Logan Warns US Oil Production Won't Fill Global Supply Gap EnergyNow.com
+
+**Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March - EnergyNow.com**
+`05 Dec 22:07 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March EnergyNow.com
 
 **BlackRock CEO Fink Warns of 'Global Recession' if Oil Goes to $150, BBC Reports - EnergyNow.com**
 `05 Dec 22:01 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
@@ -569,6 +606,11 @@ BlackRock CEO Fink Warns of 'Global Recession' if Oil Goes to $150, BBC Reports 
 `05 Dec 21:00 PKT` · pehli baar dekhi `05 Dec 22:56` · oilprice
 
 President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through various executive orders and by reforming the energy sector as part of his One Big Beautiful Bill Act. While he has mainly focused on cancelling wind projects, solar power has also been hit hard.
+
+**The Wall Street Journal: Iran has exported over 180 oil and petrochemical shipments during the period of a naval blockade - انرژی پرس**
+`05 Dec 20:26 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+The Wall Street Journal: Iran has exported over 180 oil and petrochemical shipments during the period of a naval blockade انرژی پرس
 
 **Oil Falls as Trump Holds off on Scheduled Attack on Iran - EnergyNow**
 `05 Dec 18:07 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
@@ -589,6 +631,12 @@ Oil Falls After Iraq Resumes Oil Exports via Turkey's Ceyhan Port EnergyNow
 `05 Dec 17:35 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_fed
 
 Oil Holds Near $95 as the Fed Looms While AI Investment Money Rotates Into Biotech Tekedia
+
+**Houthis Say They Targeted Saudi East-West Oil Transport - EnergyNow**
+`05 Dec 17:32 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics · **2 feeds mein**
+
+Houthis Say They Targeted Saudi East-West Oil Transport EnergyNow
+  - `05 Dec 03:42` *gnews_geopolitics* — Houthis Say They Targeted Saudi East-West Oil Transport - EnergyNow.com
 
 **Rising Oil, Rates and Yields Brew Up Stagflation Cocktail for Markets - EnergyNow**
 `05 Dec 17:28 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_centralbanks
@@ -766,11 +814,6 @@ The production of lithium underpins the entire clean energy transition. The 'whi
 
 US Naval Blockade Squeezes Iran's Oil Exports, Forces Crude Onto Floating Storage EnergyNow.com
 
-**Houthis Say They Targeted Saudi East-West Oil Transport - EnergyNow.com**
-`05 Dec 03:42 PKT` · pehli baar dekhi `05 Dec 14:06` · gnews_geopolitics
-
-Houthis Say They Targeted Saudi East-West Oil Transport EnergyNow.com
-
 **Oil Prices Slump After Trump Comments While Analysts Point to Supply Crunch - EnergyNow**
 `05 Dec 03:39 PKT` · pehli baar dekhi `05 Dec 14:06` · gnews_geopolitics
 
@@ -797,6 +840,11 @@ Democratic control may influence Fed's January 2027 rate decision: Reuters NEXT 
 `05 Dec 20:34 PKT` · pehli baar dekhi `05 Dec 22:56` · investinglive
 
 Bitcoin is in the dumps. It's down another 11% at $42,598 as the dramatic fall continues. In October it was at $86,964 so it's been cut in half in two months. Most of the damage is just in the past three days as it's tumbled from $60,000. The catalysts are the ones I've been warning about: AI making breakthroughs in mathematics that can break cryptography. It's the most exciting time in math since Isaac Newton as unsolved problems are being knocked down at rapid pace.
+
+**Bitcoin Risks Falling to $50,000 Mark in December Amid Tightening Liquidity After 30% Plunge in 2026 - TradingKey**
+`05 Dec 20:29 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_fed
+
+Bitcoin Risks Falling to $50,000 Mark in December Amid Tightening Liquidity After 30% Plunge in 2026 TradingKey
 
 **Daily Financial Breakfast 5 December 2026: Bitcoin Falls to $45,000 While U.S. Payrolls Shrink by 6,000 - www.tmgm.com**
 `05 Dec 18:45 PKT` · pehli baar dekhi `05 Dec 22:56` · gnews_centralbanks
@@ -854,6 +902,11 @@ Another Interest Rate Hike May Come This Month Powderlife Niseko
 
 Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.
 
+**Sanctions and War Damage Push Iran Toward Winter Power Rationing - Dosya Haber**
+`06 Dec 01:54 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+Sanctions and War Damage Push Iran Toward Winter Power Rationing Dosya Haber
+
 **Is Iran's War Moving Gulf Energy Customers To America? - https://houseofsaud.com/**
 `06 Dec 01:41 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
@@ -869,6 +922,11 @@ Preserving strategic market amid sanctions, regional rivalry Iran Daily
 
 Student List members tell Palestinian ambassador they will advocate a policy classifying Israel's Gaza war as genocide.
 
+**War in Iran is Reshaping the Global Gas Market for Years to Come - EnergyNow.com**
+`05 Dec 22:41 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+War in Iran is Reshaping the Global Gas Market for Years to Come EnergyNow.com
+
 **Iran War Upends IEA's Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com**
 `05 Dec 22:41 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
@@ -878,6 +936,16 @@ Iran War Upends IEA's Oil Market Outlook as Global Supply and Demand to Contract
 `05 Dec 22:23 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
 Exxon, Chevron Warn of Continued High Fuel Prices From Iran War EnergyNow.com
+
+**A Look at Iran's Kharg Island and Energy Sector - EnergyNow.com**
+`05 Dec 22:11 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+A Look at Iran's Kharg Island and Energy Sector EnergyNow.com
+
+**Iran Attack Wipes Out 17% of Qatar's LNG Capacity for Up to Five Years, QatarEnergy CEO Says - EnergyNow.com**
+`05 Dec 22:01 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+Iran Attack Wipes Out 17% of Qatar's LNG Capacity for Up to Five Years, QatarEnergy CEO Says EnergyNow.com
 
 **Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says**
 `05 Dec 21:22 PKT` · pehli baar dekhi `05 Dec 22:56` · wsj_world
@@ -894,6 +962,11 @@ Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouri
 
 Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.
 
+**Analysts: Prolonged war could devastate living standards in T&T - Trinidad Guardian**
+`05 Dec 20:16 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+Analysts: Prolonged war could devastate living standards in T&T Trinidad Guardian
+
 **Iran's influenza outbreak could be deadlier this winter as US siege bites**
 `05 Dec 17:50 PKT` · pehli baar dekhi `05 Dec 22:56` · aljazeera
 
@@ -904,15 +977,21 @@ Shortage of vaccines and medication worsens Influenza outbreak.
 
 Gas prices top $4 a gallon as Iran war escalates ABC News - Breaking News, Latest News and Videos
 
+**COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso - EnergyNow.com**
+`05 Dec 15:43 PKT` · pehli baar dekhi `06 Dec 12:11` · gnews_geopolitics
+
+COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso EnergyNow.com
+
 **Iran War is One 'TACO' Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
 `05 Dec 15:30 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_geopolitics
 
 Iran War is One 'TACO' Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
 
 **Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict - Cape Argus**
-`05 Dec 14:17 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_fed
+`05 Dec 14:17 PKT` · pehli baar dekhi `06 Dec 04:56` · gnews_fed · **2 feeds mein**
 
 Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict Cape Argus
+  - `05 Dec 14:05` *gnews_fed* — Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict - thepost.co.za
 
 **In Yemen's besieged Taiz, war forces children to learn from home**
 `05 Dec 13:57 PKT` · pehli baar dekhi `05 Dec 14:06` · aljazeera
@@ -969,7 +1048,7 @@ How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyN
 
 The West may seek 'coexistence' with Russia's current leader, but that isn't the way to achieve peace.
 
-### BINA TAG (142)
+### BINA TAG (146)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -994,6 +1073,7 @@ The West may seek 'coexistence' with Russia's current leader, but that isn't the
 - `06 Dec 00:00` **mw_topstories** — My husband covers his dad's housing costs while his sister lives there rent-free. Can we evict her when their father dies?
 - `05 Dec 23:00` **mw_topstories** — 'It was 8 years of torture': My sister emptied my parents' $1.8 million estate. She did it so easily.
 - `05 Dec 22:44` **gnews_fed** — Federal Reserve 'Two trophies!' [★Photo] - 스타뉴스
+- `05 Dec 22:30` **gnews_geopolitics** — Kermanshah Petrochemical has been completely taken out of production - انرژی پرس
 - `05 Dec 22:20` **gnews_fed** — Federal Reserve 'Should We Groove?' [★Photo] - 스타뉴스
 - `05 Dec 22:17` **gnews_fed** — Tomorrow X Together Federal Reserve 'Shall We Begin?' [★Photo] - 스타뉴스
 - `05 Dec 22:17` **gnews_centralbanks** — How Rising Interest Rates Impact Global Economy? Read On To Know More, Here - NDTV Profit
@@ -1005,8 +1085,10 @@ The West may seek 'coexistence' with Russia's current leader, but that isn't the
 - `05 Dec 21:22` **aljazeera** — ICE officers shoot and critically injure Texas man
 - `05 Dec 21:03` **mining_com** — Reko Diq hostage crisis puts Pakistan's mining security pledge on trial at Barrick's gate
 - `05 Dec 20:19` **aljazeera** — Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds
+- `05 Dec 20:04` **gnews_fed** — How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? - Stocktwits
 - `05 Dec 20:01` **aljazeera** — UK spy chief urges leaders to 'act now' to contain risks posed by AI
 - `05 Dec 19:54` **aljazeera** — Brazil Supreme Court weighs law that could reduce Jair Bolsonaro's sentence
+- `05 Dec 19:26` **gnews_geopolitics** — The fuel supply for power plants is in a favorable state - انرژی پرس
 - `05 Dec 19:23` **gnews_centralbanks** — Live BioLineRx Ltd. (BLRX) Technical Analysis - Traders Union
 - `05 Dec 19:23` **cointelegraph** — Binance announces post-quantum upgrade for blockchain security
 - `05 Dec 19:15` **aljazeera** — How are ships getting through Bab al-Mandeb despite Houthi threat?
@@ -1050,6 +1132,7 @@ The West may seek 'coexistence' with Russia's current leader, but that isn't the
 - `05 Dec 13:24` **gnews_centralbanks** — Chancellor sends £1.2bn to Mineworkers' Pension Scheme, adding around £18 a week - ABC Money
 - `05 Dec 13:17` **investing_news** — Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
 - `05 Dec 13:17` **aljazeera** — Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game
+- `05 Dec 13:16` **gnews_centralbanks** — SP500 where to from here - FOREX.com
 - `05 Dec 13:01` **aljazeera** — The Gambia votes for new president with incumbent Barrow leading in polls
 - `05 Dec 12:31` **aljazeera** — Massive fire engulfs St. Louis warehouse in US
 - `05 Dec 12:19` **gnews_centralbanks** — RBI Increases Rate to 6.00%; OECD Raises Growth | 4 Dec 2026 - www.tmgm.com
@@ -1132,49 +1215,49 @@ investing_news (21)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 0.3 |
+| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 16 | 0 | 16 | 4 | 0.5 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.4 |
-| instaforex | OK | 25 | 23 | 0 | 23 | 2 | 0.9 |
-| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 1.2 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 86.2 |
-| kitco_general | OK | 6 | 4 | 3 | 1 | 2 | 0.2 |
-| gnews_fed | OK | 65 | 65 | 29 | 36 | 0 | 0.0 |
-| gnews_geopolitics | OK | 58 | 58 | 37 | 21 | 0 | 0.1 |
-| gnews_centralbanks | OK | 48 | 48 | 23 | 25 | 0 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.5 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.5 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.5 |
-| boj_whatsnew | OK | 46 | 0 | 0 | 0 | 46 | 1.7 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 30.0 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.3 |
-| oilprice | OK | 15 | 5 | 3 | 2 | 10 | 0.1 |
-| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 1.0 |
-| ing_think | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| bbc_business | OK | 54 | 5 | 0 | 5 | 49 | 0.5 |
-| aljazeera | OK | 25 | 25 | 21 | 4 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 4.4 |
+| actionforex | OK | 20 | 16 | 0 | 16 | 4 | 0.8 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.7 |
+| instaforex | OK | 25 | 23 | 0 | 23 | 2 | 1.2 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.5 |
+| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 86.5 |
+| kitco_general | WARN | 2 | 0 | 0 | 0 | 2 | 2.2 |
+| gnews_fed | OK | 70 | 70 | 28 | 42 | 0 | 0.0 |
+| gnews_geopolitics | OK | 60 | 60 | 20 | 40 | 0 | 0.0 |
+| gnews_centralbanks | OK | 37 | 37 | 11 | 26 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.5 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.8 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.8 |
+| boj_whatsnew | OK | 45 | 0 | 0 | 0 | 45 | 2.0 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 30.3 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.6 |
+| oilprice | OK | 15 | 6 | 1 | 5 | 9 | 0.3 |
+| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 1.3 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
+| bbc_business | OK | 54 | 7 | 2 | 5 | 47 | 0.3 |
+| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 4.7 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.4 |
-| wsj_world | OK | 71 | 14 | 3 | 11 | 57 | 0.0 |
-| wsj_markets | OK | 61 | 11 | 0 | 11 | 50 | 0.5 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| eia_energy | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.7 |
+| wsj_world | OK | 70 | 14 | 1 | 13 | 56 | 0.2 |
+| wsj_markets | OK | 61 | 14 | 3 | 11 | 47 | 0.3 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 5 | 0 | 5 | 25 | 0.4 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
+| cointelegraph | OK | 30 | 5 | 0 | 5 | 25 | 0.7 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 86d purana
+- cme_risk_management — STALE, cadence 10d, magar 87d purana
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
