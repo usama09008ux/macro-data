@@ -44,7 +44,7 @@
 		<title>Lloyds HPI m/m</title>
 		<country>GBP</country>
 		<date><![CDATA[12-07-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
+		<time><![CDATA[7:04am]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast><![CDATA[0.2%]]></forecast>
 		<previous><![CDATA[-0.6%]]></previous>
@@ -146,7 +146,7 @@
 		<date><![CDATA[12-07-2026]]></date>
 		<time><![CDATA[8:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[14.2B]]></forecast>
+		<forecast><![CDATA[13.3B]]></forecast>
 		<previous><![CDATA[27.8B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/341-us-consumer-credit-mm]]></url>
 	</event>
@@ -176,7 +176,7 @@
 		<date><![CDATA[12-07-2026]]></date>
 		<time><![CDATA[11:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-2.3%]]></forecast>
+		<forecast><![CDATA[-2.2%]]></forecast>
 		<previous><![CDATA[-6.8%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/359-jn-household-spending-yy]]></url>
 	</event>
@@ -196,7 +196,7 @@
 		<date><![CDATA[12-07-2026]]></date>
 		<time><![CDATA[11:50pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[2.31T]]></forecast>
+		<forecast><![CDATA[2.32T]]></forecast>
 		<previous><![CDATA[1.82T]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/217-jn-current-account]]></url>
 	</event>
@@ -356,7 +356,7 @@
 		<date><![CDATA[12-08-2026]]></date>
 		<time><![CDATA[11:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[98.3]]></forecast>
+		<forecast><![CDATA[97.9]]></forecast>
 		<previous><![CDATA[97.8]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/570-us-nfib-small-business-index]]></url>
 	</event>
@@ -396,7 +396,7 @@
 		<date><![CDATA[12-08-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[4.3%]]></forecast>
+		<forecast><![CDATA[4.4%]]></forecast>
 		<previous><![CDATA[3.6%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/156-us-revised-nonfarm-productivity-qq]]></url>
 	</event>
@@ -566,7 +566,7 @@
 		<date><![CDATA[12-09-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[3.67B]]></forecast>
+		<forecast><![CDATA[3.66B]]></forecast>
 		<previous><![CDATA[3.75M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/232-us-existing-home-sales]]></url>
 	</event>
@@ -676,7 +676,7 @@
 		<date><![CDATA[12-09-2026]]></date>
 		<time><![CDATA[11:50pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[7.2%]]></forecast>
+		<forecast><![CDATA[7.1%]]></forecast>
 		<previous><![CDATA[7.1%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/148-jn-ppi-yy]]></url>
 	</event>
@@ -806,7 +806,7 @@
 		<date><![CDATA[12-10-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[193K]]></forecast>
+		<forecast><![CDATA[191K]]></forecast>
 		<previous><![CDATA[181K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
 	</event>
@@ -836,7 +836,7 @@
 		<date><![CDATA[12-10-2026]]></date>
 		<time><![CDATA[7:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-262.8B]]></forecast>
 		<previous><![CDATA[-404.1B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/322-us-federal-budget-balance]]></url>
 	</event>
@@ -976,7 +976,7 @@
 		<date><![CDATA[12-11-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[1.3%]]></forecast>
+		<forecast><![CDATA[0.9%]]></forecast>
 		<previous><![CDATA[-4.1%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/200-ca-building-permits-mm]]></url>
 	</event>
