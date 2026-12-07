@@ -1,9 +1,9 @@
 # News Pack — Trading Day 06 Dec 2026
 
 - Trading day: **06 Dec 03:00 -> 07 Dec 02:59 PKT**
-- Aakhri update: **07 Dec 08:58 PKT**
-- Kul khabrein: **378**
-- Feeds: 22/39 OK
+- Aakhri update: **07 Dec 20:01 PKT**
+- Kul khabrein: **385**
+- Feeds: 25/39 OK
 
 ---
 
@@ -431,15 +431,26 @@ Fed Approves First Bancorp's $166 Million Carolina Deal Wisevoter
 
 ECB will likely need to hike rates at upcoming meeting, says Moulin TradingView
 
+**ECB's Moulin says December rate hike 'probably necessary' - Yahoo Finance**
+`07 Dec 01:16 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_centralbanks · **2 feeds mein**
+
+ECB's Moulin says December rate hike 'probably necessary' Yahoo Finance
+  - `07 Dec 00:49` *gnews_centralbanks* — ECB's Moulin says December rate hike 'probably necessary' - Investing.com
+
 **Opinion | Germany Reverts to Appeasing Moscow**
 `07 Dec 00:58 PKT` · pehli baar dekhi `07 Dec 03:52` · wsj_world
 
 Poland pleads for help in stopping Russian drone attacks, and Berlin only shrugs.
 
-**ECB's Moulin says December rate hike 'probably necessary' - Investing.com**
-`07 Dec 00:49 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_centralbanks
+**ECB's Moulin says a December hike is likely. That's not a promise. - Digg**
+`07 Dec 00:20 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_centralbanks
 
-ECB's Moulin says December rate hike 'probably necessary' Investing.com
+ECB's Moulin says a December hike is likely. That's not a promise. Digg
+
+**Emmanuel Moulin: ECB December Rate Hike Probably Necessary - TradingView**
+`07 Dec 00:18 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_centralbanks
+
+Emmanuel Moulin: ECB December Rate Hike Probably Necessary TradingView
 
 **ECB's Moulin Says December Rate Hike 'Probably Necessary' as Inflation Persists - Bloomberg**
 `07 Dec 00:09 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_centralbanks
@@ -509,6 +520,11 @@ Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearl
 BOE's Breeden Says Another Rate Rise Isn't Guaranteed WSJ
 
 ### JPY
+
+**U.S. Federal Reserve expected to raise rates as inflation bites - Japan Today**
+`07 Dec 02:00 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_fed
+
+U.S. Federal Reserve expected to raise rates as inflation bites Japan Today
 
 **Bank of Japan Signals December Rate Hike to 1.50% as Yen Weakness Persists - kalkine.com**
 `06 Dec 21:00 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_centralbanks
@@ -1026,6 +1042,11 @@ Trump lashes out at Federal Reserve over interest rate hike expected this week T
 
 ### RISK
 
+**Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operatio - The Times of India**
+`07 Dec 01:55 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_geopolitics
+
+Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operatio The Times of India
+
 **CIA Director Says Putin Doesn't Want Peace in Ukraine for Now, Despite Trump Hopes**
 `07 Dec 01:13 PKT` · pehli baar dekhi `07 Dec 03:52` · wsj_world
 
@@ -1045,6 +1066,11 @@ Iran says international law sets no ceiling on uranium enrichment Iran Internati
 `06 Dec 21:00 PKT` · pehli baar dekhi `06 Dec 21:25` · oilprice
 
 Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to encourage companies to reroute energy trade only temporarily, several months of restrictions have revealed widespread vulnerabilities in international energy trade, which are expected to spur a broader shift in global ...
+
+**Zelenskiy urges US to toughen stance on Putin, seeks more sanctions and air defence supplies - The Economic Times**
+`06 Dec 20:49 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_geopolitics
+
+Zelenskiy urges US to toughen stance on Putin, seeks more sanctions and air defence supplies The Economic Times
 
 **Iran's FM: Blockade and sanctions are cost to pay for our sovereignty**
 `06 Dec 20:49 PKT` · pehli baar dekhi `06 Dec 21:25` · aljazeera
@@ -1206,12 +1232,13 @@ Who Wins the Iran War? Oman May Have the Answer Daily Excelsior
 
 At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
 
-### BINA TAG (107)
+### BINA TAG (108)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `07 Dec 02:57` **gnews_fed** — Trump Issues Desperate All-Caps Demand Over Economy - The Daily Beast
 - `07 Dec 02:31` **investing_news** — Aura Minerals director reports $2 million stock sale
+- `07 Dec 02:30` **bbc_business** — Business Daily
 - `07 Dec 02:27` **gnews_fed** — "No Regrets, Only Satisfaction": Tomorrow X Together Proves Themselves as 'AAA Artist of the Year' After Seven Years [Interview] - 스타뉴스
 - `07 Dec 02:22` **wsj_world** — Opinion | A Race to the Bottom at the U.N.
 - `07 Dec 02:19` **aljazeera** — The Gambia's incumbent Barrow re-elected for third presidential term
@@ -1334,50 +1361,50 @@ investing_news (20)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 24 | 19 | 5 | 1 | 0.1 |
+| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 4 | 4 | 0 | 16 | 0.0 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.5 |
-| instaforex | WARN | 25 | 0 | 0 | 0 | 25 | 2.1 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.4 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 87.4 |
+| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.1 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 3.0 |
+| instaforex | WARN | 25 | 0 | 0 | 0 | 25 | 2.6 |
+| wsj_economy | OK | 36 | 5 | 5 | 0 | 31 | 0.1 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.7 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 87.8 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 100 | 100 | 43 | 57 | 0 | 0.0 |
-| gnews_geopolitics | OK | 60 | 60 | 15 | 45 | 0 | 0.0 |
-| gnews_centralbanks | OK | 38 | 38 | 14 | 24 | 0 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.4 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.6 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.6 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.7 |
-| boj_whatsnew | OK | 44 | 3 | 3 | 0 | 41 | 0.2 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 31.2 |
-| mining_com | OK | 36 | 1 | 0 | 1 | 35 | 0.4 |
-| oilprice | OK | 15 | 6 | 0 | 6 | 9 | 0.2 |
-| investing_commodities | OK | 10 | 4 | 4 | 0 | 6 | 0.0 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
-| bbc_business | OK | 55 | 14 | 4 | 10 | 41 | 0.0 |
-| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 5.6 |
+| gnews_fed | OK | 100 | 100 | 76 | 24 | 0 | 0.0 |
+| gnews_geopolitics | OK | 49 | 49 | 36 | 13 | 0 | 0.0 |
+| gnews_centralbanks | OK | 44 | 44 | 25 | 19 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.8 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 12.1 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.1 |
+| boe_news | OK | 50 | 1 | 1 | 0 | 49 | 0.3 |
+| boj_whatsnew | OK | 43 | 5 | 2 | 3 | 38 | 0.4 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 31.6 |
+| mining_com | OK | 36 | 4 | 3 | 1 | 32 | 0.2 |
+| oilprice | OK | 15 | 15 | 9 | 6 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 8 | 4 | 4 | 2 | 0.1 |
+| ing_think | OK | 10 | 6 | 6 | 0 | 4 | 0.0 |
+| bbc_business | OK | 50 | 20 | 7 | 13 | 30 | 0.0 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 3 | 3 | 0 | 17 | 0.3 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | WARN | 15 | 0 | 0 | 0 | 15 | 3.6 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.6 |
-| wsj_world | OK | 71 | 10 | 2 | 8 | 61 | 0.1 |
-| wsj_markets | OK | 61 | 18 | 6 | 12 | 43 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| eia_energy | OK | 16 | 1 | 1 | 0 | 15 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 5.1 |
+| wsj_world | OK | 72 | 17 | 7 | 10 | 55 | 0.0 |
+| wsj_markets | OK | 61 | 36 | 17 | 19 | 25 | 0.0 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 8 | 3 | 5 | 22 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 16 | 8 | 8 | 14 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 87d purana
-- kitco_general — FAIL, koi item nahi
+- cme_risk_management — STALE, cadence 10d, magar 88d purana
+- kitco_general — FAIL, HTTP 429
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
