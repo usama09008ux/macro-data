@@ -1,9 +1,9 @@
 # News Pack — Trading Day 06 Dec 2026
 
 - Trading day: **06 Dec 03:00 -> 07 Dec 02:59 PKT**
-- Aakhri update: **07 Dec 03:52 PKT**
-- Kul khabrein: **362**
-- Feeds: 21/39 OK
+- Aakhri update: **07 Dec 08:58 PKT**
+- Kul khabrein: **378**
+- Feeds: 22/39 OK
 
 ---
 
@@ -63,6 +63,11 @@ Gold Price Forecast: Is Another Sell-Off Coming? Al-Bawaba
 
 ### USD
 
+**Trump Says U.S. Rates Need Major Cut, Blames Fed for High Rates - 파이낸셜뉴스**
+`07 Dec 02:25 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_fed
+
+Trump Says U.S. Rates Need Major Cut, Blames Fed for High Rates 파이낸셜뉴스
+
 **Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts - SBS 뉴스**
 `07 Dec 02:17 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
 
@@ -85,6 +90,12 @@ Trump demands Federal Reserve make "major interest rate cuts" ahead of FOMC: Fin
 
 Bond Traders Guessing Fed's Path in 2027 Are Casting a Wide Net Bloomberg
 
+**Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be 'a hawkish signal,' a top economist says - Yahoo Finance**
+`07 Dec 00:30 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_fed · **2 feeds mein**
+
+Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be 'a hawkish signal,' a top economist says Yahoo Finance
+  - `06 Dec 23:27` *gnews_fed* — Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be 'a hawkish signal,' a top economist says - MoneyWise.com
+
 **Trump Calls for "Substantial Rate Cut" Ahead of December FOMC - 아시아경제**
 `07 Dec 00:26 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
 
@@ -104,11 +115,6 @@ US markets week ahead: Federal Reserve rate decision, November inflation data, B
 `06 Dec 23:30 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
 
 Trump demands a "giant cut" in interest rates to the Fed Demócrata
-
-**Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be 'a hawkish signal,' a top economist says - MoneyWise.com**
-`06 Dec 23:27 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
-
-Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be 'a hawkish signal,' a top economist says MoneyWise.com
 
 **Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike - Bitbo**
 `06 Dec 23:25 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
@@ -132,9 +138,10 @@ Trump says US is facing deflation but rising inflation data tells a different st
 Donald Trump demands Fed make 'giant' rate cut ahead of expected hike Moneycontrol.com
 
 **Trump calls for a 'giant' Fed rate cut this week - TradingView**
-`06 Dec 21:29 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
+`06 Dec 21:29 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed · **2 feeds mein**
 
 Trump calls for a 'giant' Fed rate cut this week TradingView
+  - `06 Dec 21:29` *gnews_fed* — Trump calls for a 'giant' Fed rate cut this week - TradingView
 
 **Trump Demands Fed Make 'Giant' Rate Cut Ahead of Expected Hike - Bloomberg**
 `06 Dec 21:14 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_fed
@@ -434,6 +441,11 @@ Poland pleads for help in stopping Russian drone attacks, and Berlin only shrugs
 
 ECB's Moulin says December rate hike 'probably necessary' Investing.com
 
+**ECB's Moulin Says December Rate Hike 'Probably Necessary' as Inflation Persists - Bloomberg**
+`07 Dec 00:09 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_centralbanks
+
+ECB's Moulin Says December Rate Hike 'Probably Necessary' as Inflation Persists Bloomberg
+
 **ECB's Lane Says Financial Tightening May Ease Need For Rate Rises - WSJ**
 `06 Dec 22:17 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_centralbanks
 
@@ -497,6 +509,11 @@ Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearl
 BOE's Breeden Says Another Rate Rise Isn't Guaranteed WSJ
 
 ### JPY
+
+**Bank of Japan Signals December Rate Hike to 1.50% as Yen Weakness Persists - kalkine.com**
+`06 Dec 21:00 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_centralbanks
+
+Bank of Japan Signals December Rate Hike to 1.50% as Yen Weakness Persists kalkine.com
 
 **Bank of Japan to raise interest rates to 1.5 percent at upcoming meeting, Mario Nawfal reports - Traders Union**
 `06 Dec 17:15 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_centralbanks
@@ -714,6 +731,21 @@ Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the A
 
 Oil Prices Extend Gains on Escalating Middle East Hostilities EnergyNow.com
 
+**IRAN'S "CROWN JEWEL" – Kharg Island, Struck by US, is Key Hub for Iran Oil Exports - EnergyNow.com**
+`06 Dec 18:33 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+IRAN'S "CROWN JEWEL" – Kharg Island, Struck by US, is Key Hub for Iran Oil Exports EnergyNow.com
+
+**Bessent Says Hormuz Ships Insurance Program to Start Soon - EnergyNow.com**
+`06 Dec 18:32 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+Bessent Says Hormuz Ships Insurance Program to Start Soon EnergyNow.com
+
+**UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins - EnergyNow.com**
+`06 Dec 18:19 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins EnergyNow.com
+
 **Oil Prices Up Over 3% Over Concerns About Prolonged Hormuz Disruption - EnergyNow.com**
 `06 Dec 18:13 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
 
@@ -733,6 +765,16 @@ Western Powers Were Unable to Secure Shipping in the Red Sea. Hormuz Will Be Har
 `06 Dec 18:12 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
 
 Kazakhstan's Oil Output Plummets After Drone Attacks Forced Exporting Terminal Closure, Sources Say EnergyNow.com
+
+**Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com**
+`06 Dec 18:12 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com
+
+**Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says - EnergyNow.com**
+`06 Dec 17:49 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+Saudi Arabia February Crude Exports Up, Output Highest Since 2022, JODI Says EnergyNow.com
 
 **No Full Hormuz Flows Until First Half of 2027, UAE's Oil Giant Says - EnergyNow.com**
 `06 Dec 17:48 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
@@ -800,9 +842,10 @@ Fed policy decision, FPI flows, crude oil prices to guide markets this week Busi
 US Fed interest rate decision oil trading activity of foreign investors to drive markets Analysts The Week
 
 **US Fed Decision, Oil, FIIs to Drive Indian Markets This Week - Rediff MoneyWiz**
-`06 Dec 13:52 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_fed
+`06 Dec 13:55 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_fed · **2 feeds mein**
 
 US Fed Decision, Oil, FIIs to Drive Indian Markets This Week Rediff MoneyWiz
+  - `06 Dec 13:52` *gnews_fed* — US Fed Decision, Oil, FIIs to Drive Indian Markets This Week - Rediff MoneyWiz
 
 **CIA Chief Says Iran Could Lose All Oil Revenue by Year-End - Khaama Press**
 `06 Dec 13:47 PKT` · pehli baar dekhi `06 Dec 21:25` · gnews_geopolitics
@@ -1016,10 +1059,20 @@ Ukrainian President Volodymyr Zelenskyy attended Ukraine's Army Day parade in Ky
 **Ukraine, IMF reach staff-level deal to unlock $1.6 bln in wartime aid**
 `06 Dec 20:23 PKT` · pehli baar dekhi `06 Dec 21:25` · investing_news
 
+**Trump Denies Offering Iran Sanctions Relief, Tehran Says Ready for Talks - EnergyNow.com**
+`06 Dec 18:37 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+Trump Denies Offering Iran Sanctions Relief, Tehran Says Ready for Talks EnergyNow.com
+
 **Steady Oil Prices Set for Weekly Gain as Iran War Rumbles On - EnergyNow.com**
 `06 Dec 18:35 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
 
 Steady Oil Prices Set for Weekly Gain as Iran War Rumbles On EnergyNow.com
+
+**How the Iran War Is Disrupting Global Oil and Gas Supply - EnergyNow.com**
+`06 Dec 18:26 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+How the Iran War Is Disrupting Global Oil and Gas Supply EnergyNow.com
 
 **SLB Quarterly Profit Slips as Iran War Dents Middle East Oilfield Activity - EnergyNow.com**
 `06 Dec 18:24 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
@@ -1042,6 +1095,11 @@ Europe Scales Back Climate Goals to Ease Iran War Energy Shock: Bousso EnergyNow
 CIA chief warns Iran of oil revenue collapse, says Putin may delay Ukraine peace talks until spring Anadolu Ajansı
   - `06 Dec 08:53` *gnews_geopolitics* — CIA chief warns Iran of oil revenue collapse, says Putin may delay Ukraine peace talks until spring - Anadolu Ajansı
 
+**Market Analysts React to US-Israel Strikes on Iran - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
+`06 Dec 18:15 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+Market Analysts React to US-Israel Strikes on Iran - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
+
 **Israel kills fifth Hamas commander, highlighting Gaza's 'ceasefire trap'**
 `06 Dec 18:05 PKT` · pehli baar dekhi `06 Dec 21:25` · aljazeera
 
@@ -1056,6 +1114,11 @@ Trader or Driller? Iran War Exposes Big Oil's Transatlantic Divide: Bousso Energ
 `06 Dec 17:56 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
 
 Oil Gains Nearly 3% After Abrupt End to Russia-Ukraine Talks EnergyNow.com
+
+**How a Houthi Blockade in the Red Sea Tightens Iran's Grip on Global Energy Supplies - EnergyNow.com**
+`06 Dec 17:54 PKT` · pehli baar dekhi `07 Dec 08:58` · gnews_geopolitics
+
+How a Houthi Blockade in the Red Sea Tightens Iran's Grip on Global Energy Supplies EnergyNow.com
 
 **Live Updates: LIVE: Iran-US war - Business Recorder**
 `06 Dec 16:37 PKT` · pehli baar dekhi `07 Dec 03:52` · gnews_geopolitics
@@ -1143,12 +1206,13 @@ Who Wins the Iran War? Oman May Have the Answer Daily Excelsior
 
 At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
 
-### BINA TAG (106)
+### BINA TAG (107)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `07 Dec 02:57` **gnews_fed** — Trump Issues Desperate All-Caps Demand Over Economy - The Daily Beast
 - `07 Dec 02:31` **investing_news** — Aura Minerals director reports $2 million stock sale
+- `07 Dec 02:27` **gnews_fed** — "No Regrets, Only Satisfaction": Tomorrow X Together Proves Themselves as 'AAA Artist of the Year' After Seven Years [Interview] - 스타뉴스
 - `07 Dec 02:22` **wsj_world** — Opinion | A Race to the Bottom at the U.N.
 - `07 Dec 02:19` **aljazeera** — The Gambia's incumbent Barrow re-elected for third presidential term
 - `07 Dec 02:17` **aljazeera** — Five children killed as landslide buries family home in Ecuador
@@ -1270,45 +1334,45 @@ investing_news (20)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 5 | 4 | 1 | 20 | 0.0 |
+| investinglive | OK | 25 | 24 | 19 | 5 | 1 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 0 | 0 | 0 | 20 | 1.5 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.3 |
-| instaforex | WARN | 25 | 0 | 0 | 0 | 25 | 1.9 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 87.2 |
+| actionforex | OK | 20 | 4 | 4 | 0 | 16 | 0.0 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.5 |
+| instaforex | WARN | 25 | 0 | 0 | 0 | 25 | 2.1 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.4 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 87.4 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 100 | 100 | 39 | 61 | 0 | 0.0 |
-| gnews_geopolitics | OK | 52 | 52 | 25 | 27 | 0 | 0.1 |
-| gnews_centralbanks | OK | 28 | 28 | 11 | 17 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.5 |
-| boj_whatsnew | OK | 43 | 0 | 0 | 0 | 43 | 2.7 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 31.0 |
-| mining_com | OK | 36 | 1 | 1 | 0 | 35 | 0.2 |
-| oilprice | OK | 15 | 6 | 3 | 3 | 9 | 0.0 |
-| investing_commodities | WARN | 10 | 0 | 0 | 0 | 10 | 1.9 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| bbc_business | OK | 55 | 9 | 1 | 8 | 46 | 0.2 |
-| aljazeera | OK | 25 | 25 | 22 | 3 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 5.4 |
+| gnews_fed | OK | 100 | 100 | 43 | 57 | 0 | 0.0 |
+| gnews_geopolitics | OK | 60 | 60 | 15 | 45 | 0 | 0.0 |
+| gnews_centralbanks | OK | 38 | 38 | 14 | 24 | 0 | 0.1 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.4 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.6 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.7 |
+| boj_whatsnew | OK | 44 | 3 | 3 | 0 | 41 | 0.2 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 31.2 |
+| mining_com | OK | 36 | 1 | 0 | 1 | 35 | 0.4 |
+| oilprice | OK | 15 | 6 | 0 | 6 | 9 | 0.2 |
+| investing_commodities | OK | 10 | 4 | 4 | 0 | 6 | 0.0 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
+| bbc_business | OK | 55 | 14 | 4 | 10 | 41 | 0.0 |
+| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 5.6 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | WARN | 15 | 0 | 0 | 0 | 15 | 3.4 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.4 |
-| wsj_world | OK | 71 | 8 | 5 | 3 | 63 | 0.0 |
-| wsj_markets | OK | 61 | 12 | 2 | 10 | 49 | 0.1 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| eia_energy | WARN | 15 | 0 | 0 | 0 | 15 | 3.6 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.6 |
+| wsj_world | OK | 71 | 10 | 2 | 8 | 61 | 0.1 |
+| wsj_markets | OK | 61 | 18 | 6 | 12 | 43 | 0.0 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 5 | 0 | 5 | 25 | 0.4 |
+| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 8 | 3 | 5 | 22 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
