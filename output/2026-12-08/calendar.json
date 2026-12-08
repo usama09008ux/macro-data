@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "08 Dec 2026 12:50",
+  "generated_pkt": "08 Dec 2026 21:59",
   "trading_day": "2026-12-08",
   "feed_sources": {
     "thisweek": "live"
@@ -455,9 +455,9 @@
       "previous": "5.27|3.4",
       "url": "https://www.forexfactory.com/calendar/526-uk-10-y-bond-auction",
       "all_day": false,
-      "utc": "2026-12-08T10:33Z",
-      "pkt": "08 Dec 15:33",
-      "pkt_iso": "2026-12-08T15:33:00+05:00",
+      "utc": "2026-12-08T10:02Z",
+      "pkt": "08 Dec 15:02",
+      "pkt_iso": "2026-12-08T15:02:00+05:00",
       "trading_day": "2026-12-08"
     },
     {
@@ -478,12 +478,12 @@
       "ccy": "USD",
       "impact": "Low",
       "forecast": "",
-      "previous": "",
+      "previous": "21.0K",
       "url": "https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change",
       "all_day": false,
-      "utc": "2026-12-08T13:15Z",
-      "pkt": "08 Dec 18:15",
-      "pkt_iso": "2026-12-08T18:15:00+05:00",
+      "utc": "2026-12-08T13:14Z",
+      "pkt": "08 Dec 18:14",
+      "pkt_iso": "2026-12-08T18:14:00+05:00",
       "trading_day": "2026-12-08"
     },
     {
@@ -491,12 +491,12 @@
       "ccy": "USD",
       "impact": "Low",
       "forecast": "",
-      "previous": "21.0K",
+      "previous": "16.5K",
       "url": "https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change",
       "all_day": false,
-      "utc": "2026-12-08T13:16Z",
-      "pkt": "08 Dec 18:16",
-      "pkt_iso": "2026-12-08T18:16:00+05:00",
+      "utc": "2026-12-08T13:15Z",
+      "pkt": "08 Dec 18:15",
+      "pkt_iso": "2026-12-08T18:15:00+05:00",
       "trading_day": "2026-12-08"
     },
     {
@@ -549,6 +549,19 @@
       "utc": "2026-12-08T13:30Z",
       "pkt": "08 Dec 18:30",
       "pkt_iso": "2026-12-08T18:30:00+05:00",
+      "trading_day": "2026-12-08"
+    },
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "ccy": "USD",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/917-us-treasury-sec-bessent-speaks",
+      "all_day": false,
+      "utc": "2026-12-08T14:30Z",
+      "pkt": "08 Dec 19:30",
+      "pkt_iso": "2026-12-08T19:30:00+05:00",
       "trading_day": "2026-12-08"
     },
     {
@@ -1358,5 +1371,36 @@
       "trading_day": "2026-12-11"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "Canada Trade Balance ($C) for October +4.55B vs +4.95B estimate",
+      "actual_raw": "+4.55B",
+      "forecast_raw": "+4.95B",
+      "beat": false,
+      "raw_diff": "-0.4B",
+      "sign_flip": false,
+      "diff_pct": -8.1,
+      "when_pkt": "08 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "cad",
+        "gold",
+        "usd"
+      ]
+    },
+    {
+      "title": "US October trade balance -120.3B vs -119.4B expected",
+      "actual_raw": "-120.3B",
+      "forecast_raw": "-119.4B",
+      "beat": false,
+      "raw_diff": "-0.9B",
+      "sign_flip": false,
+      "diff_pct": -0.8,
+      "when_pkt": "08 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }

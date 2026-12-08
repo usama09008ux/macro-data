@@ -344,7 +344,7 @@
 		<title>10-y Bond Auction</title>
 		<country>GBP</country>
 		<date><![CDATA[12-08-2026]]></date>
-		<time><![CDATA[10:33am]]></time>
+		<time><![CDATA[10:02am]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast />
 		<previous><![CDATA[5.27|3.4]]></previous>
@@ -364,20 +364,20 @@
 		<title>ADP Weekly Employment Change</title>
 		<country>USD</country>
 		<date><![CDATA[12-08-2026]]></date>
-		<time><![CDATA[1:15pm]]></time>
+		<time><![CDATA[1:14pm]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast />
-		<previous />
+		<previous><![CDATA[21.0K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change]]></url>
 	</event>
 	<event>
 		<title>ADP Weekly Employment Change</title>
 		<country>USD</country>
 		<date><![CDATA[12-08-2026]]></date>
-		<time><![CDATA[1:16pm]]></time>
+		<time><![CDATA[1:15pm]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast />
-		<previous><![CDATA[21.0K]]></previous>
+		<previous><![CDATA[16.5K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change]]></url>
 	</event>
 	<event>
@@ -419,6 +419,16 @@
 		<forecast><![CDATA[-119.3B]]></forecast>
 		<previous><![CDATA[-105.0B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/117-us-trade-balance]]></url>
+	</event>
+	<event>
+		<title>Treasury Sec Bessent Speaks</title>
+		<country>USD</country>
+		<date><![CDATA[12-08-2026]]></date>
+		<time><![CDATA[2:30pm]]></time>
+		<impact><![CDATA[Medium]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/917-us-treasury-sec-bessent-speaks]]></url>
 	</event>
 	<event>
 		<title>10-y Bond Auction</title>
