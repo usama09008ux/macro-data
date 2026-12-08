@@ -1,11 +1,11 @@
 {
-  "generated_pkt": "08 Dec 2026 07:03",
+  "generated_pkt": "08 Dec 2026 22:12",
   "trading_day": "2026-12-08",
   "series": {
     "DFEDTARU": {
       "latest": 4.0,
-      "latest_date": "2026-12-07",
-      "n_obs": 1105,
+      "latest_date": "2026-12-08",
+      "n_obs": 1106,
       "changes": {
         "1d": 0.0,
         "5d": 0.0,
@@ -124,15 +124,15 @@
       "percentile": 85
     },
     "VIXCLS": {
-      "latest": 21.67,
-      "latest_date": "2026-12-04",
-      "n_obs": 779,
+      "latest": 23.26,
+      "latest_date": "2026-12-07",
+      "n_obs": 780,
       "changes": {
-        "1d": 3.21,
-        "5d": -2.14,
-        "20d": -3.97
+        "1d": 1.59,
+        "5d": 1.41,
+        "20d": 3.34
       },
-      "percentile": 87
+      "percentile": 90
     },
     "BAMLH0A0HYM2": {
       "latest": 3.55,
