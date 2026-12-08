@@ -244,7 +244,7 @@
 		<title>Trade Balance</title>
 		<country>CNY</country>
 		<date><![CDATA[12-08-2026]]></date>
-		<time><![CDATA[3:03am]]></time>
+		<time><![CDATA[2:30am]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast><![CDATA[810B]]></forecast>
 		<previous><![CDATA[713B]]></previous>
@@ -254,7 +254,7 @@
 		<title>USD-Denominated Trade Balance</title>
 		<country>CNY</country>
 		<date><![CDATA[12-08-2026]]></date>
-		<time><![CDATA[3:04am]]></time>
+		<time><![CDATA[2:30am]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast><![CDATA[120.4B]]></forecast>
 		<previous><![CDATA[105.3B]]></previous>

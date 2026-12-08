@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "08 Dec 2026 05:59",
+  "generated_pkt": "08 Dec 2026 10:29",
   "trading_day": "2026-12-08",
   "feed_sources": {
     "thisweek": "live"
@@ -325,9 +325,9 @@
       "previous": "713B",
       "url": "https://www.forexfactory.com/calendar/630-ch-trade-balance",
       "all_day": false,
-      "utc": "2026-12-08T03:03Z",
-      "pkt": "08 Dec 08:03",
-      "pkt_iso": "2026-12-08T08:03:00+05:00",
+      "utc": "2026-12-08T02:30Z",
+      "pkt": "08 Dec 07:30",
+      "pkt_iso": "2026-12-08T07:30:00+05:00",
       "trading_day": "2026-12-08"
     },
     {
@@ -338,9 +338,9 @@
       "previous": "105.3B",
       "url": "https://www.forexfactory.com/calendar/450-ch-usd-denominated-trade-balance",
       "all_day": false,
-      "utc": "2026-12-08T03:04Z",
-      "pkt": "08 Dec 08:04",
-      "pkt_iso": "2026-12-08T08:04:00+05:00",
+      "utc": "2026-12-08T02:30Z",
+      "pkt": "08 Dec 07:30",
+      "pkt_iso": "2026-12-08T07:30:00+05:00",
       "trading_day": "2026-12-08"
     },
     {

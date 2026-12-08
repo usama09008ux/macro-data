@@ -1,6 +1,6 @@
 # Calendar — Trading Day 08 Dec 2026
 
-- Banaya gaya: **08 Dec 2026 05:59 PKT**
+- Banaya gaya: **08 Dec 2026 10:29 PKT**
 - Trading day: **08 Dec 03:00 -> 09 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,13 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 08:03 | CNY | low | Trade Balance | 810B | 713B |
-| 08:04 | CNY | low | USD-Denominated Trade Balance | 120.4B | 105.3B |
-| 08:30 | AUD | **HIGH** | Cash Rate | 4.85% | 4.85% |
-| 08:30 | AUD | **HIGH** | RBA Rate Statement | - | - |
-| 08:35 | JPY | low | 30-y Bond Auction | - | 3.85|3.4 |
-| 09:30 | AUD | **HIGH** | RBA Press Conference | - | - |
-| 10:00 | JPY | low | Economy Watchers Sentiment | 45.7 | 46.1 |
 | 12:00 | EUR | low | German Industrial Production m/m | -0.1% | 0.7% |
 | 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
 | 12:45 | EUR | low | French Trade Balance | -6.4B | -7.3B |
@@ -33,12 +26,19 @@
 | 23:01 | USD | low | 10-y Bond Auction | - | 5.02|2.5 |
 | **09 Dec** 02:30 | USD | low | API Weekly Statistical Bulletin | - | - |
 | **09 Dec** 04:50 | JPY | low | M2 Money Stock y/y | 1.7% | 1.7% |
+| **09 Dec** 06:00 | NZD | **HIGH** | Official Cash Rate | 3.00% | 2.75% |
+| **09 Dec** 06:00 | NZD | **HIGH** | RBNZ Monetary Policy Statement | - | - |
+| **09 Dec** 06:00 | NZD | **HIGH** | RBNZ Rate Statement | - | - |
+| **09 Dec** 06:30 | CNY | low | CPI y/y | 0.6% | 0.7% |
+| **09 Dec** 06:30 | CNY | low | PPI y/y | 5.2% | 5.7% |
+| **09 Dec** 07:00 | NZD | **HIGH** | RBNZ Press Conference | - | - |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `08 Dec 08:30` **AUD Cash Rate**
-- `08 Dec 08:30` **AUD RBA Rate Statement**
-- `08 Dec 09:30` **AUD RBA Press Conference**
+- `09 Dec 06:00` **NZD Official Cash Rate**
+- `09 Dec 06:00` **NZD RBNZ Monetary Policy Statement**
+- `09 Dec 06:00` **NZD RBNZ Rate Statement**
+- `09 Dec 07:00` **NZD RBNZ Press Conference**
 
 ---
 
@@ -46,10 +46,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **09 Dec** 06:00 | NZD | **HIGH** | Official Cash Rate | 3.00% | 2.75% |
-| **09 Dec** 06:00 | NZD | **HIGH** | RBNZ Monetary Policy Statement | - | - |
-| **09 Dec** 06:00 | NZD | **HIGH** | RBNZ Rate Statement | - | - |
-| **09 Dec** 07:00 | NZD | **HIGH** | RBNZ Press Conference | - | - |
 | **09 Dec** 14:10 | EUR | MED | ECB President Lagarde Speaks | - | - |
 | **09 Dec** 19:45 | CAD | **HIGH** | BOC Rate Statement | - | - |
 | **09 Dec** 19:45 | CAD | **HIGH** | Overnight Rate | 2.75% | 2.50% |
