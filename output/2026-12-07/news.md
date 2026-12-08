@@ -1,9 +1,9 @@
 # News Pack — Trading Day 07 Dec 2026
 
 - Trading day: **07 Dec 03:00 -> 08 Dec 02:59 PKT**
-- Aakhri update: **08 Dec 09:16 PKT**
-- Kul khabrein: **615**
-- Feeds: 31/39 OK
+- Aakhri update: **08 Dec 20:41 PKT**
+- Kul khabrein: **628**
+- Feeds: 32/39 OK
 
 ---
 
@@ -381,6 +381,11 @@ Dollar eases before likely Fed rate hike this week Reuters
 
 🇺🇸 George Gammon believes the Federal Reserve is about to make one of the biggest mistakes in central banking history With inflation being driven by an energy crisis and disrupted supply chains, George questions what raising interest rates will actually ach X
 
+**Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? - Yahoo Finance**
+`08 Dec 00:30 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_fed
+
+Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? Yahoo Finance
+
 **Trump Calls for Giant Rate Cut Before Fed Decision—Data Worries Economists - Newsweek**
 `07 Dec 23:47 PKT` · pehli baar dekhi `08 Dec 09:16` · gnews_fed
 
@@ -402,9 +407,10 @@ Trump Says Housing Market Is 'Dead' as He Calls for Fed Interest Rate Cuts Realt
 Fed finalizes amendments allowing intermediaries for FedNow cross-border payments JD Supra
 
 **Bond investors brace for Fed hike, but some wonder if it's warranted - Kitco**
-`07 Dec 22:30 PKT` · pehli baar dekhi `08 Dec 09:16` · kitco_general · **2 feeds mein**
+`07 Dec 22:30 PKT` · pehli baar dekhi `08 Dec 09:16` · kitco_general · **3 feeds mein**
 
 Bond investors brace for Fed hike, but some wonder if it's warranted Kitco
+  - `07 Dec 23:23` *gnews_fed* — Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters
   - `07 Dec 22:04` *gnews_fed* — Bond investors brace for Fed hike, but some wonder if it's warranted - Miami Herald
 
 **Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM - The Mortgage Reports**
@@ -936,15 +942,31 @@ MEPs approve Lagarde successor and other ECB nominees in secret vote Philenews
 
 3 Eurozone Chip Stocks With AI Demand and ECB Rate Sensitivity Simply Wall St
 
+**ECB reviewing banks' plans to tackle cyber threats from frontier AI models - Reuters**
+`07 Dec 21:44 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_centralbanks
+
+ECB reviewing banks' plans to tackle cyber threats from frontier AI models Reuters
+
+**ECB's de Cos: "Yes to a rate hike. Highly indebted countries must comply with budgetary rules" - la Repubblica**
+`07 Dec 21:13 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_centralbanks
+
+ECB's de Cos: "Yes to a rate hike. Highly indebted countries must comply with budgetary rules" la Repubblica
+
 **'The ground on which we operate is shifting', says ECB nominee De Cos at hearing - AOL.co.uk**
 `07 Dec 21:12 PKT` · pehli baar dekhi `08 Dec 09:16` · gnews_centralbanks
 
 'The ground on which we operate is shifting', says ECB nominee De Cos at hearing AOL.co.uk
 
+**Pablo Hernández de Cos takes the path to ECB leadership ᐉ News from Fakti.bg - Business - Fakti.bg**
+`07 Dec 21:00 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_centralbanks
+
+Pablo Hernández de Cos takes the path to ECB leadership ᐉ News from Fakti.bg - Business Fakti.bg
+
 **Euro finds support as traders assess Fed and ECB tightening prospects - www.tmgm.com**
-`07 Dec 20:55 PKT` · pehli baar dekhi `08 Dec 09:16` · gnews_centralbanks
+`07 Dec 20:55 PKT` · pehli baar dekhi `08 Dec 09:16` · gnews_centralbanks · **2 feeds mein**
 
 Euro finds support as traders assess Fed and ECB tightening prospects www.tmgm.com
+  - `07 Dec 20:47` *gnews_centralbanks* — Euro finds support as traders assess Fed and ECB tightening prospects - FXStreet
 
 **EUR/USD rebounds after the soft US NFP report, but a less hawkish Fed is needed for a sustained rally**
 `07 Dec 17:46 PKT` · pehli baar dekhi `07 Dec 20:01` · investinglive
@@ -1443,10 +1465,31 @@ The announcement of a long-term agreement for QatarEnergy to supply India's Guja
 
 Envoys from Central and South Asia have endorsed a connectivity project that strives to build a trade network stretching from the Caspian to Arabian seas, enabling the expansion of trade with the United States and European Union. "We need access to new markets.
 
+**Iran's Fars News Agency reports that an oil tanker caught fire in the eastern Strait of Hormuz after hitting a sea mine - صوت الإمارات**
+`07 Dec 23:44 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_geopolitics
+
+Iran's Fars News Agency reports that an oil tanker caught fire in the eastern Strait of Hormuz after hitting a sea mine صوت الإمارات
+
 **Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos**
 `07 Dec 23:30 PKT` · pehli baar dekhi `08 Dec 09:16` · oilprice
 
 Abu Dhabi's XRG and MidOcean Energy are in early talks over a joint takeover of Santos, Bloomberg reported on Monday. The report came five days after MidOcean bought 13.05% of the Australian gas producer and said it had no current intention of making a takeover offer. No bid has been made, and the talks may not produce one. Santos shares rose 7.1% to A$10.10, their highest close since November 2014.
+
+**Oil slips in choppy session on mixed supply outlook - شبكة تواصل الإخبارية**
+`07 Dec 23:20 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_geopolitics · **2 feeds mein**
+
+Oil slips in choppy session on mixed supply outlook شبكة تواصل الإخبارية
+  - `07 Dec 09:31` *gnews_geopolitics* — Oil slips in choppy session on mixed supply outlook - CNBC
+
+**Oil Prices Slip As Middle East Tanker Attacks Continue - Marine News Magazine**
+`07 Dec 23:07 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_geopolitics
+
+Oil Prices Slip As Middle East Tanker Attacks Continue Marine News Magazine
+
+**Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider**
+`07 Dec 23:04 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_geopolitics
+
+Why oil prices have plunged 20% while the Strait of Hormuz is still blocked Business Insider
 
 **Tesla and SpaceX Call Off Merger Over Valuation**
 `07 Dec 23:00 PKT` · pehli baar dekhi `08 Dec 09:16` · oilprice
@@ -1631,11 +1674,6 @@ Tankers hit at Fujairah transfer hub as Iran targets alternative route for Gulf 
 `07 Dec 09:57 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_geopolitics
 
 Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade Yahoo Finance UK
-
-**Oil slips in choppy session on mixed supply outlook - CNBC**
-`07 Dec 09:31 PKT` · pehli baar dekhi `08 Dec 09:16` · gnews_geopolitics
-
-Oil slips in choppy session on mixed supply outlook CNBC
 
 **Oil rises on Mideast supply concerns amid shipping incidents, Houthi-Saudi tensions - ICIS**
 `07 Dec 08:55 PKT` · pehli baar dekhi `07 Dec 20:01` · gnews_geopolitics
@@ -1908,6 +1946,11 @@ Nvidia carries a heavy weight in the S&P 500 and Nasdaq, so the filing becomes a
 
 Adversaries including Iran are keeping an eye on U.S. military construction projects.
 
+**How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil - EnergyNow**
+`07 Dec 22:42 PKT` · pehli baar dekhi `08 Dec 20:41` · gnews_geopolitics
+
+How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil EnergyNow
+
 **Russia Bans Power Grid Data as Ukrainian Drones Close In**
 `07 Dec 22:30 PKT` · pehli baar dekhi `08 Dec 09:16` · oilprice
 
@@ -2046,7 +2089,7 @@ US military says the fighter jet was shot down due to &#039;incorrect targeting&
 
 A preliminary US assessment supports Iran&#039;s claim that another US aircraft targeted the fighter jet.
 
-### BINA TAG (172)
+### BINA TAG (174)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2084,7 +2127,9 @@ A preliminary US assessment supports Iran&#039;s claim that another US aircraft 
 - `07 Dec 21:45` **gnews_fed** — Federal Reserve - chronicleonline.com
 - `07 Dec 21:45` **gnews_fed** — Federal Reserve - WV News
 - `07 Dec 21:45` **gnews_fed** — Federal Reserve - Goshen News
+- `07 Dec 21:45` **gnews_fed** — Federal Reserve - The Herald Journal
 - `07 Dec 21:24` **wsj_world** — Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu
+- `07 Dec 21:11` **gnews_geopolitics** — The share of petrochemical plants in recovered gas is subject to contracts and network constraints - انرژی پرس
 - `07 Dec 21:05` **gnews_fed** — FILE PHOTO: A man walks past the Federal Reserve in Washington - The Lufkin Daily News
 - `07 Dec 21:04` **wsj_markets** — The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim
 - `07 Dec 21:02` **gnews_fed** — FILE PHOTO: The Federal Reserve Bank of New York building is seen in the Manhattan borough of New York - The Lufkin Daily News
@@ -2239,50 +2284,50 @@ investing_news (6)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 24 | 1 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 12 | 8 | 0 | 0.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 3.5 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 3.1 |
-| wsj_economy | OK | 36 | 7 | 4 | 3 | 29 | 0.0 |
-| cme_metals_video | OK | 10 | 2 | 2 | 0 | 8 | 0.3 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.3 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.3 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.3 |
-| cme_daily_commentary | OK | 10 | 7 | 2 | 5 | 3 | 0.3 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 88.4 |
-| kitco_general | OK | 27 | 27 | 26 | 1 | 0 | 0.2 |
-| gnews_fed | OK | 100 | 100 | 72 | 28 | 0 | 0.0 |
-| gnews_geopolitics | OK | 43 | 43 | 18 | 25 | 0 | 0.1 |
-| gnews_centralbanks | OK | 41 | 41 | 26 | 15 | 0 | 0.2 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.4 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 12.7 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.8 |
-| boj_whatsnew | OK | 43 | 7 | 2 | 5 | 36 | 0.1 |
-| rba_media | OK | 1 | 1 | 1 | 0 | 0 | -0.0 |
-| mining_com | OK | 36 | 10 | 7 | 3 | 26 | 0.3 |
-| oilprice | OK | 15 | 15 | 14 | 1 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 7 | 3 | 0 | 0.1 |
-| ing_think | OK | 10 | 8 | 2 | 6 | 2 | 0.3 |
-| bbc_business | OK | 51 | 17 | 6 | 11 | 34 | 0.1 |
+| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.0 |
+| marketpulse | OK | 3 | 1 | 1 | 0 | 2 | 0.2 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 3.6 |
+| wsj_economy | OK | 36 | 11 | 6 | 5 | 25 | 0.1 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_daily_commentary | OK | 10 | 8 | 1 | 7 | 2 | 0.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 88.9 |
+| kitco_general | OK | 22 | 21 | 7 | 14 | 1 | 0.0 |
+| gnews_fed | OK | 100 | 100 | 80 | 20 | 0 | 0.0 |
+| gnews_geopolitics | OK | 57 | 57 | 30 | 27 | 0 | 0.0 |
+| gnews_centralbanks | OK | 45 | 45 | 31 | 14 | 0 | 0.1 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.9 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 13.1 |
+| ecb_press | OK | 15 | 1 | 1 | 0 | 14 | 0.3 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 1.3 |
+| boj_whatsnew | OK | 42 | 7 | 0 | 7 | 35 | 0.6 |
+| rba_media | OK | 1 | 1 | 0 | 1 | 0 | 0.5 |
+| mining_com | OK | 36 | 13 | 3 | 10 | 23 | 0.2 |
+| oilprice | OK | 15 | 15 | 10 | 5 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 7 | 3 | 0 | 0.1 |
+| bbc_business | OK | 46 | 24 | 8 | 16 | 22 | 0.0 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 3 | 0 | 3 | 17 | 0.8 |
+| snb_press | OK | 20 | 3 | 0 | 3 | 17 | 1.3 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 16 | 1 | 0 | 1 | 15 | 0.6 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 5.6 |
-| wsj_world | OK | 73 | 20 | 11 | 9 | 53 | 0.0 |
-| wsj_markets | OK | 61 | 31 | 17 | 14 | 30 | 0.0 |
+| eia_energy | OK | 17 | 2 | 0 | 2 | 15 | 0.1 |
+| bea_releases | OK | 51 | 1 | 1 | 0 | 50 | 0.1 |
+| wsj_world | OK | 73 | 29 | 9 | 20 | 44 | 0.0 |
+| wsj_markets | OK | 61 | 35 | 12 | 23 | 26 | 0.0 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 22 | 11 | 11 | 8 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 13 | 17 | 0 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- instaforex — STALE, cadence 1d, magar 3d purana
-- cme_risk_management — STALE, cadence 10d, magar 88d purana
+- instaforex — STALE, cadence 1d, magar 4d purana
+- cme_risk_management — STALE, cadence 10d, magar 89d purana
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
