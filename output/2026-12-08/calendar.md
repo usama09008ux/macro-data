@@ -1,6 +1,6 @@
 # Calendar — Trading Day 08 Dec 2026
 
-- Banaya gaya: **08 Dec 2026 10:29 PKT**
+- Banaya gaya: **08 Dec 2026 12:50 PKT**
 - Trading day: **08 Dec 03:00 -> 09 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,9 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 12:00 | EUR | low | German Industrial Production m/m | -0.1% | 0.7% |
-| 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
-| 12:45 | EUR | low | French Trade Balance | -6.4B | -7.3B |
 | 15:33 | GBP | low | 10-y Bond Auction | - | 5.27|3.4 |
 | 16:00 | USD | low | NFIB Small Business Index | 98.0 | 97.8 |
 | 18:15 | USD | low | ADP Weekly Employment Change | - | - |
@@ -32,6 +29,8 @@
 | **09 Dec** 06:30 | CNY | low | CPI y/y | 0.6% | 0.7% |
 | **09 Dec** 06:30 | CNY | low | PPI y/y | 5.2% | 5.7% |
 | **09 Dec** 07:00 | NZD | **HIGH** | RBNZ Press Conference | - | - |
+| **09 Dec** 11:00 | JPY | low | Prelim Machine Tool Orders y/y | - | 42.5% |
+| **09 Dec** 12:00 | EUR | low | German Trade Balance | 16.7B | 15.6B |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
