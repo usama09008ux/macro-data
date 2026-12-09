@@ -1,9 +1,9 @@
 # News Pack — Trading Day 08 Dec 2026
 
 - Trading day: **08 Dec 03:00 -> 09 Dec 02:59 PKT**
-- Aakhri update: **09 Dec 06:28 PKT**
-- Kul khabrein: **630**
-- Feeds: 32/39 OK
+- Aakhri update: **09 Dec 18:31 PKT**
+- Kul khabrein: **635**
+- Feeds: 31/39 OK
 
 ---
 
@@ -435,9 +435,10 @@ Fed prepares to raise rates as debate intensifies over how high they need to go 
   - `09 Dec 02:02` *gnews_fed* — Fed prepares to raise rates as debate intensifies over how high they need to go - WACH.com
 
 **WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS**
-`09 Dec 01:47 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_fed
+`09 Dec 01:47 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_fed · **2 feeds mein**
 
 WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision PBS
+  - `09 Dec 01:47` *gnews_fed* — WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS
 
 **FOMC preview: The Fed is about to hike again but eyes are on the forecasts**
 `09 Dec 01:34 PKT` · pehli baar dekhi `09 Dec 06:28` · investinglive · **2 feeds mein**
@@ -1090,9 +1091,11 @@ ECB's Nagel: December Rate Hike Should Come as No Surprise Forex Factory
 ### GBP
 
 **Nomura raises Bank of England rate hike forecast to three - Investing.com**
-`09 Dec 00:58 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_centralbanks
+`09 Dec 00:58 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_centralbanks · **3 feeds mein**
 
 Nomura raises Bank of England rate hike forecast to three Investing.com
+  - `09 Dec 00:58` *gnews_centralbanks* — Nomura raises Bank of England rate hike forecast to three By Investing.com - Investing.com Nigeria
+  - `09 Dec 00:52` *gnews_centralbanks* — Nomura raises Bank of England rate hike forecast to three By Investing.com - Investing.com UK
 
 **Nomura raises Bank of England rate hike forecast to three By Investing.com - Investing.com Australia**
 `09 Dec 00:55 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_centralbanks
@@ -1426,6 +1429,11 @@ The EUR1.4 billion (USD1.5 billion) deal signed last week between Germany's Siem
 
 U.S. crude oil futures settled at $82.29 a barrel, up $0.70 or 0.86%. The gain took back less than half of Monday's $1.56 decline. The buyers managed a bounce, but they still need to get through the same area that gave sellers the go-ahead to push lower on Monday. investinglive.com Bessent steps up pressure on Iranian oil shipping Treasury Secretary Scott Bessent announced fresh sanctions on a network of front companies and shipping facilitators that the U.S. says helped move Iranian oil.
 
+**Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns - Nasdaq**
+`09 Dec 00:35 PKT` · pehli baar dekhi `09 Dec 18:31` · gnews_geopolitics
+
+Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns Nasdaq
+
 **EIA: Brent to average $85/bbl in 2027 as global oil inventories build - Oil & Gas Journal**
 `09 Dec 00:29 PKT` · pehli baar dekhi `09 Dec 06:28` · gnews_geopolitics
 
@@ -1476,6 +1484,11 @@ Oil Holds Near Six-Week Highs as U.S.-Iran Conflict Keeps Supply Risk Elevated E
 
 Oil Prices Jump Over 7% After Trump Says Attacks on Iran Will Continue EnergyNow
   - `08 Dec 06:06` *gnews_geopolitics* — Oil Prices Jump Over 7% After Trump Says Attacks on Iran Will Continue - EnergyNow.com
+
+**Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment - TradingView**
+`08 Dec 21:32 PKT` · pehli baar dekhi `09 Dec 18:31` · gnews_geopolitics
+
+Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment TradingView
 
 **U.S. Residential Solar Installations Hit a Six-Year Low After Tax Credits End**
 `08 Dec 21:30 PKT` · pehli baar dekhi `09 Dec 06:28` · oilprice
@@ -2252,47 +2265,48 @@ investing_news (5)
 | investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 1 | 19 | 0 | 0.1 |
-| marketpulse | OK | 3 | 1 | 0 | 1 | 2 | 0.6 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 4.0 |
-| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.1 |
-| cme_metals_video | OK | 10 | 2 | 2 | 0 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_daily_commentary | OK | 10 | 8 | 2 | 6 | 2 | 0.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 89.3 |
-| kitco_general | OK | 38 | 38 | 28 | 10 | 0 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 78 | 22 | 0 | 0.0 |
-| gnews_geopolitics | OK | 58 | 58 | 32 | 26 | 0 | 0.0 |
-| gnews_centralbanks | OK | 45 | 45 | 19 | 26 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 13.5 |
-| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.7 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.7 |
-| boj_whatsnew | OK | 43 | 3 | 1 | 2 | 40 | 0.1 |
-| rba_media | OK | 1 | 1 | 1 | 0 | 0 | -0.0 |
-| mining_com | OK | 36 | 14 | 11 | 3 | 22 | 0.1 |
-| oilprice | OK | 15 | 15 | 15 | 0 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
-| ing_think | OK | 10 | 8 | 1 | 7 | 2 | 0.4 |
-| bbc_business | OK | 50 | 18 | 4 | 14 | 32 | 0.1 |
+| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.0 |
+| marketpulse | OK | 3 | 1 | 0 | 1 | 2 | 1.1 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 4.5 |
+| wsj_economy | OK | 36 | 13 | 5 | 8 | 23 | 0.1 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.6 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 89.8 |
+| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_fed | OK | 100 | 100 | 92 | 8 | 0 | 0.0 |
+| gnews_geopolitics | OK | 81 | 81 | 33 | 48 | 0 | 0.0 |
+| gnews_centralbanks | OK | 40 | 40 | 27 | 13 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.8 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 14.0 |
+| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 1.3 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.2 |
+| boj_whatsnew | OK | 44 | 4 | 1 | 3 | 40 | 0.4 |
+| rba_media | OK | 1 | 1 | 0 | 1 | 0 | 0.5 |
+| mining_com | OK | 36 | 15 | 1 | 14 | 21 | 0.2 |
+| oilprice | OK | 15 | 15 | 7 | 8 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| bbc_business | OK | 50 | 23 | 9 | 14 | 27 | 0.0 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.7 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.2 |
 | boc_press | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| eia_energy | OK | 17 | 1 | 0 | 1 | 16 | 0.5 |
-| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.5 |
-| wsj_world | OK | 73 | 24 | 8 | 16 | 49 | 0.0 |
-| wsj_markets | OK | 61 | 27 | 6 | 21 | 34 | 0.0 |
+| eia_energy | OK | 17 | 1 | 0 | 1 | 16 | 1.0 |
+| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 1.0 |
+| wsj_world | OK | 73 | 27 | 3 | 24 | 46 | 0.2 |
+| wsj_markets | OK | 61 | 31 | 13 | 18 | 30 | 0.0 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 25 | 7 | 18 | 5 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 9 | 21 | 0 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- instaforex — STALE, cadence 1d, magar 4d purana
-- cme_risk_management — STALE, cadence 10d, magar 89d purana
+- instaforex — STALE, cadence 1d, magar 5d purana
+- cme_risk_management — STALE, cadence 10d, magar 90d purana
+- kitco_general — FAIL, HTTP 429
 - boc_press — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
