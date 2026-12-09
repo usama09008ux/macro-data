@@ -1,6 +1,6 @@
 # Calendar — Trading Day 09 Dec 2026
 
-- Banaya gaya: **09 Dec 2026 07:13 PKT**
+- Banaya gaya: **09 Dec 2026 12:03 PKT**
 - Trading day: **09 Dec 03:00 -> 10 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,8 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 11:00 | JPY | low | Prelim Machine Tool Orders y/y | - | 42.5% |
-| 12:00 | EUR | low | German Trade Balance | 16.7B | 15.6B |
 | 14:10 | EUR | MED | ECB President Lagarde Speaks | - | - |
 | 15:00 | GBP | low | MPC Member Breeden Speaks | - | - |
 | 19:45 | CAD | **HIGH** | BOC Rate Statement | - | - |
@@ -31,6 +29,7 @@
 | **10 Dec** 04:50 | JPY | low | BSI Manufacturing Index | 8.2 | 7.6 |
 | **10 Dec** 04:50 | JPY | low | PPI y/y | 7.1% | 7.1% |
 | **10 Dec** 05:01 | GBP | low | RICS House Price Balance | -37% | -36% |
+| **10 Dec** 12:00 | EUR | low | German Final CPI m/m | -0.5% | -0.5% |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
