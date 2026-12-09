@@ -1,6 +1,6 @@
 # Calendar — Trading Day 09 Dec 2026
 
-- Banaya gaya: **09 Dec 2026 03:51 PKT**
+- Banaya gaya: **09 Dec 2026 07:13 PKT**
 - Trading day: **09 Dec 03:00 -> 10 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,13 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 04:50 | JPY | low | M2 Money Stock y/y | 1.7% | 1.7% |
-| 06:00 | NZD | **HIGH** | Official Cash Rate | 3.00% | 2.75% |
-| 06:00 | NZD | **HIGH** | RBNZ Monetary Policy Statement | - | - |
-| 06:00 | NZD | **HIGH** | RBNZ Rate Statement | - | - |
-| 06:30 | CNY | low | CPI y/y | 0.6% | 0.7% |
-| 06:30 | CNY | low | PPI y/y | 5.2% | 5.7% |
-| 07:00 | NZD | **HIGH** | RBNZ Press Conference | - | - |
 | 11:00 | JPY | low | Prelim Machine Tool Orders y/y | - | 42.5% |
 | 12:00 | EUR | low | German Trade Balance | 16.7B | 15.6B |
 | 14:10 | EUR | MED | ECB President Lagarde Speaks | - | - |
@@ -35,13 +28,12 @@
 | **10 Dec** 00:00 | USD | **HIGH** | FOMC Statement | - | - |
 | **10 Dec** 00:30 | USD | **HIGH** | FOMC Press Conference | - | - |
 | **10 Dec** 02:45 | NZD | low | Visitor Arrivals m/m | - | 2.6% |
+| **10 Dec** 04:50 | JPY | low | BSI Manufacturing Index | 8.2 | 7.6 |
+| **10 Dec** 04:50 | JPY | low | PPI y/y | 7.1% | 7.1% |
+| **10 Dec** 05:01 | GBP | low | RICS House Price Balance | -37% | -36% |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `09 Dec 06:00` **NZD Official Cash Rate**
-- `09 Dec 06:00` **NZD RBNZ Monetary Policy Statement**
-- `09 Dec 06:00` **NZD RBNZ Rate Statement**
-- `09 Dec 07:00` **NZD RBNZ Press Conference**
 - `09 Dec 19:45` **CAD BOC Rate Statement**
 - `09 Dec 19:45` **CAD Overnight Rate**
 - `09 Dec 20:30` **CAD BOC Press Conference**
