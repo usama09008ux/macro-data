@@ -1,6 +1,6 @@
 # Calendar — Trading Day 09 Dec 2026
 
-- Banaya gaya: **09 Dec 2026 12:03 PKT**
+- Banaya gaya: **10 Dec 2026 00:14 PKT**
 - Trading day: **09 Dec 03:00 -> 10 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,34 +12,37 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 14:10 | EUR | MED | ECB President Lagarde Speaks | - | - |
-| 15:00 | GBP | low | MPC Member Breeden Speaks | - | - |
-| 19:45 | CAD | **HIGH** | BOC Rate Statement | - | - |
-| 19:45 | CAD | **HIGH** | Overnight Rate | 2.75% | 2.50% |
-| 20:00 | USD | low | Existing Home Sales | 3.65B | 3.75M |
-| 20:00 | USD | low | Final Wholesale Inventories m/m | 0.8% | 0.9% |
-| 20:30 | CAD | **HIGH** | BOC Press Conference | - | - |
-| 20:30 | USD | low | Crude Oil Inventories | 1.5M | 3.3M |
-| 23:00 | EUR | low | German Buba President Nagel Speaks | - | - |
-| **10 Dec** 00:00 | USD | **HIGH** | Federal Funds Rate | 4.25% | 4.00% |
-| **10 Dec** 00:00 | USD | **HIGH** | FOMC Economic Projections | - | - |
-| **10 Dec** 00:00 | USD | **HIGH** | FOMC Statement | - | - |
-| **10 Dec** 00:30 | USD | **HIGH** | FOMC Press Conference | - | - |
-| **10 Dec** 02:45 | NZD | low | Visitor Arrivals m/m | - | 2.6% |
-| **10 Dec** 04:50 | JPY | low | BSI Manufacturing Index | 8.2 | 7.6 |
-| **10 Dec** 04:50 | JPY | low | PPI y/y | 7.1% | 7.1% |
-| **10 Dec** 05:01 | GBP | low | RICS House Price Balance | -37% | -36% |
-| **10 Dec** 12:00 | EUR | low | German Final CPI m/m | -0.5% | -0.5% |
+| 00:30 | USD | **HIGH** | FOMC Press Conference | - | - |
+| 02:45 | NZD | low | Visitor Arrivals m/m | - | 2.6% |
+| 04:50 | JPY | low | BSI Manufacturing Index | 8.2 | 7.6 |
+| 04:50 | JPY | low | PPI y/y | 7.1% | 7.1% |
+| 05:01 | GBP | low | RICS House Price Balance | -37% | -36% |
+| 12:00 | EUR | low | German Final CPI m/m | -0.5% | -0.5% |
+| 13:30 | CHF | **HIGH** | SNB Monetary Policy Assessment | - | - |
+| 13:30 | CHF | **HIGH** | SNB Policy Rate | 0.00% | 0.00% |
+| 14:00 | CHF | **HIGH** | SNB Press Conference | - | - |
+| 14:03 | CNY | low | M2 Money Supply y/y | 7.1% | 7.1% |
+| 14:03 | CNY | low | New Loans | 220B | -100B |
+| 15:15 | EUR | low | Eurogroup Meetings | - | - |
+| 18:30 | USD | **HIGH** | Core CPI m/m | 0.2% | 0.3% |
+| 18:30 | USD | **HIGH** | Core CPI y/y | 2.9% | 2.6% |
+| 18:30 | USD | **HIGH** | CPI m/m | -0.1% | 0.4% |
+| 18:30 | USD | **HIGH** | CPI y/y | 3.7% | 3.7% |
+| 18:30 | USD | low | Unemployment Claims | 192K | 181K |
+| 20:30 | USD | low | Natural Gas Storage | -27B | -24B |
+| 23:01 | USD | low | 30-y Bond Auction | - | 5.44|2.4 |
+| **11 Dec** 00:00 | USD | low | Federal Budget Balance | -264.7B | -404.1B |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `09 Dec 19:45` **CAD BOC Rate Statement**
-- `09 Dec 19:45` **CAD Overnight Rate**
-- `09 Dec 20:30` **CAD BOC Press Conference**
-- `10 Dec 00:00` **USD Federal Funds Rate**
-- `10 Dec 00:00` **USD FOMC Economic Projections**
-- `10 Dec 00:00` **USD FOMC Statement**
 - `10 Dec 00:30` **USD FOMC Press Conference**
+- `10 Dec 13:30` **CHF SNB Monetary Policy Assessment**
+- `10 Dec 13:30` **CHF SNB Policy Rate**
+- `10 Dec 14:00` **CHF SNB Press Conference**
+- `10 Dec 18:30` **USD Core CPI m/m**
+- `10 Dec 18:30` **USD Core CPI y/y**
+- `10 Dec 18:30` **USD CPI m/m**
+- `10 Dec 18:30` **USD CPI y/y**
 
 ---
 
@@ -47,13 +50,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **10 Dec** 13:30 | CHF | **HIGH** | SNB Monetary Policy Assessment | - | - |
-| **10 Dec** 13:30 | CHF | **HIGH** | SNB Policy Rate | 0.00% | 0.00% |
-| **10 Dec** 14:00 | CHF | **HIGH** | SNB Press Conference | - | - |
-| **10 Dec** 18:30 | USD | **HIGH** | Core CPI m/m | 0.2% | 0.3% |
-| **10 Dec** 18:30 | USD | **HIGH** | Core CPI y/y | 2.9% | 2.6% |
-| **10 Dec** 18:30 | USD | **HIGH** | CPI m/m | -0.1% | 0.4% |
-| **10 Dec** 18:30 | USD | **HIGH** | CPI y/y | 3.7% | 3.7% |
 | **11 Dec** 12:00 | GBP | **HIGH** | GDP m/m | 0.1% | 0.2% |
 | **12 Dec** 00:00 | USD | MED | FOMC Member Waller Speaks | - | - |
 
