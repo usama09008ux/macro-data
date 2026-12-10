@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "10 Dec 2026 11:29",
+  "generated_pkt": "10 Dec 2026 15:44",
   "trading_day": "2026-12-10",
   "feed_sources": {
     "thisweek": "live"
@@ -981,32 +981,6 @@
       "trading_day": "2026-12-10"
     },
     {
-      "title": "M2 Money Supply y/y",
-      "ccy": "CNY",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%",
-      "url": "https://www.forexfactory.com/calendar/476-ch-m2-money-supply-yy",
-      "all_day": false,
-      "utc": "2026-12-10T09:03Z",
-      "pkt": "10 Dec 14:03",
-      "pkt_iso": "2026-12-10T14:03:00+05:00",
-      "trading_day": "2026-12-10"
-    },
-    {
-      "title": "New Loans",
-      "ccy": "CNY",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B",
-      "url": "https://www.forexfactory.com/calendar/477-ch-new-loans",
-      "all_day": false,
-      "utc": "2026-12-10T09:03Z",
-      "pkt": "10 Dec 14:03",
-      "pkt_iso": "2026-12-10T14:03:00+05:00",
-      "trading_day": "2026-12-10"
-    },
-    {
       "title": "Eurogroup Meetings",
       "ccy": "EUR",
       "impact": "Low",
@@ -1251,6 +1225,32 @@
       "utc": "2026-12-11T09:00Z",
       "pkt": "11 Dec 14:00",
       "pkt_iso": "2026-12-11T14:00:00+05:00",
+      "trading_day": "2026-12-11"
+    },
+    {
+      "title": "M2 Money Supply y/y",
+      "ccy": "CNY",
+      "impact": "Low",
+      "forecast": "7.1%",
+      "previous": "7.1%",
+      "url": "https://www.forexfactory.com/calendar/476-ch-m2-money-supply-yy",
+      "all_day": false,
+      "utc": "2026-12-11T09:03Z",
+      "pkt": "11 Dec 14:03",
+      "pkt_iso": "2026-12-11T14:03:00+05:00",
+      "trading_day": "2026-12-11"
+    },
+    {
+      "title": "New Loans",
+      "ccy": "CNY",
+      "impact": "Low",
+      "forecast": "220B",
+      "previous": "-100B",
+      "url": "https://www.forexfactory.com/calendar/477-ch-new-loans",
+      "all_day": false,
+      "utc": "2026-12-11T09:03Z",
+      "pkt": "11 Dec 14:03",
+      "pkt_iso": "2026-12-11T14:03:00+05:00",
       "trading_day": "2026-12-11"
     },
     {
