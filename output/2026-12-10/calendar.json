@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "10 Dec 2026 15:44",
+  "generated_pkt": "11 Dec 2026 02:10",
   "trading_day": "2026-12-10",
   "feed_sources": {
     "thisweek": "live"
@@ -1092,9 +1092,9 @@
       "previous": "-404.1B",
       "url": "https://www.forexfactory.com/calendar/322-us-federal-budget-balance",
       "all_day": false,
-      "utc": "2026-12-10T19:00Z",
-      "pkt": "11 Dec 00:00",
-      "pkt_iso": "2026-12-11T00:00:00+05:00",
+      "utc": "2026-12-10T18:58Z",
+      "pkt": "10 Dec 23:58",
+      "pkt_iso": "2026-12-10T23:58:00+05:00",
       "trading_day": "2026-12-10"
     },
     {
@@ -1371,5 +1371,35 @@
       "trading_day": "2026-12-11"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US initial jobless claims shows 193K vs 191K expected. Jobs market is solid.",
+      "actual_raw": "193K",
+      "forecast_raw": "191K",
+      "beat": true,
+      "raw_diff": "+2.0K",
+      "sign_flip": false,
+      "diff_pct": 1.0,
+      "when_pkt": "10 Dec 18:31",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "US November core CPI +0.2% vs +0.2% expected",
+      "actual_raw": "+0.2%",
+      "forecast_raw": "+0.2%",
+      "beat": false,
+      "raw_diff": "+0.00pp",
+      "sign_flip": false,
+      "diff_pct": 0.0,
+      "when_pkt": "10 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd",
+        "rates"
+      ]
+    }
+  ]
 }
