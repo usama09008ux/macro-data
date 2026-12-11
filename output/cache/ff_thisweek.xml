@@ -841,6 +841,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/322-us-federal-budget-balance]]></url>
 	</event>
 	<event>
+		<title>Mid-Year Economic and Fiscal Outlook</title>
+		<country>AUD</country>
+		<date><![CDATA[12-10-2026]]></date>
+		<time><![CDATA[9:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/585-au-mid-year-economic-and-fiscal-outlook]]></url>
+	</event>
+	<event>
 		<title>BusinessNZ Manufacturing Index</title>
 		<country>NZD</country>
 		<date><![CDATA[12-10-2026]]></date>
@@ -849,16 +859,6 @@
 		<forecast />
 		<previous><![CDATA[54.9]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/149-nz-businessnz-manufacturing-index]]></url>
-	</event>
-	<event>
-		<title>Mid-Year Economic and Fiscal Outlook</title>
-		<country>AUD</country>
-		<date><![CDATA[12-11-2026]]></date>
-		<time><![CDATA[12:03am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/585-au-mid-year-economic-and-fiscal-outlook]]></url>
 	</event>
 	<event>
 		<title>GDP m/m</title>
