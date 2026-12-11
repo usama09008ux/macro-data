@@ -941,26 +941,6 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/223-it-industrial-production-mm]]></url>
 	</event>
 	<event>
-		<title>M2 Money Supply y/y</title>
-		<country>CNY</country>
-		<date><![CDATA[12-11-2026]]></date>
-		<time><![CDATA[9:03am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[7.1%]]></forecast>
-		<previous><![CDATA[7.1%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/476-ch-m2-money-supply-yy]]></url>
-	</event>
-	<event>
-		<title>New Loans</title>
-		<country>CNY</country>
-		<date><![CDATA[12-11-2026]]></date>
-		<time><![CDATA[9:03am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[220B]]></forecast>
-		<previous><![CDATA[-100B]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/477-ch-new-loans]]></url>
-	</event>
-	<event>
 		<title>Consumer Inflation Expectations</title>
 		<country>GBP</country>
 		<date><![CDATA[12-11-2026]]></date>
