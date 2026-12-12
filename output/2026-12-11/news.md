@@ -1,9 +1,9 @@
 # News Pack — Trading Day 11 Dec 2026
 
 - Trading day: **11 Dec 03:00 -> 12 Dec 02:59 PKT**
-- Aakhri update: **12 Dec 08:26 PKT**
-- Kul khabrein: **548**
-- Feeds: 34/39 OK
+- Aakhri update: **12 Dec 23:50 PKT**
+- Kul khabrein: **569**
+- Feeds: 33/39 OK
 
 ---
 
@@ -67,6 +67,11 @@ The Prudential Regulation Authority (PRA) has today finalised new rules designed
 `12 Dec 02:50 PKT` · pehli baar dekhi `12 Dec 08:26` · investinglive
 
 The Nasdaq led a partial rebound in U.S. stocks on Friday after Thursday's broad selloff. The Nasdaq 100 gained 1.28%, the Nasdaq Composite rose 1.09%, and the S&P 500 added 0.28%. The Dow and Russell 2000 still closed lower, and all five major indices finished the week in the red. Buyers went back to some of the same names that had been under pressure. Broadcom and Micron led the chip rebound, and Meta gained nearly 6%. Treasury yields eased and crude fell below $80, helping airline shares.
+
+**EUR/USD Resilience Exposes the Limits of the Fed's Hawkish Rate Policy - Investing.com Canada**
+`12 Dec 02:46 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_centralbanks
+
+EUR/USD Resilience Exposes the Limits of the Fed's Hawkish Rate Policy Investing.com Canada
 
 **What's on tap next week? US retail sales and three big central bank decisions**
 `12 Dec 02:25 PKT` · pehli baar dekhi `12 Dec 08:26` · investinglive
@@ -243,6 +248,11 @@ Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Ki
 
 Fed's Waller says he 'deleted' Trump email demanding interest rate cut CFO Dive
 
+**Cook: Fed still needs two or three hikes to curb inflation - American Banker**
+`12 Dec 02:41 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Cook: Fed still needs two or three hikes to curb inflation American Banker
+
 **The 10-year Treasury yield is falling fast in December as investors flip between relief and fear**
 `12 Dec 02:41 PKT` · pehli baar dekhi `12 Dec 08:26` · mw_topstories
 
@@ -252,6 +262,21 @@ The 10-year Treasury yield now sits below the September level when the Fed raise
 `12 Dec 02:37 PKT` · pehli baar dekhi `12 Dec 08:26` · wsj_markets
 
 Plus, Treasury yields fall further and airline stocks take off
+
+**Federal Reserve Restarts Bond Purchases, to Buy $10 Billion of Treasury Bills Before January 14 - BigGo Finance**
+`12 Dec 02:35 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Federal Reserve Restarts Bond Purchases, to Buy $10 Billion of Treasury Bills Before January 14 BigGo Finance
+
+**What's on tap next week? US retail sales and three big central bank decisions - investingLive**
+`12 Dec 02:25 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_centralbanks
+
+What's on tap next week? US retail sales and three big central bank decisions investingLive
+
+**Federal Reserve Governor Christopher Waller said he brushed off a White House aide's email, sent on behalf of President Donald Trump, telling the Fed to cut interest rates this week. The Fed instead raised rates by a quarter percentage point and signaled mo - Yahoo Finance**
+`12 Dec 02:17 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Federal Reserve Governor Christopher Waller said he brushed off a White House aide's email, sent on behalf of President Donald Trump, telling the Fed to cut interest rates this week. The Fed instead raised rates by a quarter percentage point and signaled mo Yahoo Finance
 
 **FOMC Summary of Economic Projections, December 2026 - Federal Reserve Bank of St. Louis**
 `12 Dec 02:16 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -267,6 +292,11 @@ Inflation worsening in 'disturbing' ways and central bank is falling behind, acc
 `12 Dec 02:12 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
 
 Wall Street's Great Money Machine Cracks as Fed Turns the Screws Bloomberg
+
+**After a four-month hiatus, the Federal Reserve has resumed reserve management bond purchases, planning to acquire $10 billion in Treasury bills before January 14. - 富途牛牛**
+`12 Dec 02:09 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+After a four-month hiatus, the Federal Reserve has resumed reserve management bond purchases, planning to acquire $10 billion in Treasury bills before January 14. 富途牛牛
 
 **Fed's Waller Says He 'Deleted' That Trump Rate-Cut Email, Reportedly Sent By Natalie Harp - Yahoo News Singapore**
 `12 Dec 02:02 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -285,10 +315,23 @@ NY Fed to restart reserve management purchases Sacramento Bee
 
 NY Fed to restart reserve management purchases Kansas City Star
 
+**Fed's Waller says Trump email didn't change rate outlook - American Banker**
+`12 Dec 01:59 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Fed's Waller says Trump email didn't change rate outlook American Banker
+
 **NY Fed to restart reserve management purchases - Reuters**
-`12 Dec 01:51 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
+`12 Dec 01:51 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed · **4 feeds mein**
 
 NY Fed to restart reserve management purchases Reuters
+  - `12 Dec 01:51` *gnews_fed* — NY Fed to restart reserve management purchases - Centre Daily Times
+  - `12 Dec 01:51` *gnews_fed* — NY Fed to restart reserve management purchases - Wichita Eagle
+  - `12 Dec 01:51` *gnews_fed* — NY Fed to restart reserve management purchases - The Olympian
+
+**NY Fed to restart reserve management purchases - Fort Worth Star-Telegram**
+`12 Dec 01:51 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+NY Fed to restart reserve management purchases Fort Worth Star-Telegram
 
 **NY Fed to restart reserve management purchases - The Lufkin Daily News**
 `12 Dec 01:49 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -306,9 +349,10 @@ The U.S. won't finalize the multibillion-dollar agreement for civil nuclear tech
 Fed's Cook says central bank has more rate hikes ahead of it Reuters
 
 **Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move - Yahoo Finance**
-`12 Dec 01:41 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
+`12 Dec 01:41 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed · **2 feeds mein**
 
 Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move Yahoo Finance
+  - `12 Dec 01:41` *gnews_fed* — Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move - Yahoo! Finance Canada
 
 **Fed's Waller Says He Read Trump's Email and Then Deleted It - Bloomberg**
 `12 Dec 01:39 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -320,6 +364,11 @@ Fed's Waller Says He Read Trump's Email and Then Deleted It Bloomberg
 
 Fed Starts Reserve Management Buying for First Time Since August Bloomberg
   - `12 Dec 01:19` *gnews_fed* — Fed Starts Reserve Management Buying for First Time Since August - Bloomberg.com
+
+**Fed's Waller says he read rate-demand email from Trump, 'deleted it' - USA Today**
+`12 Dec 01:34 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Fed's Waller says he read rate-demand email from Trump, 'deleted it' USA Today
 
 **Fed Resumes Reserve-Management Buying for First Time Since August - TradingView**
 `12 Dec 01:29 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -336,15 +385,31 @@ Fed's Waller says he supported quarter-point hike, with projections sending the 
 
 Comments from the Fed's Cook on interest rates, inflation expectations and cyber risk crossed the wires. My biggest fear is inflation expectations becoming unanchored. Does not see inflation expectations becoming unanchored in U.S. so far. Is having regular conversations about AI-related cyber risk. We are trying to get our defenses up for cyber risk. Fed rate hikes so far have not been "enough." At least two or three more hikes are in order. Analysis: The tone is hawkish.
 
+**Fed's Waller says he read email on rate demands from Trump, and "deleted it" - Rock Hill Herald**
+`12 Dec 01:19 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed · **2 feeds mein**
+
+Fed's Waller says he read email on rate demands from Trump, and "deleted it" Rock Hill Herald
+  - `12 Dec 01:01` *gnews_fed* — Fed's Waller says he read email on rate demands from Trump, and "deleted it" - Reuters
+
 **TAG: November CPI report - Kitco**
 `12 Dec 01:14 PKT` · pehli baar dekhi `12 Dec 08:26` · kitco_general
 
 TAG: November CPI report Kitco
 
-**Fed's Waller says he read email on rate demands from Trump, and "deleted it" - Reuters**
-`12 Dec 01:01 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
+**FED GOV COOK Q&A/NYABE: FED COMMUNICATIONS POLICY 'EXTREMELY IMPORTANT; LOOKING FORWARD TO REPORT OF COMMUNICATIONS TASK FORCE - TradingView**
+`12 Dec 01:04 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_centralbanks
 
-Fed's Waller says he read email on rate demands from Trump, and "deleted it" Reuters
+FED GOV COOK Q&A/NYABE: FED COMMUNICATIONS POLICY 'EXTREMELY IMPORTANT; LOOKING FORWARD TO REPORT OF COMMUNICATIONS TASK FORCE TradingView
+
+**FED GOV COOK Q&A/NYABE: 'STAKES ARE SO HIGH' WITH A.I.'S THREAT TO ENCRYPTION AND THE PAYMENTS SYSTEM; TRYING TO IMPROVE DEFENSES - TradingView**
+`12 Dec 00:59 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_centralbanks
+
+FED GOV COOK Q&A/NYABE: 'STAKES ARE SO HIGH' WITH A.I.'S THREAT TO ENCRYPTION AND THE PAYMENTS SYSTEM; TRYING TO IMPROVE DEFENSES TradingView
+
+**FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET - TradingView**
+`12 Dec 00:54 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_centralbanks
+
+FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET TradingView
 
 **Fed's Cook says financial system resilient amid volatility - Kitco**
 `12 Dec 00:37 PKT` · pehli baar dekhi `12 Dec 08:26` · kitco_general · **2 feeds mein**
@@ -356,6 +421,11 @@ Fed's Cook says financial system resilient amid volatility Kitco
 `12 Dec 00:17 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
 
 Fed's Cook says financial system resilient amid volatility Columbus Ledger-Enquirer
+
+**Fed's Cook says financial system resilient amid volatility - San Luis Obispo Tribune**
+`12 Dec 00:17 PKT` · pehli baar dekhi `12 Dec 23:50` · gnews_fed
+
+Fed's Cook says financial system resilient amid volatility San Luis Obispo Tribune
 
 **Fed to Host Financial Stability Conference on May 21, Cook Says - Bloomberg**
 `12 Dec 00:15 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed
@@ -1446,10 +1516,11 @@ Satflow co-founder Robert Clarke said he has helped several users over the past 
 ### RATES
 
 **'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst**
-`12 Dec 02:11 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed · **2 feeds mein**
+`12 Dec 02:11 PKT` · pehli baar dekhi `12 Dec 08:26` · gnews_fed · **3 feeds mein**
 
 'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet RochesterFirst
   - `12 Dec 02:09` *gnews_fed* — 'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst
+  - `12 Dec 02:09` *gnews_fed* — 'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - Yahoo
 
 **Anthropic just dropped a nuclear bomb on the AI infrastructure buildout**
 `11 Dec 19:18 PKT` · pehli baar dekhi `12 Dec 08:26` · investinglive
@@ -1738,7 +1809,7 @@ Costco said it had received $489 million so far in refunds from Trump's emergenc
 
 Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran War Is Now Testing Their Oil Alliance. International Business Times
 
-### BINA TAG (171)
+### BINA TAG (173)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1746,6 +1817,7 @@ Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran 
 - `12 Dec 02:53` **wsj_markets** — Energy & Utilities Roundup: Market Talk
 - `12 Dec 02:52` **cointelegraph** — US lawmaker moves to block CFTC's prediction market framework
 - `12 Dec 02:49` **bbc_business** — Jensen Huang was unsure if he had security clearance. How is that possible?
+- `12 Dec 02:24` **gnews_fed** — What to Look Out for in Economic Data This Week (December 14-18) - Kiplinger
 - `12 Dec 02:23` **kitco_general** — TAG: US industrial production - Kitco
 - `12 Dec 02:22` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - Ottumwa Courier
 - `12 Dec 02:15` **aljazeera** — Police swarm scene of Milwaukee mosque shooting
@@ -1780,6 +1852,7 @@ Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran 
 - `11 Dec 23:59` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - The Citizens' Voice
 - `11 Dec 23:58` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - Akron News-Reporter
 - `11 Dec 23:58` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - The Mendocino Beacon
+- `11 Dec 23:52` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - East Bay Times
 - `11 Dec 23:46` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - Oskaloosa Herald
 - `11 Dec 23:46` **gnews_fed** — Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend - Goshen News
 - `11 Dec 23:25` **gnews_fed** — The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - The Globe and Mail
@@ -1930,49 +2003,49 @@ investing_news (2)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.2 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.9 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 16 | 4 | 0 | 0.1 |
-| marketpulse | OK | 3 | 2 | 2 | 0 | 1 | 0.6 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 7.1 |
-| wsj_economy | OK | 36 | 6 | 3 | 3 | 30 | 0.2 |
-| cme_metals_video | OK | 10 | 2 | 2 | 0 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 8 | 3 | 5 | 2 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 92.4 |
-| kitco_general | OK | 33 | 33 | 31 | 2 | 0 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 94 | 6 | 0 | 0.0 |
-| gnews_geopolitics | OK | 81 | 81 | 59 | 22 | 0 | 0.1 |
-| gnews_centralbanks | OK | 61 | 61 | 38 | 23 | 0 | 0.2 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| fed_speeches | OK | 15 | 1 | 1 | 0 | 14 | 0.3 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.9 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 44 | 1 | 0 | 1 | 43 | 0.9 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 1.9 |
-| mining_com | OK | 36 | 8 | 7 | 1 | 28 | 0.3 |
-| oilprice | OK | 15 | 15 | 15 | 0 | 0 | 0.2 |
-| investing_commodities | OK | 10 | 10 | 8 | 2 | 0 | 0.2 |
-| ing_think | OK | 10 | 10 | 10 | 0 | 0 | 0.6 |
-| bbc_business | OK | 54 | 16 | 6 | 10 | 38 | 0.1 |
-| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.1 |
-| snb_press | OK | 20 | 6 | 2 | 4 | 14 | -0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 2.7 |
-| eia_energy | OK | 18 | 0 | 0 | 0 | 18 | 2.6 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.6 |
-| wsj_world | OK | 70 | 23 | 12 | 11 | 47 | 0.0 |
-| wsj_markets | OK | 61 | 25 | 15 | 10 | 36 | 0.2 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 12 | 8 | 0 | 0.4 |
+| marketpulse | OK | 3 | 2 | 0 | 2 | 1 | 1.2 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 7.7 |
+| wsj_economy | OK | 36 | 6 | 1 | 5 | 30 | 0.3 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.9 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.9 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.9 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.9 |
+| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.9 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 93.0 |
+| kitco_general | OK | 14 | 14 | 0 | 14 | 0 | 0.4 |
+| gnews_fed | OK | 100 | 100 | 53 | 47 | 0 | 0.1 |
+| gnews_geopolitics | OK | 64 | 64 | 22 | 42 | 0 | 0.1 |
+| gnews_centralbanks | OK | 42 | 42 | 37 | 5 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 3.0 |
+| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 1.0 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.5 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 1.4 |
+| boj_whatsnew | OK | 44 | 1 | 0 | 1 | 43 | 1.6 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 2.5 |
+| mining_com | OK | 36 | 8 | 0 | 8 | 28 | 1.0 |
+| oilprice | OK | 15 | 15 | 2 | 13 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 0 | 10 | 0 | 1.2 |
+| bbc_business | OK | 54 | 19 | 5 | 14 | 35 | 0.3 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 6 | 0 | 6 | 14 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 3.4 |
+| eia_energy | WARN | 18 | 0 | 0 | 0 | 18 | 3.2 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.2 |
+| wsj_world | OK | 70 | 27 | 3 | 24 | 43 | 0.0 |
+| wsj_markets | OK | 61 | 25 | 0 | 25 | 36 | 0.8 |
+| investing_news | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 18 | 10 | 8 | 12 | 0.2 |
+| mw_topstories | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 21 | 3 | 18 | 9 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- instaforex — STALE, cadence 1d, magar 7d purana
-- cme_risk_management — STALE, cadence 10d, magar 92d purana
+- instaforex — STALE, cadence 1d, magar 8d purana
+- cme_risk_management — STALE, cadence 10d, magar 93d purana
 - yahoo_finance — FAIL, HTTP 404
