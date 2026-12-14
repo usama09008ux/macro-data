@@ -1,9 +1,9 @@
 # News Pack — Trading Day 13 Dec 2026
 
 - Trading day: **13 Dec 03:00 -> 14 Dec 02:59 PKT**
-- Aakhri update: **14 Dec 04:14 PKT**
-- Kul khabrein: **279**
-- Feeds: 24/39 OK
+- Aakhri update: **14 Dec 15:51 PKT**
+- Kul khabrein: **302**
+- Feeds: 26/39 OK
 
 ---
 
@@ -37,6 +37,11 @@ Gold, silver likely to remain volatile ahead of US inflation data, central bank 
 `13 Dec 21:39 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Gold, Silver Rate: Why Are Gold and Silver Prices Sliding, and Will US CPI Data Spark a Rebound? Asianet Newsable
+
+**Gold Price Today: Spot Gold Holds Near $3,726 Ahead of US PPI - Markets.com**
+`13 Dec 21:03 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Gold Price Today: Spot Gold Holds Near $3,726 Ahead of US PPI Markets.com
 
 **Gold, silver may stay volatile ahead of US inflation data, Fed guidance - Business Standard**
 `13 Dec 19:14 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
@@ -80,6 +85,12 @@ Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind 
 
 Oracle reports its fiscal second quarter on Monday, December 14 after the US close, with the conference call at 4 pm Central. The shares of ORCL might trade off EPS or revenue but the broader market wants to know about the huge amounts of debt underpinning its data center capex. What's expected Revenue is growing by about a third, but EPS is falling from a year ago. That's what an AI buildout looks like from the inside: growth gets paid for with depreciation and interest.
 
+**Markets are freaking out – and that's fine with Kevin Warsh - BusinessDesk**
+`14 Dec 02:40 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed · **2 feeds mein**
+
+Markets are freaking out – and that's fine with Kevin Warsh BusinessDesk
+  - `13 Dec 15:30` *wsj_markets* — Markets Are Freaking Out—and That's Fine With Kevin Warsh
+
 **APTOPIX Federal Reserve Warsh - Washington Times Herald**
 `14 Dec 01:12 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
@@ -89,6 +100,11 @@ APTOPIX Federal Reserve Warsh Washington Times Herald
 `14 Dec 00:32 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Kashkari Says Fed Is Committed to Addressing 'Way Too High' Inflation Barron's
+
+**What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp - The Times of India**
+`13 Dec 23:44 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp The Times of India
 
 **Fed Chair Warsh Says Central Bank Weighs Bonds, Currencies and Commodities Alongside Stocks - Wisevoter**
 `13 Dec 23:00 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
@@ -125,30 +141,56 @@ Cramer Says Warsh's Fed Stance Changes How Investors Position Stocks www.tokenpo
 
 Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on "Face the Nation with Margaret Brennan," Dec. 13, 2026 CBS News
 
+**Fed's Kashkari says he sees no signs AI is a 'complete bubble' - MLQ.ai**
+`13 Dec 22:22 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Fed's Kashkari says he sees no signs AI is a 'complete bubble' MLQ.ai
+
 **Kashkari Says AI Is Not a Complete Bubble in Fed Debate - www.tokenpost.com**
 `13 Dec 22:19 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Kashkari Says AI Is Not a Complete Bubble in Fed Debate www.tokenpost.com
 
-**Fed's Kashkari says he is not seeing signs AI industry is a bubble - Yahoo Finance**
-`13 Dec 21:46 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
+**Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters**
+`13 Dec 21:46 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed · **7 feeds mein**
 
-Fed's Kashkari says he is not seeing signs AI industry is a bubble Yahoo Finance
+Fed's Kashkari says he is not seeing signs AI industry is a bubble Reuters
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - Yahoo Finance
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - Rock Hill Herald
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - Centre Daily Times
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - Columbus Ledger-Enquirer
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - The Olympian
+  - `13 Dec 21:46` *gnews_fed* — Fed's Kashkari says he is not seeing signs AI industry is a bubble - Tacoma News Tribune
 
-**Fed's Kashkari says he is not seeing signs AI industry is a bubble - Rock Hill Herald**
-`13 Dec 21:46 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
+**Fed's Kashkari Says Officials Will Work to Bring Down Inflation - Bloomberg.com**
+`13 Dec 21:38 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
 
-Fed's Kashkari says he is not seeing signs AI industry is a bubble Rock Hill Herald
+Fed's Kashkari Says Officials Will Work to Bring Down Inflation Bloomberg.com
 
 **Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView**
 `13 Dec 21:18 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight TradingView
 
+**Forget the Trump vs. Powell Feud: The Next 2 Years of Donald Trump vs. Kevin Warsh Will Be a Doozy for Wall Street - The Motley Fool**
+`13 Dec 21:06 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Forget the Trump vs. Powell Feud: The Next 2 Years of Donald Trump vs. Kevin Warsh Will Be a Doozy for Wall Street The Motley Fool
+
 **Inflation keeps central banks in spotlight - Kuwait Times**
 `13 Dec 21:06 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Inflation keeps central banks in spotlight Kuwait Times
+
+**Market Week Ahead: US PPI, Fed Speakers and Oracle and Micron Earnings - Markets.com**
+`13 Dec 21:04 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Market Week Ahead: US PPI, Fed Speakers and Oracle and Micron Earnings Markets.com
+
+**How Will the Fed Decision Affect UAE Interest Rates? - Markets.com**
+`13 Dec 21:01 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+How Will the Fed Decision Affect UAE Interest Rates? Markets.com
 
 **What made the Fed change its tune on inflation — and start talking tough about raising rates - MarketWatch**
 `13 Dec 20:56 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed · **2 feeds mein**
@@ -175,6 +217,11 @@ Fed raises rates, projects two additional hikes in 2027 Fairbanks Daily News-Min
 `13 Dec 19:38 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Markets Signal Concern Over U.S. Growth as Fed Tightens Policy www.tokenpost.com
+
+**Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year - AOL.com**
+`13 Dec 19:30 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year AOL.com
 
 **Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide - CEO Economy**
 `13 Dec 19:22 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
@@ -206,15 +253,22 @@ Fed delivers another blow to real estate's hopes for cheaper debt The Real Deal
 
 Financial markets are flashing several warning signs about the U.S. economy's resilience.
 
+**Who Is Austan Goolsbee? Chicago Fed President and Economist - Phemex**
+`13 Dec 18:55 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed
+
+Who Is Austan Goolsbee? Chicago Fed President and Economist Phemex
+
 **Who Is Alberto Musalem? St. Louis Fed President and CEO - Phemex**
 `13 Dec 18:55 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Who Is Alberto Musalem? St. Louis Fed President and CEO Phemex
 
-**Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Yahoo Finance**
-`13 Dec 18:20 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed · **2 feeds mein**
+**Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - The Globe and Mail**
+`13 Dec 18:26 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_fed · **4 feeds mein**
 
-Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. Yahoo Finance
+Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. The Globe and Mail
+  - `13 Dec 18:20` *gnews_fed* — Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Yahoo Finance
+  - `13 Dec 18:20` *gnews_fed* — Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - AOL.com
   - `13 Dec 18:00` *gnews_fed* — Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - The Motley Fool
 
 **Delphi Digital Keeps 2027 Portfolio Defensive Pending Fed Pause - TOKENPOST**
@@ -251,11 +305,6 @@ Investor Confidence Weakens as AI Spending and Fed Policy Raise Risks Peradaban.
 `13 Dec 15:47 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
 
 Investors Face Fed and AI Risks as Stocks Enter 2027 cwibc.co.id
-
-**Markets Are Freaking Out—and That's Fine With Kevin Warsh**
-`13 Dec 15:30 PKT` · pehli baar dekhi `14 Dec 04:14` · wsj_markets
-
-There are good reasons for the Fed to stay calm when tech stocks plunge.
 
 **'We are right to be concerned': Fed Chair Kevin Warsh warns AI could disrupt US financial system - MEAWW News**
 `13 Dec 14:59 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
@@ -340,6 +389,12 @@ ECB ripples on Mint Street The Financial Express
 ECB Expected to Raise Interest Rates Again Amid Inflation Concerns Ratopati
   - `13 Dec 19:00` *gnews_centralbanks* — ECB Expected to Raise Interest Rates Again Amid Inflation Concerns - Hamro Patro
 
+**ECB set to close tumultuous year with third rate hike - Khaleej Times**
+`13 Dec 17:33 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_centralbanks · **2 feeds mein**
+
+ECB set to close tumultuous year with third rate hike Khaleej Times
+  - `13 Dec 08:53` *gnews_centralbanks* — ECB set to close tumultuous year with third rate hike - AFP.com
+
 **Persistent inflation puts the ECB at risk of a third interest rate hike. - Vietnam.vn**
 `13 Dec 16:07 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_centralbanks
 
@@ -374,11 +429,6 @@ British inflation and two rate decisions: key events next week for the euro and 
 `13 Dec 11:01 PKT` · pehli baar dekhi `13 Dec 12:48` · gnews_centralbanks
 
 Further ECB rate hike now locked in The Irish Times
-
-**ECB set to close tumultuous year with third rate hike - AFP.com**
-`13 Dec 08:53 PKT` · pehli baar dekhi `13 Dec 12:48` · gnews_centralbanks
-
-ECB set to close tumultuous year with third rate hike AFP.com
 
 **Next Week's Macro Outlook: UK, ECB, and BOJ Expected to Raise Rates; US PPI and Earnings from Oracle and Micron Ahead - KuCoin**
 `13 Dec 08:52 PKT` · pehli baar dekhi `13 Dec 12:48` · gnews_centralbanks
@@ -526,6 +576,11 @@ Iran reports three tankers struck by mines in Strait of Hormuz attack The Crypto
 
 Iran says mine blasts sparked fires on three tankers in Hormuz Rich Picks Daily
 
+**Iran says 3 oil tankers hit mines and caught fire in Strait of Hormuz - NewsBreak: Local News & Alerts**
+`13 Dec 21:01 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_geopolitics
+
+Iran says 3 oil tankers hit mines and caught fire in Strait of Hormuz NewsBreak: Local News & Alerts
+
 **Iran says 3 oil tankers hit mines and caught fire in Strait of Hormuz - Inquisitr**
 `13 Dec 21:00 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_geopolitics
 
@@ -564,6 +619,11 @@ China has reduced consumption and bought from other suppliers, but is expected t
 `13 Dec 19:34 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_geopolitics
 
 Iran Says 3 Tankers Hit Mines in Hormuz, Claims Downing of U.S. Drone La Voce di New York
+
+**When Oil Becomes a Weapon: The Strait of Hormuz, the Blockade, and the Economic Cost of War for Iraq and the Gul - مركز الروابط للدراسات الاستراتيجية والسياسية**
+`13 Dec 19:17 PKT` · pehli baar dekhi `14 Dec 15:51` · gnews_geopolitics
+
+When Oil Becomes a Weapon: The Strait of Hormuz, the Blockade, and the Economic Cost of War for Iraq and the Gul مركز الروابط للدراسات الاستراتيجية والسياسية
 
 **Crude oil prices may remain under pressure as supply surplus concerns outweigh geopolitical risks - The Times of India**
 `13 Dec 19:02 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_geopolitics
@@ -663,9 +723,10 @@ Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah P
 ### CRYPTO
 
 **Fed President Kashkari: 'There's No Use Case for Crypto' - U.Today**
-`14 Dec 01:38 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed
+`14 Dec 01:38 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_fed · **2 feeds mein**
 
 Fed President Kashkari: 'There's No Use Case for Crypto' U.Today
+  - `14 Dec 01:05` *gnews_fed* — Fed President Kashkari: 'There's No Use Case for Crypto' - TradingView
 
 **Bitcoin Price Near $47,600 Ahead of ECB, BoJ Rate Decisions - FinanceFeeds**
 `14 Dec 00:16 PKT` · pehli baar dekhi `14 Dec 04:14` · gnews_centralbanks
@@ -884,7 +945,7 @@ Iran war raises costs for Americans at gas stations and grocery stores Crypto Br
 
 Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster Herald.co.zw
 
-### BINA TAG (89)
+### BINA TAG (91)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -892,6 +953,7 @@ Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster Herald
 - `14 Dec 02:55` **aljazeera** — Milwaukee mourns David Alston, mosque volunteer killed in shooting
 - `14 Dec 02:52` **investing_news** — UBS sees European earnings growth powering equities in 2027
 - `14 Dec 02:30` **investing_news** — Boeing signs deals with Vietnamese carriers, Bloomberg News reports
+- `14 Dec 02:30` **bbc_business** — Business Daily
 - `14 Dec 02:29` **aljazeera** — Crystal Palace beat Manchester United 2-1 in Premier League relegation spar
 - `14 Dec 02:12` **gnews_fed** — While many are saying homes aren't affordable, Indiana homes sold for about 30% less than the national median in November. - Hoosier Enquirer
 - `14 Dec 02:10` **wsj_world** — Serbia Tightens Security at Arms Plants After Deadly Explosions
@@ -925,6 +987,7 @@ Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster Herald
 - `13 Dec 20:01` **gnews_fed** — FEDERAL RESERVE RAISES INTEREST RATES - InsuranceNewsNet
 - `13 Dec 20:00` **mw_topstories** — Micron could bump Nvidia as the S&P 500's top profit grower this year. Its next big test is this week.
 - `13 Dec 19:14` **wsj_world** — Violent Protest in Israel Signals Coming Challenge for New Government
+- `13 Dec 18:42` **gnews_geopolitics** — Storing Kerosene for Cold Days; Three Northern Provinces Prepare for Potential Gas Shortages - انرژی پرس
 - `13 Dec 17:29` **gnews_fed** — Investors Weigh Dividend Stocks Amid Federal Reserve Uncertainty - BeritaJejaring.co.id
 - `13 Dec 17:21` **gnews_fed** — Today's Jewish birthday: Ben Bernanke - San Diego Jewish World
 - `13 Dec 17:15` **cointelegraph** — Sports betting reportedly linked to increases in US bankruptcy, suicide
@@ -994,50 +1057,50 @@ investing_news (7)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 8 | 8 | 0 | 17 | 0.0 |
+| investinglive | OK | 25 | 25 | 23 | 2 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.6 |
-| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.4 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 8.9 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.5 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 94.2 |
+| actionforex | OK | 20 | 15 | 15 | 0 | 5 | 0.0 |
+| marketpulse | OK | 3 | 0 | 0 | 0 | 3 | 2.9 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 9.4 |
+| wsj_economy | OK | 36 | 3 | 3 | 0 | 33 | 0.0 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 94.7 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 88 | 88 | 75 | 13 | 0 | 0.0 |
-| gnews_geopolitics | OK | 52 | 52 | 46 | 6 | 0 | 0.0 |
-| gnews_centralbanks | OK | 34 | 34 | 26 | 8 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.7 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.6 |
-| boj_whatsnew | OK | 43 | 0 | 0 | 0 | 43 | 2.8 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 3.7 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.1 |
-| oilprice | OK | 15 | 4 | 3 | 1 | 11 | 0.1 |
-| investing_commodities | OK | 10 | 4 | 4 | 0 | 6 | 0.1 |
-| ing_think | OK | 10 | 1 | 1 | 0 | 9 | 0.3 |
-| bbc_business | OK | 55 | 7 | 5 | 2 | 48 | 0.7 |
+| gnews_fed | OK | 100 | 100 | 65 | 35 | 0 | 0.0 |
+| gnews_geopolitics | OK | 60 | 60 | 35 | 25 | 0 | 0.0 |
+| gnews_centralbanks | OK | 63 | 63 | 46 | 17 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 4.7 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.2 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.0 |
+| boj_whatsnew | OK | 41 | 3 | 3 | 0 | 38 | 0.1 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 4.2 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.6 |
+| oilprice | OK | 15 | 9 | 5 | 4 | 6 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 6 | 4 | 0 | 0.1 |
+| ing_think | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| bbc_business | OK | 54 | 17 | 9 | 8 | 37 | 0.0 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 4.6 |
-| eia_energy | WARN | 18 | 0 | 0 | 0 | 18 | 4.4 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.4 |
-| wsj_world | OK | 72 | 12 | 8 | 4 | 60 | 0.1 |
-| wsj_markets | OK | 61 | 7 | 4 | 3 | 54 | 0.1 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| snb_press | OK | 20 | 4 | 3 | 1 | 16 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 5.0 |
+| eia_energy | WARN | 18 | 0 | 0 | 0 | 18 | 4.9 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.9 |
+| wsj_world | OK | 72 | 17 | 5 | 12 | 55 | 0.0 |
+| wsj_markets | OK | 61 | 25 | 17 | 8 | 36 | 0.0 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 8 | 4 | 4 | 2 | 0.2 |
-| cointelegraph | OK | 30 | 4 | 2 | 2 | 26 | 0.4 |
+| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 10 | 6 | 4 | 20 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - instaforex — STALE, cadence 1d, magar 9d purana
-- cme_risk_management — STALE, cadence 10d, magar 94d purana
+- cme_risk_management — STALE, cadence 10d, magar 95d purana
 - kitco_general — FAIL, koi item nahi
 - yahoo_finance — FAIL, HTTP 404
