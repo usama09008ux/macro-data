@@ -111,16 +111,6 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/657-ca-trimmed-cpi-yy]]></url>
 	</event>
 	<event>
-		<title>Common CPI y/y</title>
-		<country>CAD</country>
-		<date><![CDATA[12-14-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[2.6%]]></forecast>
-		<previous><![CDATA[2.5%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/664-ca-common-cpi-yy]]></url>
-	</event>
-	<event>
 		<title>Core CPI m/m</title>
 		<country>CAD</country>
 		<date><![CDATA[12-14-2026]]></date>
@@ -206,7 +196,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[2:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-8.3%]]></forecast>
+		<forecast><![CDATA[-8.4%]]></forecast>
 		<previous><![CDATA[-8.1%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/458-ch-fixed-asset-investment-ytdy]]></url>
 	</event>
@@ -216,7 +206,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[2:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[4.9%]]></forecast>
+		<forecast><![CDATA[5.0%]]></forecast>
 		<previous><![CDATA[4.8%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/453-ch-industrial-production-yy]]></url>
 	</event>
@@ -306,7 +296,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[7:30am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.8%]]></forecast>
+		<forecast><![CDATA[0.4%]]></forecast>
 		<previous><![CDATA[0.9%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/96-sz-ppi-mm]]></url>
 	</event>
@@ -316,7 +306,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[10:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.3%]]></forecast>
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[0.2%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/220-ez-industrial-production-mm]]></url>
 	</event>
@@ -326,7 +316,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[10:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[31.2]]></forecast>
+		<forecast><![CDATA[31.5]]></forecast>
 		<previous><![CDATA[35.6]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/313-ge-zew-economic-sentiment]]></url>
 	</event>
@@ -336,7 +326,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[10:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[23.5]]></forecast>
+		<forecast><![CDATA[23.3]]></forecast>
 		<previous><![CDATA[26.5]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/314-ez-zew-economic-sentiment]]></url>
 	</event>
@@ -356,7 +346,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[1:15pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[245K]]></forecast>
+		<forecast><![CDATA[248K]]></forecast>
 		<previous><![CDATA[245K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/201-ca-housing-starts]]></url>
 	</event>
@@ -376,7 +366,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-1.8%]]></forecast>
+		<forecast><![CDATA[-1.7%]]></forecast>
 		<previous><![CDATA[0.7%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/362-ca-wholesale-sales-mm]]></url>
 	</event>
@@ -396,7 +386,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[-0.2%]]></forecast>
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[0.3%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/86-us-ppi-mm]]></url>
 	</event>
@@ -406,7 +396,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[10.3]]></forecast>
+		<forecast><![CDATA[10.4]]></forecast>
 		<previous><![CDATA[7.8]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/207-us-empire-state-manufacturing-index]]></url>
 	</event>
@@ -476,7 +466,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[9:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[164.2B]]></forecast>
 		<previous><![CDATA[155.3B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/372-us-tic-long-term-purchases]]></url>
 	</event>
@@ -496,7 +486,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[9:45pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-9.30B]]></forecast>
+		<forecast><![CDATA[-9.14B]]></forecast>
 		<previous><![CDATA[-1.67B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/215-nz-current-account]]></url>
 	</event>
@@ -546,7 +536,7 @@
 		<date><![CDATA[12-15-2026]]></date>
 		<time><![CDATA[11:50pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.81T]]></forecast>
+		<forecast><![CDATA[-0.78T]]></forecast>
 		<previous><![CDATA[-0.77T]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/123-jn-trade-balance]]></url>
 	</event>
@@ -626,7 +616,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[8:15am]]></time>
 		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[48.0]]></forecast>
+		<forecast><![CDATA[47.9]]></forecast>
 		<previous><![CDATA[47.9]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/268-fr-flash-manufacturing-pmi]]></url>
 	</event>
@@ -656,7 +646,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[8:30am]]></time>
 		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[54.7]]></forecast>
+		<forecast><![CDATA[54.6]]></forecast>
 		<previous><![CDATA[54.0]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/267-ge-flash-services-pmi]]></url>
 	</event>
@@ -716,7 +706,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[10:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[3.22B]]></forecast>
+		<forecast><![CDATA[2.87B]]></forecast>
 		<previous><![CDATA[2.08B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/127-it-trade-balance]]></url>
 	</event>
@@ -776,7 +766,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[2:15pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[76.8%]]></forecast>
+		<forecast><![CDATA[76.7%]]></forecast>
 		<previous><![CDATA[76.4%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/192-us-capacity-utilization-rate]]></url>
 	</event>
@@ -816,7 +806,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.6%]]></forecast>
+		<forecast><![CDATA[0.7%]]></forecast>
 		<previous><![CDATA[0.5%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/153-us-business-inventories-mm]]></url>
 	</event>
@@ -826,7 +816,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[25]]></forecast>
+		<forecast><![CDATA[26]]></forecast>
 		<previous><![CDATA[25]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/162-us-nahb-housing-market-index]]></url>
 	</event>
@@ -866,7 +856,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[12:30am]]></time>
 		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[20.5K]]></forecast>
+		<forecast><![CDATA[23.0K]]></forecast>
 		<previous><![CDATA[-43.5K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/73-au-employment-change]]></url>
 	</event>
@@ -946,7 +936,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[12:00pm]]></time>
 		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[6-0-3]]></forecast>
+		<forecast><![CDATA[5-0-4]]></forecast>
 		<previous><![CDATA[9-0-0]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/305-uk-mpc-official-bank-rate-votes]]></url>
 	</event>
@@ -986,7 +976,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[15.48B]]></forecast>
 		<previous><![CDATA[19.46B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/374-ca-foreign-securities-purchases]]></url>
 	</event>
@@ -996,7 +986,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.2%]]></forecast>
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[0.3%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/90-ca-ippi-mm]]></url>
 	</event>
@@ -1016,7 +1006,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-2.2%]]></forecast>
+		<forecast><![CDATA[-2.3%]]></forecast>
 		<previous><![CDATA[-1.0%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/91-ca-rmpi-mm]]></url>
 	</event>
@@ -1026,7 +1016,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[11.8]]></forecast>
+		<forecast><![CDATA[12.3]]></forecast>
 		<previous><![CDATA[6.3]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index]]></url>
 	</event>
@@ -1086,7 +1076,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[1.0%]]></forecast>
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[-4.7%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/233-us-pending-home-sales-mm]]></url>
 	</event>
@@ -1216,7 +1206,7 @@
 		<date><![CDATA[12-18-2026]]></date>
 		<time><![CDATA[7:00am]]></time>
 		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[-0.2%]]></forecast>
+		<forecast><![CDATA[-0.3%]]></forecast>
 		<previous><![CDATA[0.7%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/105-uk-retail-sales-mm]]></url>
 	</event>
@@ -1266,7 +1256,7 @@
 		<date><![CDATA[12-18-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-1.2%]]></forecast>
+		<forecast><![CDATA[-1.4%]]></forecast>
 		<previous><![CDATA[0.8%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/104-ca-retail-sales-mm]]></url>
 	</event>
@@ -1276,7 +1266,7 @@
 		<date><![CDATA[12-18-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-324B]]></forecast>
+		<forecast><![CDATA[-327B]]></forecast>
 		<previous><![CDATA[-246B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/195-us-current-account]]></url>
 	</event>
