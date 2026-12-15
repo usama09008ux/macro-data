@@ -1,6 +1,6 @@
 # Calendar — Trading Day 15 Dec 2026
 
-- Banaya gaya: **15 Dec 2026 04:06 PKT**
+- Banaya gaya: **15 Dec 2026 14:11 PKT**
 - Trading day: **15 Dec 03:00 -> 16 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,19 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 04:30 | AUD | low | Westpac Consumer Sentiment | - | -2.7% |
-| 06:30 | CNY | low | New Home Prices m/m | - | -0.15% |
-| 07:00 | CNY | low | Fixed Asset Investment ytd/y | -8.4% | -8.1% |
-| 07:00 | CNY | low | Industrial Production y/y | 5.0% | 4.8% |
-| 07:00 | CNY | low | NBS Press Conference | - | - |
-| 07:00 | CNY | low | Retail Sales y/y | 0.8% | 0.4% |
-| 07:00 | CNY | low | Unemployment Rate | 5.1% | 5.1% |
-| 12:00 | EUR | low | German WPI m/m | 0.5% | 0.4% |
-| 12:00 | GBP | **HIGH** | Unemployment Rate | 4.6% | 4.6% |
-| 12:00 | GBP | MED | Average Earnings Index 3m/y | 3.4% | 3.6% |
-| 12:00 | GBP | low | Claimant Count Change | 25.3K | 33.2K |
-| 12:00 | GBP | low | HMRC Payrolls Change | -10K | -34K |
-| 12:30 | CHF | low | PPI m/m | 0.4% | 0.9% |
 | 15:00 | EUR | low | Industrial Production m/m | -0.1% | 0.2% |
 | 15:00 | EUR | low | German ZEW Economic Sentiment | 31.5 | 35.6 |
 | 15:00 | EUR | low | ZEW Economic Sentiment | 23.3 | 26.5 |
@@ -46,12 +33,28 @@
 | **16 Dec** 02:45 | NZD | low | Current Account | -9.14B | -1.67B |
 | **16 Dec** 03:00 | AUD | low | Flash Manufacturing PMI | - | 48.7 |
 | **16 Dec** 03:00 | AUD | low | Flash Services PMI | - | 46.2 |
+| **16 Dec** 04:30 | AUD | low | MI Leading Index m/m | - | 0.0% |
+| **16 Dec** 04:50 | JPY | low | Core Machinery Orders m/m | 1.6% | -0.3% |
+| **16 Dec** 04:50 | JPY | low | Trade Balance | -0.78T | -0.77T |
+| **16 Dec** 05:30 | JPY | low | Flash Manufacturing PMI | 53.5 | 53.7 |
+| **16 Dec** 09:30 | JPY | low | Tertiary Industry Activity m/m | 0.7% | -0.5% |
+| **16 Dec** 12:00 | GBP | **HIGH** | CPI y/y | 3.7% | 3.6% |
+| **16 Dec** 12:00 | GBP | low | Core CPI y/y | 2.9% | 2.8% |
+| **16 Dec** 12:00 | GBP | low | PPI Input m/m | -0.5% | 2.2% |
+| **16 Dec** 12:00 | GBP | low | PPI Output m/m | -0.1% | 0.4% |
+| **16 Dec** 12:00 | GBP | low | RPI y/y | 4.5% | 4.2% |
+| **16 Dec** 13:15 | EUR | MED | French Flash Manufacturing PMI | 47.9 | 47.9 |
+| **16 Dec** 13:15 | EUR | MED | French Flash Services PMI | 48.1 | 46.6 |
+| **16 Dec** 13:30 | EUR | MED | German Flash Manufacturing PMI | 54.8 | 55.0 |
+| **16 Dec** 13:30 | EUR | MED | German Flash Services PMI | 54.6 | 54.0 |
+| **16 Dec** 14:00 | EUR | low | Flash Manufacturing PMI | 52.9 | 52.9 |
+| **16 Dec** 14:00 | EUR | low | Flash Services PMI | 51.6 | 51.2 |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `15 Dec 12:00` **GBP Unemployment Rate**
 - `15 Dec 18:30` **USD Core PPI m/m**
 - `15 Dec 18:30` **USD PPI m/m**
+- `16 Dec 12:00` **GBP CPI y/y**
 
 ---
 
@@ -59,11 +62,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **16 Dec** 12:00 | GBP | **HIGH** | CPI y/y | 3.7% | 3.6% |
-| **16 Dec** 13:15 | EUR | MED | French Flash Manufacturing PMI | 47.9 | 47.9 |
-| **16 Dec** 13:15 | EUR | MED | French Flash Services PMI | 48.1 | 46.6 |
-| **16 Dec** 13:30 | EUR | MED | German Flash Manufacturing PMI | 54.8 | 55.0 |
-| **16 Dec** 13:30 | EUR | MED | German Flash Services PMI | 54.6 | 54.0 |
 | **16 Dec** 14:30 | GBP | MED | Flash Manufacturing PMI | 52.9 | 52.7 |
 | **16 Dec** 14:30 | GBP | MED | Flash Services PMI | 53.0 | 52.0 |
 | **16 Dec** 18:30 | USD | **HIGH** | Core Retail Sales m/m | -0.1% | 0.6% |
