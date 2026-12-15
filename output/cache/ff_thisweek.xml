@@ -401,6 +401,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/207-us-empire-state-manufacturing-index]]></url>
 	</event>
 	<event>
+		<title>GDT Price Index</title>
+		<country>NZD</country>
+		<date><![CDATA[12-15-2026]]></date>
+		<time><![CDATA[2:13pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[-3.6%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/602-nz-gdt-price-index]]></url>
+	</event>
+	<event>
 		<title>FOMC Member Bowman Speaks</title>
 		<country>USD</country>
 		<date><![CDATA[12-15-2026]]></date>
@@ -409,16 +419,6 @@
 		<forecast />
 		<previous />
 		<url><![CDATA[https://www.forexfactory.com/calendar/812-us-fomc-member-bowman-speaks]]></url>
-	</event>
-	<event>
-		<title>GDT Price Index</title>
-		<country>NZD</country>
-		<date><![CDATA[12-15-2026]]></date>
-		<time><![CDATA[3:50pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[-3.6%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/602-nz-gdt-price-index]]></url>
 	</event>
 	<event>
 		<title>G20 Meetings</title>
@@ -826,7 +826,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[2.1M]]></forecast>
 		<previous><![CDATA[2.4M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
 	</event>

@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "15 Dec 2026 18:06",
+  "generated_pkt": "15 Dec 2026 21:11",
   "trading_day": "2026-12-15",
   "feed_sources": {
     "thisweek": "live"
@@ -526,6 +526,19 @@
       "trading_day": "2026-12-15"
     },
     {
+      "title": "GDT Price Index",
+      "ccy": "NZD",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-3.6%",
+      "url": "https://www.forexfactory.com/calendar/602-nz-gdt-price-index",
+      "all_day": false,
+      "utc": "2026-12-15T14:13Z",
+      "pkt": "15 Dec 19:13",
+      "pkt_iso": "2026-12-15T19:13:00+05:00",
+      "trading_day": "2026-12-15"
+    },
+    {
       "title": "FOMC Member Bowman Speaks",
       "ccy": "USD",
       "impact": "Low",
@@ -536,19 +549,6 @@
       "utc": "2026-12-15T15:00Z",
       "pkt": "15 Dec 20:00",
       "pkt_iso": "2026-12-15T20:00:00+05:00",
-      "trading_day": "2026-12-15"
-    },
-    {
-      "title": "GDT Price Index",
-      "ccy": "NZD",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-3.6%",
-      "url": "https://www.forexfactory.com/calendar/602-nz-gdt-price-index",
-      "all_day": false,
-      "utc": "2026-12-15T15:50Z",
-      "pkt": "15 Dec 20:50",
-      "pkt_iso": "2026-12-15T20:50:00+05:00",
       "trading_day": "2026-12-15"
     },
     {
@@ -1075,7 +1075,7 @@
       "title": "Crude Oil Inventories",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "2.1M",
       "previous": "2.4M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
       "all_day": false,
