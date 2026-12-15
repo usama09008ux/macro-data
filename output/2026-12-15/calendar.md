@@ -1,6 +1,6 @@
 # Calendar — Trading Day 15 Dec 2026
 
-- Banaya gaya: **15 Dec 2026 14:11 PKT**
+- Banaya gaya: **15 Dec 2026 18:06 PKT**
 - Trading day: **15 Dec 03:00 -> 16 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,10 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 15:00 | EUR | low | Industrial Production m/m | -0.1% | 0.2% |
-| 15:00 | EUR | low | German ZEW Economic Sentiment | 31.5 | 35.6 |
-| 15:00 | EUR | low | ZEW Economic Sentiment | 23.3 | 26.5 |
-| 17:00 | USD | low | FOMC Member Bowman Speaks | - | - |
 | 18:15 | CAD | low | Housing Starts | 248K | 245K |
 | 18:15 | USD | low | ADP Weekly Employment Change | - | 9.0K |
 | 18:30 | CAD | low | Wholesale Sales m/m | -1.7% | 0.7% |
@@ -49,6 +45,11 @@
 | **16 Dec** 13:30 | EUR | MED | German Flash Services PMI | 54.6 | 54.0 |
 | **16 Dec** 14:00 | EUR | low | Flash Manufacturing PMI | 52.9 | 52.9 |
 | **16 Dec** 14:00 | EUR | low | Flash Services PMI | 51.6 | 51.2 |
+| **16 Dec** 14:30 | GBP | MED | Flash Manufacturing PMI | 52.9 | 52.7 |
+| **16 Dec** 14:30 | GBP | MED | Flash Services PMI | 53.0 | 52.0 |
+| **16 Dec** 14:30 | GBP | low | HPI y/y | 1.0% | 1.2% |
+| **16 Dec** 15:00 | EUR | low | Italian Trade Balance | 2.87B | 2.08B |
+| **16 Dec** 15:00 | EUR | low | Trade Balance | -5.2B | -8.7B |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
@@ -62,8 +63,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **16 Dec** 14:30 | GBP | MED | Flash Manufacturing PMI | 52.9 | 52.7 |
-| **16 Dec** 14:30 | GBP | MED | Flash Services PMI | 53.0 | 52.0 |
 | **16 Dec** 18:30 | USD | **HIGH** | Core Retail Sales m/m | -0.1% | 0.6% |
 | **16 Dec** 18:30 | USD | **HIGH** | Retail Sales m/m | 0.0% | 0.2% |
 | **17 Dec** 02:45 | NZD | **HIGH** | GDP q/q | 0.5% | 0.2% |
