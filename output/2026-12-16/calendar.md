@@ -1,6 +1,6 @@
 # Calendar — Trading Day 16 Dec 2026
 
-- Banaya gaya: **16 Dec 2026 06:26 PKT**
+- Banaya gaya: **16 Dec 2026 10:25 PKT**
 - Trading day: **16 Dec 03:00 -> 17 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,7 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 09:30 | JPY | low | Tertiary Industry Activity m/m | 0.7% | -0.5% |
 | 12:00 | GBP | **HIGH** | CPI y/y | 3.7% | 3.6% |
 | 12:00 | GBP | low | Core CPI y/y | 2.9% | 2.8% |
 | 12:00 | GBP | low | PPI Input m/m | -0.5% | 2.2% |
