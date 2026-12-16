@@ -1,6 +1,6 @@
 # Calendar — Trading Day 16 Dec 2026
 
-- Banaya gaya: **16 Dec 2026 12:49 PKT**
+- Banaya gaya: **16 Dec 2026 14:56 PKT**
 - Trading day: **16 Dec 03:00 -> 17 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,15 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 13:15 | EUR | MED | French Flash Manufacturing PMI | 47.9 | 47.9 |
-| 13:15 | EUR | MED | French Flash Services PMI | 48.1 | 46.6 |
-| 13:30 | EUR | MED | German Flash Manufacturing PMI | 54.8 | 55.0 |
-| 13:30 | EUR | MED | German Flash Services PMI | 54.6 | 54.0 |
-| 14:00 | EUR | low | Flash Manufacturing PMI | 52.9 | 52.9 |
-| 14:00 | EUR | low | Flash Services PMI | 51.6 | 51.2 |
-| 14:30 | GBP | MED | Flash Manufacturing PMI | 52.9 | 52.7 |
-| 14:30 | GBP | MED | Flash Services PMI | 53.0 | 52.0 |
-| 14:30 | GBP | low | HPI y/y | 1.0% | 1.2% |
 | 15:00 | EUR | low | Italian Trade Balance | 2.87B | 2.08B |
 | 15:00 | EUR | low | Trade Balance | -5.2B | -8.7B |
 | 18:30 | USD | **HIGH** | Core Retail Sales m/m | -0.1% | 0.6% |
@@ -38,6 +29,8 @@
 | **17 Dec** 05:00 | AUD | low | MI Inflation Expectations | - | 5.3% |
 | **17 Dec** 05:30 | AUD | **HIGH** | Employment Change | 23.0K | -43.5K |
 | **17 Dec** 05:30 | AUD | **HIGH** | Unemployment Rate | 4.9% | 4.9% |
+| **17 Dec** 13:00 | CHF | low | SECO Economic Forecasts | - | - |
+| **17 Dec** 14:00 | EUR | low | German ifo Business Climate | 90.7 | 90.6 |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
