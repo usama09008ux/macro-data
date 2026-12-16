@@ -511,16 +511,6 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/818-au-flash-services-pmi]]></url>
 	</event>
 	<event>
-		<title>MI Leading Index m/m</title>
-		<country>AUD</country>
-		<date><![CDATA[12-15-2026]]></date>
-		<time><![CDATA[11:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[0.0%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/303-au-mi-leading-index-mm]]></url>
-	</event>
-	<event>
 		<title>Core Machinery Orders m/m</title>
 		<country>JPY</country>
 		<date><![CDATA[12-15-2026]]></date>
@@ -539,6 +529,16 @@
 		<forecast><![CDATA[-0.78T]]></forecast>
 		<previous><![CDATA[-0.77T]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/123-jn-trade-balance]]></url>
+	</event>
+	<event>
+		<title>MI Leading Index m/m</title>
+		<country>AUD</country>
+		<date><![CDATA[12-16-2026]]></date>
+		<time><![CDATA[12:02am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[0.0%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/303-au-mi-leading-index-mm]]></url>
 	</event>
 	<event>
 		<title>Flash Manufacturing PMI</title>
@@ -796,7 +796,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[2:45pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[54.4]]></forecast>
+		<forecast><![CDATA[54.5]]></forecast>
 		<previous><![CDATA[54.7]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/583-us-flash-services-pmi]]></url>
 	</event>
@@ -816,7 +816,7 @@
 		<date><![CDATA[12-16-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[26]]></forecast>
+		<forecast><![CDATA[25]]></forecast>
 		<previous><![CDATA[25]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/162-us-nahb-housing-market-index]]></url>
 	</event>
@@ -951,6 +951,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/15-uk-official-bank-rate]]></url>
 	</event>
 	<event>
+		<title>BOE Inflation Letter</title>
+		<country>GBP</country>
+		<date><![CDATA[12-17-2026]]></date>
+		<time><![CDATA[12:00pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/160-uk-boe-inflation-letter]]></url>
+	</event>
+	<event>
 		<title>Main Refinancing Rate</title>
 		<country>EUR</country>
 		<date><![CDATA[12-17-2026]]></date>
@@ -996,7 +1006,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[-0.2%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/259-ca-nhpi-mm]]></url>
 	</event>
@@ -1076,7 +1086,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[3:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.1%]]></forecast>
+		<forecast><![CDATA[0.2%]]></forecast>
 		<previous><![CDATA[-4.7%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/233-us-pending-home-sales-mm]]></url>
 	</event>
@@ -1086,7 +1096,7 @@
 		<date><![CDATA[12-17-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-43B]]></forecast>
 		<previous><![CDATA[-23B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
 	</event>
@@ -1266,7 +1276,7 @@
 		<date><![CDATA[12-18-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-327B]]></forecast>
+		<forecast><![CDATA[-328B]]></forecast>
 		<previous><![CDATA[-246B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/195-us-current-account]]></url>
 	</event>
