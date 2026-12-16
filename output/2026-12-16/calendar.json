@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "16 Dec 2026 14:56",
+  "generated_pkt": "16 Dec 2026 21:12",
   "trading_day": "2026-12-16",
   "feed_sources": {
     "thisweek": "live"
@@ -1114,7 +1114,7 @@
       "title": "Employment Change",
       "ccy": "AUD",
       "impact": "High",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K",
       "url": "https://www.forexfactory.com/calendar/73-au-employment-change",
       "all_day": false,
@@ -1153,7 +1153,7 @@
       "title": "German ifo Business Climate",
       "ccy": "EUR",
       "impact": "Low",
-      "forecast": "90.7",
+      "forecast": "90.9",
       "previous": "90.6",
       "url": "https://www.forexfactory.com/calendar/316-ge-ifo-business-climate",
       "all_day": false,
@@ -1722,5 +1722,53 @@
       "trading_day": "2026-12-18"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US November advance retail sales +0.0% vs +0.0% expected",
+      "actual_raw": "+0.0%",
+      "forecast_raw": "+0.0%",
+      "beat": false,
+      "raw_diff": "+0.00pp",
+      "sign_flip": false,
+      "diff_pct": null,
+      "when_pkt": "16 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "jpy",
+        "usd"
+      ]
+    },
+    {
+      "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+      "actual_raw": "50.5",
+      "forecast_raw": "52.9",
+      "beat": false,
+      "raw_diff": "-2.40",
+      "sign_flip": false,
+      "diff_pct": -4.5,
+      "when_pkt": "16 Dec 14:30",
+      "source": "investinglive",
+      "tags": [
+        "usd",
+        "gbp",
+        "oil",
+        "risk"
+      ]
+    },
+    {
+      "title": "Germany December flash manufacturing PMI 52.1 vs 54.6 expected",
+      "actual_raw": "52.1",
+      "forecast_raw": "54.6",
+      "beat": false,
+      "raw_diff": "-2.50",
+      "sign_flip": false,
+      "diff_pct": -4.6,
+      "when_pkt": "16 Dec 13:30",
+      "source": "investinglive",
+      "tags": [
+        "eur",
+        "usd"
+      ]
+    }
+  ]
 }
