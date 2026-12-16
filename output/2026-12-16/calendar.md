@@ -1,6 +1,6 @@
 # Calendar — Trading Day 16 Dec 2026
 
-- Banaya gaya: **16 Dec 2026 10:25 PKT**
+- Banaya gaya: **16 Dec 2026 12:49 PKT**
 - Trading day: **16 Dec 03:00 -> 17 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,11 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 12:00 | GBP | **HIGH** | CPI y/y | 3.7% | 3.6% |
-| 12:00 | GBP | low | Core CPI y/y | 2.9% | 2.8% |
-| 12:00 | GBP | low | PPI Input m/m | -0.5% | 2.2% |
-| 12:00 | GBP | low | PPI Output m/m | -0.1% | 0.4% |
-| 12:00 | GBP | low | RPI y/y | 4.5% | 4.2% |
 | 13:15 | EUR | MED | French Flash Manufacturing PMI | 47.9 | 47.9 |
 | 13:15 | EUR | MED | French Flash Services PMI | 48.1 | 46.6 |
 | 13:30 | EUR | MED | German Flash Manufacturing PMI | 54.8 | 55.0 |
@@ -46,7 +41,6 @@
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `16 Dec 12:00` **GBP CPI y/y**
 - `16 Dec 18:30` **USD Core Retail Sales m/m**
 - `16 Dec 18:30` **USD Retail Sales m/m**
 - `17 Dec 02:45` **NZD GDP q/q**
