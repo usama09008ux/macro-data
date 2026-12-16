@@ -1,11 +1,11 @@
 {
-  "generated_pkt": "16 Dec 2026 10:57",
+  "generated_pkt": "16 Dec 2026 21:19",
   "trading_day": "2026-12-16",
   "series": {
     "DFEDTARU": {
       "latest": 4.25,
-      "latest_date": "2026-12-15",
-      "n_obs": 1105,
+      "latest_date": "2026-12-16",
+      "n_obs": 1106,
       "changes": {
         "1d": 0.0,
         "5d": 0.0,
@@ -124,24 +124,24 @@
       "percentile": 86
     },
     "VIXCLS": {
-      "latest": 24.61,
-      "latest_date": "2026-12-14",
-      "n_obs": 779,
+      "latest": 25.4,
+      "latest_date": "2026-12-15",
+      "n_obs": 780,
       "changes": {
-        "1d": 1.36,
-        "5d": 1.35,
-        "20d": 1.7
+        "1d": 0.79,
+        "5d": 3.57,
+        "20d": -0.06
       },
-      "percentile": 93
+      "percentile": 94
     },
     "BAMLH0A0HYM2": {
-      "latest": 3.85,
-      "latest_date": "2026-12-14",
-      "n_obs": 784,
+      "latest": 3.91,
+      "latest_date": "2026-12-15",
+      "n_obs": 785,
       "changes": {
-        "1d": 0.05,
-        "5d": 0.22,
-        "20d": 0.51
+        "1d": 0.06,
+        "5d": 0.31,
+        "20d": 0.48
       },
       "percentile": 98
     },
@@ -237,24 +237,24 @@
       "percentile": 3
     },
     "RSAFS": {
-      "latest": 748220.0,
-      "latest_date": "2026-10-01",
-      "n_obs": 35,
+      "latest": 748738.0,
+      "latest_date": "2026-11-01",
+      "n_obs": 36,
       "changes": {
-        "MoM %": 0.21,
-        "YoY %": 6.82
+        "MoM %": 0.01,
+        "YoY %": 6.25
       },
       "percentile": 97
     },
     "INDPRO": {
-      "latest": 102.2421,
-      "latest_date": "2026-10-01",
-      "n_obs": 35,
+      "latest": 102.2902,
+      "latest_date": "2026-11-01",
+      "n_obs": 36,
       "changes": {
-        "MoM %": -0.43,
-        "YoY %": 1.66
+        "MoM %": -0.12,
+        "YoY %": 1.84
       },
-      "percentile": 94
+      "percentile": 92
     },
     "GDPC1": {
       "latest": 24665.201,

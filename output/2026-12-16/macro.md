@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 16 Dec 2026
 
-- Banaya gaya: **16 Dec 2026 10:57 PKT**
+- Banaya gaya: **16 Dec 2026 21:19 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -11,7 +11,7 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-15 |
+| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-16 |
 | US 2Y yield <br>`DGS2` | **4.72%** | -0.02 | -0.07 | -0.16 | 87 | 2026-12-14 |
 | US 10Y yield <br>`DGS10` | **4.86%** | -0.02 | -0.15 | -0.29 | 92 | 2026-12-14 |
 | US 30Y yield <br>`DGS30` | **5.24%** | -0.02 | -0.13 | -0.23 | 89 | 2026-12-14 |
@@ -36,8 +36,8 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| VIX <br>`VIXCLS` | **24.61** | +1.36 | +1.35 | +1.7 | 93 | 2026-12-14 |
-| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.85%** | +0.05 | +0.22 | +0.51 | 98 | 2026-12-14 |
+| VIX <br>`VIXCLS` | **25.40** | +0.79 | +3.57 | -0.06 | 94 | 2026-12-15 |
+| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.91%** | +0.06 | +0.31 | +0.48 | 98 | 2026-12-15 |
 | Financial stress index <br>`STLFSI4` | **-0.45** | -0.31 | +0.0687 | +0.2461 | 77 | 2026-12-04 |
 
 ---
@@ -68,8 +68,8 @@
 
 | Series | Aaj | MoM % | YoY % | QoQ % | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| Retail sales <br>`RSAFS` | **748,220$m** | +0.21 | +6.82 |  | 97 | 2026-10-01 |
-| Industrial production <br>`INDPRO` | **102.24idx** | -0.43 | +1.66 |  | 94 | 2026-10-01 |
+| Retail sales <br>`RSAFS` | **748,738$m** | +0.01 | +6.25 |  | 97 | 2026-11-01 |
+| Industrial production <br>`INDPRO` | **102.29idx** | -0.12 | +1.84 |  | 92 | 2026-11-01 |
 | Real GDP <br>`GDPC1` | **24,665$b** |  | +2.29 | +1.05 | - | 2026-07-01 |
 
 ---
