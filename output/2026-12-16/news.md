@@ -1,8 +1,8 @@
 # News Pack — Trading Day 16 Dec 2026
 
 - Trading day: **16 Dec 03:00 -> 17 Dec 02:59 PKT**
-- Aakhri update: **17 Dec 07:46 PKT**
-- Kul khabrein: **724**
+- Aakhri update: **17 Dec 13:56 PKT**
+- Kul khabrein: **733**
 - Feeds: 32/39 OK
 
 ---
@@ -549,6 +549,12 @@ NAHB/Wells Fargo Housing Market Index at 24 vs 25 expected. Prior 25. December c
 
 Prior was +0.7% Retail inventories +0.6% vs +0.6% prior This is an important input into GDP and the strong start to Q4 will be reflected in tracking estimates. The revision to September should also be incorporated into Q3 revisions. For background, the Census Bureau's business inventories report, formally Manufacturing and Trade Inventories and Sales, is released monthly at 10 am ET, about six weeks after the reference month ends.
 
+**COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters**
+`16 Dec 19:49 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_fed · **2 feeds mein**
+
+COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters
+  - `16 Dec 19:12` *gnews_fed* — COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters
+
 **Manufacturing PMI falls short of expectations, hints at economic slowdown**
 `16 Dec 19:46 PKT` · pehli baar dekhi `16 Dec 19:55` · investing_news
 
@@ -577,11 +583,6 @@ Priorwas -0.4% Capacity utilization 76.7% sv 76.8% expected Prior was 76.4% (rev
 
 Fed minutes: Higher interest rates needed in December as inflation worries mount Times Argus
 
-**COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters**
-`16 Dec 19:12 PKT` · pehli baar dekhi `16 Dec 19:55` · gnews_fed
-
-COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters
-
 **U.S. Retail Sales Remained Stable in November**
 `16 Dec 19:08 PKT` · pehli baar dekhi `16 Dec 19:55` · wsj_economy
 
@@ -596,6 +597,12 @@ Bowman was the odds-on favourite for the person who pencilled in two rate cuts i
 `16 Dec 18:50 PKT` · pehli baar dekhi `16 Dec 19:55` · actionforex
 
 US retail sales were unchanged at USD 748.7B in November, matching expectations of 0.0% mom. October&#8217;s growth was revised upward from 0.2% to 0.3% mom. Sales excluding autos were also unchanged, slightly better than expectations of -0.1% mom. However, sales excluding autos and gasoline accelerated from 0.4% mom to 0.7% mom. The headline weakness was [&#8230;] The post US Retail Sales Flat in November, but Ex-Autos and Gasoline Sales Rise 0.7% appeared first on ActionForex.
+
+**Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? - www.stonex.com**
+`16 Dec 18:48 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_fed · **2 feeds mein**
+
+Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? www.stonex.com
+  - `16 Dec 16:50` *gnews_fed* — Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? - www.stonex.com
 
 **Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.**
 `16 Dec 18:46 PKT` · pehli baar dekhi `16 Dec 19:55` · mw_topstories
@@ -656,11 +663,6 @@ Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides The Busine
 `16 Dec 17:38 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_fed
 
 Fed survey shows CFOs expect higher inflation in 2027 The Lufkin Daily News
-
-**Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? - www.stonex.com**
-`16 Dec 16:50 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_fed
-
-Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? www.stonex.com
 
 **Warsh's Go-To US Labor Market Gauge Turns Heads on Wall Street - Bloomberg.com**
 `16 Dec 16:30 PKT` · pehli baar dekhi `16 Dec 19:55` · gnews_fed
@@ -973,6 +975,11 @@ European stocks fall ahead of ECB rate hike decision Business Post
 `16 Dec 21:20 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_centralbanks
 
 Euro Zone Growth Slows to Six-Month Low as ECB Hike Looms The Eastern Herald
+
+**ECB Rate Hike: Euro, Gold and Stocks - Markets.com**
+`16 Dec 21:01 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_centralbanks
+
+ECB Rate Hike: Euro, Gold and Stocks Markets.com
 
 **ECB set to end 2026 with third interest rate hike - Knews, Kathimerini**
 `16 Dec 20:47 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_centralbanks
@@ -1320,6 +1327,11 @@ Is Christmas more expensive this year? One stallholder at this Canterbury Christ
 `16 Dec 16:08 PKT` · pehli baar dekhi `16 Dec 19:55` · gnews_centralbanks
 
 UK inflation holds at 3.6% but a Bank of England rate rise is still more likely than not Trustnet
+
+**Sterling slips as soft economic data dampens BoE rate hike bets - Reuters**
+`16 Dec 16:03 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_centralbanks
+
+Sterling slips as soft economic data dampens BoE rate hike bets Reuters
 
 **Bank of England told to hold interest rates in shock call from top economists - City AM**
 `16 Dec 15:54 PKT` · pehli baar dekhi `16 Dec 19:55` · gnews_centralbanks
@@ -1701,9 +1713,10 @@ A man arrested overseas faces 29 counts of manslaughter over the Pike River coal
 ### OIL
 
 **Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping - Nasdaq**
-`17 Dec 02:54 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_geopolitics
+`17 Dec 02:54 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_geopolitics · **2 feeds mein**
 
 Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping Nasdaq
+  - `17 Dec 01:15` *gnews_geopolitics* — Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping - TradingView
 
 **Commodity markets split on 24/7 trading as crypto platforms gain ground**
 `17 Dec 02:19 PKT` · pehli baar dekhi `17 Dec 03:32` · cointelegraph
@@ -2026,10 +2039,11 @@ Why The Cryptocurrency XRP Is Falling Again AOL.com
 
 Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.
 
-**The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool**
-`16 Dec 22:00 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_fed
+**The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Globe and Mail**
+`16 Dec 22:20 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_fed · **2 feeds mein**
 
-The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? The Motley Fool
+The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? The Globe and Mail
+  - `16 Dec 22:00` *gnews_fed* — The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool
 
 **Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch - Crypto Briefing**
 `16 Dec 21:48 PKT` · pehli baar dekhi `17 Dec 03:32` · gnews_fed
@@ -2144,6 +2158,11 @@ Williams' Hawkish Remarks Take Effect as Goldman Sachs Bets Early on a January F
 `17 Dec 02:04 PKT` · pehli baar dekhi `17 Dec 03:32` · aljazeera
 
 The Center on Conscience and War says it has advised more than 200 service members since Iran war began.
+
+**Aggregated financial and geopolitical stories from the world - Kitco**
+`17 Dec 01:50 PKT` · pehli baar dekhi `17 Dec 13:56` · kitco_general
+
+Aggregated financial and geopolitical stories from the world Kitco
 
 **U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War**
 `17 Dec 01:48 PKT` · pehli baar dekhi `17 Dec 03:32` · wsj_world
@@ -2375,7 +2394,7 @@ Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasse
 
 The new Congress should investigate and counter the president's destructive vendetta against Ukraine.
 
-### BINA TAG (215)
+### BINA TAG (217)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2506,6 +2525,7 @@ The new Congress should investigate and counter the president's destructive vend
 - `16 Dec 15:30` **wsj_markets** — Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.
 - `16 Dec 15:26` **cointelegraph** — ZKsync votes to end mandatory tokenholder approval for protocol upgrades
 - `16 Dec 15:13` **investing_commodities** — European gas slides over 2% on LNG flood and milder weather
+- `16 Dec 15:03` **gnews_fed** — US Federal Reserve Board Seeks Comment On Facilitating Faster Payments - Legal 500
 - `16 Dec 15:02` **aljazeera** — Tribal protesters demanding land and jobs storm India state parliament
 - `16 Dec 15:01` **aljazeera** — Igor Dodik becomes PM of Bosnia's Republika Srpska after father's ouster
 - `16 Dec 15:00` **ing_think** — Dutch housing market in 2027: less tight, house prices broadly stable
@@ -2514,6 +2534,7 @@ The new Congress should investigate and counter the president's destructive vend
 - `16 Dec 14:33` **mining_com** — Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion
 - `16 Dec 14:26` **aljazeera** — Palestinians fear for relatives lost behind Israel's Gaza 'Yellow Line'
 - `16 Dec 14:18` **gnews_fed** — SOFR — Where did September 2019 go? for FRED:SOFR by Ultimatheule - TradingView
+- `16 Dec 14:16` **gnews_fed** — US Federal Reserve Board Issues Report On Efforts To Improve The US Payment System - Legal 500
 - `16 Dec 14:09` **bbc_business** — Government to propose £150 fee on all households to fund BBC
 - `16 Dec 13:56` **aljazeera** — Mapping the growing threats facing mosques across the US
 - `16 Dec 13:50` **gnews_fed** — Federal Reserve And FTC Propose Credit Score Disclosure Rules - Legal 500
@@ -2611,50 +2632,50 @@ investing_news (5)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 4 | 16 | 0 | 0.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.5 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 12.1 |
-| wsj_economy | OK | 36 | 9 | 1 | 8 | 27 | 0.1 |
-| cme_metals_video | OK | 10 | 3 | 0 | 3 | 7 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 97.3 |
-| kitco_general | OK | 35 | 35 | 6 | 29 | 0 | 0.2 |
-| gnews_fed | OK | 100 | 100 | 30 | 70 | 0 | 0.0 |
-| gnews_geopolitics | OK | 50 | 50 | 14 | 36 | 0 | 0.0 |
-| gnews_centralbanks | OK | 100 | 100 | 28 | 72 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 7.3 |
-| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.5 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| boe_news | OK | 50 | 2 | 0 | 2 | 48 | 0.5 |
-| boj_whatsnew | OK | 43 | 2 | 1 | 1 | 41 | 0.1 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 6.9 |
-| mining_com | OK | 36 | 14 | 2 | 12 | 22 | 0.1 |
-| oilprice | OK | 15 | 15 | 4 | 11 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| ing_think | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
-| bbc_business | OK | 52 | 21 | 3 | 18 | 31 | 0.0 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.8 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 12.3 |
+| wsj_economy | OK | 36 | 10 | 1 | 9 | 26 | 0.0 |
+| cme_metals_video | OK | 10 | 3 | 0 | 3 | 7 | 0.5 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 97.6 |
+| kitco_general | OK | 36 | 36 | 1 | 35 | 0 | 0.4 |
+| gnews_fed | OK | 100 | 100 | 35 | 65 | 0 | 0.0 |
+| gnews_geopolitics | OK | 43 | 43 | 18 | 25 | 0 | 0.0 |
+| gnews_centralbanks | OK | 100 | 100 | 74 | 26 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 7.6 |
+| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.8 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
+| boe_news | OK | 50 | 2 | 0 | 2 | 48 | 0.8 |
+| boj_whatsnew | OK | 43 | 3 | 1 | 2 | 40 | 0.1 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 7.1 |
+| mining_com | OK | 36 | 14 | 0 | 14 | 22 | 0.4 |
+| oilprice | OK | 15 | 15 | 3 | 12 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| bbc_business | OK | 51 | 24 | 7 | 17 | 27 | 0.0 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
 | snb_press | OK | 20 | 3 | 0 | 3 | 17 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 7.7 |
-| eia_energy | STALE | 18 | 0 | 0 | 0 | 18 | 7.5 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 6.6 |
-| wsj_world | OK | 75 | 28 | 5 | 23 | 47 | 0.0 |
-| wsj_markets | OK | 61 | 32 | 7 | 25 | 29 | 0.0 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 8.0 |
+| eia_energy | STALE | 18 | 0 | 0 | 0 | 18 | 7.8 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 6.8 |
+| wsj_world | OK | 75 | 28 | 0 | 28 | 47 | 0.3 |
+| wsj_markets | OK | 61 | 32 | 4 | 28 | 29 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 4 | 6 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 19 | 2 | 17 | 11 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 21 | 2 | 19 | 9 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - instaforex — STALE, cadence 1d, magar 12d purana
-- cme_risk_management — STALE, cadence 10d, magar 97d purana
+- cme_risk_management — STALE, cadence 10d, magar 98d purana
 - eia_energy — STALE, cadence 2d, magar 8d purana
 - yahoo_finance — FAIL, HTTP 404
