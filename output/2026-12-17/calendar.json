@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "17 Dec 2026 22:27",
+  "generated_pkt": "18 Dec 2026 01:52",
   "trading_day": "2026-12-17",
   "feed_sources": {
     "thisweek": "live"
@@ -1764,6 +1764,20 @@
       "sign_flip": false,
       "diff_pct": -5.0,
       "when_pkt": "17 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "US November pending home sales -0.6% vs -0.1% expected",
+      "actual_raw": "-0.6%",
+      "forecast_raw": "-0.1%",
+      "beat": false,
+      "raw_diff": "-0.50pp",
+      "sign_flip": false,
+      "diff_pct": null,
+      "when_pkt": "17 Dec 20:01",
       "source": "investinglive",
       "tags": [
         "usd"
