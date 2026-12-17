@@ -1,13 +1,18 @@
 # News Pack — Trading Day 17 Dec 2026
 
 - Trading day: **17 Dec 03:00 -> 18 Dec 02:59 PKT**
-- Aakhri update: **17 Dec 20:43 PKT**
-- Kul khabrein: **640**
+- Aakhri update: **18 Dec 01:01 PKT**
+- Kul khabrein: **807**
 - Feeds: 33/39 OK
 
 ---
 
 ## Sarkari / Exchange
+
+**Stocks rally as ECB hikes rates and BoE holds.**
+`17 Dec 20:52 PKT` · pehli baar dekhi `18 Dec 01:01` · cme_metals_video
+
+Bob Iaccino of Path Trading Partners breaks down early market gains as equity index futures climb for a second consecutive session, led by Nasdaq futures up 3.25%. Gold, silver, copper and bitcoin advance while the U.S. dollar weakens despite higher yields. Iaccino reviews the European Central Bank's 25 basis point hike to 2.75% and the Bank of England's hold at 4% amid above-target inflation.
 
 **Transcript of the Governor's pooled broadcast interview given on 17 December 2026**
 `17 Dec 20:00 PKT` · pehli baar dekhi `17 Dec 20:43` · boe_news
@@ -46,6 +51,11 @@ Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate
 ## Khabrein
 
 ### MARKET WRAP
+
+**Bank of England Holds at 4% but Says a February Hike Is Possible**
+`17 Dec 21:00 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+The Bank of England held interest rates at four per cent today but suggested a hike could come "as soon as February" as members await further evidence on the inflationary pressures caused by the Iran war. Five of the central bank's rate-setters were swayed by the "limited evidence" of knock-on effects from the global energy shock triggered by the conflict in the Middle East, while four dissenters voted for a hike to 4.25 per cent.
 
 **Japanese Yen gains against Euro on rising bond yields despite ECB rate hike - FXStreet**
 `17 Dec 20:06 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -149,6 +159,26 @@ The main risk is in the guidance, because investors have already positioned for 
 
 ### GOLD
 
+**Gold Rebounds 1.3% From Two-Week Low as Dollar Slips, Fed Rate-Hike Bets Cap Gains - BigGo Finance**
+`18 Dec 00:39 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Gold Rebounds 1.3% From Two-Week Low as Dollar Slips, Fed Rate-Hike Bets Cap Gains BigGo Finance
+
+**Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus - Kitco**
+`18 Dec 00:32 PKT` · pehli baar dekhi `18 Dec 01:01` · kitco_general
+
+Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus Kitco
+
+**Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street - Kitco**
+`17 Dec 22:05 PKT` · pehli baar dekhi `18 Dec 01:01` · kitco_general
+
+Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street Kitco
+
+**Dollar Strength and Rising Rate-Hike Expectations Send International Gold Prices Tumbling to Two-Week Low - BigGo Finance**
+`17 Dec 21:55 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Dollar Strength and Rising Rate-Hike Expectations Send International Gold Prices Tumbling to Two-Week Low BigGo Finance
+
 **Gold rises from two-week low as dollar eases, Fed outlook caps gains - Kitco**
 `17 Dec 20:34 PKT` · pehli baar dekhi `17 Dec 20:43` · kitco_general
 
@@ -220,6 +250,11 @@ Gold Edges Higher on Dip-Buying After Falling on Dollar Strength Bloomberg
 
 Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels Livemint
 
+**Gold rebounds from two-week low as markets assess Fed rate outlook - bfsi.economictimes.indiatimes.com**
+`17 Dec 09:19 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Gold rebounds from two-week low as markets assess Fed rate outlook bfsi.economictimes.indiatimes.com
+
 **Gold Prices Steady After 1.2% Drop As Dollar Strengthens - BusinessToday Malaysia**
 `17 Dec 08:34 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_fed
 
@@ -265,6 +300,70 @@ Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street re
 
 ### USD
 
+**Geo Group stock hits 52-week high at 35.02 USD**
+`18 Dec 00:45 PKT` · pehli baar dekhi `18 Dec 01:01` · investing_news
+
+**Copper price surges back above $12,000 as short sellers retreat**
+`17 Dec 23:27 PKT` · pehli baar dekhi `18 Dec 01:01` · mining_com
+
+Freeport-McMoRan and Southern Copper led a rebound in miners after a tech-stock rally and a softer dollar squeezed speculators betting against the metal.
+
+**Fed officials united on inflation fight, but keeping rate view cards close - Kitco**
+`17 Dec 23:08 PKT` · pehli baar dekhi `18 Dec 01:01` · kitco_general · **2 feeds mein**
+
+Fed officials united on inflation fight, but keeping rate view cards close Kitco
+  - `17 Dec 22:56` *gnews_fed* — Fed officials united on inflation fight, but keeping rate view cards close - Reuters
+
+**Cleveland Fed President Says "Several More" Rate Hikes Needed in 2027 as Inflation Stays Elevated - BigGo Finance**
+`17 Dec 22:55 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Cleveland Fed President Says "Several More" Rate Hikes Needed in 2027 as Inflation Stays Elevated BigGo Finance
+
+**AI-enabled attacks top of mind for the Fed: Bowman - Banking Dive**
+`17 Dec 22:42 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+AI-enabled attacks top of mind for the Fed: Bowman Banking Dive
+
+**US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com**
+`17 Dec 22:12 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold Forex.com
+
+**Mortgage Rates Slip to 7.15% as Fed Hike Plays Out as Expected - Realtor.com**
+`17 Dec 22:11 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Mortgage Rates Slip to 7.15% as Fed Hike Plays Out as Expected Realtor.com
+
+**The 2027 inflation reacceleration risk - Axios**
+`17 Dec 22:10 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+The 2027 inflation reacceleration risk Axios
+
+**Tenth District Manufacturing Activity Continued to Increase in December - Kansas City Fed**
+`17 Dec 22:06 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Tenth District Manufacturing Activity Continued to Increase in December Kansas City Fed
+
+**The Money Supply and Its Evolving Role in Viewing Inflation - Federal Reserve Bank of Atlanta**
+`17 Dec 21:30 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+The Money Supply and Its Evolving Role in Viewing Inflation Federal Reserve Bank of Atlanta
+
+**Fed Takes Enforcement Action Against Former Heritage State Bank Employee - Mirage News**
+`17 Dec 21:20 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Fed Takes Enforcement Action Against Former Heritage State Bank Employee Mirage News
+
+**Czech National Bank review: Core inflation is the key to rate stability**
+`17 Dec 20:43 PKT` · pehli baar dekhi `18 Dec 01:01` · ing_think
+
+CENTRAL AND EASTERN EUROPE: The CNB unanimously kept its base rate unchanged at 4%, in line with market expectations. The environment remains pro-inflationary, with core inflation the key variable to watch and wages and fiscal policy posing risks. The 'all options are open' mantra is back, but we see stable rates as the most likely path forwards
+
+**Nvidia shares are trading sharply higher with markets reacting positively to Commerce Sec. Lutnick's testimony**
+`17 Dec 20:41 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
+
+Shares of Nvidia are up nearly 9% as Commerce Secretary Howard Lutnick fields questions on Capitol Hill about chip export controls and the diversion of advanced Nvidia chips to China. Lutnick told lawmakers that Nvidia CEO Jensen Huang texted him saying U.S. export licensing requirements had cost the company $40 billion in sales. Lutnick said Nvidia followed its no-sell policy for Megaspeed and pledged to turn over his communications with Nvidia and Huang.
+
 **Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' – Steve Hanke - Kitco**
 `17 Dec 20:18 PKT` · pehli baar dekhi `17 Dec 20:43` · kitco_general
 
@@ -279,6 +378,11 @@ Chicago Fed's Goolsbee warns AI cost pressures are posing 'dangerous' inflation 
 `17 Dec 20:05 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed
 
 Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating BigGo Finance
+
+**US November pending home sales -0.6% vs -0.1% expected**
+`17 Dec 20:01 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
+
+Prior was -4.7% (revised to -4.5%) Pending home sales index 62.7 vs 63.0 prior This is the third straight record low in pending home sales and they're down 18.8% year over year. Yesterday, Lennar reported and the largest US home builder had terrible results and guidance. Shares hit a four-year low today. "Historically low housing affordability remains a major obstacle for those looking to buy a home," said NAR Chief Economist Dr. Lawrence Yun.
 
 **Fed's Hammack sees more 2027 rate hikes - mpamag.com**
 `17 Dec 19:53 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed
@@ -401,10 +505,12 @@ ASIA/PACIFIC: Taiwan's Central Bank of China finally delivered a 12.5bp rate hik
 Treasury yields rise for a second day as stocks recover and oil climbs CNBC
 
 **The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - The Globe and Mail**
-`17 Dec 14:46 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed · **2 feeds mein**
+`17 Dec 14:46 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed · **4 feeds mein**
 
 The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market The Globe and Mail
+  - `17 Dec 14:45` *gnews_fed* — The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - The Globe and Mail
   - `17 Dec 14:22` *gnews_fed* — The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Yahoo Finance
+  - `17 Dec 14:02` *gnews_fed* — The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - The Motley Fool
 
 **Philippine Central Bank Raises Rates for Fifth Time This Year**
 `17 Dec 13:18 PKT` · pehli baar dekhi `17 Dec 13:56` · wsj_economy
@@ -444,6 +550,11 @@ Inflation remains at 3.6% but people in Coventry say they still need food banks 
 
 Surprise inflation figure puts today's Bank interest rate call in balance The Negotiator
 
+**AI boom poses financial stability risks, warns Fed's Bowman - Awaz The Voice**
+`17 Dec 10:43 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+AI boom poses financial stability risks, warns Fed's Bowman Awaz The Voice
+
 **Indonesian Rupiah remains near record lows as hawkish Fed outlook supports US Dollar | FXStreet - شبكة تواصل الإخبارية**
 `17 Dec 09:56 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_fed
 
@@ -478,6 +589,16 @@ Bessent says Fed too focused on 'rearview mirror', warns of overtightening China
 `17 Dec 06:42 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed
 
 What Bowman and Williams Are Watching Before the Fed's January Decision GoldSilver
+
+**US Fed policy shifts to affect rupee, bond market impact limited: BofA's Rahul Bajoria - ETCFO.com**
+`17 Dec 06:30 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+US Fed policy shifts to affect rupee, bond market impact limited: BofA's Rahul Bajoria ETCFO.com
+
+**Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high - CEO Economy**
+`17 Dec 06:16 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high CEO Economy
 
 **PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)**
 `17 Dec 06:16 PKT` · pehli baar dekhi `17 Dec 07:46` · investinglive
@@ -520,6 +641,11 @@ US Treasury Secretary Bessent says Dollar will still be world's reserve currency
 
 Europe's major central banks poised to follow the Fed with year-end rate hikes CNBC
 
+**Fed Warns AI Data Center Investment Boom Could Pose Financial Risks - 매일경제**
+`17 Dec 04:47 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Fed Warns AI Data Center Investment Boom Could Pose Financial Risks 매일경제
+
 **U.S. Treasury Secretary Criticizes Fed Hikes, Says Dollar Keeps Reserve Status in 25 Years - 파이낸셜뉴스**
 `17 Dec 04:41 PKT` · pehli baar dekhi `17 Dec 07:46` · gnews_fed
 
@@ -537,20 +663,105 @@ Bessent says US dollar will stay reserve currency in 25 years The News Internati
 
 ### EUR
 
+**ECB Raises Key Rate to 2.75% Amid Energy Shock - Briefs Finance**
+`18 Dec 00:06 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB Raises Key Rate to 2.75% Amid Energy Shock Briefs Finance
+
+**ECB Raises Rates to 2.75%: What Savers Get Now - www.trendingtopics.eu**
+`17 Dec 22:57 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB Raises Rates to 2.75%: What Savers Get Now www.trendingtopics.eu
+
+**ECB raises interest rates for third time this year amid 'cloud of uncertainty' - The Times**
+`17 Dec 22:45 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises interest rates for third time this year amid 'cloud of uncertainty' The Times
+
+**European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters**
+`17 Dec 22:41 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **3 feeds mein**
+
+European shares rebound as tech, commodity stocks gain; ECB raises rates Reuters
+  - `17 Dec 22:37` *gnews_centralbanks* — European shares rebound as tech, commodity stocks gain; ECB raises rates - The Lufkin Daily News
+  - `17 Dec 22:37` *gnews_centralbanks* — European shares rebound as tech, commodity stocks gain; ECB raises rates - TradingView
+
+**BoE rate pause, ECB hike open door to possible policy divergence from Fed By Reuters - Investing.com**
+`17 Dec 22:41 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+BoE rate pause, ECB hike open door to possible policy divergence from Fed By Reuters Investing.com
+
+**BoE rate pause, ECB hike open door to possible policy divergence from Fed - The Lufkin Daily News**
+`17 Dec 22:39 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+BoE rate pause, ECB hike open door to possible policy divergence from Fed The Lufkin Daily News
+
+**ECB raises rates and opens door to further hike as inflation rises - Euronext Markets: Real-time Stock Market Data | live**
+`17 Dec 22:33 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises rates and opens door to further hike as inflation rises Euronext Markets: Real-time Stock Market Data | live
+
+**ECB raises rates and opens door to further hike as inflation rises - The Lufkin Daily News**
+`17 Dec 22:28 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises rates and opens door to further hike as inflation rises The Lufkin Daily News
+
+**European stocks rally as the ECB hikes and the Bank of England holds**
+`17 Dec 22:14 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
+
+As London and European traders head home, the major indices are higher across the board, led by Italy's FTSE MIB (+2.04%) and Germany's DAX (+1.40%). The ECB raised its deposit rate by 25 basis points to 2.75%, as expected. The Bank of England delivered the surprise, holding Bank Rate at 4.00% in a 5–4 vote when economists expected a quarter-point hike. Bond yields still moved higher across Europe, and U.S. stocks extended their gains with Nvidia up more than 10%.
+
+**Europe's Debt Squeeze Deepens as ECB Raises Rates Again - Bloomberg.com**
+`17 Dec 22:00 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Europe's Debt Squeeze Deepens as ECB Raises Rates Again Bloomberg.com
+
+**ECB officials leave door open to further rate hikes - report (EWG) - Seeking Alpha**
+`17 Dec 21:30 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB officials leave door open to further rate hikes - report (EWG) Seeking Alpha
+
+**EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com**
+`17 Dec 21:23 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+EUR/USD forecast: ECB set to keep door open to further hikes in 2027 Forex.com
+
+**Higher prices, dearer loans: ECB raises key rate to 2.75 per cent - EU Perspectives**
+`17 Dec 21:12 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Higher prices, dearer loans: ECB raises key rate to 2.75 per cent EU Perspectives
+
+**Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg - Bloomberg.com**
+`17 Dec 21:01 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg Bloomberg.com
+
+**ECB Officials Weigh Further Tightening on Sticky Inflation - Bloomberg.com**
+`17 Dec 20:46 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+ECB Officials Weigh Further Tightening on Sticky Inflation Bloomberg.com
+  - `17 Dec 20:46` *gnews_centralbanks* — ECB Officials Weigh Further Tightening on Sticky Inflation - Bloomberg
+
+**ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes - Morningstar**
+`17 Dec 20:31 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes Morningstar
+  - `17 Dec 20:26` *gnews_centralbanks* — ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes - Morningstar
+
 **Lagarde defends ECB hike, warns of 'cloud of uncertainty' - Euronews.com**
 `17 Dec 20:27 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 Lagarde defends ECB hike, warns of 'cloud of uncertainty' Euronews.com
 
-**ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes - Morningstar**
-`17 Dec 20:26 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
-
-ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes Morningstar
-
 **ECB hikes interest rates by 25 basis points - China Daily Global Edition**
-`17 Dec 20:13 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
+`17 Dec 20:13 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks · **2 feeds mein**
 
 ECB hikes interest rates by 25 basis points China Daily Global Edition
+  - `17 Dec 20:13` *gnews_centralbanks* — ECB hikes interest rates by 25 basis points - China Daily
+
+**ECB Rate Decision: What to Expect on Dec. 17 - Morningstar**
+`17 Dec 20:04 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB Rate Decision: What to Expect on Dec. 17 Morningstar
 
 **Sunset Market Commentary**
 `17 Dec 20:03 PKT` · pehli baar dekhi `17 Dec 20:43` · actionforex
@@ -578,6 +789,11 @@ ECB raises interest rates again under "cloud of uncertainty" The Lufkin Daily Ne
 Taken at face value, today's ECB meeting points to further rate hikes in 2027. For now, though, we're willing to bet against the bank
   - `17 Dec 19:41` *gnews_centralbanks* — ECB press conference sends hawkish signals - ing think
 
+**Eurosystem staff macroeconomic projections for the euro area, December 2026 - European Central Bank**
+`17 Dec 19:48 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Eurosystem staff macroeconomic projections for the euro area, December 2026 European Central Bank
+
 **Bank Of England Holds Interest Rates At 4% In Surprise Decision As ECB Faces Inflation Pressure - Arise News**
 `17 Dec 19:44 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
@@ -593,6 +809,11 @@ ECB Set to Lift Rates to 2.75% in Third Hike as Euro Weakens BeInCrypto
 `17 Dec 19:38 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 Watch ECB Raises Interest Rates for Third Time This Year (Correct) Bloomberg
+
+**ECB raises interest rates and inflation forecasts - Nikkei Asia**
+`17 Dec 19:23 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises interest rates and inflation forecasts Nikkei Asia
 
 **ECB: December rate hike may be the last in this cycle - ING - FXStreet**
 `17 Dec 19:15 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -660,9 +881,10 @@ ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus FXEmpire
 VIEW ECB raises rates for third time this year Reuters
 
 **ECB raises rates for third time this year - TradingView**
-`17 Dec 18:38 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
+`17 Dec 18:38 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks · **2 feeds mein**
 
 ECB raises rates for third time this year TradingView
+  - `17 Dec 18:32` *gnews_centralbanks* — ECB raises rates for third time this year - TradingView
 
 **Instant View: ECB raises rates for third time this year - The Lufkin Daily News**
 `17 Dec 18:35 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -673,6 +895,11 @@ Instant View: ECB raises rates for third time this year The Lufkin Daily News
 `17 Dec 18:35 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 US ECB Deposit Rate 2.75% vs. Exp. 2.75% (Prev. 2.50%) Newsquawk
+
+**The ECB raises rates again and forecasts higher inflation next year - Financial Times**
+`17 Dec 18:32 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+The ECB raises rates again and forecasts higher inflation next year Financial Times
 
 **ECB raises key rate to 2.75% in final decision of 2026 - Euronews.com**
 `17 Dec 18:30 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -720,6 +947,11 @@ ECB raises interest rates and inflation forecasts as expected marketscreener.com
 
 ECB raised its three key interest rates by 25bps today, in line with expectations, bringing the deposit rate to 2.75%, the main refinancing rate to 2.90% and the marginal lending rate to 3.15%. ECB noted that the energy shock that started in March has "proved more persistent over recent months." While its impact on underlying [&#8230;] The post ECB Raises Rates by 25bps, Sees Core Inflation Above 2% Through 2029 appeared first on ActionForex.
 
+**ECB raises interest rates and inflation forecasts as expected - TradingView**
+`17 Dec 18:20 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises interest rates and inflation forecasts as expected TradingView
+
 **(ECB) Monetary policy decisions**
 `17 Dec 18:18 PKT` · pehli baar dekhi `17 Dec 20:43` · actionforex
 
@@ -740,6 +972,11 @@ ECB raises interest rates by 25 basis points in latest policy move (GF) Seeking 
 `17 Dec 18:15 PKT` · pehli baar dekhi `17 Dec 20:43` · kitco_general
 
 Gold prices struggling against the euro after ECB raises interest rates Kitco
+
+**ECB raises interest rates a quarter point to 2.75% - Financial Times**
+`17 Dec 18:15 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB raises interest rates a quarter point to 2.75% Financial Times
 
 **ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected**
 `17 Dec 18:15 PKT` · pehli baar dekhi `17 Dec 20:43` · investinglive · **2 feeds mein**
@@ -1085,6 +1322,53 @@ Euro slips below 1.07 as expectations point to an ECB rate hike www.tmgm.com
 
 ### GBP
 
+**Bank of England: Final rate hike expected in February - Rabobank - FXStreet**
+`18 Dec 00:08 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England: Final rate hike expected in February - Rabobank FXStreet
+  - `17 Dec 18:48` *gnews_centralbanks* — Bank of England: Final rate hike expected in February - ING - FXStreet
+
+**Bank of England (BoE) interest rate decision: Bank Rate held at 4% - Beinsure**
+`17 Dec 22:43 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Bank of England (BoE) interest rate decision: Bank Rate held at 4% Beinsure
+
+**In surprise decision, Bank of England opts to keep interest rates on hold - Forex Factory**
+`17 Dec 22:31 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **5 feeds mein**
+
+In surprise decision, Bank of England opts to keep interest rates on hold Forex Factory
+  - `17 Dec 17:56` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - The Globe and Mail
+  - `17 Dec 17:54` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - Ottumwa Courier
+  - `17 Dec 17:54` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - Bakersfield.com
+  - `17 Dec 17:54` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - Goshen News
+
+**Bank of England's Next Move Hangs on Whether Inflation Hits Home - Bloomberg.com**
+`17 Dec 22:04 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England's Next Move Hangs on Whether Inflation Hits Home Bloomberg.com
+  - `17 Dec 22:04` *gnews_centralbanks* — Bank of England's Next Move Hangs on Whether Inflation Hits Home - Bloomberg
+
+**Bank of England Holds Rates at 4%, February Hike Possible - Briefs Finance**
+`17 Dec 21:58 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England Holds Rates at 4%, February Hike Possible Briefs Finance
+  - `17 Dec 17:08` *gnews_centralbanks* — Bank of England Holds Rates, Says February Hike 'Possible' - Yahoo Finance
+
+**Bank of England wrong-foots investors by holding rates - Reuters**
+`17 Dec 21:13 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Bank of England wrong-foots investors by holding rates Reuters
+
+**Bank of England holds rates steady at 4%, but hints at February hike - Investing.com**
+`17 Dec 20:53 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Bank of England holds rates steady at 4%, but hints at February hike Investing.com
+
+**The Bank of England holds interest rates at 4% - XPS Group**
+`17 Dec 20:52 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+The Bank of England holds interest rates at 4% XPS Group
+
 **Bank of England wrong-foots investors by holding rates but could move in February - The Business Times**
 `17 Dec 20:08 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks · **4 feeds mein**
 
@@ -1110,25 +1394,25 @@ The BoE kept Bank Rate unchanged at 4.00%, in line with our call, with a narrow 
 UK Homebuilder Stocks After The Bank Of England Rate Hold Yahoo Finance
 
 **Bank of England Holds Rates, Says February Hike Is 'Possible' - Bloomberg**
-`17 Dec 18:50 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks · **2 feeds mein**
+`17 Dec 18:50 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 Bank of England Holds Rates, Says February Hike Is 'Possible' Bloomberg
-  - `17 Dec 17:08` *gnews_centralbanks* — Bank of England Holds Rates, Says February Hike 'Possible' - Yahoo Finance
 
 **UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg**
 `17 Dec 18:49 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold Bloomberg
 
-**Bank of England: Final rate hike expected in February - ING - FXStreet**
-`17 Dec 18:48 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
-
-Bank of England: Final rate hike expected in February - ING FXStreet
-
 **What's happening to UK interest rates and what does it mean for mortgages?**
 `17 Dec 18:43 PKT` · pehli baar dekhi `17 Dec 20:43` · bbc_business
 
 The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.
+
+**Bank of England holds interest rates at 4% in surprise move - Yahoo! Finance Canada**
+`17 Dec 18:38 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England holds interest rates at 4% in surprise move Yahoo! Finance Canada
+  - `17 Dec 17:54` *gnews_centralbanks* — Bank of England holds interest rates at 4% in surprise move - AOL.com
 
 **Bank of England Holds Key Rate in Surprise Decision, Flags Potential Hike in February 2027 - Yahoo Finance UK**
 `17 Dec 18:24 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -1144,23 +1428,6 @@ FTSE 100 extends gains after BoE holds rates at 4% Kitco
 `17 Dec 18:18 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
 Bank of England holds interest rates as inflation moderates ICIS
-
-**In surprise decision, Bank of England opts to keep interest rates on hold - The Globe and Mail**
-`17 Dec 17:56 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks · **3 feeds mein**
-
-In surprise decision, Bank of England opts to keep interest rates on hold The Globe and Mail
-  - `17 Dec 17:54` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - Bakersfield.com
-  - `17 Dec 17:54` *gnews_centralbanks* — In surprise decision, Bank of England opts to keep interest rates on hold - Goshen News
-
-**In surprise decision, Bank of England opts to keep interest rates on hold - Ottumwa Courier**
-`17 Dec 17:54 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
-
-In surprise decision, Bank of England opts to keep interest rates on hold Ottumwa Courier
-
-**Bank of England holds interest rates at 4% in surprise move - AOL.com**
-`17 Dec 17:54 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
-
-Bank of England holds interest rates at 4% in surprise move AOL.com
 
 **Why the Bank of England's shock 'on hold' decision makes a lot of sense**
 `17 Dec 17:54 PKT` · pehli baar dekhi `17 Dec 20:43` · ing_think · **2 feeds mein**
@@ -1204,6 +1471,12 @@ VIEW Bank of England surprises with decision to leave rates on hold Reuters
 
 Bank of England defies market expectations on interest rates vote The Independent
 
+**Bank of England holds rates at 4% - Financial Times**
+`17 Dec 17:25 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England holds rates at 4% Financial Times
+  - `17 Dec 17:00` *gnews_centralbanks* — Bank of England holds rates steady at 4% - Financial Times
+
 **Bank of England policymakers set out views after December rates decision - Reuters**
 `17 Dec 17:23 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
@@ -1215,6 +1488,12 @@ Bank of England policymakers set out views after December rates decision Reuters
 Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices The Herald Journal
   - `17 Dec 17:05` *gnews_centralbanks* — Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices - Yakima Herald-Republic
   - `17 Dec 17:03` *gnews_centralbanks* — Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices - Union-Bulletin
+
+**Bank of England wrong-foots investors by holding rates but could move in February - Bellingham Herald**
+`17 Dec 17:17 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks · **2 feeds mein**
+
+Bank of England wrong-foots investors by holding rates but could move in February Bellingham Herald
+  - `17 Dec 17:17` *gnews_centralbanks* — Bank of England wrong-foots investors by holding rates but could move in February - Biloxi Sun Herald
 
 **Sterling falls against dollar, euro as Bank of England unexpectedly holds rates steady - TradingView**
 `17 Dec 17:13 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
@@ -1452,12 +1731,25 @@ Plus, Mark Walter is in talks to resolve a criminal-fraud probe, and inside Japa
 
 ### CHF
 
+**USDCHF corrects after a 456-pip rally, but buyers lean against the 100-hour MA. What next?**
+`17 Dec 21:26 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
+
+The USDCHF rallied 456 pips, or about 5.5%, from the November 25 low at 0.82844 to a high of 0.87403. Looking at the hourly chart, the pair stepped higher in a series of higher highs and higher lows, with both the 100- and 200-hour moving averages turning to the upside. There were corrections along the way, but the sellers had trouble building momentum below the 100-hour MA. What drove the December 11 correction?
+
 **USD/CHF Daily Outlook**
 `17 Dec 16:49 PKT` · pehli baar dekhi `17 Dec 20:43` · actionforex
 
 USD/CHF formed a temporary top after touching 138.2% projection of 0.7948 to 0.8394 from 0.8125 at 0.8741. Intraday bias is turned neutral for some consolidations. On the upside, decisive break of 0.8741 will pave the way to 161.8% projection at 0.8847. For now, outlook will remain bullish as long as 0.8551 support holds. In the [&#8230;] The post USD/CHF Daily Outlook appeared first on ActionForex.
 
 ### CAD
+
+**Canadian dollar set for best day in over two weeks as greenback halts rally**
+`18 Dec 00:49 PKT` · pehli baar dekhi `18 Dec 01:01` · investing_news
+
+**Canada's Bank Regulator Maintains Capital Buffer for Country's Big Banks**
+`17 Dec 21:53 PKT` · pehli baar dekhi `18 Dec 01:01` · wsj_markets
+
+Canada's banking regulator won't require the country's largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.
 
 **Canada Producer Prices Drop 2.9% in November**
 `17 Dec 19:34 PKT` · pehli baar dekhi `17 Dec 20:43` · wsj_economy · **2 feeds mein**
@@ -1476,6 +1768,11 @@ Intraday bias in USD/CAD remains on the upside for 100% projection of 1.3730 to 
 Canada's growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadian economy.
 
 ### AUD
+
+**AUDUSD corrective rally tests the old floor. Can buyers get through line in the sand?**
+`17 Dec 23:08 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
+
+The AUDUSD fell 688 pips, or 9.7%, in about seven weeks, from a high near 0.7064 at the end of October to yesterday's low at 0.6376. That is a big move in a relatively short period of time. Along the way, the rallies kept running out of steam at lower levels, and the sellers kept pushing the price to new lows. The break below the floor that held from July through November 2025 was the latest step in that trend.
 
 **AUD/USD Daily Report**
 `17 Dec 16:30 PKT` · pehli baar dekhi `17 Dec 20:43` · actionforex
@@ -1531,10 +1828,70 @@ The kiwi's fall shows traders responding first to the growth miss rather than th
 
 ### OIL
 
+**France's €84 Billion Nuclear Bet Comes With a Catch**
+`18 Dec 01:00 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+France's new nuclear programme now has an investment decision. It also has a price that appears relatively straightforward: approximately €100 per megawatt-hour. What it does not have is a straightforward commercial arrangement. Behind that number sit state-backed lending, interest subsidies, four decades of revenue protection and a construction-risk agreement. None of these instruments is inherently illegitimate.
+
+**Iran attacks most tankers in single day since start of war**
+`18 Dec 00:44 PKT` · pehli baar dekhi `18 Dec 01:01` · aljazeera
+
+Six ​of the eight tankers struck across the Gulf were carrying crude oil.
+
+**U.S. Nuclear Technology Gains Ground in Central Asia**
+`18 Dec 00:00 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+News about the expansion of TRIPP overshadowed perhaps a more significant development at the G20 summit for US-Central Asian relations – the growing interest of Kazakhstan and Uzbekistan in American small modular nuclear (SMR) technology. The media spotlight on December 15 was on the signing of a declaration under which Kazakhstan, Turkey, and Uzbekistan pledged to join Armenia and Azerbaijan in developing TRIPP, the so-called Trump Route for International Peace and Prosperity, which is ...
+
+**Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing**
+`17 Dec 23:30 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+Britain is pulling £20 billion ($26 billion) in planned funding from carbon capture projects and redirecting it to public housing, reversing a major part of its energy policy just two years after committing billions to make the country a global leader in the technology. Prime Minister Andy Burnham announced Thursday that the government will no longer provide new capital funding or use its balance sheet to support additional carbon capture and storage (CCS) clusters.
+
+**America's AI Ambitions Depend on Winning the Nuclear Energy Race**
+`17 Dec 23:00 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+The competition between the United States and China will be decided by more than artificial intelligence (AI), advanced computing and military technology. It will also be determined by who can generate the electricity needed to power them. America has the world's leading technology companies, but technological leadership means little without the energy infrastructure to sustain it.
+
+**Oil Prices Surge Over 3% as Iran Escalates Attacks on Middle East Oil Tankers - TradingKey**
+`17 Dec 22:41 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil Prices Surge Over 3% as Iran Escalates Attacks on Middle East Oil Tankers TradingKey
+
+**The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper**
+`17 Dec 22:00 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+America's only homegrown laser enrichment play closed its first day of trading up 17% (cutting its earlier gains in half), and its CEO told investors the company is now enriching uranium at its Oak Ridge test facility, with results due "in the coming months." LIS Technologies, which priced at $6 on Tuesday night, opened at $6.50, ran as high as $8.08 and settled at $7.03 on about 1.5 million shares, trading half the amount sold in the IPO on day one, leaving the pre-revenue company worth just ...
+
+**Oil prices rise as tanker attacks lift Persian Gulf supply concerns - Rich Picks Daily**
+`17 Dec 22:00 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil prices rise as tanker attacks lift Persian Gulf supply concerns Rich Picks Daily
+
+**Crude Prices Soar as Iranian Attacks Threaten Middle Eastern Oil Exports - Barchart.com**
+`17 Dec 21:40 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Crude Prices Soar as Iranian Attacks Threaten Middle Eastern Oil Exports Barchart.com
+
+**IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031**
+`17 Dec 21:30 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+Global coal demand growth is expected to flatline after this year's increase to record highs, but India will still be an increasingly important source of demand growth by 2031, with coal demand set to top 1.6 billion tons by 2031, up by nearly 20% from current levels, the International Energy Agency (IEA) said in its annual Coal 2026 report on Thursday. This year India is poised to see the largest growth by volume among major consumers, with demand rising by 7%, the agency said.
+
+**What could Iran's 'new phase' for the Strait of Hormuz look like?**
+`17 Dec 20:43 PKT` · pehli baar dekhi `18 Dec 01:01` · aljazeera
+
+Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.
+
 **China-U.S. to Keep Working to Extend Trade Truce**
 `17 Dec 20:30 PKT` · pehli baar dekhi `17 Dec 20:43` · oilprice
 
 Chinese and U.S. officials will continue to work toward extending the trade truce that expires in early January, the Chinese Ministry of Commerce said on Thursday, following the leaders' summit in Miami earlier this week. The trade truce followed a summit between U.S. President Donald Trump and Chinese President Xi Jinping in October 2025 and is set to expire on January 10, 2027.
+
+**Oil bulls return as Iran attacks, US stock draw lift crude - Businessamlive**
+`17 Dec 20:26 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil bulls return as Iran attacks, US stock draw lift crude Businessamlive
 
 **Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange**
 `17 Dec 20:00 PKT` · pehli baar dekhi `17 Dec 20:43` · oilprice
@@ -1581,6 +1938,11 @@ WTI: ⬆️ Buy – WTI reversed from support level 75.00 – Likely to rise to 
 
 China's eight national AI computing clusters could use workload flexibility for lower-sensitivity tasks to reduce data center and power costs, ease the grid congestion, and lower emissions, a new report by New Energy Nexus (NEX) China has shown. NEX China and Tsinghua University have conducted scenario simulations based on market conditions in 2025 across China's eight national computing clusters.
 
+**Ellen Wald: The 2027 Oil Glut Is a Bet Against Iran's Resilience and the Strait of Hormuz - finance.biggo.com**
+`17 Dec 16:10 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Ellen Wald: The 2027 Oil Glut Is a Bet Against Iran's Resilience and the Strait of Hormuz finance.biggo.com
+
 **China's Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps**
 `17 Dec 16:00 PKT` · pehli baar dekhi `17 Dec 20:43` · oilprice
 
@@ -1595,6 +1957,11 @@ Oil prices extend gains as tanker attacks revive supply concerns KLSE Screener
 `17 Dec 15:18 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_geopolitics
 
 Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz investingLive
+
+**Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply - EnergyNow**
+`17 Dec 15:08 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply EnergyNow
 
 **Soaring LNG Prices Push Global Coal Demand Toward Another Record High**
 `17 Dec 14:45 PKT` · pehli baar dekhi `17 Dec 20:43` · oilprice
@@ -1635,11 +2002,12 @@ The IEA says coal use could fall by 260 million tonnes by 2031 if LNG prices ret
 Has the oil industry cracked the Hormuz chokepoint? The Economic Times
 
 **Oil prices extend gains as Middle East tanker attacks fan supply concerns - The Express Tribune**
-`17 Dec 13:07 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_geopolitics · **3 feeds mein**
+`17 Dec 13:07 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_geopolitics · **4 feeds mein**
 
 Oil prices extend gains as Middle East tanker attacks fan supply concerns The Express Tribune
   - `17 Dec 12:43` *gnews_geopolitics* — Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
   - `17 Dec 11:31` *gnews_geopolitics* — Oil prices extend gains as Middle East tanker attacks fan supply concerns - ET Auto
+  - `17 Dec 09:34` *gnews_geopolitics* — Oil prices extend gains as Middle East tanker attacks fan supply concerns - Aaj English TV
 
 **India's Reliance Joins $7.5 Billion Oil Project in Venezuela**
 `17 Dec 12:30 PKT` · pehli baar dekhi `17 Dec 13:56` · oilprice
@@ -1682,6 +2050,11 @@ Oil Prices Climb Amid Middle East Tensions and Supply Risks BusinessToday Malays
 `17 Dec 07:47 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_geopolitics
 
 Oil prices rise as tanker attacks in Middle East revive supply concerns Iran International
+
+**Oil prices rise as tanker attacks in West Asia revive supply concerns - Business Standard**
+`17 Dec 07:28 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil prices rise as tanker attacks in West Asia revive supply concerns Business Standard
 
 **Oil prices rise as Middle East tanker attacks revive supply concerns**
 `17 Dec 06:30 PKT` · pehli baar dekhi `17 Dec 07:46` · investing_commodities · **3 feeds mein**
@@ -1780,6 +2153,51 @@ Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel Ene
 Oil Prices Rise 2% as US and Iran Extend Talks into Next Week EnergyNow.com
 
 ### CRYPTO
+
+**Russia, Brazil move to close gaps in crypto regulation**
+`17 Dec 23:45 PKT` · pehli baar dekhi `18 Dec 01:01` · cointelegraph
+
+Russian lawmakers approved a stablecoin tax exemption, while Brazil's Senate passed a bill to shield customers' crypto assets from corporate creditors.
+
+**Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run - Crowdfund Insider**
+`17 Dec 22:39 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run Crowdfund Insider
+
+**Bitcoin reclaims $45K as tech stocks rally, ECB raises rates - TradingView**
+`17 Dec 22:35 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Bitcoin reclaims $45K as tech stocks rally, ECB raises rates TradingView
+
+**Bitcoin holds above $45K as tech stocks rally, ECB raises rates**
+`17 Dec 22:35 PKT` · pehli baar dekhi `18 Dec 01:01` · cointelegraph
+
+Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.
+
+**Crypto lobby resets Washington strategy as Democrats take Congress**
+`17 Dec 22:12 PKT` · pehli baar dekhi `18 Dec 01:01` · cointelegraph
+
+With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.
+
+**ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus - Bitcoin Magazine**
+`17 Dec 21:55 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus Bitcoin Magazine
+
+**Oil prices surge 3% as Iran escalates attacks on Middle East tankers - Crypto Briefing**
+`17 Dec 21:31 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil prices surge 3% as Iran escalates attacks on Middle East tankers Crypto Briefing
+
+**Why Is Bitcoin Going Up? Bank of England Holds Rates at 4% - Bitcoin Foundation**
+`17 Dec 21:01 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
+
+Why Is Bitcoin Going Up? Bank of England Holds Rates at 4% Bitcoin Foundation
+
+**ICBA Urges Fed To Reject Crypto.com-Affiliated Bank's Master Account Request - CU Today**
+`17 Dec 19:25 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
+
+ICBA Urges Fed To Reject Crypto.com-Affiliated Bank's Master Account Request CU Today
 
 **Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis**
 `17 Dec 19:00 PKT` · pehli baar dekhi `17 Dec 20:43` · cointelegraph
@@ -1885,6 +2303,34 @@ What the Rate Hike Shows About XRP and the Economy The Gardner News
 
 ### RISK
 
+**Russia says holiday ceasefires with Ukraine will extend to Black Sea**
+`18 Dec 00:37 PKT` · pehli baar dekhi `18 Dec 01:01` · investing_commodities
+
+**Dozens of Kataib Hezbollah fighters leave Iraq stronghold**
+`17 Dec 23:07 PKT` · pehli baar dekhi `18 Dec 01:01` · aljazeera
+
+Iraq's prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.
+
+**EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package**
+`17 Dec 22:30 PKT` · pehli baar dekhi `18 Dec 01:01` · oilprice
+
+The European Union adopted its 22nd sanctions package against Russia on Thursday, adding 74 more vessels to its shadow fleet blacklist and banning EU maritime services for oil and LNG tankers insured in Russia. The new restrictions bring the EU's sanctioned vessel count to 735, after 11 ships were removed from the list for taking steps to comply with existing sanctions. The vessels remaining on the blacklist are barred from EU ports and services.
+
+**Iran's economy contracts 10.8% in 1st half of Iranian calendar year amid war, US sanctions - Anadolu Ajansı**
+`17 Dec 21:33 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Iran's economy contracts 10.8% in 1st half of Iranian calendar year amid war, US sanctions Anadolu Ajansı
+
+**US lawmakers vote to ban Chinese vehicle sales until 2042**
+`17 Dec 21:30 PKT` · pehli baar dekhi `18 Dec 01:01` · bbc_business
+
+The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.
+
+**Oil prices swung through 2026 as war with Iran disrupted shipping - qz.com**
+`17 Dec 20:56 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil prices swung through 2026 as war with Iran disrupted shipping qz.com
+
 **ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com**
 `17 Dec 20:03 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_centralbanks
 
@@ -1909,6 +2355,16 @@ ECB Hikes for Third Time to Combat Iran-War Boost to Inflation Bloomberg
 `17 Dec 19:22 PKT` · pehli baar dekhi `17 Dec 20:43` · wsj_world
 
 Plus: 12 hours of terror aboard a tanker attacked twice by Iran, and data centers in Indiana are lowering power bills.
+
+**Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow**
+`17 Dec 18:40 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA EnergyNow
+
+**Iran Vows to Respond to US Strikes, Says US Energy Companies' Facilities are 'Exposed' - EnergyNow**
+`17 Dec 18:40 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+Iran Vows to Respond to US Strikes, Says US Energy Companies' Facilities are 'Exposed' EnergyNow
 
 **Russian strikes kill 8 in Ukraine as EU responds with new sanctions**
 `17 Dec 17:30 PKT` · pehli baar dekhi `17 Dec 20:43` · aljazeera
@@ -1949,6 +2405,11 @@ The Iran War: Beginning of the End of the Oil Age? Ajker Patrika
 `17 Dec 11:22 PKT` · pehli baar dekhi `17 Dec 13:56` · bbc_business
 
 India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.
+
+**The Iran war a threat to Middle East oil dominance – Huge Opportunity for Canada - Todayville**
+`17 Dec 10:37 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
+
+The Iran war a threat to Middle East oil dominance – Huge Opportunity for Canada Todayville
 
 **ECB Will Hike Again to Tame Iran War Inflation: Decision Guide - Bloomberg**
 `17 Dec 10:29 PKT` · pehli baar dekhi `17 Dec 13:56` · gnews_centralbanks
@@ -2003,12 +2464,58 @@ How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyN
 
 Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive rally, pushing the U.S. dollar to its highest level since Trump announced tariffs. 富途牛牛
 
-### BINA TAG (183)
+### BINA TAG (241)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `18 Dec 00:48` **investing_news** — Analysis-Ban on Chinese cars makes US auto market envy of the world
+- `18 Dec 00:48` **investing_news** — US FCC votes to ease ownership limits on local TV, radio stations
+- `18 Dec 00:46` **wsj_world** — Opinion | More Healthcare Woes From Across the Pond
+- `18 Dec 00:45` **investing_news** — NVDA vs AMD: valuation comparison after NVDA's 37% pullback
+- `18 Dec 00:42` **investing_news** — Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs
+- `18 Dec 00:42` **mw_topstories** — Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says
+- `18 Dec 00:39` **gnews_fed** — Federal Reserve tightening keeps Solana facing risk from declining ETF demand - Traders Union
+- `18 Dec 00:37` **investing_news** — Mexico central bank holds rate at 6.25%, suggests rates will remain steady
+- `18 Dec 00:29` **bbc_business** — Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
+- `18 Dec 00:22` **aljazeera** — Israeli settlers attempt to burn down mosque in occupied West Bank
+- `18 Dec 00:16` **aljazeera** — US House votes to approve Chinese car ban, sends to Trump
+- `18 Dec 00:15` **mw_topstories** — Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks
+- `18 Dec 00:14` **investing_commodities** — Copper rebounds from one-year low on supply fears
+- `18 Dec 00:14` **wsj_world** — What Is the House of Lords and What Does It Do?
+- `17 Dec 23:45` **wsj_world** — Saudi-Owned Vessel Sinks After Being Attacked Off East Africa
+- `17 Dec 23:38` **kitco_general** — Global nickel market records 109,000 ton surplus in Jan-Oct, INSG says - Kitco
+- `17 Dec 23:36` **wsj_world** — Opinion | JD Vance Wants to Europeanize the GOP
+- `17 Dec 23:35` **bbc_business** — Christmas joy for Poundland workers after jobs are saved
+- `17 Dec 23:33` **kitco_general** — Zimbabwe to licence its first metals commodity exchange - Kitco
+- `17 Dec 23:30` **mining_com** — Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender
+- `17 Dec 23:28` **aljazeera** — 'We want life': Tunisians rally against Saied on uprising anniversary
+- `17 Dec 23:27` **kitco_general** — US receives first direct bulk copper shipment from Angola - Kitco
+- `17 Dec 23:18` **kitco_general** — Europe's aluminum industry urges LME to investigate whether traders are behind squeeze - Kitco
+- `17 Dec 23:17` **aljazeera** — Qatar grant aims to ease Gaza's fuel crisis
+- `17 Dec 23:09` **aljazeera** — Why did Donald Trump veto the Epstein files transparency bill?
+- `17 Dec 23:04` **kitco_general** — US bank stocks endure worst rout in decades as pitfalls multiply - Kitco
+- `17 Dec 22:47` **mw_topstories** — Lutnick hit with bipartisan backlash as he defends his handling of Nvidia's advanced chips at Senate hearing
+- `17 Dec 22:45` **mw_topstories** — 'My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?
+- `17 Dec 22:37` **aljazeera** — Strike on UN peacekeepers: Why are Israeli troops in Syria?
+- `17 Dec 22:26` **wsj_world** — International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials
+- `17 Dec 22:25` **investing_commodities** — US Senate clears final hurdle before moving to farm bill passage vote
+- `17 Dec 22:14` **kitco_general** — TAG: global currency market - Kitco
+- `17 Dec 21:59` **gnews_centralbanks** — The U.S. and Europe might face different interest rate paths in 2027 - Axios
+- `17 Dec 21:51` **aljazeera** — ICC issues arrest warrants for two Venezuelan officials over alleged crimes
+- `17 Dec 21:50` **aljazeera** — Nigeria suffers nationwide blackout after grid collapses twice in 24 hours
+- `17 Dec 21:43` **aljazeera** — Landslide in Peru's Andean region kills at least 13
+- `17 Dec 21:42` **aljazeera** — Jerusalem Daily: Floodwaters reach Gaza field hospital
+- `17 Dec 21:40` **gnews_fed** — Federal Reserve Policy Tightening Keeps Global Financial Conditions on Alert - kalkine.ca
+- `17 Dec 21:28` **mw_topstories** — Why AMD and Broadcom are among Wells Fargo's top chip stocks for next year — but Micron isn't
+- `17 Dec 21:27` **aljazeera** — Democrats vow to override Trump's veto of Epstein files bill
+- `17 Dec 21:20` **gnews_fed** — Federal Reserve Ends Enforcement Action Against Peoples-Marion Bancorp and Peoples Bank - Mirage News
+- `17 Dec 21:16` **aljazeera** — Former Kosovo prime minister slaps lawmaker in parliament
+- `17 Dec 21:11` **mw_topstories** — Why the E.U. just fined TikTok $2 billion for acting like a 'slot machine' — and ordered it to kill infinite scroll
+- `17 Dec 20:41` **kitco_general** — S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Kitco
+- `17 Dec 20:38` **investinglive** — US House votes to override Trump's Epstein files veto
 - `17 Dec 20:35` **wsj_world** — U.K.'s Burnham Plans to Abolish 700-Year-Old House of Lords
 - `17 Dec 20:35` **mw_topstories** — Nvidia's stock heads for its biggest gain since the day of Jensen Huang's return
+- `17 Dec 20:30` **aljazeera** — Lutnick says indictment of Alice Huang 'very soon' amid Nvidia chip scandal
 - `17 Dec 20:30` **mw_topstories** — We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI
 - `17 Dec 20:25` **wsj_economy** — The U.S. population just grew at the slowest pace in more than a century
 - `17 Dec 20:24` **investing_news** — Velocity Financial completes Toorak Capital platform acquisition
@@ -2033,11 +2540,13 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 19:02` **wsj_economy** — U.S. Import Prices Increased in November
 - `17 Dec 19:02` **wsj_markets** — U.S. Import Prices Increased in November
 - `17 Dec 19:00` **aljazeera** — LIVE: US House votes on whether to override Trump veto of Epstein bill
+- `17 Dec 18:57` **gnews_fed** — Federal Reserve Board Announces Study On The Effects Of Revised Regulatory Capital Framework - Legal 500
 - `17 Dec 18:56` **wsj_economy** — U.S. Housing Starts Fall More Than Expected
 - `17 Dec 18:53` **mining_com** — Codelco rules out closing Chuquicamata copper complex
 - `17 Dec 18:40` **kitco_general** — TSX futures rise on gains across commodities - Kitco
 - `17 Dec 18:35` **bbc_business** — Staff and customers relieved budget retailer Poundland saved
 - `17 Dec 18:34` **gnews_centralbanks** — European Central Bank raises interest rates, as widely expected - Belga Share
+- `17 Dec 18:33` **mining_com** — Chile charges Anglo American over Los Bronces discharges
 - `17 Dec 18:20` **aljazeera** — EU announces record $2bn fine against TikTok for 'addictive design'
 - `17 Dec 18:16` **gnews_centralbanks** — Monetary policy decisions - European Central Bank
 - `17 Dec 18:07` **aljazeera** — Indigenous leader Chief Raoni laid to rest in the Amazon forest
@@ -2053,7 +2562,9 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 17:25` **aljazeera** — Why have Belgian police raided property linked to DRC President Tshisekedi?
 - `17 Dec 17:15` **wsj_markets** — Auto & Transport Roundup: Market Talk
 - `17 Dec 17:10` **gnews_fed** — A controversial recession indicator is flashing - Axios
+- `17 Dec 17:10` **mining_com** — Antofagasta nears start-up at $4.4 billion Centinela expansion
 - `17 Dec 16:56` **aljazeera** — Will the 'mother of all deals' solve all tensions between the EU and India?
+- `17 Dec 16:50` **gnews_centralbanks** — COMMENTARY: Morning Bid: Europe tightens - Reuters
 - `17 Dec 16:49` **investing_commodities** — Morning Bid: Europe tightens
 - `17 Dec 16:42` **aljazeera** — Oscars shortlists film 'tribute' to Hind Rajab, all Gaza's children
 - `17 Dec 16:39` **cointelegraph** — Solana co-founder eyes quantum-resistant block finality in Q1 2027
@@ -2076,6 +2587,8 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 14:48` **wsj_markets** — Stock Market Today: Nasdaq Jumps on Tech Optimism
 - `17 Dec 14:36` **bbc_business** — Rising demand for charity's food and fuel vouchers
 - `17 Dec 14:26` **cointelegraph** — Zcash activates quantum-resistant payments in latest network upgrade
+- `17 Dec 14:23` **gnews_fed** — An Updated Outlook for Interest Rates in 2026 and 2027 - Oklahoma Farm Report
+- `17 Dec 14:21` **gnews_fed** — Federal Reserve Board Provides Additional Information On Expectations For Recovery And Resolution Preparedness Of Certain Large Domestic Bank Holding Companies - Legal 500
 - `17 Dec 13:55` **investinglive** — AI investing is about more than productivity. Companies will also spend billions protecting themselves from AI.
 - `17 Dec 13:54` **ing_think** — Chipmaking boom to fuel Dutch manufacturing growth in 2027
 - `17 Dec 13:37` **aljazeera** — Trump defends decision to veto Epstein bill
@@ -2125,11 +2638,13 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 08:01` **gnews_fed** — Trump touts $625B in G20 commitments; former WH advisor doubts all will materialize - KATV
 - `17 Dec 07:53` **gnews_fed** — US Federal Reserve Bank Of New York Introduces Three New Reference Rates - Legal 500
 - `17 Dec 07:50` **aljazeera** — Venezuelan shot by ICE sentenced to time served, faces deportation
+- `17 Dec 07:44` **gnews_fed** — The Federal Reserve Board Proposes Enhanced Prudential Oversight For General Electric's Financial Arm - Legal 500
 - `17 Dec 07:20` **aljazeera** — Far-right Tommy Robinson avoids jail for harassing journalists
 - `17 Dec 07:14` **gnews_fed** — US Federal Reserve Board Vice Chairman For Supervision Randal Quarles Delivers Semi-Annual Supervision And Regulation Testimony To Congress - Legal 500
 - `17 Dec 07:12` **investing_news** — Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate
 - `17 Dec 07:06` **investing_news** — Stocks rally ahead on cues from Wall Street, central banks loom
 - `17 Dec 07:06` **investing_news** — US Senate passes Chinese car ban through at least 2042
+- `17 Dec 07:02` **gnews_fed** — Federal Reserve, OCC And FDIC Announce Final Rule Extending The 2017 Regulatory Capital Treatment For Certain Items Under The Regulatory Capital Rules - Legal 500
 - `17 Dec 06:51` **gnews_fed** — US Federal Reserve Vice Chairman Randal Quarles Discusses The SOFR Reference Rate - Legal 500
 - `17 Dec 06:48` **aljazeera** — Security Council fails to break deadlock over next UN secretary-general
 - `17 Dec 06:36` **gnews_fed** — Federal Reserve Clarifies That Distributions To Tribal Governments Are Permitted Under The Main Street Lending Program - Legal 500
@@ -2138,8 +2653,10 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 06:36` **gnews_fed** — The Trump trial where the defendant didn't show up - Brisbane Times
 - `17 Dec 06:24` **aljazeera** — Argentina suspends 2027 primaries, boosting Milei's re-election prospects
 - `17 Dec 06:16` **mw_topstories** — My wife and I bought a beach house in Orange County 15 years ago. Here's why I regret it.
+- `17 Dec 05:57` **gnews_fed** — The Federal Reserve Proposes Super-Equivalent Capital Surcharge For Global Systemically Important Banks - Legal 500
 - `17 Dec 05:45` **investinglive** — Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%
 - `17 Dec 05:44` **cointelegraph** — SEC staff says certain DeFi lending activities don't require registration
+- `17 Dec 05:43` **gnews_fed** — US Federal Reserve Board Governor Delivers Speech On Central Counterparty Clearing - Legal 500
 - `17 Dec 05:24` **aljazeera** — Israeli attack on UN troops raises questions over Syria mission
 - `17 Dec 05:24` **aljazeera** — US Supreme Court takes up New Jersey magazine cap in major gun-rights test
 - `17 Dec 05:21` **aljazeera** — Outrage after Israeli strike on UN facility in Syria kills four
@@ -2159,12 +2676,14 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 04:33` **investinglive** — Oracle shares jump 10% after earnings, so why did analysts cut their price targets?
 - `17 Dec 04:29` **gnews_fed** — US Federal Reserve Board Announces Retirement Of General Counsel Scott G. Alvarez - Legal 500
 - `17 Dec 04:27` **mw_topstories** — 'We were basically flying blind' — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage
+- `17 Dec 04:12` **gnews_fed** — Federal Reserve Board Proposes Additional Capital Surcharge For Global Systemically Important Banks - Legal 500
 - `17 Dec 03:56` **gnews_fed** — US Federal Reserve Board Issues Proposal To Apply Existing Rating System For Bank And Savings And Loan Holding Companies - Legal 500
 - `17 Dec 03:54` **gnews_fed** — Federal Reserve official warns of weaknesses in U.S. digital infrastructure - 13newsnow.com
 - `17 Dec 03:52` **investinglive** — Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk?
 - `17 Dec 03:48` **mw_topstories** — Salesforce's stock could trail its rivals as AI worries turn into financial reality, analyst warns
 - `17 Dec 03:47` **wsj_world** — Opinion | Congressional Sanity on Chip Exports
 - `17 Dec 03:46` **mw_topstories** — Nvidia's stock edges higher, but the company's challenges are mounting
+- `17 Dec 03:42` **gnews_fed** — US Board Of Governors Of The Federal Reserve System Releases CCAR Stress Test Scenarios For 2017 - Legal 500
 - `17 Dec 03:42` **wsj_markets** — Opinion | The Legal Fight Over Prediction Markets
 - `17 Dec 03:41` **mining_com** — Pentagon backs US coal-to-graphite technology commercialization with $13 million
 - `17 Dec 03:38` **aljazeera** — US to end temporary legal status for Sudan despite humanitarian disaster
@@ -2193,11 +2712,11 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 
 ---
 
-## Shor — 17 khabrein hatai gayin
+## Shor — 19 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (17)
+investing_news (19)
 
 ---
 
@@ -2207,45 +2726,45 @@ investing_news (17)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 25 | 0 | 0 | 0.1 |
+| investinglive | OK | 25 | 25 | 6 | 19 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 20 | 0 | 0 | 0.0 |
-| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.1 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 12.6 |
-| wsj_economy | OK | 36 | 9 | 8 | 1 | 27 | 0.0 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 0.8 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 0.8 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 0.8 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 0.8 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 0.8 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 97.9 |
-| kitco_general | OK | 32 | 21 | 13 | 8 | 11 | 0.0 |
-| gnews_fed | OK | 100 | 69 | 38 | 31 | 31 | 0.0 |
-| gnews_geopolitics | OK | 43 | 34 | 12 | 22 | 9 | 0.1 |
-| gnews_centralbanks | OK | 100 | 100 | 93 | 7 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 7.9 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.1 |
-| ecb_press | OK | 15 | 2 | 2 | 0 | 13 | 0.1 |
-| boe_news | OK | 50 | 4 | 4 | 0 | 46 | 0.0 |
-| boj_whatsnew | OK | 43 | 2 | 0 | 2 | 41 | 0.4 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 7.4 |
-| mining_com | OK | 36 | 4 | 2 | 2 | 32 | 0.1 |
-| oilprice | OK | 15 | 14 | 7 | 7 | 1 | 0.0 |
-| investing_commodities | OK | 10 | 8 | 2 | 6 | 2 | 0.0 |
-| ing_think | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
-| bbc_business | OK | 50 | 18 | 6 | 12 | 32 | 0.0 |
-| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.2 |
+| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.2 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 12.8 |
+| wsj_economy | OK | 36 | 9 | 0 | 9 | 27 | 0.1 |
+| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.2 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 98.1 |
+| kitco_general | OK | 35 | 31 | 10 | 21 | 4 | 0.0 |
+| gnews_fed | OK | 100 | 90 | 31 | 59 | 10 | 0.0 |
+| gnews_geopolitics | OK | 51 | 48 | 14 | 34 | 3 | 0.1 |
+| gnews_centralbanks | OK | 100 | 100 | 46 | 54 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 8.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.3 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.3 |
+| boe_news | OK | 50 | 4 | 0 | 4 | 46 | 0.2 |
+| boj_whatsnew | OK | 43 | 2 | 0 | 2 | 41 | 0.5 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 7.6 |
+| mining_com | OK | 36 | 8 | 4 | 4 | 28 | 0.1 |
+| oilprice | OK | 15 | 15 | 8 | 7 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
+| bbc_business | OK | 51 | 21 | 3 | 18 | 30 | 0.0 |
+| aljazeera | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 8.2 |
-| eia_energy | OK | 19 | 1 | 1 | 0 | 18 | 0.1 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 7.1 |
-| wsj_world | OK | 74 | 12 | 5 | 7 | 62 | 0.0 |
-| wsj_markets | OK | 61 | 22 | 14 | 8 | 39 | 0.0 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 8.4 |
+| eia_energy | OK | 19 | 1 | 0 | 1 | 18 | 0.3 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 7.3 |
+| wsj_world | OK | 73 | 17 | 5 | 12 | 56 | 0.0 |
+| wsj_markets | OK | 61 | 23 | 1 | 22 | 38 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 12 | 7 | 5 | 18 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 15 | 3 | 12 | 15 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
