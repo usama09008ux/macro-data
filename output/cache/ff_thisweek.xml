@@ -1001,16 +1001,6 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/90-ca-ippi-mm]]></url>
 	</event>
 	<event>
-		<title>NHPI m/m</title>
-		<country>CAD</country>
-		<date><![CDATA[12-17-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.1%]]></forecast>
-		<previous><![CDATA[-0.2%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/259-ca-nhpi-mm]]></url>
-	</event>
-	<event>
 		<title>RMPI m/m</title>
 		<country>CAD</country>
 		<date><![CDATA[12-17-2026]]></date>

@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "17 Dec 2026 16:50",
+  "generated_pkt": "17 Dec 2026 22:27",
   "trading_day": "2026-12-17",
   "feed_sources": {
     "thisweek": "live"
@@ -1306,19 +1306,6 @@
       "trading_day": "2026-12-17"
     },
     {
-      "title": "NHPI m/m",
-      "ccy": "CAD",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "-0.2%",
-      "url": "https://www.forexfactory.com/calendar/259-ca-nhpi-mm",
-      "all_day": false,
-      "utc": "2026-12-17T13:30Z",
-      "pkt": "17 Dec 18:30",
-      "pkt_iso": "2026-12-17T18:30:00+05:00",
-      "trading_day": "2026-12-17"
-    },
-    {
       "title": "RMPI m/m",
       "ccy": "CAD",
       "impact": "Low",
@@ -1722,5 +1709,65 @@
       "trading_day": "2026-12-18"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
+      "actual_raw": "2.3",
+      "forecast_raw": "12.0",
+      "beat": false,
+      "raw_diff": "-9.70",
+      "sign_flip": false,
+      "diff_pct": -80.8,
+      "when_pkt": "17 Dec 18:31",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "US initial claims for the current week 181K vs 195K estimate",
+      "actual_raw": "181K",
+      "forecast_raw": "195K",
+      "beat": false,
+      "raw_diff": "-14.0K",
+      "sign_flip": false,
+      "diff_pct": -7.2,
+      "when_pkt": "17 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "Canada November PPI -2.9% vs -0.1% expected",
+      "actual_raw": "-2.9%",
+      "forecast_raw": "-0.1%",
+      "beat": false,
+      "raw_diff": "-2.80pp",
+      "sign_flip": false,
+      "diff_pct": null,
+      "when_pkt": "17 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "oil",
+        "cad",
+        "risk",
+        "usd"
+      ]
+    },
+    {
+      "title": "US November housing starts 1.191m vs 1.254m expected",
+      "actual_raw": "1.191m",
+      "forecast_raw": "1.254m",
+      "beat": false,
+      "raw_diff": "-0.1M",
+      "sign_flip": false,
+      "diff_pct": -5.0,
+      "when_pkt": "17 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }
