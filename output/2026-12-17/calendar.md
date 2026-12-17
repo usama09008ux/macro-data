@@ -1,6 +1,6 @@
 # Calendar — Trading Day 17 Dec 2026
 
-- Banaya gaya: **17 Dec 2026 04:17 PKT**
+- Banaya gaya: **17 Dec 2026 07:44 PKT**
 - Trading day: **17 Dec 03:00 -> 18 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,9 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 05:00 | AUD | low | MI Inflation Expectations | - | 5.3% |
-| 05:30 | AUD | **HIGH** | Employment Change | 21.5K | -43.5K |
-| 05:30 | AUD | **HIGH** | Unemployment Rate | 4.9% | 4.9% |
 | 13:00 | CHF | low | SECO Economic Forecasts | - | - |
 | 14:00 | EUR | low | German ifo Business Climate | 90.9 | 90.6 |
 | 15:00 | EUR | low | Final Core CPI y/y | 2.4% | 2.4% |
@@ -41,11 +38,12 @@
 | **18 Dec** 00:00 | GBP | low | MPC Member Mann Speaks | - | - |
 | **18 Dec** 02:45 | NZD | low | FPI m/m | - | -0.4% |
 | **18 Dec** 02:45 | NZD | low | Trade Balance | -1630M | -2772M |
+| **18 Dec** 04:30 | JPY | low | National Core CPI y/y | 2.6% | 2.2% |
+| **18 Dec** 05:00 | NZD | low | ANZ Business Confidence | - | 57.0 |
+| **18 Dec** 05:01 | GBP | low | GfK Consumer Confidence | -21 | -22 |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `17 Dec 05:30` **AUD Employment Change**
-- `17 Dec 05:30` **AUD Unemployment Rate**
 - `17 Dec 17:00` **GBP Monetary Policy Summary**
 - `17 Dec 17:00` **GBP MPC Official Bank Rate Votes**
 - `17 Dec 17:00` **GBP Official Bank Rate**
