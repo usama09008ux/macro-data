@@ -1,6 +1,6 @@
 # Calendar — Trading Day 17 Dec 2026
 
-- Banaya gaya: **17 Dec 2026 07:44 PKT**
+- Banaya gaya: **17 Dec 2026 16:50 PKT**
 - Trading day: **17 Dec 03:00 -> 18 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,11 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 13:00 | CHF | low | SECO Economic Forecasts | - | - |
-| 14:00 | EUR | low | German ifo Business Climate | 90.9 | 90.6 |
-| 15:00 | EUR | low | Final Core CPI y/y | 2.4% | 2.4% |
-| 15:00 | EUR | low | Final CPI y/y | 3.7% | 3.7% |
-| 16:15 | EUR | MED | EU Economic Summit | - | - |
 | 17:00 | GBP | **HIGH** | Monetary Policy Summary | - | - |
 | 17:00 | GBP | **HIGH** | MPC Official Bank Rate Votes | 5-0-4 | 9-0-0 |
 | 17:00 | GBP | **HIGH** | Official Bank Rate | 4.25% | 4.00% |
@@ -41,6 +36,15 @@
 | **18 Dec** 04:30 | JPY | low | National Core CPI y/y | 2.6% | 2.2% |
 | **18 Dec** 05:00 | NZD | low | ANZ Business Confidence | - | 57.0 |
 | **18 Dec** 05:01 | GBP | low | GfK Consumer Confidence | -21 | -22 |
+| **18 Dec** 08:30 | JPY | **HIGH** | BOJ Policy Rate | <1.50% | <1.25% |
+| **18 Dec** 08:30 | JPY | **HIGH** | Monetary Policy Statement | - | - |
+| **18 Dec** 11:30 | JPY | **HIGH** | BOJ Press Conference | - | - |
+| **18 Dec** 12:00 | EUR | low | German GfK Consumer Climate | -29.7 | -30.2 |
+| **18 Dec** 12:00 | EUR | low | German PPI m/m | -0.1% | 1.4% |
+| **18 Dec** 12:00 | GBP | MED | Retail Sales m/m | -0.3% | 0.7% |
+| **18 Dec** 14:00 | EUR | low | Current Account | 10.2B | 12.5B |
+| **18 Dec** 16:00 | GBP | low | CBI Industrial Order Expectations | -13 | -12 |
+| **18 Dec** 16:15 | EUR | MED | EU Economic Summit | - | - |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
@@ -50,6 +54,9 @@
 - `17 Dec 18:15` **EUR Main Refinancing Rate**
 - `17 Dec 18:15` **EUR Monetary Policy Statement**
 - `17 Dec 18:45` **EUR ECB Press Conference**
+- `18 Dec 08:30` **JPY BOJ Policy Rate**
+- `18 Dec 08:30` **JPY Monetary Policy Statement**
+- `18 Dec 11:30` **JPY BOJ Press Conference**
 
 ---
 
@@ -57,11 +64,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **18 Dec** 08:30 | JPY | **HIGH** | BOJ Policy Rate | <1.50% | <1.25% |
-| **18 Dec** 08:30 | JPY | **HIGH** | Monetary Policy Statement | - | - |
-| **18 Dec** 11:30 | JPY | **HIGH** | BOJ Press Conference | - | - |
-| **18 Dec** 12:00 | GBP | MED | Retail Sales m/m | -0.3% | 0.7% |
-| **18 Dec** 16:15 | EUR | MED | EU Economic Summit | - | - |
 | **18 Dec** 20:00 | USD | MED | Revised UoM Consumer Sentiment | 55.8 | 55.7 |
 | **18 Dec** 20:00 | USD | MED | Revised UoM Inflation Expectations | - | 3.5% |
 
