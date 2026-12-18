@@ -1,9 +1,9 @@
 # News Pack — Trading Day 17 Dec 2026
 
 - Trading day: **17 Dec 03:00 -> 18 Dec 02:59 PKT**
-- Aakhri update: **18 Dec 07:42 PKT**
-- Kul khabrein: **926**
-- Feeds: 32/39 OK
+- Aakhri update: **18 Dec 13:52 PKT**
+- Kul khabrein: **956**
+- Feeds: 34/39 OK
 
 ---
 
@@ -387,6 +387,11 @@ Mortgage Rates Today: 30-Year Rate Falls to 7.15% as Trump Voices Disappointment
 
 Less hyperscaler borrowing would ease a supply burden on US investment-grade credit and, at the margin, take some pressure off long-term Treasury yields. The equity read-through is more mixed. Chipmakers, memory producers and power equipment firms are priced for continued growth, so talk of a peak could unsettle them even with spending at record levels. Micron's strong data centre sales, reported on Thursday, show that current demand is not the problem.
 
+**Fed proposes reducing 20 dollar-denominated regulatory thresholds - American Banker**
+`18 Dec 02:37 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Fed proposes reducing 20 dollar-denominated regulatory thresholds American Banker
+
 **Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh - Washington Times**
 `18 Dec 02:36 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_fed
 
@@ -398,18 +403,29 @@ Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh Washington Times
 Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows Kitco
 
 **Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Kitco**
-`18 Dec 02:02 PKT` · pehli baar dekhi `18 Dec 04:33` · kitco_general · **5 feeds mein**
+`18 Dec 02:02 PKT` · pehli baar dekhi `18 Dec 04:33` · kitco_general · **11 feeds mein**
 
 Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt Kitco
   - `18 Dec 01:37` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Sacramento Bee
   - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters
+  - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Bellingham Herald
+  - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Charlotte Observer
+  - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Modesto Bee
+  - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Columbus Ledger-Enquirer
+  - `18 Dec 01:28` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Belleville News-Democrat
   - `18 Dec 01:27` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo Finance Singapore
   - `18 Dec 01:27` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo Finance
+  - `18 Dec 01:27` *gnews_fed* — Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo
 
 **The Fed's Rate Hike Cuts Both Ways for Credit Unions - CUTimes**
 `18 Dec 02:01 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_fed
 
 The Fed's Rate Hike Cuts Both Ways for Credit Unions CUTimes
+
+**Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance**
+`18 Dec 02:00 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Trump is 'disappointed' in Fed Chairman Warsh 'so far' Yahoo Finance
 
 **Fed Official Signals Extended Rate Hikes: Impact on Banking and Insurance Sectors - FF News**
 `18 Dec 01:41 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_fed
@@ -430,11 +446,13 @@ Fed Seeks Comment on Updating 20+ Banking Thresholds Mirage News
 Freeport-McMoRan and Southern Copper led a rebound in miners after a tech-stock rally and a softer dollar squeezed speculators betting against the metal.
 
 **Fed officials united on inflation fight, but keeping rate view cards close - Kitco**
-`17 Dec 23:08 PKT` · pehli baar dekhi `18 Dec 01:01` · kitco_general · **3 feeds mein**
+`17 Dec 23:08 PKT` · pehli baar dekhi `18 Dec 01:01` · kitco_general · **5 feeds mein**
 
 Fed officials united on inflation fight, but keeping rate view cards close Kitco
   - `17 Dec 22:56` *gnews_fed* — Fed officials united on inflation fight, but keeping rate view cards close - Reuters
   - `17 Dec 17:43` *gnews_fed* — Fed officials united on inflation fight, but keeping rate view cards close - Tacoma News Tribune
+  - `17 Dec 17:43` *gnews_fed* — Fed officials united on inflation fight, but keeping rate view cards close - Miami Herald
+  - `17 Dec 17:43` *gnews_fed* — Fed officials united on inflation fight, but keeping rate view cards close - Fresno Bee
 
 **Cleveland Fed President Says "Several More" Rate Hikes Needed in 2027 as Inflation Stays Elevated - BigGo Finance**
 `17 Dec 22:55 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
@@ -445,6 +463,11 @@ Cleveland Fed President Says "Several More" Rate Hikes Needed in 2027 as Inflati
 `17 Dec 22:42 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
 
 AI-enabled attacks top of mind for the Fed: Bowman Banking Dive
+
+**Your Fed, Your Voice Conversation: Regional Executives - Federal Reserve Bank of St. Louis**
+`17 Dec 22:34 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Your Fed, Your Voice Conversation: Regional Executives Federal Reserve Bank of St. Louis
 
 **Mortgage rates fall to five-week low despite Fed hike - mpamag.com**
 `17 Dec 22:23 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_fed
@@ -485,6 +508,11 @@ The Money Supply and Its Evolving Role in Viewing Inflation Federal Reserve Bank
 `17 Dec 21:20 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
 
 Fed Takes Enforcement Action Against Former Heritage State Bank Employee Mirage News
+
+**Federal Reserve Board Invites Comment On Proposal To Update More Than 20 Fixed-Dollar Thresholds Across Its Banking Regulations To Reflect Changes In The Economy - Mena FN**
+`17 Dec 21:02 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Federal Reserve Board Invites Comment On Proposal To Update More Than 20 Fixed-Dollar Thresholds Across Its Banking Regulations To Reflect Changes In The Economy Mena FN
 
 **Czech National Bank review: Core inflation is the key to rate stability**
 `17 Dec 20:43 PKT` · pehli baar dekhi `18 Dec 01:01` · ing_think
@@ -535,6 +563,11 @@ Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Deci
 `17 Dec 19:24 PKT` · pehli baar dekhi `17 Dec 20:43` · gnews_fed
 
 Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat CNBC
+
+**Hawkish Fed rhetoric dominates year-end! Hammack warns of spreading "inflation mindset" as Wall Street bets on another 50-basis-point rate hike in the first quarter of next year. - Moomoo**
+`17 Dec 19:24 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Hawkish Fed rhetoric dominates year-end! Hammack warns of spreading "inflation mindset" as Wall Street bets on another 50-basis-point rate hike in the first quarter of next year. Moomoo
 
 **U.S. Jobless Claims Drop**
 `17 Dec 19:17 PKT` · pehli baar dekhi `17 Dec 20:43` · wsj_economy
@@ -863,6 +896,11 @@ ECB raises rates and opens door to further hike as inflation rises Euronext Mark
 `17 Dec 22:28 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_centralbanks
 
 ECB raises rates and opens door to further hike as inflation rises The Lufkin Daily News
+
+**Traders brace for more rate hikes as ECB and BoE flag inflation risks - Sacramento Bee**
+`17 Dec 22:16 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_centralbanks
+
+Traders brace for more rate hikes as ECB and BoE flag inflation risks Sacramento Bee
 
 **European stocks rally as the ECB hikes and the Bank of England holds**
 `17 Dec 22:14 PKT` · pehli baar dekhi `18 Dec 01:01` · investinglive
@@ -1871,6 +1909,14 @@ Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more
 
 Bank of Japan to raise rates to 31-year high, signal more hikes By Reuters Investing.com
 
+**Bank of Japan to raise rates to 31-year high, signal more hikes - The Lufkin Daily News**
+`18 Dec 02:15 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_centralbanks · **4 feeds mein**
+
+Bank of Japan to raise rates to 31-year high, signal more hikes The Lufkin Daily News
+  - `18 Dec 02:02` *gnews_centralbanks* — Bank of Japan to raise rates to 31-year high, signal more hikes - Centre Daily Times
+  - `18 Dec 02:02` *gnews_centralbanks* — Bank of Japan to raise rates to 31-year high, signal more hikes - Myrtle Beach Sun News
+  - `18 Dec 02:00` *gnews_centralbanks* — Bank of Japan to raise rates to 31-year high, signal more hikes - TradingView
+
 **Economic calendar in Asia December 18, 2026 - Bank of Japan rate hike expected - investingLive**
 `18 Dec 02:13 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_centralbanks
 
@@ -1881,11 +1927,10 @@ Economic calendar in Asia December 18, 2026 - Bank of Japan rate hike expected i
 
 Micron shares rallied into the report, so a strong set of numbers does not guarantee a higher price, and the call could easily change the first after-hours move. The read-across for Asia centres on fellow memory makers SK Hynix and Samsung Electronics, which carry heavy weight in the Kospi, followed by Japan's chip equipment and memory names in the Nikkei. Steady pricing power at Micron is a supportive signal for all of them.
 
-**Bank of Japan to raise rates to 31-year high, signal more hikes - Centre Daily Times**
-`18 Dec 02:02 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_centralbanks · **2 feeds mein**
+**Bank of Japan to raise rates to 31-year high, signal more hikes - Tacoma News Tribune**
+`18 Dec 02:02 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_centralbanks
 
-Bank of Japan to raise rates to 31-year high, signal more hikes Centre Daily Times
-  - `18 Dec 02:00` *gnews_centralbanks* — Bank of Japan to raise rates to 31-year high, signal more hikes - TradingView
+Bank of Japan to raise rates to 31-year high, signal more hikes Tacoma News Tribune
 
 **Japan's megabanks near stablecoin trading approval: Report**
 `18 Dec 01:55 PKT` · pehli baar dekhi `18 Dec 04:33` · cointelegraph
@@ -2060,9 +2105,10 @@ The kiwi's fall shows traders responding first to the growth miss rather than th
 International oil prices jump 4% following attack on 8 oil tankers… supply concerns reignited 재경일보
 
 **Crude Prices Sharply Higher on Middle East Supply Concerns - Nasdaq**
-`18 Dec 02:49 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_geopolitics
+`18 Dec 02:49 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_geopolitics · **2 feeds mein**
 
 Crude Prices Sharply Higher on Middle East Supply Concerns Nasdaq
+  - `18 Dec 01:13` *gnews_geopolitics* — Crude Prices Sharply Higher on Middle East Supply Concerns - TradingView
 
 **US discusses supplying oil to China for refining — The National - UA.NEWS**
 `18 Dec 02:44 PKT` · pehli baar dekhi `18 Dec 04:33` · gnews_geopolitics
@@ -2140,6 +2186,11 @@ Crude Prices Soar as Iranian Attacks Threaten Middle Eastern Oil Exports Barchar
 
 Global coal demand growth is expected to flatline after this year's increase to record highs, but India will still be an increasingly important source of demand growth by 2031, with coal demand set to top 1.6 billion tons by 2031, up by nearly 20% from current levels, the International Energy Agency (IEA) said in its annual Coal 2026 report on Thursday. This year India is poised to see the largest growth by volume among major consumers, with demand rising by 7%, the agency said.
 
+**Oil Prices Jump Over 3% as Iran Tanker Attacks Renew Supply Concerns - Markets.com**
+`17 Dec 21:03 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_geopolitics
+
+Oil Prices Jump Over 3% as Iran Tanker Attacks Renew Supply Concerns Markets.com
+
 **What could Iran's 'new phase' for the Strait of Hormuz look like?**
 `17 Dec 20:43 PKT` · pehli baar dekhi `18 Dec 01:01` · aljazeera
 
@@ -2154,6 +2205,11 @@ Chinese and U.S. officials will continue to work toward extending the trade truc
 `17 Dec 20:26 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_geopolitics
 
 Oil bulls return as Iran attacks, US stock draw lift crude Businessamlive
+
+**China Reached Deal With Houthis On Safe Passage For Oil Tankers - Report - i24NEWS**
+`17 Dec 20:06 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_geopolitics
+
+China Reached Deal With Houthis On Safe Passage For Oil Tankers - Report i24NEWS
 
 **Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange**
 `17 Dec 20:00 PKT` · pehli baar dekhi `17 Dec 20:43` · oilprice
@@ -2467,6 +2523,11 @@ Oil prices surge 3% as Iran escalates attacks on Middle East tankers Crypto Brie
 
 Why Is Bitcoin Going Up? Bank of England Holds Rates at 4% Bitcoin Foundation
 
+**Bond investors weigh El Niño's impact on inflation and borrowing costs - Crypto Briefing**
+`17 Dec 20:47 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_fed
+
+Bond investors weigh El Niño's impact on inflation and borrowing costs Crypto Briefing
+
 **ICBA Urges Fed To Reject Crypto.com-Affiliated Bank's Master Account Request - CU Today**
 `17 Dec 19:25 PKT` · pehli baar dekhi `18 Dec 01:01` · gnews_fed
 
@@ -2774,7 +2835,7 @@ How the Iran War Oil and Gas Supply Shock Compares with Past Disruptions EnergyN
 
 Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive rally, pushing the U.S. dollar to its highest level since Trump announced tariffs. 富途牛牛
 
-### BINA TAG (280)
+### BINA TAG (289)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2828,6 +2889,7 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 23:30` **mining_com** — Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender
 - `17 Dec 23:28` **aljazeera** — 'We want life': Tunisians rally against Saied on uprising anniversary
 - `17 Dec 23:27` **kitco_general** — US receives first direct bulk copper shipment from Angola - Kitco
+- `17 Dec 23:26` **kitco_general** — MINING:::MINING News - Kitco
 - `17 Dec 23:18` **kitco_general** — Europe's aluminum industry urges LME to investigate whether traders are behind squeeze - Kitco
 - `17 Dec 23:17` **aljazeera** — Qatar grant aims to ease Gaza's fuel crisis
 - `17 Dec 23:10` **kitco_general** — TAG: Dow Jones Industrial Average futures - Kitco
@@ -2850,9 +2912,11 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 21:30` **kitco_general** — Videos - Kitco
 - `17 Dec 21:28` **mw_topstories** — Why AMD and Broadcom are among Wells Fargo's top chip stocks for next year — but Micron isn't
 - `17 Dec 21:27` **aljazeera** — Democrats vow to override Trump's veto of Epstein files bill
+- `17 Dec 21:22` **gnews_fed** — US Federal Reserve Board Governor Delivers Speech On Nonbank Financial Intermediation - Legal 500
 - `17 Dec 21:20` **gnews_fed** — Federal Reserve Ends Enforcement Action Against Peoples-Marion Bancorp and Peoples Bank - Mirage News
 - `17 Dec 21:16` **aljazeera** — Former Kosovo prime minister slaps lawmaker in parliament
 - `17 Dec 21:11` **mw_topstories** — Why the E.U. just fined TikTok $2 billion for acting like a 'slot machine' — and ordered it to kill infinite scroll
+- `17 Dec 20:54` **gnews_fed** — US Federal Reserve Board Proposes Stricter Regulatory Requirements On Firms Engaging In Physical Commodity Activities - Legal 500
 - `17 Dec 20:41` **kitco_general** — S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Kitco
 - `17 Dec 20:38` **investinglive** — US House votes to override Trump's Epstein files veto
 - `17 Dec 20:35` **wsj_world** — U.K.'s Burnham Plans to Abolish 700-Year-Old House of Lords
@@ -2887,9 +2951,11 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 18:54` **gnews_fed** — Federal Reserve Bank Of New York President Delivers Opening Remarks At Conference On Culture Within The Financial Services Industry - Legal 500
 - `17 Dec 18:53` **mining_com** — Codelco rules out closing Chuquicamata copper complex
 - `17 Dec 18:40` **kitco_general** — TSX futures rise on gains across commodities - Kitco
+- `17 Dec 18:40` **gnews_fed** — US Federal Reserve Board Governor Delivers Remarks On Distributed Ledger Technology - Legal 500
 - `17 Dec 18:35` **bbc_business** — Staff and customers relieved budget retailer Poundland saved
 - `17 Dec 18:34` **gnews_centralbanks** — European Central Bank raises interest rates, as widely expected - Belga Share
 - `17 Dec 18:33` **mining_com** — Chile charges Anglo American over Los Bronces discharges
+- `17 Dec 18:20` **gnews_fed** — US Federal Reserve Board Releases Global Indicator Amounts For G-SIB Surcharge Calculation - Legal 500
 - `17 Dec 18:20` **aljazeera** — EU announces record $2bn fine against TikTok for 'addictive design'
 - `17 Dec 18:16` **gnews_centralbanks** — Monetary policy decisions - European Central Bank
 - `17 Dec 18:07` **aljazeera** — Indigenous leader Chief Raoni laid to rest in the Amazon forest
@@ -2904,7 +2970,10 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 17:30` **wsj_markets** — Tech, Media & Telecom Roundup: Market Talk
 - `17 Dec 17:27` **aljazeera** — 'Streets on fire': Political violence grips Israel for another night
 - `17 Dec 17:25` **aljazeera** — Why have Belgian police raided property linked to DRC President Tshisekedi?
+- `17 Dec 17:21` **gnews_fed** — US Federal Reserve Board Proposal Requiring Banking Organizations To Include Legal Entity Identifiers On Reporting Documents - Legal 500
+- `17 Dec 17:16` **gnews_fed** — Federal Reserve Board Releases Results Of Comprehensive Capital Analysis And Review - Legal 500
 - `17 Dec 17:15` **wsj_markets** — Auto & Transport Roundup: Market Talk
+- `17 Dec 17:11` **gnews_fed** — US Board Of Governors Of The Federal Reserve System And US Federal Deposit Insurance Corporation Grant Extension To Four Foreign Banking Organizations For Submission Of Their US Resolution Plans - Legal 500
 - `17 Dec 17:10` **gnews_fed** — A controversial recession indicator is flashing - Axios
 - `17 Dec 17:10` **mining_com** — Antofagasta nears start-up at $4.4 billion Centinela expansion
 - `17 Dec 16:56` **aljazeera** — Will the 'mother of all deals' solve all tensions between the EU and India?
@@ -2913,6 +2982,7 @@ Expectations of Federal Reserve rate hikes have fueled an eight-week consecutive
 - `17 Dec 16:42` **aljazeera** — Oscars shortlists film 'tribute' to Hind Rajab, all Gaza's children
 - `17 Dec 16:39` **cointelegraph** — Solana co-founder eyes quantum-resistant block finality in Q1 2027
 - `17 Dec 16:33` **gnews_fed** — Financial Market Utilities: Federal Reserve Proposes Rule on Accounts at Reserve Banks - Legal 500
+- `17 Dec 16:31` **gnews_fed** — US Chamber Of Commerce's Center For Capital Markets Competitiveness Writes Letter To Federal Reserve Board Regarding Proposed Repeal Of Merchant Banking Authority - Legal 500
 - `17 Dec 16:16` **wsj_markets** — We're Watching the Wrong Stock Market Target
 - `17 Dec 15:58` **aljazeera** — Police search Spain's Vox party offices as part of EU probe into fraud
 - `17 Dec 15:49` **aljazeera** — DR Congo hits back over Belgian probe into President Tshisekedi's family
@@ -3075,51 +3145,49 @@ investing_news (19)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 15 | 10 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 5 | 15 | 0 | 0.0 |
-| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.5 |
-| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 13.1 |
-| wsj_economy | OK | 36 | 10 | 1 | 9 | 26 | 0.0 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 98.3 |
-| kitco_general | OK | 35 | 35 | 0 | 35 | 0 | 0.2 |
-| gnews_fed | OK | 100 | 100 | 19 | 81 | 0 | 0.0 |
-| gnews_geopolitics | OK | 50 | 50 | 7 | 43 | 0 | 0.0 |
-| gnews_centralbanks | OK | 100 | 100 | 20 | 80 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 8.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.5 |
-| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.5 |
-| boe_news | OK | 50 | 4 | 0 | 4 | 46 | 0.5 |
-| boj_whatsnew | OK | 43 | 2 | 0 | 2 | 41 | 0.8 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 7.9 |
-| mining_com | OK | 36 | 13 | 1 | 12 | 23 | 0.2 |
-| oilprice | OK | 15 | 15 | 2 | 13 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 52 | 26 | 3 | 23 | 26 | 0.0 |
-| aljazeera | OK | 25 | 25 | 11 | 14 | 0 | 0.0 |
-| snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 8.7 |
-| eia_energy | OK | 19 | 1 | 0 | 1 | 18 | 0.5 |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 7.6 |
-| wsj_world | OK | 72 | 22 | 2 | 20 | 50 | 0.0 |
-| wsj_markets | OK | 61 | 32 | 9 | 23 | 29 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 18 | 2 | 0 | 0.0 |
+| marketpulse | OK | 3 | 1 | 1 | 0 | 2 | 0.2 |
+| instaforex | STALE | 25 | 0 | 0 | 0 | 25 | 10.7 |
+| wsj_economy | OK | 36 | 11 | 2 | 9 | 25 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 98.6 |
+| kitco_general | OK | 32 | 32 | 2 | 30 | 0 | 0.3 |
+| gnews_fed | OK | 100 | 100 | 38 | 62 | 0 | 0.0 |
+| gnews_geopolitics | OK | 57 | 57 | 17 | 40 | 0 | 0.0 |
+| gnews_centralbanks | OK | 100 | 100 | 57 | 43 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 8.6 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.8 |
+| boe_news | OK | 50 | 4 | 0 | 4 | 46 | 0.7 |
+| boj_whatsnew | OK | 45 | 5 | 3 | 2 | 40 | 0.2 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 8.1 |
+| mining_com | OK | 36 | 13 | 0 | 13 | 23 | 0.4 |
+| oilprice | OK | 15 | 15 | 3 | 12 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| ing_think | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| bbc_business | OK | 49 | 28 | 4 | 24 | 21 | 0.0 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 1 | 1 | 18 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 9.0 |
+| eia_energy | OK | 19 | 1 | 0 | 1 | 18 | 0.8 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 7.8 |
+| wsj_world | OK | 72 | 22 | 0 | 22 | 50 | 0.3 |
+| wsj_markets | OK | 61 | 32 | 1 | 31 | 29 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 21 | 2 | 19 | 9 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 23 | 2 | 21 | 7 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- marketpulse — STALE, cadence 2d, magar 7d purana
-- instaforex — STALE, cadence 1d, magar 13d purana
-- cme_risk_management — STALE, cadence 10d, magar 98d purana
-- ing_think — FAIL, ConnectTimeout
+- instaforex — STALE, cadence 1d, magar 11d purana
+- cme_risk_management — STALE, cadence 10d, magar 99d purana
 - yahoo_finance — FAIL, HTTP 404
