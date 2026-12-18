@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "18 Dec 2026 06:43",
+  "generated_pkt": "18 Dec 2026 16:30",
   "trading_day": "2026-12-18",
   "feed_sources": {
     "thisweek": "live"
@@ -1508,9 +1508,9 @@
       "previous": "<1.25%",
       "url": "https://www.forexfactory.com/calendar/641-jn-boj-policy-rate",
       "all_day": false,
-      "utc": "2026-12-18T03:30Z",
-      "pkt": "18 Dec 08:30",
-      "pkt_iso": "2026-12-18T08:30:00+05:00",
+      "utc": "2026-12-18T02:53Z",
+      "pkt": "18 Dec 07:53",
+      "pkt_iso": "2026-12-18T07:53:00+05:00",
       "trading_day": "2026-12-18"
     },
     {
@@ -1521,9 +1521,9 @@
       "previous": "",
       "url": "https://www.forexfactory.com/calendar/371-jn-monetary-policy-statement",
       "all_day": false,
-      "utc": "2026-12-18T03:30Z",
-      "pkt": "18 Dec 08:30",
-      "pkt_iso": "2026-12-18T08:30:00+05:00",
+      "utc": "2026-12-18T02:53Z",
+      "pkt": "18 Dec 07:53",
+      "pkt_iso": "2026-12-18T07:53:00+05:00",
       "trading_day": "2026-12-18"
     },
     {
