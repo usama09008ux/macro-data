@@ -1,6 +1,6 @@
 # Calendar — Trading Day 18 Dec 2026
 
-- Banaya gaya: **18 Dec 2026 22:09 PKT**
+- Banaya gaya: **19 Dec 2026 01:54 PKT**
 - Trading day: **18 Dec 03:00 -> 19 Dec 02:59 PKT**
 - Feed: thisweek=live
 
