@@ -1,6 +1,6 @@
 # Calendar — Trading Day 18 Dec 2026
 
-- Banaya gaya: **18 Dec 2026 16:30 PKT**
+- Banaya gaya: **18 Dec 2026 22:09 PKT**
 - Trading day: **18 Dec 03:00 -> 19 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -10,17 +10,7 @@
 
 ## Aane wale 24 ghante
 
-| Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
-|---|---|---|---|---|---|
-| 18:30 | CAD | low | Core Retail Sales m/m | -1.1% | 1.0% |
-| 18:30 | CAD | low | Retail Sales m/m | -1.4% | 0.8% |
-| 18:30 | USD | low | Current Account | -328B | -246B |
-| 19:00 | EUR | low | Belgian NBB Business Climate | -14.1 | -14.7 |
-| 20:00 | USD | MED | Revised UoM Consumer Sentiment | 55.8 | 55.7 |
-| 20:00 | USD | MED | Revised UoM Inflation Expectations | - | 3.5% |
-| 20:00 | USD | low | CB Leading Index m/m | -0.1% | -0.3% |
-
-*Agle 24 ghante mein koi HIGH impact event nahi.*
+*Agle 24 ghante mein kuch nahi.*
 
 ---
 
@@ -34,5 +24,10 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 18 Dec 20:00 | US UMich final December consumer sentiment | 56.4 | 55.7 | +0.70 (+1%) | upar |
+| 18 Dec 18:30 | Canada October retail sales | -1.0% | -1.5% | +0.50pp (+33%) | upar |
 
