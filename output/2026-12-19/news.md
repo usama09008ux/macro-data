@@ -1,9 +1,9 @@
 # News Pack — Trading Day 19 Dec 2026
 
 - Trading day: **19 Dec 03:00 -> 20 Dec 02:59 PKT**
-- Aakhri update: **19 Dec 23:52 PKT**
-- Kul khabrein: **340**
-- Feeds: 33/39 OK
+- Aakhri update: **20 Dec 02:52 PKT**
+- Kul khabrein: **396**
+- Feeds: 34/39 OK
 
 ---
 
@@ -18,6 +18,23 @@ Canada October retail sales -1.0% vs -1.5% expected Williams says policy needs t
 
 ### GOLD
 
+**Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds**
+`20 Dec 01:54 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery FinanceFeeds
+
+**How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai**
+`19 Dec 21:34 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed · **3 feeds mein**
+
+How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu LiveChennai
+  - `19 Dec 12:39` *gnews_fed* — How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai
+  - `19 Dec 07:37` *gnews_fed* — How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai
+
+**The Fed Is Fighting Inflation With One Hand and Fueling It With the Other - Gold Eagle**
+`19 Dec 19:55 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+The Fed Is Fighting Inflation With One Hand and Fueling It With the Other Gold Eagle
+
 **Trump Family's Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine**
 `19 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 19:40` · wsj_world
 
@@ -28,38 +45,61 @@ A mining firm alleges the Trump administration is favoring a company linked to a
 
 Gold investors face fresh uncertainty as rate outlook overshadows demand prospects Businessamlive
 
+**Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai**
+`19 Dec 15:46 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed · **2 feeds mein**
+
+Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? LiveChennai
+  - `19 Dec 12:01` *gnews_fed* — Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai
+
 **Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai**
-`19 Dec 14:47 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **2 feeds mein**
+`19 Dec 14:47 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **3 feeds mein**
 
 Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai
+  - `19 Dec 08:30` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
   - `19 Dec 05:35` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
+
+**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
+`19 Dec 14:22 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed · **4 feeds mein**
+
+Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
+  - `19 Dec 07:24` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
+  - `19 Dec 04:43` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
+  - `19 Dec 03:18` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
+
+**Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 - LiveChennai**
+`19 Dec 13:27 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 LiveChennai
 
 **Amid the rubble, Gaza's 'red gold' strawberries grow again**
 `19 Dec 13:11 PKT` · pehli baar dekhi `19 Dec 13:37` · aljazeera
 
 Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.
 
-**How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai**
-`19 Dec 12:39 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **2 feeds mein**
+**US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai**
+`19 Dec 12:29 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
 
-How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu LiveChennai
-  - `19 Dec 07:37` *gnews_fed* — How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai
-
-**Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai**
-`19 Dec 12:01 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
-
-Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? LiveChennai
+US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets LiveChennai
 
 **Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? - Livemint**
 `19 Dec 11:56 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
 
 Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? Livemint
 
-**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
-`19 Dec 07:24 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_fed · **2 feeds mein**
+**Gold set for second weekly fall as hawkish Fed keeps investors wary - The Economic Times**
+`19 Dec 09:09 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
 
-Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
-  - `19 Dec 04:43` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
+Gold set for second weekly fall as hawkish Fed keeps investors wary The Economic Times
+
+**Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates - LiveChennai**
+`19 Dec 08:14 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates LiveChennai
+
+**Should You Buy Gold Now or Wait? Major Twist Expected in Gold Prices - LiveChennai**
+`19 Dec 06:46 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Should You Buy Gold Now or Wait? Major Twist Expected in Gold Prices LiveChennai
 
 **Speculators Add to Bullish Silver Bets as Net Longs Edge Higher in U.S. Futures Market**
 `19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
@@ -83,6 +123,16 @@ Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – 
 
 ### USD
 
+**Trump Suggests He Wants to Try Again to Fire Fed's Cook - Political Wire**
+`20 Dec 00:20 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Trump Suggests He Wants to Try Again to Fire Fed's Cook Political Wire
+
+**If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool**
+`20 Dec 00:15 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make The Motley Fool
+
 **The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Motley Fool**
 `19 Dec 22:46 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
 
@@ -98,6 +148,11 @@ Trump Says He'd "Like To" Fire Lisa Cook, the Fed's Rate-Hike Hawk 24/7 Wall St.
 
 Federal Reserve Reform Act Would Open Regional Fed Banks to FOIA CoinGabbar
 
+**S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - www.stonex.com**
+`19 Dec 21:19 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline www.stonex.com
+
 **The economy is beset by high inflation and an AI backlash. Will the new year be better?**
 `19 Dec 19:00 PKT` · pehli baar dekhi `19 Dec 19:40` · mw_topstories
 
@@ -107,6 +162,11 @@ High inflation, rising interest rates and AI anxiety pose obstacles to growth
 `19 Dec 18:25 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_fed
 
 AI Boosts Productivity but Fails to Tame Inflation? Fed Raises 2027 Core PCE Forecast to 2.7% BigGo Finance
+
+**Fed rate hike raises borrowing costs for households with variable-rate debt - JournalArta**
+`19 Dec 18:14 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Fed rate hike raises borrowing costs for households with variable-rate debt JournalArta
 
 **Fed's Beth Hammack signals more rate hikes in 2027: What it could mean for job market - The Financial Express**
 `19 Dec 16:52 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_fed
@@ -128,10 +188,17 @@ Trump says he wants Fed Governor Lisa Cook out as Hassett prepares removal repor
 
 Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster (Editorial) Boulder Daily Camera
 
+**Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027 - Livemint**
+`19 Dec 15:36 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027 Livemint
+
 **US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai**
-`19 Dec 15:26 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **2 feeds mein**
+`19 Dec 15:26 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **4 feeds mein**
 
 US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets LiveChennai
+  - `19 Dec 07:29` *gnews_fed* — US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai
+  - `19 Dec 06:14` *gnews_fed* — US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai
   - `19 Dec 06:10` *gnews_fed* — US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai
 
 **Stocks and Yields Bounce, Dollar Climbs, Gold and Bitcoin Sit Out — What Will January Bring?**
@@ -148,6 +215,11 @@ This week's sharp reversals came without a fundamental turning point: the S&#038
 `19 Dec 12:10 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
 
 Trump Renews Attack on Fed Governor Lisa Cook, Calls Her 'Incompetent' | Trump Vs US Federal Reserve Livemint
+
+**Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer - AFP.com**
+`19 Dec 11:54 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer AFP.com
 
 **CBO now expects the Fed to keep hiking into 2027 while job growth nearly stalls - Startup Fortune**
 `19 Dec 09:56 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
@@ -351,6 +423,11 @@ Trade Republic Passes On Full ECB Rate Hike – 2.75 Percent From December 23 Bi
 
 CFTC data released on 18 December 2026 show a modest easing in bearish sentiment toward the euro, as speculative net short positions in EUR futures narrowed from -82.5K to -80.3K contracts in the latest reporting period. The shift indicates that while market participants remain broadly negative on the single currency, some traders have begun to pare back their downside exposure.
 
+**European shares gain as investors digest ECB rate decision - The Business Times**
+`19 Dec 05:33 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_centralbanks
+
+European shares gain as investors digest ECB rate decision The Business Times
+
 **Euro gives up ECB rate rise gains after just one day - www.tmgm.com**
 `19 Dec 03:43 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_centralbanks
 
@@ -372,9 +449,10 @@ Why did the euro's gains from the ECB rate rise last just a single day? www.tmgm
 Euro keeps its gain from the ECB rate rise for a single day FXStreet
 
 **ECB lifts deposit rate to 2.75%, says outlook uncertain - https://www.indiagazette.com/**
-`19 Dec 03:08 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_centralbanks
+`19 Dec 03:08 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_centralbanks · **2 feeds mein**
 
 ECB lifts deposit rate to 2.75%, says outlook uncertain https://www.indiagazette.com/
+  - `19 Dec 03:08` *gnews_centralbanks* — ECB lifts deposit rate to 2.75%, says outlook uncertain - www.irishsun.com
 
 ### GBP
 
@@ -420,6 +498,11 @@ According to the latest Commitments of Traders data released on 18 December 2026
 Bank of England's Mann favours early rate hikes to see off inflation risks By Reuters Investing.com
 
 ### JPY
+
+**Bank of Japan rate hike: What $100 bought in yen on December 18 + Video - آسیانیوز ایران**
+`19 Dec 23:44 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_centralbanks
+
+Bank of Japan rate hike: What $100 bought in yen on December 18 + Video آسیانیوز ایران
 
 **USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes - Equiti Global**
 `19 Dec 21:37 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_centralbanks
@@ -516,6 +599,11 @@ Speculative positioning on the Japanese yen has pulled back markedly, according 
 
 Bank of Japan joins ECB in raising rates as BoE stands pat Daily Voice Of Asia
 
+**Bank of Japan raises rates to 31yrhigh to counter inflation - The Financial Express**
+`19 Dec 05:33 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_centralbanks
+
+Bank of Japan raises rates to 31yrhigh to counter inflation The Financial Express
+
 **Nikkei 225 Today: Tokyo Jumps 1.20% to 60,482.35 as the Bank of Japan Lifts Rates to a 31-Year High and Chip Stocks Rally - BBN Times**
 `19 Dec 04:15 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_centralbanks
 
@@ -606,6 +694,11 @@ Speculative positioning in the New Zealand dollar showed a modest improvement, a
 
 ### OIL
 
+**MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further**
+`20 Dec 01:00 PKT` · pehli baar dekhi `20 Dec 02:52` · oilprice
+
+The Trump administration's goal to "produce lasting American dominance in the global nuclear energy market" faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – nearly all of which comes from overseas.
+
 **Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.**
 `19 Dec 23:25 PKT` · pehli baar dekhi `19 Dec 23:52` · investing_news
 
@@ -683,6 +776,11 @@ Two Indian companies bear the brunt of US crackdown on Iranian oil trade ET Now
 
 Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN
 
+**America's major action against Iran's oil network, two Indian companies and several foreign firms... - The Uttam Hindu**
+`19 Dec 09:24 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_geopolitics
+
+America's major action against Iran's oil network, two Indian companies and several foreign firms... The Uttam Hindu
+
 **Iranian Attacks on Tankers Raise Global Oil Price Concerns - Realnews Magazine**
 `19 Dec 07:35 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
 
@@ -736,6 +834,11 @@ Oil Jumps 5% as Iran Escalates Attacks on Gulf Shipping EnergyNow.com
 
 Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock EnergyNow.com
 
+**Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil - EnergyNow.com**
+`19 Dec 03:33 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_geopolitics
+
+Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil EnergyNow.com
+
 **Iraq Reduces Oil Output, More Cuts to Come if Hormuz Disruptions Persist, Iraqi Oil Officials Say - EnergyNow.com**
 `19 Dec 03:30 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
 
@@ -773,6 +876,14 @@ World Faces Largest-Ever Oil Supply Disruption on Middle East War, IEA Says Ener
 
 ### CRYPTO
 
+**Solana gains with US Federal Reserve rate expectations in focus as crypto liquidity tightens - Traders Union**
+`20 Dec 00:32 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
+
+Solana gains with US Federal Reserve rate expectations in focus as crypto liquidity tightens Traders Union
+
+**Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten**
+`20 Dec 00:13 PKT` · pehli baar dekhi `20 Dec 02:52` · investing_news
+
 **Ethereum Climbs 10% In Bullish Trade**
 `19 Dec 07:05 PKT` · pehli baar dekhi `19 Dec 07:39` · investing_news
 
@@ -794,6 +905,22 @@ The crypto exchange warned that attempted transactions involving sanctioned enti
 Argentina's trade surplus eased in November 2026, as the country's positive trade balance slipped from its October peak. According to data updated on 18 December 2026, the trade balance stood at 3,259 million dollars in November, down from 3,443 million dollars recorded in October 2026.
 
 ### RISK
+
+**Russia stocks lower at close of trade; MOEX Russia Index unchanged**
+`20 Dec 02:20 PKT` · pehli baar dekhi `20 Dec 02:52` · investing_news
+
+**Iran relies on gold for trade amid US sanctions - Chosunbiz**
+`20 Dec 02:00 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_geopolitics
+
+Iran relies on gold for trade amid US sanctions Chosunbiz
+
+**Cuba's leader warns of 'hell on earth' if attacked as tensions with US rise**
+`20 Dec 01:56 PKT` · pehli baar dekhi `20 Dec 02:52` · aljazeera
+
+Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
+
+**U.S. intel links Russia's GRU to deadly Serbia factory blasts - report**
+`19 Dec 23:44 PKT` · pehli baar dekhi `20 Dec 02:52` · investing_news
 
 **Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks**
 `19 Dec 19:12 PKT` · pehli baar dekhi `19 Dec 19:40` · investing_commodities
@@ -911,6 +1038,11 @@ Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? E
 
 Iraqi militia leader vows to defend Tehran amid Baghdad's push to disarm factions Iran International
 
+**US Treasury Secretary Bessent Says Oil Market Well Supplied Amid Iran War - EnergyNow.com**
+`19 Dec 03:52 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_geopolitics
+
+US Treasury Secretary Bessent Says Oil Market Well Supplied Amid Iran War EnergyNow.com
+
 **Cuba's GDP collapses, US imposes new sanctions: What we know**
 `19 Dec 03:43 PKT` · pehli baar dekhi `19 Dec 04:35` · aljazeera
 
@@ -936,10 +1068,25 @@ Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Es
 
 China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 
-### BINA TAG (128)
+### BINA TAG (149)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `20 Dec 02:28` **investing_news** — Trump says documents to be released in weeks, extends task force to Jan. 28
+- `20 Dec 02:10` **aljazeera** — Three survivors rescued after US boat strike in Pacific
+- `20 Dec 02:01` **investing_news** — Grace Meng reports Alphabet purchases in custody accounts
+- `20 Dec 01:52` **aljazeera** — Israel imposes sweeping movement restrictions across West Bank
+- `20 Dec 01:33` **investing_news** — Melania Trump hits back at Massie over Epstein files claims, demands proof
+- `20 Dec 01:24` **aljazeera** — Spain's rail operator hit by cyberattack, compromising personal data
+- `20 Dec 01:02` **aljazeera** — Houthis claim strikes on Saudi power stations, urge port evacuations
+- `20 Dec 01:00` **aljazeera** — Spotify Wrapped: How much does it know about you?
+- `20 Dec 00:53` **aljazeera** — Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace
+- `20 Dec 00:52` **aljazeera** — Why does London say Wallahi?
+- `20 Dec 00:46` **investing_news** — Vietjet to take 14 new planes including first A330neo jets
+- `20 Dec 00:33` **aljazeera** — Why Nigeria's battleground state is split ahead of January elections
+- `20 Dec 00:31` **mw_topstories** — My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?
+- `20 Dec 00:28` **aljazeera** — Jerusalem's Latin Patriarch visits Gaza City
+- `20 Dec 00:06` **investing_news** — Alphabet purchases by Grace Meng reported in custody accounts
 - `19 Dec 23:32` **wsj_world** — Three People Rescued After U.S. Strike on Suspected Drug Boat
 - `19 Dec 23:04` **aljazeera** — China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy
 - `19 Dec 22:52` **aljazeera** — As the US slashes food aid, charities in its capital struggle to keep up
@@ -971,10 +1118,12 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 17:34` **investing_news** — 2027 outlook: Why economic resilience could once again surprise investors
 - `19 Dec 17:30` **mw_topstories** — Democrats will soon take control of Congress. Here are 3 stocks that could benefit.
 - `19 Dec 17:27` **aljazeera** — Nepal, Syria want 'accountability' after Israeli strike killed peacekeepers
+- `19 Dec 17:16` **gnews_fed** — The Best of Times, the Worst of Times—a Tale of Two Generations - The Heritage Foundation
 - `19 Dec 16:55` **aljazeera** — Mourinho rules out Endrick exit from Real Madrid amid game time concerns
 - `19 Dec 16:46` **gnews_fed** — When Is Presidents Day 2027? Monday, February 15, a Federal Holiday - Digital Boom
 - `19 Dec 16:30` **aljazeera** — Why is the world fighting over AI chips?
 - `19 Dec 16:20` **aljazeera** — UNIFIL's 48 years in Lebanon: A history of the UN's deadliest mission
+- `19 Dec 16:20` **gnews_fed** — Federal Reserve Bank Of New York Report Assesses Impact Of Supervisory Guidance On Leveraged Lending - Legal 500
 - `19 Dec 16:08` **aljazeera** — What is the scale of Israel's 'operation' in the occupied West Bank?
 - `19 Dec 16:03` **aljazeera** — Proposed $7bn US weapons deal for Israel: What we know
 - `19 Dec 16:00` **aljazeera** — India's food safety crisis: A growing threat to public health
@@ -987,6 +1136,7 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 13:55` **aljazeera** — Trump threatens to pull US troops from South Korea over trade deficit
 - `19 Dec 13:53` **aljazeera** — 'We need justice': Families mourn Nepali soldiers killed by Israel in Syria
 - `19 Dec 13:41` **aljazeera** — Israel launches large-scale 'military operation' in occupied West Bank
+- `19 Dec 13:39` **gnews_fed** — Federal Reserve raises interest rates in unanimous decision - Daily Mail
 - `19 Dec 13:31` **aljazeera** — Israeli army shuts roads, tightens restrictions across occupied West Bank
 - `19 Dec 13:24` **investing_news** — Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls
 - `19 Dec 13:24` **investing_news** — Young people fear AI is taking their jobs. Mounting evidence suggests they're right
@@ -1003,6 +1153,7 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 11:52` **aljazeera** — 'My son struggles to breathe': Sudan's displaced face medicine shortages
 - `19 Dec 11:39` **bbc_business** — What's your total Christmas present spend?
 - `19 Dec 11:32` **aljazeera** — Hull City under investigation by regulator over stadium security disclosure
+- `19 Dec 11:30` **gnews_fed** — Firms' rate of investment rose and fell less markedly due to changing U.S. monetary policies enacted by the Federal Reserve - Equitable Growth
 - `19 Dec 10:45` **aljazeera** — MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
 - `19 Dec 10:22` **aljazeera** — 'Shielding families from collapse': Yemeni women take on low-paid jobs
 - `19 Dec 10:20` **aljazeera** — Hegseth casts himself apart from 'boring' conservatives
@@ -1037,12 +1188,14 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 06:00` **wsj_world** — U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana
 - `19 Dec 05:52` **aljazeera** — Trump threatens to pull US troops in meeting with South Korean leader
 - `19 Dec 05:43` **aljazeera** — Chile firefighters, forestry workers get long jail terms for fatal arson
+- `19 Dec 05:40` **gnews_centralbanks** — Global central banks enter 2027 tackling further hikes in rates | Gulf Today - newspaper - Magzter
 - `19 Dec 05:30` **gnews_fed** — Hill, financial experts meet in Little Rock to look at AI's impact on banks, federal regulators - The Arkansas Democrat-Gazette
 - `19 Dec 05:22` **aljazeera** — Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
 - `19 Dec 05:00` **actionforex** — Summary 12/21 – 12/25
 - `19 Dec 04:54` **aljazeera** — Sara Duterte's impeachment is no victory for Philippine democracy
 - `19 Dec 04:43` **kitco_general** — US biofuels industry scores major win as Senate passes farm bill with year-round E15 - Kitco
 - `19 Dec 04:24` **aljazeera** — Drones hit three ships off Romania, leaving one captain missing
+- `19 Dec 04:19` **kitco_general** — Videos - Kitco
 - `19 Dec 04:14` **gnews_geopolitics** — Shafaq News..Iranian gas supplies to Iraq halted since December 8, source says - شفق نيوز
 - `19 Dec 04:12` **investing_news** — Carlyle Group sets new compensation terms for CEO Harvey Schwartz and launches executive incentive pool
 - `19 Dec 04:12` **mw_topstories** — Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion
@@ -1071,11 +1224,11 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 
 ---
 
-## Shor — 21 khabrein hatai gayin
+## Shor — 22 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (21)
+investing_news (22)
 
 ---
 
@@ -1085,50 +1238,49 @@ investing_news (21)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 0.9 |
+| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 1.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.2 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.3 |
-| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 0.7 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.8 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 0.9 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 0.9 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 0.9 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.0 |
-| kitco_general | OK | 9 | 6 | 0 | 6 | 3 | 0.3 |
-| gnews_fed | OK | 73 | 52 | 19 | 33 | 21 | 0.0 |
-| gnews_geopolitics | OK | 59 | 53 | 15 | 38 | 6 | 0.2 |
-| gnews_centralbanks | OK | 71 | 53 | 16 | 37 | 18 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.1 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.2 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.4 |
-| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 1.6 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 9.5 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.8 |
-| oilprice | OK | 15 | 3 | 2 | 1 | 12 | 0.0 |
-| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.2 |
-| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 49 | 5 | 0 | 5 | 44 | 0.4 |
-| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
+| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.4 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.4 |
+| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 0.8 |
+| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 1.0 |
+| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
+| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.1 |
+| kitco_general | OK | 7 | 6 | 1 | 5 | 1 | 0.4 |
+| gnews_fed | OK | 67 | 66 | 25 | 41 | 1 | 0.0 |
+| gnews_geopolitics | OK | 58 | 55 | 4 | 51 | 3 | 0.0 |
+| gnews_centralbanks | OK | 57 | 57 | 5 | 52 | 0 | 0.1 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.1 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.2 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.3 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.5 |
+| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 1.8 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 9.7 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.0 |
+| oilprice | OK | 15 | 4 | 1 | 3 | 11 | 0.1 |
+| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.3 |
+| ing_think | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| bbc_business | OK | 49 | 5 | 0 | 5 | 44 | 0.5 |
+| aljazeera | OK | 25 | 25 | 10 | 15 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.4 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.5 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.2 |
-| wsj_world | OK | 72 | 5 | 1 | 4 | 67 | 0.0 |
-| wsj_markets | OK | 61 | 5 | 0 | 5 | 56 | 0.8 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.3 |
+| wsj_world | OK | 72 | 5 | 0 | 5 | 67 | 0.1 |
+| wsj_markets | OK | 61 | 5 | 0 | 5 | 56 | 0.9 |
 | investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 1 | 0 | 1 | 29 | 0.9 |
+| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 1 | 0 | 1 | 29 | 1.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 100d purana
-- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
