@@ -1,9 +1,9 @@
 # News Pack — Trading Day 19 Dec 2026
 
 - Trading day: **19 Dec 03:00 -> 20 Dec 02:59 PKT**
-- Aakhri update: **19 Dec 07:39 PKT**
-- Kul khabrein: **78**
-- Feeds: 34/39 OK
+- Aakhri update: **19 Dec 13:37 PKT**
+- Kul khabrein: **151**
+- Feeds: 32/39 OK
 
 ---
 
@@ -18,12 +18,37 @@ Canada October retail sales -1.0% vs -1.5% expected Williams says policy needs t
 
 ### GOLD
 
+**Amid the rubble, Gaza's 'red gold' strawberries grow again**
+`19 Dec 13:11 PKT` · pehli baar dekhi `19 Dec 13:37` · aljazeera
+
+Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.
+
+**Speculators Add to Bullish Silver Bets as Net Longs Edge Higher in U.S. Futures Market**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Speculative interest in silver futures strengthened in the United States, with net long positions rising to 13.5K contracts, up from 12.6K previously, according to the latest Commitments of Traders data. The figures, updated on 18 December 2026, indicate that traders classified as speculators by the CFTC have marginally increased their bullish exposure to the metal. The uptick in net speculative long positions suggests a modest improvement in market sentiment toward silver.
+
+**Speculators Boost Bullish Bets on Gold as CFTC Net Long Positions Climb**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+CFTC data released on 18 December 2026 show that speculative traders have increased their bullish exposure to gold, with net positions rising to 168.6K contracts from a previous level of 160.3K. The latest figures indicate a further build-up in net long positions, suggesting growing confidence or hedging demand in the precious metal among speculative market participants. The uptick in net longs underscores a strengthening positive sentiment toward gold within the futures market.
+
 **Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report - Kitco**
 `19 Dec 03:36 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general
 
 Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report Kitco
 
 ### USD
+
+**Trump Renews Attack on Fed Governor Lisa Cook, Calls Her 'Incompetent' | Trump Vs US Federal Reserve - Livemint**
+`19 Dec 12:10 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+Trump Renews Attack on Fed Governor Lisa Cook, Calls Her 'Incompetent' | Trump Vs US Federal Reserve Livemint
+
+**New York Fed President Cites AI Boom as Inflation Driver, Hints at Additional Tightening - news.sbs.co.kr**
+`19 Dec 06:53 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+New York Fed President Cites AI Boom as Inflation Driver, Hints at Additional Tightening news.sbs.co.kr
 
 **Economics Week Ahead**
 `19 Dec 06:45 PKT` · pehli baar dekhi `19 Dec 07:39` · actionforex
@@ -34,6 +59,11 @@ We expect the November PCE deflator to be flat as lower gasoline prices hold dow
 `19 Dec 05:15 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
 
 Trump suggests he wants to try again to fire Fed's Cook, citing interest rates Politico
+
+**Argentina's Jobless Rate Climbs to 8.3% in Q3 2026, Reversing Previous Quarter's Trend**
+`19 Dec 05:00 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Argentina's unemployment rate rose to 8.3% in the third quarter of 2026, up from 7.9% in the second quarter of the year, according to data updated on 18 December 2026. The increase marks a setback after the modestly lower jobless figure recorded in the previous quarter. The 0.4 percentage point jump suggests that labor market conditions softened over the third quarter, with more people actively seeking work but unable to find employment.
 
 **Bonds Offer A Real Income Buffer Even If The Fed Keeps Hiking, UBS Says - Foreign Policy Journal**
 `19 Dec 04:44 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
@@ -50,6 +80,11 @@ Federal Reserve's Suspension of Dollar Transactions Chokes Libya's Imports and D
 
 Trump Renews Wish to Fire Fed's Lisa Cook With Report Due Soon Bloomberg
 
+**Trump Renews Critique of Fed's Lisa Cook With Report Due Soon - Bloomberg Law News**
+`19 Dec 04:25 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+Trump Renews Critique of Fed's Lisa Cook With Report Due Soon Bloomberg Law News
+
 **NY Fed chief flags further tightening, warns AI boom is stoking inflation - 헤럴드경제**
 `19 Dec 04:15 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
 
@@ -63,6 +98,11 @@ NY Fed chief flags further tightening, warns AI boom is stoking inflation 헤럴
 
 Tenth District Services Activity Increased Further in December Kansas City Fed
 
+**Atlanta Fed Presidential Search Stalls as Board-backed Candidate Quits over Divestment Rules - Briefs Finance**
+`19 Dec 03:38 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+Atlanta Fed Presidential Search Stalls as Board-backed Candidate Quits over Divestment Rules Briefs Finance
+
 **Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck - Kitco**
 `19 Dec 03:32 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general
 
@@ -74,6 +114,21 @@ Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfec
 Trump says he wants Fed's Cook out, as Hassett prepares report The Lufkin Daily News
 
 ### EUR
+
+**UN extends peacekeeping mission in DR Congo for a year**
+`19 Dec 12:17 PKT` · pehli baar dekhi `19 Dec 13:37` · aljazeera
+
+France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.
+
+**Who is David Lisnard, the Cannes mayor shaking up French presidential race?**
+`19 Dec 11:19 PKT` · pehli baar dekhi `19 Dec 13:37` · aljazeera
+
+His pledges to slash public spending and tighten immigration rules are drawing voters from France's traditional right.
+
+**Speculators Trim Bearish Euro Bets as Net Short Positions Narrow Slightly**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+CFTC data released on 18 December 2026 show a modest easing in bearish sentiment toward the euro, as speculative net short positions in EUR futures narrowed from -82.5K to -80.3K contracts in the latest reporting period. The shift indicates that while market participants remain broadly negative on the single currency, some traders have begun to pare back their downside exposure.
 
 **Euro keeps its gain from the ECB rate rise for a single day - FXStreet**
 `19 Dec 03:19 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_centralbanks
@@ -87,7 +142,17 @@ Euro keeps its gain from the ECB rate rise for a single day FXStreet
 
 Merry Christmas and a Happy New Year! Weekly Focus will return on 8 January. One of the surest signs that Christmas is approaching is the flurry of central bank meetings the week before. This week, we saw a softer-than-expected Riksbank on hold, Bank of England on hold in line with our (not markets&#8217;) expectations, and [&#8230;] The post Weekly Focus &#8211; Growth is Moderating Ahead of the New Year appeared first on ActionForex.
 
+**Sterling Bears Trim Bets: CFTC Data Show Slight Easing in Net Short GBP Positions**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+According to the latest Commitments of Traders data released on 18 December 2026, speculative net positions in the British pound (GBP) have shown a modest shift towards reduced bearishness. Net speculative positions moved from -10.7K contracts previously to -10.1K, indicating that short exposure to sterling has been marginally scaled back.
+
 ### JPY
+
+**Speculative Bets on Yen Shrink Sharply as CFTC Net Positions Drop to 4.8K**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Speculative positioning on the Japanese yen has pulled back markedly, according to the latest data on CFTC JPY speculative net positions. The net figure fell from 40.6K previously to 4.8K in the most recent reading, signaling a substantial reduction in speculative exposure to the currency. The updated data, as of 18 December 2026, point to a cooling of market conviction on the yen compared with earlier levels, when positioning was significantly more one-sided.
 
 **Bank of Japan joins ECB in raising rates as BoE stands pat - Daily Voice Of Asia**
 `19 Dec 05:38 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_centralbanks
@@ -104,6 +169,13 @@ Bank of Japan Hikes Rates, Yet Yen Falls; US Stocks Rise for Third Day as Long-T
 
 Bank of Japan Raises Rates Third Time This Year, First Since 1989 Seoul Economic Daily
 
+### CHF
+
+**Speculators Deepen Bearish Bets on Swiss Franc as Net Shorts Edge Lower**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Net speculative positioning in the Swiss franc (CHF) turned slightly more bearish in the latest reporting period, according to CFTC data updated on 18 December 2026. CHF speculative net positions declined from -20.5K to -20.8K, indicating a modest increase in net short exposure. The marginal move further into negative territory suggests that traders are maintaining, and incrementally adding to, expectations against the Swiss currency.
+
 ### CAD
 
 **The Weekly Bottom Line: Consumers Stay Merry as Central Banks Stay Wary**
@@ -116,22 +188,76 @@ Canadian Highlights Canadian inflation cooled sharply in November, falling to 2.
 
 This is our final forward guidance note for 2026, and it starts our review of early Q4 data with next Wednesday's October GDP release. We expect GDP growth edged up 0.1% in October – partially reversing a 0.3% drop in September but below the initial 0.2% advance estimate from Statistics Canada. Manufacturing production showed some [&#8230;] The post Canadian Economy Stabilizes in October, but Q4 Momentum Looks Soft appeared first on ActionForex.
 
+**Speculators Deepen Net Short Bets on Canadian Dollar, CFTC Data Shows**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Speculative traders increased their bearish positions on the Canadian dollar, according to the latest Commitments of Traders data. As of 18 December 2026, CFTC figures show that CAD speculative net positions fell further into negative territory, reaching -126.1K, compared with a previous level of -105.0K. The widening net short position suggests that market participants have grown more pessimistic on the Canadian currency since the last reporting period.
+
 **Canada's commitment to international law stops at Palestine**
 `19 Dec 04:55 PKT` · pehli baar dekhi `19 Dec 07:39` · aljazeera
 
 A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.
 
+### AUD
+
+**Speculators Trim Bearish Bets on Australian Dollar as CFTC Data Shows Mild Short Covering**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+The latest Commitments of Traders data show a modest easing in bearish sentiment toward the Australian dollar, with speculative net positions becoming slightly less negative. According to figures updated on 18 December 2026, CFTC AUD speculative net positions improved to -88.5K from a previous level of -95.8K. While positioning remains firmly in net short territory, the shift suggests some market participants have begun to scale back their pessimism on the currency.
+
+### NZD
+
+**NZD Short Positions Narrow as CFTC Data Signals Slightly Improved Sentiment**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Speculative positioning in the New Zealand dollar showed a modest improvement, according to the latest data on CFTC NZD speculative net positions. The net short stance narrowed from -52.1K contracts previously to -45.9K contracts, based on figures updated on 18 December 2026. While traders remain net short NZD, the reduction in bearish bets suggests a slight shift toward a more constructive outlook on the currency.
+
 ### OIL
+
+**"Iran Has No Military, No Money, and Soon No Oil": Donald Trump - RTV English**
+`19 Dec 13:12 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+"Iran Has No Military, No Money, and Soon No Oil": Donald Trump RTV English
+
+**Oil slips but Middle East tanker attacks reboot risk premium - ET EnergyWorld**
+`19 Dec 12:44 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Oil slips but Middle East tanker attacks reboot risk premium ET EnergyWorld
+
+**Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN**
+`19 Dec 10:01 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN
 
 **Iranian Attacks on Tankers Raise Global Oil Price Concerns - Realnews Magazine**
 `19 Dec 07:35 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
 
 Iranian Attacks on Tankers Raise Global Oil Price Concerns Realnews Magazine
 
+**Speculative Bullish Bets on U.S. Crude Oil Fall as Net Longs Drop to 28.8K**
+`19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Speculative positioning in U.S. crude oil futures eased notably in the latest reporting period, with net long positions falling to 28.8K, down from 41.9K previously, according to CFTC data updated on 18 December 2026. The decline signals a cooling of bullish sentiment among money managers and other speculative traders in the crude oil market.
+
+**U.S. Rig Count Ticks Higher as Energy Activity Edges Up**
+`19 Dec 04:00 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+The U.S. Baker Hughes Total Rig Count rose to 612 on the latest reading, up from 608 previously, signaling a modest pickup in drilling activity across the American energy sector. The updated figure, released on 18 December 2026, suggests that operators are cautiously adding rigs back into service, potentially reflecting improving expectations for demand or more supportive pricing conditions.
+
+**U.S. Oil Rig Count Edges Higher, Signaling Modest Pickup in Drilling Activity**
+`19 Dec 04:00 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+The U.S. Baker Hughes Oil Rig Count rose to 476 on 18 December 2026, up from 472 previously, indicating a modest increase in drilling activity in the United States. The four-rig gain suggests that producers are cautiously adding capacity amid prevailing market conditions. The rig count is widely watched as a barometer of exploration and production momentum in the U.S. oil sector.
+
 **Can Elon Musk Really Launch Millions of Data Centers into Space?**
 `19 Dec 04:00 PKT` · pehli baar dekhi `19 Dec 04:35` · oilprice
 
 Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money will it take to power such a lofty goal? And where will it all come from? Data centers have quickly become the object of bipartisan hatred in the United States. They're sprawling, noisy, ugly, and hike up electricity bills in the communities where they pop up.
+
+**Iranian Oil Exports Fall to Lowest Level in Six Years, Data Shows - EnergyNow.com**
+`19 Dec 03:50 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Iranian Oil Exports Fall to Lowest Level in Six Years, Data Shows EnergyNow.com
 
 **Trump administration maintains oil, gas leasing ban near New Mexico's Chaco Canyon**
 `19 Dec 03:42 PKT` · pehli baar dekhi `19 Dec 04:35` · investing_commodities
@@ -140,6 +266,11 @@ Elon Musk wants to build a million data centers in space by 2040, and the United
 `19 Dec 03:30 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
 
 Iraq Reduces Oil Output, More Cuts to Come if Hormuz Disruptions Persist, Iraqi Oil Officials Say EnergyNow.com
+
+**Iran War: The Strait of Hormuz Oil Shock Is Now Heading West - EnergyNow.com**
+`19 Dec 03:23 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Iran War: The Strait of Hormuz Oil Shock Is Now Heading West EnergyNow.com
 
 **Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq**
 `19 Dec 03:03 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
@@ -161,35 +292,106 @@ Marex Group is diving into corners of finance that big banks won't touch, from l
 
 The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.
 
+### RATES
+
+**Argentina's Trade Surplus Narrows in November as Exports Outpace Imports Less Strongly**
+`19 Dec 05:00 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
+
+Argentina's trade surplus eased in November 2026, as the country's positive trade balance slipped from its October peak. According to data updated on 18 December 2026, the trade balance stood at 3,259 million dollars in November, down from 3,443 million dollars recorded in October 2026.
+
 ### RISK
+
+**Is the Iran War accelerating the End of the Oil Age? - Informed Comment**
+`19 Dec 10:06 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Is the Iran War accelerating the End of the Oil Age? Informed Comment
+
+**LOOKING BEYOND THE STRAIT – Gulf Energy Giants Head Overseas to Hedge Iran War Risks: Bousso - EnergyNow.com**
+`19 Dec 09:23 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+LOOKING BEYOND THE STRAIT – Gulf Energy Giants Head Overseas to Hedge Iran War Risks: Bousso EnergyNow.com
+
+**This 77-Year-Old Granny Fled Russia's Kill Zone on a Prayer and a Robot Ambulance**
+`19 Dec 08:00 PKT` · pehli baar dekhi `19 Dec 13:37` · wsj_world
+
+Ukrainian civilians are struggling to survive in a no man's land swarming with drones. But robots can save humans as well as kill them.
 
 **Russia accuses Ukraine of Black Sea escalation**
 `19 Dec 05:36 PKT` · pehli baar dekhi `19 Dec 07:39` · investing_commodities
+
+**Canada Weighs Options to Boost Oil Supply as Iran War Causes Market Turmoil - EnergyNow**
+`19 Dec 05:09 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Canada Weighs Options to Boost Oil Supply as Iran War Causes Market Turmoil EnergyNow
 
 **Iran war live: Tehran accuses US of arming dissidents, seizes weapons**
 `19 Dec 05:00 PKT` · pehli baar dekhi `19 Dec 07:39` · aljazeera
 
 Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.
 
+**Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? - EnergyNow**
+`19 Dec 04:59 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? EnergyNow
+
 **Cuba's GDP collapses, US imposes new sanctions: What we know**
 `19 Dec 03:43 PKT` · pehli baar dekhi `19 Dec 04:35` · aljazeera
 
 The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
+
+**Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
+`19 Dec 03:41 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
 
 **US government to extend Trump tariff refunds to small importers**
 `19 Dec 03:14 PKT` · pehli baar dekhi `19 Dec 04:35` · aljazeera
 
 Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.
 
-### BINA TAG (38)
+### BINA TAG (73)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `19 Dec 13:24` **investing_news** — Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls
+- `19 Dec 13:24` **investing_news** — Young people fear AI is taking their jobs. Mounting evidence suggests they're right
+- `19 Dec 12:49` **aljazeera** — White House accused of 'bypassing Congress' in $6bn arms sale to Israel
+- `19 Dec 12:49` **investing_news** — What is the revenue and earnings potential for Tesla from FSD EU adoption
+- `19 Dec 12:24` **aljazeera** — Diaz scores to put Bayern back on the winning trail against Bremen
+- `19 Dec 12:20` **bbc_business** — Is it still affordable to study in Bristol?
+- `19 Dec 12:16` **aljazeera** — Thousands of Arab nomads expelled from Niger seek refuge in Nigeria
+- `19 Dec 12:12` **bbc_business** — Flat owners complain about 'unfair' service charges
+- `19 Dec 12:10` **investing_news** — Taiwan's record AI fundraising boom faces growing risks in 2027
+- `19 Dec 12:07` **aljazeera** — 'I just want my son': Families of Indian miners reject compensation offer
+- `19 Dec 11:52` **aljazeera** — 'My son struggles to breathe': Sudan's displaced face medicine shortages
+- `19 Dec 11:39` **bbc_business** — What's your total Christmas present spend?
+- `19 Dec 11:32` **aljazeera** — Hull City under investigation by regulator over stadium security disclosure
+- `19 Dec 10:45` **aljazeera** — MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
+- `19 Dec 10:22` **aljazeera** — 'Shielding families from collapse': Yemeni women take on low-paid jobs
+- `19 Dec 10:20` **aljazeera** — Hegseth casts himself apart from 'boring' conservatives
+- `19 Dec 10:03` **gnews_fed** — अमेरिकी राष्ट्रपति Donald Trump ने एक बार फिर US Federal Reserve की Governor Lisa Cook पर निशाना साधा है। Trump ने Lisa Cook को 'Incompetent' बताते हुए उन्हें पद से हटाने की इच्छा जताई। #DonaldTrump #LisaCook #FederalReserve #USFed #TrumpVsFed #FedGovernor #TrumpSpeech #LisaCookRow - Facebook
+- `19 Dec 09:57` **aljazeera** — Rubio clears way to deport Somali refugees without permanent residence
+- `19 Dec 09:54` **aljazeera** — US judge bars use of Guantanamo to hold immigrants awaiting deportation
+- `19 Dec 09:06` **aljazeera** — Hezbollah supporters launch fireworks toward govt headquarters
+- `19 Dec 08:28` **aljazeera** — UN to appoint caretaker leader after failing to pick new secretary-general
+- `19 Dec 08:16` **aljazeera** — Bolivian teachers clash with police at rally against education reforms
+- `19 Dec 08:06` **aljazeera** — Secret burial sites found in Mexico amid outcry over missing
+- `19 Dec 07:44` **aljazeera** — Philippines' ex-VP Duterte accepts removal, asks followers not to protest
 - `19 Dec 07:06` **investing_news** — Anthropic expands Claude safeguards, to block pretraining research
 - `19 Dec 07:01` **investing_news** — Ciena director Devinder Kumar reports $6,716 stock sale
 - `19 Dec 06:57` **actionforex** — EURAUD Reversed from 1.6650 Resistance
 - `19 Dec 06:56` **actionforex** — Dow Jones Reverses Up from 48000 Support
 - `19 Dec 06:34` **aljazeera** — Belgian inmates stage prison break worthy of cinema
+- `19 Dec 06:30` **instaforex** — Speculators Lift Bullish Bets on Brazilian Real as CFTC Net Longs Edge Higher
+- `19 Dec 06:30` **instaforex** — Speculators Flip to Net Short on Mexican Peso as CFTC MXN Positions Swing Negative
+- `19 Dec 06:30` **instaforex** — Speculators Deepen Net Short in U.S. Wheat, CFTC Data Show
+- `19 Dec 06:30` **instaforex** — Speculators Trim Bullish Bets on U.S. Soybeans as Net Long Positions Ease
+- `19 Dec 06:30` **instaforex** — Speculators Scale Back Bearish Bets on S&P 500 Futures, CFTC Data Shows
+- `19 Dec 06:30` **instaforex** — Speculators Trim Bearish Bets on U.S. Natural Gas as Net Shorts Narrow
+- `19 Dec 06:30` **instaforex** — Nasdaq 100 Speculative Longs Ease as CFTC Net Positions Slip to 22.3K
+- `19 Dec 06:30` **instaforex** — Speculators Deepen Corn Futures Bearish Bets as Net Shorts Balloon to -79.6K Contracts
+- `19 Dec 06:30` **instaforex** — Speculators Lift Bullish Copper Bets as U.S. CFTC Net Longs Edge Higher
+- `19 Dec 06:30` **instaforex** — Speculators Deepen Net Short in U.S. Aluminium Futures as CFTC Data Shows Bearish Tilt
 - `19 Dec 06:08` **aljazeera** — Death toll from mudslide in Peruvian Andes rises to 21
 - `19 Dec 06:00` **wsj_world** — In Defense of the House of Lords
 - `19 Dec 06:00` **wsj_world** — U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana
@@ -211,6 +413,7 @@ Small importers previously excluded from the government&#039;s electronic tariff
 - `19 Dec 04:01` **bbc_business** — Late Christmas shopping surge 'essential' says retail association
 - `19 Dec 04:00` **instaforex** — Slovakia's Unemployment Rate Holds Steady at 5.2% in November
 - `19 Dec 04:00` **instaforex** — Slovakia's Current Account Deficit Narrows in October 2026
+- `19 Dec 04:00` **instaforex** — Colombia Raises Key Interest Rate to 12.50% in December, Extending Tightening Cycle
 - `19 Dec 03:59` **aljazeera** — Mourners honour Brooklyn subway station assault victim "Jacky"
 - `19 Dec 03:58` **investing_news** — KULR Technology Group announces executive departure and annual meeting results
 - `19 Dec 03:57` **kitco_general** — TAG: Currency News Source - Kitco
@@ -226,11 +429,11 @@ Small importers previously excluded from the government&#039;s electronic tariff
 
 ---
 
-## Shor — 8 khabrein hatai gayin
+## Shor — 14 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (8)
+investing_news (14)
 
 ---
 
@@ -240,49 +443,51 @@ investing_news (8)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.2 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.4 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
-| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.6 |
-| instaforex | OK | 25 | 25 | 25 | 0 | 0 | 0.2 |
-| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.2 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 6 | 0 | 6 | 4 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.3 |
-| kitco_general | OK | 31 | 28 | 2 | 26 | 3 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 19 | 81 | 0 | 0.0 |
-| gnews_geopolitics | OK | 48 | 48 | 10 | 38 | 0 | 0.0 |
-| gnews_centralbanks | OK | 100 | 100 | 3 | 97 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
-| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.4 |
-| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.5 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 44 | 3 | 0 | 3 | 41 | 1.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 8.9 |
-| mining_com | OK | 36 | 12 | 0 | 12 | 24 | 0.2 |
-| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.2 |
-| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.1 |
-| ing_think | OK | 10 | 4 | 0 | 4 | 6 | 0.6 |
-| bbc_business | OK | 49 | 15 | 0 | 15 | 34 | 0.2 |
-| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 9.7 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.3 |
+| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.9 |
+| instaforex | OK | 25 | 25 | 25 | 0 | 0 | 0.3 |
+| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.4 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_daily_commentary | OK | 10 | 6 | 0 | 6 | 4 | 0.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.6 |
+| kitco_general | OK | 27 | 26 | 0 | 26 | 1 | 0.4 |
+| gnews_fed | OK | 100 | 100 | 11 | 89 | 0 | 0.1 |
+| gnews_geopolitics | OK | 49 | 49 | 15 | 34 | 0 | 0.0 |
+| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.6 |
+| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.7 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.8 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
+| boj_whatsnew | OK | 44 | 3 | 3 | 0 | 41 | 1.2 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 9.1 |
+| mining_com | OK | 36 | 12 | 0 | 12 | 24 | 0.4 |
+| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.4 |
+| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 49 | 16 | 3 | 13 | 33 | 0.1 |
+| aljazeera | OK | 25 | 25 | 19 | 6 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | -0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.0 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.5 |
-| wsj_world | OK | 71 | 18 | 2 | 16 | 53 | 0.1 |
-| wsj_markets | OK | 61 | 29 | 1 | 28 | 32 | 0.1 |
+| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.8 |
+| wsj_world | OK | 71 | 19 | 1 | 18 | 52 | 0.2 |
+| wsj_markets | OK | 61 | 29 | 0 | 29 | 32 | 0.4 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 17 | 0 | 17 | 13 | 0.2 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 17 | 0 | 17 | 13 | 0.4 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 99d purana
+- cme_risk_management — STALE, cadence 10d, magar 100d purana
+- gnews_centralbanks — FAIL, HTTP 429
+- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404

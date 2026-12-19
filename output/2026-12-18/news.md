@@ -1,9 +1,9 @@
 # News Pack — Trading Day 18 Dec 2026
 
 - Trading day: **18 Dec 03:00 -> 19 Dec 02:59 PKT**
-- Aakhri update: **19 Dec 07:39 PKT**
-- Kul khabrein: **823**
-- Feeds: 34/39 OK
+- Aakhri update: **19 Dec 13:37 PKT**
+- Kul khabrein: **837**
+- Feeds: 32/39 OK
 
 ---
 
@@ -56,13 +56,16 @@ The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and
 `18 Dec 14:00 PKT` · pehli baar dekhi `18 Dec 20:33` · ecb_press
 
 **Change in the Guideline for Money Market Operations**
-`18 Dec 08:40 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew
+`18 Dec 08:40 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew · **2 feeds mein**
+  - `18 Dec 08:40` *boj_whatsnew* — Change in the Guideline for Money Market Operations
 
 **Amendment to "Principal Terms and Conditions of Complementary Deposit Facility"**
-`18 Dec 08:08 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew
+`18 Dec 08:08 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew · **2 feeds mein**
+  - `18 Dec 08:08` *boj_whatsnew* — Amendment to "Principal Terms and Conditions of Complementary Deposit Facility"
 
 **(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)**
-`18 Dec 07:53 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew
+`18 Dec 07:53 PKT` · pehli baar dekhi `18 Dec 13:52` · boj_whatsnew · **2 feeds mein**
+  - `18 Dec 07:53` *boj_whatsnew* — (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)
 
 ---
 
@@ -191,6 +194,11 @@ Gold price slides to session low $3,630/oz after final Consumer Sentiment rises 
 `18 Dec 20:00 PKT` · pehli baar dekhi `19 Dec 01:00` · investinglive
 
 The price of gold has been trading in an up-and-down fashion this week, but with a distinct bearish tilt. The high for the week was reached on Monday at $3,747.68, while the low was reached on Wednesday at $3,613.41. That represents a trading range of $134.27, with sellers doing a better job of keeping a lid on the corrective moves higher as the week progressed. Of note technically, Wednesday's low extended below the low from December 4 before bouncing back to the upside.
+
+**Gold heads for second weekly fall as hawkish Fed keeps investors wary - China Labour Bulletin**
+`18 Dec 19:55 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+Gold heads for second weekly fall as hawkish Fed keeps investors wary China Labour Bulletin
 
 **Silver: What two to three more Fed hikes in 2027 mean for the white metal - FXStreet**
 `18 Dec 19:54 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
@@ -333,6 +341,11 @@ Fed rate hikes can make debt more expensive. Here's how to save USA Today
 
 The Fed's Hammack Sees "a Few More" Rate Hikes in 2027 24/7 Wall St.
 
+**White House panel to give Trump findings on Fed's Lisa Cook, reigniting fight to oust her - Washington Times**
+`18 Dec 22:20 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_fed
+
+White House panel to give Trump findings on Fed's Lisa Cook, reigniting fight to oust her Washington Times
+
 **Trump to Review White House Report on Fed Governor Lisa Cook, Says Adviser - Forth.News**
 `18 Dec 22:13 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed
 
@@ -461,9 +474,10 @@ Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike WSJ
 Trump to review White House report on Fed's Cook 'soon', says Hassett Free Malaysia Today
 
 **New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC**
-`18 Dec 19:32 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
+`18 Dec 19:32 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed · **2 feeds mein**
 
 New York Fed President Williams says AI-driven inflation likely will require higher interest rates CNBC
+  - `18 Dec 19:32` *gnews_fed* — New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC
 
 **Kevin Hassett says Trump will review report on Fed Governor Lisa Cook 'soon' - The Independent**
 `18 Dec 19:32 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
@@ -761,11 +775,12 @@ ECB Raises Interest Rates for Third Consecutive Time Amid Rising Energy Prices S
 ECB raises interest rate at last 2026 meeting European Interest
 
 **Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - www.stonex.com**
-`18 Dec 22:09 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_fed · **3 feeds mein**
+`18 Dec 22:09 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_fed · **4 feeds mein**
 
 Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes www.stonex.com
   - `18 Dec 21:14` *gnews_fed* — Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com
   - `18 Dec 21:14` *gnews_centralbanks* — Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com
+  - `18 Dec 21:14` *gnews_fed* — Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com
 
 **European stocks close higher as US stocks extend their rebound into the weekend**
 `18 Dec 21:56 PKT` · pehli baar dekhi `19 Dec 01:00` · investinglive
@@ -1733,6 +1748,11 @@ How the Global Energy Crisis is Shaking Canada From Coast to Coast - and Could L
 
 The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced. The NZDUSD ended 2025 near 0.5753 and is currently trading near 0.5361, representing a decline of 6.81% on the year. However, the pair traded as high as 0.6094 on January 29 before moving to a low this week of 0.53045. That represents a decline of nearly 790 pips or 12.96% from the high to the low.
 
+**Oil set for weekly gain above 5% as tanker attacks heighten supply fears - Investing.com Australia**
+`18 Dec 17:27 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Oil set for weekly gain above 5% as tanker attacks heighten supply fears Investing.com Australia
+
 **AUD/USD Daily Report**
 `18 Dec 13:46 PKT` · pehli baar dekhi `18 Dec 13:52` · actionforex
 
@@ -1794,6 +1814,11 @@ China is gradually but continuously making inroads into the Central Asian market
 China, India push for better terms in 2027 West Asia oil deals The Economic Times
   - `18 Dec 23:45` *gnews_geopolitics* — China, India push for better terms in 2027 West Asia oil deals - The Economic Times
 
+**Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow**
+`18 Dec 23:44 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow
+
 **Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime**
 `18 Dec 23:17 PKT` · pehli baar dekhi `19 Dec 01:00` · wsj_world
 
@@ -1813,6 +1838,11 @@ Russia is spending more on disinformation and propaganda each year, with an esti
 `18 Dec 21:43 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general
 
 US in early talks to send oil to China for refining, energy secretary says Kitco
+
+**Middle East Supply Concerns Underpin Crude Oil Prices - TradingView**
+`18 Dec 21:39 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Middle East Supply Concerns Underpin Crude Oil Prices TradingView
 
 **The 39-km narrow stretch that punched above its weight in India's oil story - The Economic Times**
 `18 Dec 21:35 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
@@ -1883,6 +1913,11 @@ Oil traders began the week considering whether more crude could reach China from
 `18 Dec 17:30 PKT` · pehli baar dekhi `18 Dec 20:33` · oilprice
 
 TotalEnergies is betting on expanding its leading position in U.S. LNG exports after signing a strategic agreement with NextDecade to expand the production and export capacity of the Rio Grande LNG project in Texas. TotalEnergies and NextDecade on Friday signed a Strategic Framework Agreement to jointly develop the Rio Grande LNG (RGLNG) Train 6 and the two LNG trains of Rio Grande Phase 2 (RG2), all located on the site of Rio Grande LNG, in Brownsville, Texas.
+
+**US Oil Executives Expect Crude Output to Rise as Iran War Continues, Survey Shows - EnergyNow**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+US Oil Executives Expect Crude Output to Rise as Iran War Continues, Survey Shows EnergyNow
 
 **IRAN'S "CROWN JEWEL" – Kharg Island, Struck by US, is Key Hub for Iran Oil Exports - EnergyNow.com**
 `18 Dec 16:42 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
@@ -2270,6 +2305,11 @@ Micron's outlook topped expectations by a narrow margin on Thursday, and this ch
 
 ### RISK
 
+**Qatar Said to Push LNG Expansion to 2027 After Iran Drone Attack - EnergyNow.com**
+`19 Dec 02:55 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
+
+Qatar Said to Push LNG Expansion to 2027 After Iran Drone Attack EnergyNow.com
+
 **Gas bills to rise by £237 a year from January**
 `19 Dec 02:26 PKT` · pehli baar dekhi `19 Dec 04:35` · bbc_business
 
@@ -2469,7 +2509,7 @@ US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile Energ
 
 Russia brutalizes Ukrainian churches in an effort to destroy the country's culture.
 
-### BINA TAG (259)
+### BINA TAG (261)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2555,6 +2595,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 20:06` **gnews_fed** — Libya faces import-financing squeeze after US suspends central bank transfers - Reuters
 - `18 Dec 20:06` **investing_news** — Grace Meng reports Alphabet stock purchases in custody accounts
 - `18 Dec 20:04` **investing_news** — TruStone Financial to acquire First Federal Bank in all-cash deal
+- `18 Dec 20:04` **gnews_fed** — Federal Reserve member Williams opens the door for further interest rate hikes - المتداول العربي
 - `18 Dec 20:02` **investing_news** — Michigan consumer sentiment surpasses expectations, signals optimism
 - `18 Dec 20:00` **mw_topstories** — If I retire right before Christmas at age 75, do I have to take my RMD immediately?
 - `18 Dec 19:58` **gnews_fed** — Federal Reserve Tightening Signals Put Global Borrowing Costs Back in Focus - kalkine.ca
@@ -2624,6 +2665,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 14:49` **wsj_markets** — Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide
 - `18 Dec 14:36` **gnews_centralbanks** — Global markets advance amid sustained AI, tech optimism amid central bank rate hikes - Anadolu Ajansı
 - `18 Dec 13:57` **mining_com** — Anglo American keeps Chile mine open as spill strains drinking-water supply
+- `18 Dec 13:38` **gnews_fed** — What are the financial benefits of higher interest rates? Experts explain - ABC7 Los Angeles
 - `18 Dec 13:24` **investing_news** — VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say
 - `18 Dec 13:19` **investing_news** — Nexans shares gain after cutting rights issue size for Viakable deal
 - `18 Dec 13:19` **investing_news** — European stocks rebound from three-week lows as tech, banks lead gains
@@ -2749,49 +2791,51 @@ investing_news (14)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.2 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.4 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
-| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.6 |
-| instaforex | OK | 25 | 25 | 25 | 0 | 0 | 0.2 |
-| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.2 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 6 | 0 | 6 | 4 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.3 |
-| kitco_general | OK | 31 | 28 | 2 | 26 | 3 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 19 | 81 | 0 | 0.0 |
-| gnews_geopolitics | OK | 48 | 48 | 10 | 38 | 0 | 0.0 |
-| gnews_centralbanks | OK | 100 | 100 | 3 | 97 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
-| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.4 |
-| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.5 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 44 | 3 | 0 | 3 | 41 | 1.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 8.9 |
-| mining_com | OK | 36 | 12 | 0 | 12 | 24 | 0.2 |
-| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.2 |
-| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.1 |
-| ing_think | OK | 10 | 4 | 0 | 4 | 6 | 0.6 |
-| bbc_business | OK | 49 | 15 | 0 | 15 | 34 | 0.2 |
-| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 9.7 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.3 |
+| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.9 |
+| instaforex | OK | 25 | 25 | 25 | 0 | 0 | 0.3 |
+| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.4 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
+| cme_daily_commentary | OK | 10 | 6 | 0 | 6 | 4 | 0.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.6 |
+| kitco_general | OK | 27 | 26 | 0 | 26 | 1 | 0.4 |
+| gnews_fed | OK | 100 | 100 | 11 | 89 | 0 | 0.1 |
+| gnews_geopolitics | OK | 49 | 49 | 15 | 34 | 0 | 0.0 |
+| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.6 |
+| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.7 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.8 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
+| boj_whatsnew | OK | 44 | 3 | 3 | 0 | 41 | 1.2 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 9.1 |
+| mining_com | OK | 36 | 12 | 0 | 12 | 24 | 0.4 |
+| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.4 |
+| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 49 | 16 | 3 | 13 | 33 | 0.1 |
+| aljazeera | OK | 25 | 25 | 19 | 6 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | -0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.0 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.5 |
-| wsj_world | OK | 71 | 18 | 2 | 16 | 53 | 0.1 |
-| wsj_markets | OK | 61 | 29 | 1 | 28 | 32 | 0.1 |
+| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.8 |
+| wsj_world | OK | 71 | 19 | 1 | 18 | 52 | 0.2 |
+| wsj_markets | OK | 61 | 29 | 0 | 29 | 32 | 0.4 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 17 | 0 | 17 | 13 | 0.2 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 17 | 0 | 17 | 13 | 0.4 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 99d purana
+- cme_risk_management — STALE, cadence 10d, magar 100d purana
+- gnews_centralbanks — FAIL, HTTP 429
+- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
