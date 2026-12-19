@@ -1,8 +1,8 @@
 # News Pack — Trading Day 18 Dec 2026
 
 - Trading day: **18 Dec 03:00 -> 19 Dec 02:59 PKT**
-- Aakhri update: **19 Dec 04:35 PKT**
-- Kul khabrein: **778**
+- Aakhri update: **19 Dec 07:39 PKT**
+- Kul khabrein: **823**
 - Feeds: 34/39 OK
 
 ---
@@ -273,6 +273,11 @@ Kevin Warsh's battle against inflation spells 'tough love' for Wall Street Finan
 
 Kaplan: AI's Disinflationary Effect Years Away; Fed Must Tackle Inflation First BigGo Finance
 
+**U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance**
+`19 Dec 01:25 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 BigGo Finance
+
 **CAPITOL FEDERAL FINANCIAL, INC.® ANNOUNCES SPECIAL DIVIDEND AND STOCK BUYBACK UPDATE - TradingView**
 `19 Dec 01:04 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_fed
 
@@ -308,6 +313,11 @@ Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees "Several More Hi
 
 Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 Morningstar
 
+**Atlanta Fed Search Jeopardizes Jan. 26 FOMC Vote - Briefs Finance**
+`19 Dec 00:11 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+Atlanta Fed Search Jeopardizes Jan. 26 FOMC Vote Briefs Finance
+
 **Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies - Fortune**
 `18 Dec 23:17 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed
 
@@ -328,15 +338,21 @@ The Fed's Hammack Sees "a Few More" Rate Hikes in 2027 24/7 Wall St.
 
 Trump to Review White House Report on Fed Governor Lisa Cook, Says Adviser Forth.News
 
+**Mexico's Aggregate Demand Growth Accelerates to 9.6% in Q3 2026**
+`18 Dec 22:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Mexico's aggregate demand expanded sharply in the third quarter of 2026, with the year-over-year indicator reaching 9.60%, up from 5.80% in the second quarter of 2026. The data, updated on 18 December 2026, point to a notable strengthening in overall demand conditions in the Mexican economy. Both figures are calculated on a year-over-year basis, comparing each quarter's performance with the same period a year earlier.
+
 **Atlanta Fed risks losing 2027 vote on Fed as president search hits setback - report - TradingView**
 `18 Dec 21:57 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed
 
 Atlanta Fed risks losing 2027 vote on Fed as president search hits setback - report TradingView
 
 **The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - The Globe and Mail**
-`18 Dec 21:55 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed · **2 feeds mein**
+`18 Dec 21:55 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed · **3 feeds mein**
 
 The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. The Globe and Mail
+  - `18 Dec 21:40` *gnews_fed* — The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - The Globe and Mail
   - `18 Dec 21:15` *gnews_fed* — The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - The Motley Fool
 
 **AI-enabled attacks top of mind for the Fed: Bowman - Cybersecurity Dive**
@@ -354,6 +370,21 @@ The Fed is definitely making a mistake by focusing heavily on backward-looking i
 
 Fed Vote on Bank Rules Shows Trump's Influence The New York Times
 
+**FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY - InsuranceNewsNet**
+`18 Dec 21:33 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY InsuranceNewsNet
+
+**Brazil's FDI Inflows Climb to $11.27B in November, Extending Upward Momentum**
+`18 Dec 21:30 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Foreign direct investment (FDI) into Brazil rose in November 2026, signaling sustained international investor interest in Latin America's largest economy. According to the latest data updated on 18 December 2026, FDI inflows increased to USD 11.27 billion in November, up from USD 9.09 billion recorded in October 2026. The November figure marks a solid month-on-month gain, underscoring continued capital inflows despite a challenging global environment.
+
+**Brazil's Current Account Deficit Widens to $4.38B in November 2026**
+`18 Dec 21:30 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Brazil's external position deteriorated in November 2026, as the country's current account deficit expanded to USD -4.38 billion, compared with a revised shortfall of USD -3.97 billion in October 2026. The latest figures, updated on 18 December 2026, signal a moderate worsening in Brazil's balance of payments dynamics month-on-month.
+
 **US consumer sentiment improves in December, but inflation concerns remain - Kitco**
 `18 Dec 21:27 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general
 
@@ -365,7 +396,7 @@ US consumer sentiment improves in December, but inflation concerns remain Kitco
 NY Fed president says inflation is 'moving from mostly supply shocks to more demand shocks' — so rates may need to climb for a while AOL.com
 
 **Trump to review White House report on Fed's Cook "soon," Hassett says - Kitco**
-`18 Dec 20:56 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general · **9 feeds mein**
+`18 Dec 20:56 PKT` · pehli baar dekhi `19 Dec 04:35` · kitco_general · **13 feeds mein**
 
 Trump to review White House report on Fed's Cook "soon," Hassett says Kitco
   - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Rock Hill Herald
@@ -373,6 +404,10 @@ Trump to review White House report on Fed's Cook "soon," Hassett says Kitco
   - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Bellingham Herald
   - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Kansas City Star
   - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Wichita Eagle
+  - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Sacramento Bee
+  - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Bradenton Herald
+  - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Modesto Bee
+  - `18 Dec 22:34` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Charlotte Observer
   - `18 Dec 22:12` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Reuters
   - `18 Dec 22:11` *gnews_fed* — Trump to review White House report on Fed's Cook 'soon,' Hassett says - Yahoo
   - `18 Dec 19:24` *gnews_fed* — Trump to review White House report on Fed's Cook "soon," Hassett says - San Luis Obispo Tribune
@@ -445,6 +480,21 @@ There are some encouraging signs for the American consumer in today's earnings r
 
 Fed's Williams Says Rates Likely Have to Move Higher Bloomberg
 
+**Trump says he wants Fed's Cook out, as Hassett prepares report - Charlotte Observer**
+`18 Dec 19:06 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+Trump says he wants Fed's Cook out, as Hassett prepares report Charlotte Observer
+
+**Trump says he wants Fed's Cook out, as Hassett prepares report - Columbus Ledger-Enquirer**
+`18 Dec 19:06 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+Trump says he wants Fed's Cook out, as Hassett prepares report Columbus Ledger-Enquirer
+
+**Trump says he wants Fed's Cook out, as Hassett prepares report - Belleville News-Democrat**
+`18 Dec 19:06 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_fed
+
+Trump says he wants Fed's Cook out, as Hassett prepares report Belleville News-Democrat
+
 **Reports indicate that some Wall Street figures lobbied Warsh to push for an early leadership change at the Federal Reserve Bank of New York. - 富途牛牛**
 `18 Dec 19:05 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
 
@@ -471,10 +521,25 @@ Wall St Week Ahead Inflation data headlines holiday-shortened week as investors 
 
 The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up from 3.2 percent in the second quarter. The U.S.
 
+**Hungary's Gross Wage Growth Accelerates to 7.7% in October 2026**
+`18 Dec 17:30 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Hungary's gross wages rose at an annual rate of 7.7% in October 2026, marking a mild acceleration from the 7.3% year-over-year increase recorded in September 2026. The latest data, updated on 18 December 2026, indicate that wage pressures in the Hungarian economy strengthened slightly as autumn progressed. Both the current and previous readings are based on year-over-year comparisons, measuring the change in average gross wages for each month against the same month a year earlier.
+
 **U.S. Treasury Yields Little Changed, 10-Year Yield Holds Below 5% - TradingView**
 `18 Dec 17:09 PKT` · pehli baar dekhi `19 Dec 01:00` · gnews_fed
 
 U.S. Treasury Yields Little Changed, 10-Year Yield Holds Below 5% TradingView
+
+**Norway's Non-Seasonally Adjusted Jobless Rate Holds Steady at 2.0% in December**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Norway's labour market showed continued stability as the non-seasonally adjusted unemployment rate remained unchanged at 2.00% in December 2026, matching the level recorded in November 2026. The latest figures, updated on 18 December 2026, indicate that there has been no deterioration in headline joblessness as the year draws to a close.
+
+**UK Retail Sales Growth Accelerates to 2.7% in November, Signals Strengthening Consumer Demand**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+United Kingdom retail sales strengthened in November 2026, with year-over-year growth rising to 2.7%, up from 1.9% in October 2026. The data, updated on 18 December 2026, indicate an acceleration in consumer spending as the crucial end-of-year trading period approaches. On a year-over-year basis, the "actual" November figure compares sales in November 2026 to November 2025, while the "previous" October reading reflects the change from October 2026 versus October 2025.
 
 **Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote - Bloomberg.com**
 `18 Dec 17:00 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
@@ -713,10 +778,30 @@ As London and European traders head for the exits for the trading week, the majo
 ECB policymakers sparred over higher inflation projections, sources say Reuters
   - `18 Dec 20:35` *gnews_centralbanks* — ECB policymakers clash over higher inflation forecasts, sources say - Reuters
 
+**Portugal's Current Account Surplus Inches Higher in October 2026**
+`18 Dec 21:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Portugal's current account surplus continued its gradual improvement in October 2026, edging up to EUR 1.038 billion from EUR 1.033 billion in September, according to data updated on 18 December 2026. The latest figures suggest a steady, if modest, strengthening of Portugal's external balance position. The uptick in October extends the surplus trend seen in September 2026, indicating ongoing resilience in the country's trade and income flows with the rest of the world.
+
+**Euro Zone Construction Output Slips Into Decline in October After September Uptick**
+`18 Dec 20:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Euro zone construction activity weakened in October 2026, with output falling by 0.39% month-over-month, according to data updated on 18 December 2026. The decline marks a reversal from September 2026, when construction output had increased by 0.59% compared with August.
+
 **European Stocks Extend Gains Following ECB and Bank of England Interest Rate Decisions: DAX, CAC, FTSE100 - Yahoo Finance UK**
 `18 Dec 19:12 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
 
 European Stocks Extend Gains Following ECB and Bank of England Interest Rate Decisions: DAX, CAC, FTSE100 Yahoo Finance UK
+
+**Euro Zone Current Account Narrows Sharply in October to €8.5B**
+`18 Dec 19:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+The Euro Zone's current account balance n.s.a. recorded a steep decline in October 2026, falling to €8.5 billion from €27.5 billion in September 2026. The latest figures, updated on 18 December 2026, point to a significant narrowing of the surplus over the month. The drop from September's €27.5 billion level to October's €8.5 billion suggests a notable shift in the bloc's external position, potentially reflecting softer export performance, stronger import demand, or a combination of both.
+
+**Euro Zone Current Account Surplus Shrinks Sharply in October to €2.6B**
+`18 Dec 19:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+The Euro Zone's current account surplus narrowed significantly in October 2026, falling to €2.6 billion from €12.5 billion in September 2026, according to data updated on 18 December 2026. The figures highlight a notable month‑on‑month cooling in the bloc's external balance position. The drop from September's €12.5 billion surplus to October's €2.6 billion suggests a substantial weakening in net flows from trade in goods and services, primary income, or a combination of these components.
 
 **ECB's Kocher: We will hike interest rates further if necessary - CNBC**
 `18 Dec 18:57 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
@@ -735,6 +820,16 @@ Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen Kitco
 
 Global stocks mixed as AI concerns linger while ECB and BoJ rate hikes lift euro and yen PrimeXBT
 
+**France's Producer Price Inflation Eases to 7.8% in November, Continuing Downward Trend**
+`18 Dec 17:45 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+France's Producer Price Index (PPI) growth slowed in November 2026, with year-over-year inflation at the factory gate easing to 7.80%, down from 8.10% in October 2026. The data, updated on 18 December 2026, indicate a gradual moderation in cost pressures faced by French producers. Both the current and previous readings compare prices to the same month a year earlier, showing that while producer prices are still rising on an annual basis, the pace of those increases is cooling.
+
+**French Producer Prices Accelerate in November, Doubling Month-on-Month Growth**
+`18 Dec 17:45 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+France's Producer Price Index (PPI) registered a notable acceleration in November 2026, with month‑on‑month growth rising to 2.6%, up from 1.2% in October 2026. The data, updated on 18 December 2026, highlight a sharp pickup in price pressures at the factory gate level. On a month‑over‑month basis, the latest reading means that producer prices in November grew more than twice as fast as in the prior month.
+
 **ECB's Wunsch Says More Tightening May Be Needed to Hit 2% Target - Bloomberg.com**
 `18 Dec 17:43 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
 
@@ -744,6 +839,21 @@ ECB's Wunsch Says More Tightening May Be Needed to Hit 2% Target Bloomberg.com
 `18 Dec 17:29 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
 
 ECB Raises Key Interest Rate InsuranceNewsNet
+
+**German Consumer Morale Slips Further as GfK Climate Index Falls in January**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+German consumer sentiment has deteriorated again, according to the latest GfK Consumer Climate data, signaling persistent headwinds for household spending at the start of the year. The index fell to -31.2 points in January 2026, down from -30.1 points recorded in December 2026. The renewed decline underscores that consumer confidence in Germany remains deeply in negative territory, suggesting continued caution among households.
+
+**German Producer Price Inflation Accelerates to 8.5% in November**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Germany's producer price inflation picked up in November 2026, with the Producer Price Index (PPI) rising 8.5% year-over-year, up from 8.1% in October 2026. The latest data, updated on 18 December 2026, indicate a renewed acceleration in price pressures at the factory gate level. The year-over-year comparison shows that November's reading reflects a faster increase in producer prices than in the previous month, when the indicator had stopped at 8.1%.
+
+**German Producer Price Growth Cools Sharply in November**
+`18 Dec 17:00 PKT` · pehli baar dekhi `19 Dec 07:39` · instaforex
+
+Germany's producer price inflation eased markedly in November 2026, signaling a loss of momentum in upstream price pressures. According to the latest data updated on 18 December 2026, the country's Producer Price Index (PPI) rose 0.4% month-over-month, down from a 1.4% increase recorded in October 2026.
 
 **Are the Fed and the ECB diverging in worrisome ways? - Peterson Institute for International Economics**
 `18 Dec 17:00 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_fed
@@ -1076,6 +1186,11 @@ In surprise decision, Bank of England opts to keep interest rates on hold The Gl
 
 On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.
 
+**BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg**
+`19 Dec 01:45 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_centralbanks
+
+BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen Bloomberg
+
 **Bank of Japan raises interest rate to 31-year high of 1.5% - NewsBreak: Local News & Alerts**
 `19 Dec 00:56 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_centralbanks
 
@@ -1232,6 +1347,11 @@ Considering bearish divergence condition in 4H MACD. Break of 160.95 minor suppo
 `18 Dec 14:03 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
 
 Bank of Japan hikes key rate by 25 basis points to 31-year high Yahoo Finance
+
+**Japan yields retreat from highs, yen pares gains on BOJ's measured tone - Reuters**
+`18 Dec 13:46 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_centralbanks
+
+Japan yields retreat from highs, yen pares gains on BOJ's measured tone Reuters
 
 **Bank of Japan Raises Key Rate to 1.5%, the Highest in 31 Years - StockInvest.us**
 `18 Dec 13:29 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_centralbanks
@@ -1669,9 +1789,10 @@ The total number of active drilling rigs for oil and gas in the United States ro
 China is gradually but continuously making inroads into the Central Asian market with hi-tech air defense systems. During a military parade on September 27, Turkmenistan for the first time displayed the FK-2000, a short-range Chinese air defense system. The FK-2000 is the fourth Chinese surface-to-air missile system operated by Turkmenistan, alongside the anti-aircraft missile system HQ-12 (KS-1A), HQ-9 long-range and HQ-7 short-range air-defense systems.
 
 **China, India push for better terms in 2027 West Asia oil deals - The Economic Times**
-`18 Dec 23:45 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
+`18 Dec 23:45 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics · **2 feeds mein**
 
 China, India push for better terms in 2027 West Asia oil deals The Economic Times
+  - `18 Dec 23:45` *gnews_geopolitics* — China, India push for better terms in 2027 West Asia oil deals - The Economic Times
 
 **Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime**
 `18 Dec 23:17 PKT` · pehli baar dekhi `19 Dec 01:00` · wsj_world
@@ -1838,10 +1959,20 @@ Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks T
 
 Freight costs for maritime transport will remain elevated until the war in the Middle East ends, Goldman Sachs has forecast, citing soaring tanker rates amid ship-to-ship transfers and attacks on vessels in the Persian Gulf. "Freight rates remain high because the Mideast conflict has effectively curtailed the supply of crude oil tankers, with more vessels needed in the Gulf of Oman to enable the recovery in crude oil exports out of the Persian Gulf through ship-to-ship (STS) transfers," the ...
 
+**IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive - EnergyNow.com**
+`18 Dec 13:11 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+IEA Slashes 2026 Supply Forecast as Hormuz Reopening Remains Elusive EnergyNow.com
+
 **Indian, Chinese refiners seek to loosen terms in Gulf oil contracts - The Economic Times**
 `18 Dec 12:52 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
 
 Indian, Chinese refiners seek to loosen terms in Gulf oil contracts The Economic Times
+
+**Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 - Gulf News**
+`18 Dec 12:38 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 Gulf News
 
 **Oil Touches Pre-War Levels on Rising Middle East Supply - EnergyNow**
 `18 Dec 12:36 PKT` · pehli baar dekhi `18 Dec 20:33` · gnews_geopolitics
@@ -1853,10 +1984,20 @@ Oil Touches Pre-War Levels on Rising Middle East Supply EnergyNow
 
 Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption. According to the Indian lender, Brent may only dip below $80 per barrel towards the end of the year, in the final quarter.
 
+**Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats - EnergyNow**
+`18 Dec 12:17 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats EnergyNow
+
 **Oil Prices Fall as Tanker Attacks Spark Supply Risks - Business Post Nigeria**
 `18 Dec 12:08 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_geopolitics
 
 Oil Prices Fall as Tanker Attacks Spark Supply Risks Business Post Nigeria
+
+**Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Business Day**
+`18 Dec 11:16 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium Business Day
 
 **Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks**
 `18 Dec 10:50 PKT` · pehli baar dekhi `18 Dec 13:52` · oilprice
@@ -1892,6 +2033,11 @@ Iran reportedly attacks 8 oil tankers in a day, raising fresh concerns over glob
 `18 Dec 08:41 PKT` · pehli baar dekhi `18 Dec 13:52` · gnews_geopolitics
 
 Oil Prices Ease as Middle East Tanker Attacks Revive Supply Concerns BusinessToday Malaysia
+
+**Iran targets 8 oil tankers in Middle East, global oil market faces major crisis - Zoom News**
+`18 Dec 08:40 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Iran targets 8 oil tankers in Middle East, global oil market faces major crisis Zoom News
 
 **Oil Prices Surge More Than $3 as Attacks on Tankers Fuel Supply Concerns - Sada Elbalad English**
 `18 Dec 07:23 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
@@ -2159,6 +2305,11 @@ PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso EnergyNow
 
 New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.
 
+**Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu - Deccan Herald**
+`18 Dec 22:33 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu Deccan Herald
+
 **Can Saudi still lure $100 billion a year? Iran war and Houthi attacks shake Vision 2030 - The Financial Express**
 `18 Dec 21:41 PKT` · pehli baar dekhi `19 Dec 04:35` · gnews_geopolitics
 
@@ -2201,6 +2352,11 @@ Tehran has also warned it will act against any country supporting the US naval b
 `18 Dec 17:30 PKT` · pehli baar dekhi `18 Dec 20:33` · aljazeera
 
 Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
+
+**Oil surged on fading hopes of an imminent Iran & Ukraine peace deal - Investing.com India**
+`18 Dec 17:09 PKT` · pehli baar dekhi `19 Dec 07:39` · gnews_geopolitics
+
+Oil surged on fading hopes of an imminent Iran & Ukraine peace deal Investing.com India
 
 **Freed captive leaves Israel, citing 'civil war' and 'hatred'**
 `18 Dec 17:06 PKT` · pehli baar dekhi `18 Dec 20:33` · aljazeera
@@ -2313,7 +2469,7 @@ US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile Energ
 
 Russia brutalizes Ukrainian churches in an effort to destroy the country's culture.
 
-### BINA TAG (250)
+### BINA TAG (259)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2343,6 +2499,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `19 Dec 00:44` **investing_news** — Robotics component stocks and the 2027 production ramp
 - `19 Dec 00:36` **investing_news** — Luigi Mangione's lawyer urges judge to spare him life sentence for insurance CEO killing
 - `19 Dec 00:30` **investing_news** — Wall St rises as megacaps, financials offset Micron warning impact
+- `19 Dec 00:11` **gnews_fed** — The Federal Reserve Moves To Restore Regulatory Tailoring - The American Action Forum
 - `19 Dec 00:06` **investing_commodities** — Spanish judge drops Betancourt investigation for now over missing US testimony
 - `19 Dec 00:02` **wsj_economy** — Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump's trade policies have created a long-lasting economic rift between the U.S. and its allies
 - `19 Dec 00:02` **wsj_world** — Eight Charts Showing How Trump's Trade Breakup Will Outlast Him
@@ -2352,6 +2509,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 23:46` **aljazeera** — Protesters rally outside Israeli Embassy in Kathmandu
 - `18 Dec 23:45` **aljazeera** — Q&A: US envoy Tom Barrack discusses Iraq's disarmament plan with Al Jazeera
 - `18 Dec 23:40` **investinglive** — US stocks extend the rally as the S&P 500 climbs another 1.3%
+- `18 Dec 23:30` **instaforex** — U.S. Current Account Deficit Widens Sharply to $361.4B in Q3 2026
 - `18 Dec 23:25` **mw_topstories** — This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.
 - `18 Dec 23:04` **kitco_general** — Iron ore price set for second weekly loss as hot metal output hits nine-month low - Kitco
 - `18 Dec 23:02` **gnews_fed** — The Federal Reserve Act of 1913: A milestone in building the world's best financial system - George W. Bush Presidential Center
@@ -2369,6 +2527,9 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 22:06` **investing_commodities** — US biofuels industry scores major win as Senate passes farm bill with year-round E15
 - `18 Dec 22:04` **aljazeera** — Belgian forgery investigators seize thousands of artworks
 - `18 Dec 22:00` **aljazeera** — Shootout in Glenville: Uncovered
+- `18 Dec 22:00` **instaforex** — Mexico's Private Spending Holds Steady at 2.10% in Q3 2026, Matching Prior Quarter
+- `18 Dec 22:00` **instaforex** — Mexico's Private Spending Growth Cools to 0.60% in Q3 2026
+- `18 Dec 22:00` **instaforex** — Mexico's Aggregate Demand Accelerates to 3.7% QoQ in Q3 2026
 - `18 Dec 21:54` **kitco_general** — Chinese battery company CATL sues US over military designation - Kitco
 - `18 Dec 21:52` **gnews_fed** — Kevin Hassett says Trump will get Lisa Cook report soon and decide next steps - Washington Examiner
 - `18 Dec 21:52` **wsj_economy** — While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend
@@ -2378,6 +2539,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 21:34` **aljazeera** — UK mosques warned to stay vigilant after bomb threats: What we know
 - `18 Dec 21:30` **gnews_centralbanks** — Santa pause - Financial Times
 - `18 Dec 21:22` **wsj_economy** — A White House committee is preparing a report for President Trump on whether he has cause to fire Federal Reserve governor Lisa Cook, a senior White House adviser said
+- `18 Dec 21:00` **instaforex** — UK CBI Industrial Orders Slump Further in December, Signalling Deeper Manufacturing Weakness
 - `18 Dec 20:55` **investinglive** — US stock indices extend gains. What has the rally done for the technical bias?
 - `18 Dec 20:54` **bbc_business** — Bee Network fares frozen for whole of 2027
 - `18 Dec 20:53` **investinglive** — Prop trading challenge: My accounts made $437.58 today. Why would another $20 be better earned on Monday?
@@ -2412,6 +2574,8 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 19:02` **wsj_world** — GM to Make Tomahawk Missile Parts in Latest Defense Expansion
 - `18 Dec 19:00` **eia_energy** — Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates
 - `18 Dec 19:00` **wsj_markets** — Up, Down, Up! Don't Let This Manic Stock Market Drive You Crazy
+- `18 Dec 19:00` **instaforex** — Italian Industrial Sales Growth Accelerates to 6.7% Year-on-Year in October
+- `18 Dec 19:00` **instaforex** — Italian Industrial Sales Growth Cools Sharply in October 2026
 - `18 Dec 18:54` **aljazeera** — Baby's death in Gaza highlights Israel's restrictions on essential supplies
 - `18 Dec 18:52` **wsj_markets** — U.S. Natural Gas Futures Extend Selling
 - `18 Dec 18:45` **aljazeera** — Israel strike on peacekeepers in Syria: What the investigation shows so far
@@ -2435,6 +2599,7 @@ Russia brutalizes Ukrainian churches in an effort to destroy the country's cultu
 - `18 Dec 17:09` **gnews_fed** — Trump Renews Pressure on the Federal Reserve: Lowering Interest Rates Is Key to Paying Down U.S. Debt - صحيفة مال
 - `18 Dec 17:09` **gnews_fed** — Trump Renews Pressure on the Federal Reserve: Lowering Interest Rates Is Key to Paying Down U.S. Debt - صحيفة مال
 - `18 Dec 17:07` **aljazeera** — UN votes on terms of peacekeepers' exit. What that means for Lebanon
+- `18 Dec 17:00` **instaforex** — Sweden's Unemployment Edges Up to 7.9% in November 2026
 - `18 Dec 16:43` **investinglive** — Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today
 - `18 Dec 16:43` **wsj_markets** — Housing Looks Awful. These Housing-Related Stocks Don't.
 - `18 Dec 16:36` **investing_commodities** — Morning Bid: Is Nvidia off Santa's naughty list?
@@ -2584,45 +2749,45 @@ investing_news (14)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 3 | 22 | 0 | 0.1 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.2 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.4 |
-| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.5 |
-| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 1.1 |
-| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.0 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
-| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_daily_commentary | OK | 10 | 6 | 3 | 3 | 4 | 0.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.2 |
-| kitco_general | OK | 28 | 27 | 14 | 13 | 1 | 0.0 |
-| gnews_fed | OK | 100 | 100 | 26 | 74 | 0 | 0.0 |
-| gnews_geopolitics | OK | 48 | 48 | 23 | 25 | 0 | 0.1 |
-| gnews_centralbanks | OK | 100 | 100 | 12 | 88 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
-| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.3 |
-| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.4 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.6 |
-| boj_whatsnew | OK | 45 | 3 | 0 | 3 | 42 | 0.8 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 8.7 |
-| mining_com | OK | 36 | 12 | 5 | 7 | 24 | 0.0 |
-| oilprice | OK | 15 | 15 | 3 | 12 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
-| ing_think | OK | 10 | 4 | 0 | 4 | 6 | 0.5 |
-| bbc_business | OK | 49 | 15 | 2 | 13 | 34 | 0.0 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
+| marketpulse | OK | 2 | 2 | 0 | 2 | 0 | 0.6 |
+| instaforex | OK | 25 | 25 | 25 | 0 | 0 | 0.2 |
+| wsj_economy | OK | 36 | 8 | 0 | 8 | 28 | 0.2 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
+| cme_daily_commentary | OK | 10 | 6 | 0 | 6 | 4 | 0.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 99.3 |
+| kitco_general | OK | 31 | 28 | 2 | 26 | 3 | 0.1 |
+| gnews_fed | OK | 100 | 100 | 19 | 81 | 0 | 0.0 |
+| gnews_geopolitics | OK | 48 | 48 | 10 | 38 | 0 | 0.0 |
+| gnews_centralbanks | OK | 100 | 100 | 3 | 97 | 0 | 0.1 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
+| fed_speeches | OK | 15 | 1 | 0 | 1 | 14 | 0.4 |
+| ecb_press | OK | 15 | 2 | 0 | 2 | 13 | 0.5 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
+| boj_whatsnew | OK | 44 | 3 | 0 | 3 | 41 | 1.0 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 8.9 |
+| mining_com | OK | 36 | 12 | 0 | 12 | 24 | 0.2 |
+| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.2 |
+| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.1 |
+| ing_think | OK | 10 | 4 | 0 | 4 | 6 | 0.6 |
+| bbc_business | OK | 49 | 15 | 0 | 15 | 34 | 0.2 |
+| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 9.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 9.7 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.4 |
-| wsj_world | OK | 72 | 16 | 4 | 12 | 56 | 0.1 |
-| wsj_markets | OK | 61 | 28 | 5 | 23 | 33 | 0.0 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| bea_releases | OK | 51 | 1 | 0 | 1 | 50 | 0.5 |
+| wsj_world | OK | 71 | 18 | 2 | 16 | 53 | 0.1 |
+| wsj_markets | OK | 61 | 29 | 1 | 28 | 32 | 0.1 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 17 | 5 | 12 | 13 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 17 | 0 | 17 | 13 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
