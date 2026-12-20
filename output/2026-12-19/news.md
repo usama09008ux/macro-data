@@ -1,9 +1,9 @@
 # News Pack — Trading Day 19 Dec 2026
 
 - Trading day: **19 Dec 03:00 -> 20 Dec 02:59 PKT**
-- Aakhri update: **20 Dec 10:30 PKT**
-- Kul khabrein: **451**
-- Feeds: 31/39 OK
+- Aakhri update: **20 Dec 16:05 PKT**
+- Kul khabrein: **462**
+- Feeds: 24/39 OK
 
 ---
 
@@ -53,17 +53,18 @@ Crude oil tumbles 6% over the week amid tanker attacks in Middle East; gold, sil
 
 A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.
 
+**Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai**
+`19 Dec 16:26 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_fed · **4 feeds mein**
+
+Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai
+  - `19 Dec 14:47` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
+  - `19 Dec 08:30` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
+  - `19 Dec 05:35` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
+
 **Gold investors face fresh uncertainty as rate outlook overshadows demand prospects - Businessamlive**
 `19 Dec 16:03 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
 
 Gold investors face fresh uncertainty as rate outlook overshadows demand prospects Businessamlive
-
-**Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai**
-`19 Dec 14:47 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed · **3 feeds mein**
-
-Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai
-  - `19 Dec 08:30` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
-  - `19 Dec 05:35` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
 
 **Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
 `19 Dec 14:22 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed · **4 feeds mein**
@@ -139,6 +140,11 @@ Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – 
 
 ### USD
 
+**Fed to Look Beyond Moderation in Preferred Inflation Gauge - Bloomberg**
+`20 Dec 02:00 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_fed
+
+Fed to Look Beyond Moderation in Preferred Inflation Gauge Bloomberg
+
 **Trump Suggests He Wants to Try Again to Fire Fed's Cook - Political Wire**
 `20 Dec 00:20 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
 
@@ -148,6 +154,11 @@ Trump Suggests He Wants to Try Again to Fire Fed's Cook Political Wire
 `20 Dec 00:15 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
 
 If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make The Motley Fool
+
+**How to invest your money to get more juice out of it in times of inflation - Diari ARA**
+`19 Dec 23:34 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
+
+How to invest your money to get more juice out of it in times of inflation Diari ARA
 
 **The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Globe and Mail**
 `19 Dec 23:06 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_fed · **2 feeds mein**
@@ -490,6 +501,11 @@ ECB lifts deposit rate to 2.75%, says outlook uncertain https://www.indiagazette
 
 ### GBP
 
+**HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation - This is Money**
+`19 Dec 23:17 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
+
+HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation This is Money
+
 **GBP/USD Weekly Outlook**
 `19 Dec 17:44 PKT` · pehli baar dekhi `19 Dec 19:40` · actionforex · **2 feeds mein**
 
@@ -538,10 +554,20 @@ Bank of England's Mann favours early rate hikes to see off inflation risks By Re
 
 Bank of Japan rate hike: What $100 bought in yen on December 18 + Video آسیانیوز ایران
 
+**🇯🇵 Japan just hiked rates, yet the yen remains motionless. - Longbridge**
+`19 Dec 22:54 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
+
+🇯🇵 Japan just hiked rates, yet the yen remains motionless. Longbridge
+
 **USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes - Equiti Global**
 `19 Dec 21:37 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_centralbanks
 
 USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes Equiti Global
+
+**BoJ Raises Rate to 1.50% | 19 Dec 2026 - www.tmgm.com**
+`19 Dec 18:51 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
+
+BoJ Raises Rate to 1.50% | 19 Dec 2026 www.tmgm.com
 
 **USD/JPY Weekly Outlook**
 `19 Dec 17:59 PKT` · pehli baar dekhi `19 Dec 19:40` · actionforex
@@ -1268,7 +1294,7 @@ Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Es
 
 China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 
-### BINA TAG (156)
+### BINA TAG (161)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1294,6 +1320,7 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 23:12` **gnews_fed** — Rate Hikes Push Big Bank Stocks Into Bear Market as Capital Rule Easing Fails to Reverse Decline - TradingKey
 - `19 Dec 23:04` **aljazeera** — China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy
 - `19 Dec 22:52` **aljazeera** — As the US slashes food aid, charities in its capital struggle to keep up
+- `19 Dec 22:30` **gnews_fed** — Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure - Forex Factory
 - `19 Dec 22:22` **aljazeera** — Gas station explosion injures several and destroys cars in Nigeria
 - `19 Dec 22:21` **investing_news** — Why BCA says we are seeing the end of the real asset bull market
 - `19 Dec 22:20` **aljazeera** — Gaza family mourns mother and daughter killed in Israeli strike
@@ -1317,13 +1344,17 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 19:24` **investing_news** — French cities ramp up defences on concern new unrest could disrupt Christmas shopping
 - `19 Dec 18:47` **gnews_fed** — US Federal Reserve Board Approves Technical Amendments To GSIB Surcharge Rule And Proposes Interim Reporting Rule - Legal 500
 - `19 Dec 18:41` **aljazeera** — Nepal, Syria press Israel for accountability over peacekeepers' deaths
+- `19 Dec 18:21` **gnews_fed** — How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? - Stocktwits
+- `19 Dec 18:16` **gnews_centralbanks** — El Niño Could Cause ₹1.2 Lakh Crore Crop Losses: SBI - Howl.link
 - `19 Dec 18:06` **investing_news** — Grace Meng reports Alphabet stock purchases in custody accounts
 - `19 Dec 18:00` **mw_topstories** — Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.
 - `19 Dec 17:58` **aljazeera** — Jansen's IPL exit left Punjab Kings 'in the lurch', says coach Ponting
+- `19 Dec 17:39` **gnews_fed** — Daniel K. Tarullo Submits Resignation As Member Of The US Federal Reserve Board - Legal 500
 - `19 Dec 17:34` **investing_news** — 2027 outlook: Why economic resilience could once again surprise investors
 - `19 Dec 17:30` **mw_topstories** — Democrats will soon take control of Congress. Here are 3 stocks that could benefit.
 - `19 Dec 17:27` **aljazeera** — Nepal, Syria want 'accountability' after Israeli strike killed peacekeepers
 - `19 Dec 17:16` **gnews_fed** — The Best of Times, the Worst of Times—a Tale of Two Generations - The Heritage Foundation
+- `19 Dec 17:02` **gnews_centralbanks** — UK house price forecasts for 2027 range from -1.5% to +2.4% - PropertyWire
 - `19 Dec 16:55` **aljazeera** — Mourinho rules out Endrick exit from Real Madrid amid game time concerns
 - `19 Dec 16:46` **gnews_fed** — When Is Presidents Day 2027? Monday, February 15, a Federal Holiday - Digital Boom
 - `19 Dec 16:30` **aljazeera** — Why is the world fighting over AI chips?
@@ -1445,51 +1476,50 @@ investing_news (22)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 1.3 |
+| investinglive | OK | 25 | 3 | 2 | 1 | 22 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.7 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.8 |
-| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 1.2 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 1.3 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.5 |
+| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.9 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.0 |
+| instaforex | OK | 25 | 25 | 2 | 23 | 0 | -0.2 |
+| wsj_economy | WARN | 36 | 1 | 0 | 1 | 35 | 1.5 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.7 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 50 | 50 | 9 | 41 | 0 | 0.1 |
-| gnews_geopolitics | OK | 47 | 47 | 13 | 34 | 0 | 0.0 |
-| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.4 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.6 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.6 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.8 |
-| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.1 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.0 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.3 |
-| oilprice | OK | 15 | 6 | 0 | 6 | 9 | 0.2 |
-| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.6 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
-| bbc_business | OK | 49 | 5 | 0 | 5 | 44 | 0.9 |
-| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
-| snb_press | OK | 20 | 1 | 0 | 1 | 19 | -0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.8 |
+| gnews_fed | OK | 50 | 50 | 19 | 31 | 0 | 0.0 |
+| gnews_geopolitics | OK | 36 | 36 | 17 | 19 | 0 | 0.0 |
+| gnews_centralbanks | OK | 47 | 47 | 33 | 14 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 10.7 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.8 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.9 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.0 |
+| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.3 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.2 |
+| mining_com | WARN | 36 | 2 | 0 | 2 | 34 | 1.5 |
+| oilprice | OK | 15 | 6 | 0 | 6 | 9 | 0.5 |
+| investing_commodities | OK | 10 | 6 | 1 | 5 | 4 | 0.1 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.9 |
+| bbc_business | OK | 49 | 8 | 4 | 4 | 41 | 0.1 |
+| aljazeera | OK | 25 | 25 | 18 | 7 | 0 | 0.0 |
+| snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.1 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.7 |
-| wsj_world | OK | 72 | 6 | 1 | 5 | 66 | 0.1 |
-| wsj_markets | OK | 61 | 6 | 0 | 6 | 55 | 0.2 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.9 |
+| wsj_world | OK | 72 | 8 | 2 | 6 | 64 | 0.0 |
+| wsj_markets | OK | 61 | 7 | 1 | 6 | 54 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
-| cointelegraph | OK | 30 | 1 | 0 | 1 | 29 | 1.3 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.5 |
+| cointelegraph | OK | 30 | 3 | 2 | 1 | 27 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 100d purana
+- cme_risk_management — STALE, cadence 10d, magar 101d purana
 - kitco_general — FAIL, koi item nahi
-- gnews_centralbanks — FAIL, HTTP 429
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
