@@ -1,15 +1,20 @@
 # News Pack — Trading Day 20 Dec 2026
 
 - Trading day: **20 Dec 03:00 -> 21 Dec 02:59 PKT**
-- Aakhri update: **21 Dec 00:59 PKT**
-- Kul khabrein: **298**
-- Feeds: 24/39 OK
+- Aakhri update: **21 Dec 04:23 PKT**
+- Kul khabrein: **312**
+- Feeds: 21/39 OK
 
 ---
 
 ## Khabrein
 
 ### MARKET WRAP
+
+**Monday open indicative forex prices 21 December 2026 - what matter for prop traders**
+`21 Dec 02:06 PKT` · pehli baar dekhi `21 Dec 04:23` · investinglive
+
+Every week this post starts with the same line, and it goes right at the top: As is usual for a Monday morning, market liquidity is very thin until it improves as more Asian centres come online... prices are liable to swing around, so take care out there. I don't repeat it out of habit.
 
 **Central banks diverge amid persistent inflation: ECB, BoJ tighten as BoE holds - Kuwait Times**
 `20 Dec 21:30 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_centralbanks
@@ -111,6 +116,11 @@ Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger
 Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 LiveChennai
 
 ### USD
+
+**Opinion | A Federal Reserve for Main Street**
+`21 Dec 02:44 PKT` · pehli baar dekhi `21 Dec 04:23` · wsj_markets
+
+Kevin Warsh is unmoved by Wall Street's pleas for a 'Fed put.' Good.
 
 **The Fed is fighting inflation with one hand and fueling it with the other - FXStreet**
 `20 Dec 23:19 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_fed
@@ -336,6 +346,11 @@ Three Central Banks Raise Rates as Bank of England Holds at 4% TOKENPOST
 
 ### JPY
 
+**US Senate clears China chip curbs package, House faces two-thirds vote Monday**
+`21 Dec 02:28 PKT` · pehli baar dekhi `21 Dec 04:23` · investinglive
+
+The package adds headline risk for Nvidia and the wider US chip sector, whose China business is already under scrutiny. It is also a risk for chipmaking equipment suppliers facing tighter limits on overseas sales. Asian semiconductor stocks, which carry heavy weight in Japanese, South Korean and Taiwanese indexes, could react to any sign that allied export rules will be pushed into line with Washington's.
+
 **Bank of Japan Raises Rates to 1.5%: Policymakers Declare an End to Deflation - kalkine.com**
 `20 Dec 23:35 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_centralbanks
 
@@ -397,7 +412,19 @@ Bank of Japan Rate Hike Widens Generational Gap: Younger Households Face Over ¥
 **2026-12-20 - Web-TV - Web TV: SNB events**
 `20 Dec 05:19 PKT` · pehli baar dekhi `20 Dec 05:25` · snb_press
 
+### CAD
+
+**Local New York governments sue Trump over Lake Ontario name change**
+`21 Dec 01:40 PKT` · pehli baar dekhi `21 Dec 04:23` · aljazeera
+
+The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
+
 ### AUD
+
+**China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan**
+`21 Dec 02:39 PKT` · pehli baar dekhi `21 Dec 04:23` · investinglive
+
+Explicit official comfort with a gradually stronger yuan is the headline that matters most for FX, and it may encourage yuan bulls in the offshore market. It also supports currencies that trade as China proxies, including the Australian dollar. A more proactive fiscal stance points to more government bond supply, which could put upward pressure on Chinese yields even with rate cuts in play.
 
 **New Zealand eye drought-breaking victory in second Test against Australia**
 `20 Dec 15:59 PKT` · pehli baar dekhi `20 Dec 16:05` · aljazeera
@@ -621,6 +648,11 @@ A leaked address and a Bitcoin balance can make someone a target for violent cri
 
 Bitcoin after the ECB: how to read liquidations, ETFs and rates Observatorio Blockchain
 
+**Here's what happened in crypto today**
+`20 Dec 17:15 PKT` · pehli baar dekhi `21 Dec 04:23` · cointelegraph
+
+Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+
 **Ethereum wallets should be quantum-safe without moving funds in 2027**
 `20 Dec 14:05 PKT` · pehli baar dekhi `20 Dec 16:05` · cointelegraph
 
@@ -642,6 +674,21 @@ Bank of England unexpectedly holds rates in 5-4 vote Crypto Briefing
 Bank of England holds interest rate, below 4.25% estimate Crypto Briefing
 
 ### RISK
+
+**Opinion | Vladimir Putin Takes Questions**
+`21 Dec 02:46 PKT` · pehli baar dekhi `21 Dec 04:23` · wsj_world
+
+The Russian ruler's annual TV call-in show reveals the domestic costs of his war against Ukraine.
+
+**Jerusalem's Latin Patriarch leads pre-Christmas Mass in Gaza amid war**
+`21 Dec 01:47 PKT` · pehli baar dekhi `21 Dec 04:23` · aljazeera
+
+Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.
+
+**Who is Iran's new oil minister, Hamid Bovard?**
+`21 Dec 01:19 PKT` · pehli baar dekhi `21 Dec 04:23` · aljazeera
+
+Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
 
 **How Iran Defied Sanctions To Build A Secret Boeing Fleet - Simple Flying**
 `20 Dec 23:30 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_geopolitics
@@ -750,10 +797,13 @@ Iran said nearly 500 smuggled weapons have been discovered and seized by the Min
 
 Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks Iran International
 
-### BINA TAG (116)
+### BINA TAG (121)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `21 Dec 02:54` **investinglive** — SpaceX retries Starship double catch Monday after ground leak, result lands at US close
+- `21 Dec 02:16` **aljazeera** — What will the end of the UN mission in Lebanon mean?
+- `21 Dec 01:01` **aljazeera** — US Senate fails to pass defence policy budget maybe breaking 65-year streak
 - `21 Dec 00:45` **investing_news** — Republic Bancorp CEO acquires $46.3 million in class A shares
 - `21 Dec 00:32` **aljazeera** — Beirut shooting leaves one person dead after Hezbollah rally
 - `21 Dec 00:06` **investing_news** — Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales
@@ -787,6 +837,7 @@ Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks Iran I
 - `20 Dec 19:30` **gnews_fed** — Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here's how to get it - CNBC
 - `20 Dec 19:09` **gnews_fed** — Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says. - The Globe and Mail
 - `20 Dec 19:04` **aljazeera** — Fire kills furniture factory workers in India
+- `20 Dec 19:00` **mw_topstories** — I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?
 - `20 Dec 18:35` **aljazeera** — US border security chief vows to ramp up ICE arrests next year
 - `20 Dec 18:24` **aljazeera** — Arsenal vs Manchester United LIVE: Premier League
 - `20 Dec 18:13` **aljazeera** — Trump admin moves to deport Somali refugees: Why has it raised alarm?
@@ -867,6 +918,7 @@ Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks Iran I
 - `20 Dec 04:11` **aljazeera** — UN set for caretaker leader: Here's what we know
 - `20 Dec 04:06` **investing_news** — Grace Meng reports Alphabet purchases, L3Harris sale
 - `20 Dec 04:00` **gnews_fed** — Deutsche Bank Questions Wall Street's Favourite Recession Indicator as the Yield Curve Flirts With Inversion - The Dark Side Of The Boom
+- `20 Dec 04:00` **mw_topstories** — My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?
 - `20 Dec 03:22` **gnews_centralbanks** — Global central banks diverge heading into 2027 - MedyaPress
 - `20 Dec 03:11` **aljazeera** — Arsenal vs Manchester United: Premier League – teams, prediction, lineups
 - `20 Dec 03:00` **aljazeera** — Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
@@ -887,50 +939,54 @@ investing_news (31)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 4 | 0 | 4 | 21 | 0.2 |
+| investinglive | OK | 25 | 10 | 6 | 4 | 15 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 0 | 0 | 0 | 20 | 1.3 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.4 |
-| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.9 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.9 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.0 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 1.9 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.1 |
+| actionforex | OK | 20 | 0 | 0 | 0 | 20 | 1.4 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.5 |
+| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.4 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.0 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.2 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 53 | 47 | 17 | 30 | 6 | 0.1 |
-| gnews_geopolitics | OK | 40 | 39 | 7 | 32 | 1 | 0.0 |
-| gnews_centralbanks | OK | 46 | 45 | 9 | 36 | 1 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.0 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.4 |
-| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.7 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.6 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 1.9 |
-| oilprice | OK | 15 | 4 | 1 | 3 | 11 | 0.1 |
-| investing_commodities | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| bbc_business | OK | 49 | 4 | 0 | 4 | 45 | 0.4 |
-| aljazeera | OK | 25 | 25 | 17 | 8 | 0 | 0.0 |
+| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_geopolitics | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.2 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.3 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.6 |
+| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.8 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.7 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.0 |
+| oilprice | OK | 15 | 5 | 1 | 4 | 10 | 0.1 |
+| investing_commodities | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 49 | 4 | 0 | 4 | 45 | 0.6 |
+| aljazeera | OK | 25 | 25 | 6 | 19 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.4 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.6 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.3 |
-| wsj_world | OK | 72 | 6 | 1 | 5 | 66 | 0.1 |
-| wsj_markets | OK | 61 | 4 | 0 | 4 | 57 | 0.2 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.4 |
+| wsj_world | OK | 72 | 7 | 1 | 6 | 65 | 0.1 |
+| wsj_markets | OK | 61 | 5 | 1 | 4 | 56 | 0.1 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 8 | 0 | 8 | 2 | 0.1 |
-| cointelegraph | OK | 30 | 6 | 1 | 5 | 24 | 0.0 |
+| mw_topstories | OK | 10 | 8 | 2 | 6 | 2 | 0.3 |
+| cointelegraph | OK | 30 | 6 | 1 | 5 | 24 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 101d purana
-- kitco_general — FAIL, koi item nahi
+- kitco_general — FAIL, HTTP 503
+- gnews_fed — FAIL, HTTP 503
+- gnews_geopolitics — FAIL, HTTP 503
+- gnews_centralbanks — FAIL, HTTP 503
+- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
