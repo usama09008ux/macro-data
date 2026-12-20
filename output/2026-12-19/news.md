@@ -1,9 +1,9 @@
 # News Pack — Trading Day 19 Dec 2026
 
 - Trading day: **19 Dec 03:00 -> 20 Dec 02:59 PKT**
-- Aakhri update: **20 Dec 05:25 PKT**
-- Kul khabrein: **435**
-- Feeds: 34/39 OK
+- Aakhri update: **20 Dec 10:30 PKT**
+- Kul khabrein: **451**
+- Feeds: 31/39 OK
 
 ---
 
@@ -100,16 +100,17 @@ Should You Buy Gold Now or Wait? Major Twist Expected in Gold Prices LiveChennai
 
 Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? Livemint
 
+**Gold set for second weekly fall as hawkish Fed keeps investors wary - inkl**
+`19 Dec 11:36 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_fed · **2 feeds mein**
+
+Gold set for second weekly fall as hawkish Fed keeps investors wary inkl
+  - `19 Dec 09:09` *gnews_fed* — Gold set for second weekly fall as hawkish Fed keeps investors wary - The Economic Times
+
 **Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates - LiveChennai**
 `19 Dec 09:11 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_fed · **2 feeds mein**
 
 Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates LiveChennai
   - `19 Dec 08:14` *gnews_fed* — Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates - LiveChennai
-
-**Gold set for second weekly fall as hawkish Fed keeps investors wary - The Economic Times**
-`19 Dec 09:09 PKT` · pehli baar dekhi `20 Dec 02:52` · gnews_fed
-
-Gold set for second weekly fall as hawkish Fed keeps investors wary The Economic Times
 
 **Speculators Add to Bullish Silver Bets as Net Longs Edge Higher in U.S. Futures Market**
 `19 Dec 06:30 PKT` · pehli baar dekhi `19 Dec 13:37` · instaforex
@@ -148,10 +149,11 @@ Trump Suggests He Wants to Try Again to Fire Fed's Cook Political Wire
 
 If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make The Motley Fool
 
-**The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Motley Fool**
-`19 Dec 22:46 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_fed
+**The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Globe and Mail**
+`19 Dec 23:06 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_fed · **2 feeds mein**
 
-The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. The Motley Fool
+The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. The Globe and Mail
+  - `19 Dec 22:46` *gnews_fed* — The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Motley Fool
 
 **Donald Trump renews bid to fire Fed's Lisa Cook - The Economic Times**
 `19 Dec 22:33 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_fed
@@ -225,6 +227,11 @@ US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027:
 `19 Dec 14:17 PKT` · pehli baar dekhi `19 Dec 19:40` · actionforex
 
 This week's sharp reversals came without a fundamental turning point: the S&#038;P 500 jumped around 5.9% in three sessions and the US 10-year yield bounced from the 4.8% support zone, yet OIS still prices around 21bps of Fed tightening in January. Dollar Index, up for a third week to 106.441 and testing the ceiling of its long-term falling channel, is closest to a decisive technical statement, while Gold and Bitcoin stay in consolidation until January's catalysts return.
+
+**Yes Virginia, There Is a Santa for the Fed - The New York Sun**
+`19 Dec 13:47 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_fed
+
+Yes Virginia, There Is a Santa for the Fed The New York Sun
 
 **[Global Markets Calendar for the Fourth Week of December] Inflation Could Shape the Santa Rally as U.S. Data Cluster Ahead of Christmas - www.theconnectmoney.com**
 `19 Dec 12:45 PKT` · pehli baar dekhi `19 Dec 19:40` · gnews_centralbanks
@@ -754,6 +761,11 @@ Oil Posts Biggest Weekly Gain in Two Months as Iran and Houthis Widen Attacks, b
 
 Iran's missiles and drones, not mines, disrupt oil shipments through Hormuz Iran International
 
+**IRGC reports explosions on four oil tankers east of Strait of Hormuz - Iran International**
+`19 Dec 21:33 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+IRGC reports explosions on four oil tankers east of Strait of Hormuz Iran International
+
 **Iran halts Strait of Hormuz shipping until Sunday as storm warnings trigger maritime shutdown - Business Upturn**
 `19 Dec 21:21 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_geopolitics
 
@@ -782,6 +794,16 @@ The US got oil flowing through Hormuz again. Then Iran changed tactics Ynetnews
 
 'In another two weeks, they will have no oil': Trump says US wants to 'finish the job' with Iran Udayavani
   - `19 Dec 08:06` *gnews_geopolitics* — 'In Another Two Weeks, They Will Have No Oil': Trump Says He Wants To Finish The Job With Iran - NDTV Profit
+
+**Iran's IRGC says two more oil tankers hit mines in Hormuz - Rudaw**
+`19 Dec 18:40 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+Iran's IRGC says two more oil tankers hit mines in Hormuz Rudaw
+
+**Still no peace in the Middle East as oil set for weekly gain on Middle East tanker attacks - The Star**
+`19 Dec 18:34 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+Still no peace in the Middle East as oil set for weekly gain on Middle East tanker attacks The Star
 
 **Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?**
 `19 Dec 18:29 PKT` · pehli baar dekhi `19 Dec 19:40` · aljazeera
@@ -848,15 +870,21 @@ Oil slips but Middle East tanker attacks reboot risk premium ET EnergyWorld
 
 Two Indian companies bear the brunt of US crackdown on Iranian oil trade ET Now
 
+**Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - KVIA**
+`19 Dec 11:04 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics · **2 feeds mein**
+
+Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies KVIA
+  - `19 Dec 10:01` *gnews_geopolitics* — Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN
+
+**Oil hits $90, fresh admission of child killings, Trump seeks authorization to continue war - نورنیوز**
+`19 Dec 10:59 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+Oil hits $90, fresh admission of child killings, Trump seeks authorization to continue war نورنیوز
+
 **Oil Plunges Over 5% After US House Vote, Netanyahu Ouster - https://thefact.ng/**
 `19 Dec 10:20 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_geopolitics
 
 Oil Plunges Over 5% After US House Vote, Netanyahu Ouster https://thefact.ng/
-
-**Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN**
-`19 Dec 10:01 PKT` · pehli baar dekhi `19 Dec 13:37` · gnews_geopolitics
-
-Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN
 
 **Has the oil industry cracked the Hormuz chokepoint? - Awani International**
 `19 Dec 09:30 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_geopolitics
@@ -1102,6 +1130,11 @@ Iran cuts working hours as winter strains gas supplies Iran International
 
 Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?
 
+**Japan and South Korea face petrol rationing threat as Iran war disrupts oil routes - Herald.Wales**
+`19 Dec 15:36 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+Japan and South Korea face petrol rationing threat as Iran war disrupts oil routes Herald.Wales
+
 **Iran Reportedly Halts Gas Exports to Iraq - WANA News Agency**
 `19 Dec 14:57 PKT` · pehli baar dekhi `20 Dec 05:25` · gnews_geopolitics
 
@@ -1121,6 +1154,16 @@ Iran halts natural gas supplies to Iraq nationwide Latest news from Azerbaijan
 `19 Dec 12:45 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_geopolitics
 
 U.S. Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline CEOWORLD magazine
+
+**US Sanctions Three Indian Firms, Two Indian Nationals In Latest Iran Oil Crackdown - NDTV Profit**
+`19 Dec 11:51 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+US Sanctions Three Indian Firms, Two Indian Nationals In Latest Iran Oil Crackdown NDTV Profit
+
+**US sanctions hit firms across seven nations over Iran oil - https://streamlinefeed.co.ke/**
+`19 Dec 11:46 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+
+US sanctions hit firms across seven nations over Iran oil https://streamlinefeed.co.ke/
 
 **At Least 200 Attacks Reported on Commercial Shipping Around Strait of Hormuz Since Iran War Began - https://newsalert.com.pk/**
 `19 Dec 11:21 PKT` · pehli baar dekhi `19 Dec 23:52` · gnews_geopolitics
@@ -1225,10 +1268,11 @@ Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Es
 
 China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 
-### BINA TAG (151)
+### BINA TAG (156)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `20 Dec 02:58` **gnews_fed** — Libya Faces Letters of Credit Squeeze After Federal Reserve Move - Sada Elbalad English
 - `20 Dec 02:28` **investing_news** — Trump says documents to be released in weeks, extends task force to Jan. 28
 - `20 Dec 02:10` **aljazeera** — Three survivors rescued after US boat strike in Pacific
 - `20 Dec 02:01` **investing_news** — Grace Meng reports Alphabet purchases in custody accounts
@@ -1245,7 +1289,9 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `20 Dec 00:31` **mw_topstories** — My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?
 - `20 Dec 00:28` **aljazeera** — Jerusalem's Latin Patriarch visits Gaza City
 - `20 Dec 00:06` **investing_news** — Alphabet purchases by Grace Meng reported in custody accounts
+- `19 Dec 23:47` **gnews_geopolitics** — Shafaq News..Iraq denies complete suspension of Iranian gas supplies - شفق نيوز
 - `19 Dec 23:32` **wsj_world** — Three People Rescued After U.S. Strike on Suspected Drug Boat
+- `19 Dec 23:12` **gnews_fed** — Rate Hikes Push Big Bank Stocks Into Bear Market as Capital Rule Easing Fails to Reverse Decline - TradingKey
 - `19 Dec 23:04` **aljazeera** — China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy
 - `19 Dec 22:52` **aljazeera** — As the US slashes food aid, charities in its capital struggle to keep up
 - `19 Dec 22:22` **aljazeera** — Gas station explosion injures several and destroys cars in Nigeria
@@ -1269,6 +1315,7 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 19:30` **aljazeera** — Liverpool vs Tottenham Hotspur LIVE: Premier League
 - `19 Dec 19:28` **aljazeera** — Mahjong revival: Why young Americans are trading phones for tiles
 - `19 Dec 19:24` **investing_news** — French cities ramp up defences on concern new unrest could disrupt Christmas shopping
+- `19 Dec 18:47` **gnews_fed** — US Federal Reserve Board Approves Technical Amendments To GSIB Surcharge Rule And Proposes Interim Reporting Rule - Legal 500
 - `19 Dec 18:41` **aljazeera** — Nepal, Syria press Israel for accountability over peacekeepers' deaths
 - `19 Dec 18:06` **investing_news** — Grace Meng reports Alphabet stock purchases in custody accounts
 - `19 Dec 18:00` **mw_topstories** — Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.
@@ -1296,6 +1343,7 @@ China Imports the Most Energy, But is Best Placed on Iran: Russell EnergyNow.com
 - `19 Dec 13:41` **aljazeera** — Israel launches large-scale 'military operation' in occupied West Bank
 - `19 Dec 13:39` **gnews_fed** — Federal Reserve raises interest rates in unanimous decision - Daily Mail
 - `19 Dec 13:31` **aljazeera** — Israeli army shuts roads, tightens restrictions across occupied West Bank
+- `19 Dec 13:25` **gnews_geopolitics** — Iranian Gas Exports to Iraq Completely Suspended - باسنیوز
 - `19 Dec 13:24` **investing_news** — Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls
 - `19 Dec 13:24` **investing_news** — Young people fear AI is taking their jobs. Mounting evidence suggests they're right
 - `19 Dec 12:49` **aljazeera** — White House accused of 'bypassing Congress' in $6bn arms sale to Israel
@@ -1397,49 +1445,51 @@ investing_news (22)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 1.1 |
+| investinglive | OK | 25 | 1 | 0 | 1 | 24 | 1.3 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.5 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.6 |
-| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 1.0 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 1.1 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.2 |
-| kitco_general | OK | 2 | 2 | 0 | 2 | 0 | 0.5 |
-| gnews_fed | OK | 55 | 55 | 10 | 45 | 0 | 0.1 |
-| gnews_geopolitics | OK | 53 | 53 | 27 | 26 | 0 | 0.1 |
-| gnews_centralbanks | OK | 50 | 50 | 4 | 46 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.4 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.6 |
-| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 1.9 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 9.8 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.1 |
-| oilprice | OK | 15 | 6 | 2 | 4 | 9 | 0.0 |
-| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.4 |
-| ing_think | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
-| bbc_business | OK | 49 | 5 | 0 | 5 | 44 | 0.6 |
-| aljazeera | OK | 25 | 25 | 10 | 15 | 0 | 0.0 |
-| snb_press | OK | 20 | 1 | 1 | 0 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.6 |
+| actionforex | OK | 20 | 19 | 0 | 19 | 1 | 0.7 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 1.8 |
+| instaforex | OK | 25 | 25 | 0 | 25 | 0 | 1.2 |
+| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 1.3 |
+| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
+| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
+| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.4 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 100.5 |
+| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_fed | OK | 50 | 50 | 9 | 41 | 0 | 0.1 |
+| gnews_geopolitics | OK | 47 | 47 | 13 | 34 | 0 | 0.0 |
+| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 10.4 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 1.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.6 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.8 |
+| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.1 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.0 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.3 |
+| oilprice | OK | 15 | 6 | 0 | 6 | 9 | 0.2 |
+| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.6 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.7 |
+| bbc_business | OK | 49 | 5 | 0 | 5 | 44 | 0.9 |
+| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
+| snb_press | OK | 20 | 1 | 0 | 1 | 19 | -0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 10.8 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.5 |
-| wsj_world | OK | 72 | 5 | 0 | 5 | 67 | 0.2 |
-| wsj_markets | OK | 61 | 6 | 1 | 5 | 55 | 0.0 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 1.7 |
+| wsj_world | OK | 72 | 6 | 1 | 5 | 66 | 0.1 |
+| wsj_markets | OK | 61 | 6 | 0 | 6 | 55 | 0.2 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 1 | 0 | 1 | 29 | 1.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 1 | 0 | 1 | 29 | 1.3 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 100d purana
+- kitco_general — FAIL, koi item nahi
+- gnews_centralbanks — FAIL, HTTP 429
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
