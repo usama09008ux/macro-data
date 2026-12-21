@@ -1,6 +1,6 @@
 # Calendar — Trading Day 21 Dec 2026
 
-- Banaya gaya: **21 Dec 2026 06:30 PKT**
+- Banaya gaya: **21 Dec 2026 18:24 PKT**
 - Trading day: **21 Dec 03:00 -> 22 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,12 +12,15 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 07:00 | NZD | low | Credit Card Spending y/y | - | 5.0% |
-| 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
-| 16:00 | EUR | low | German Buba Monthly Report | - | - |
-| 16:00 | GBP | low | CBI Realized Sales | 8 | 9 |
 | 20:00 | EUR | low | Consumer Confidence | -17 | -17 |
 | **22 Dec** 05:30 | AUD | low | Monetary Policy Meeting Minutes | - | - |
+| **22 Dec** 10:00 | JPY | low | BOJ Core CPI y/y | - | 2.3% |
+| **22 Dec** 12:00 | GBP | low | Current Account | -20.1B | -19.9B |
+| **22 Dec** 12:00 | GBP | low | Final GDP q/q | 0.7% | 0.7% |
+| **22 Dec** 12:00 | GBP | low | Public Sector Net Borrowing | 10.9B | 17.0B |
+| **22 Dec** 12:00 | GBP | low | Revised Business Investment q/q | 0.4% | 0.4% |
+| **22 Dec** 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
+| **22 Dec** 18:15 | USD | low | ADP Weekly Employment Change | - | 1.3K |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
