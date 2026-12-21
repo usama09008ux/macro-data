@@ -1,9 +1,9 @@
 # News Pack — Trading Day 20 Dec 2026
 
 - Trading day: **20 Dec 03:00 -> 21 Dec 02:59 PKT**
-- Aakhri update: **21 Dec 07:27 PKT**
-- Kul khabrein: **334**
-- Feeds: 24/39 OK
+- Aakhri update: **21 Dec 14:31 PKT**
+- Kul khabrein: **338**
+- Feeds: 23/39 OK
 
 ---
 
@@ -298,6 +298,11 @@ Dollar slips from 21-month high as tech rally steadies markets before ECB, BoE d
 
 The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.
 
+**EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com**
+`20 Dec 23:33 PKT` · pehli baar dekhi `21 Dec 14:31` · gnews_centralbanks
+
+EUR/USD forecast: ECB set to keep door open to further hikes in 2027 Forex.com
+
 **EUR/USD Analysis: What's Next for the Euro After the ECB Decision? - Forex.com**
 `20 Dec 23:24 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
 
@@ -482,6 +487,11 @@ Bank of Japan Rate Hike Widens Generational Gap: Younger Households Face Over ¥
 
 The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
 
+**'Dunesday' helps smash US box office record with $465m weekend**
+`21 Dec 01:05 PKT` · pehli baar dekhi `21 Dec 14:31` · bbc_business
+
+Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+
 ### AUD
 
 **China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan**
@@ -533,6 +543,11 @@ Black Sea attacks threaten India's sunflower oil, pulse supplies: Will prices ri
 `20 Dec 21:43 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_geopolitics
 
 Iran Parliament Approves Hamid Bovard as Oil Minister Amid US Blockade باسنیوز
+
+**Oil Prices Rise on Iran Tanker Attacks - Markets.com**
+`20 Dec 21:01 PKT` · pehli baar dekhi `21 Dec 14:31` · gnews_geopolitics
+
+Oil Prices Rise on Iran Tanker Attacks Markets.com
 
 **Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis**
 `20 Dec 21:00 PKT` · pehli baar dekhi `20 Dec 21:05` · oilprice
@@ -878,13 +893,14 @@ Iran said nearly 500 smuggled weapons have been discovered and seized by the Min
 
 Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks Iran International
 
-### BINA TAG (124)
+### BINA TAG (125)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `21 Dec 02:54` **investinglive** — SpaceX retries Starship double catch Monday after ground leak, result lands at US close
 - `21 Dec 02:44` **gnews_fed** — Opinion | A Federal Reserve for Main Street - WSJ
 - `21 Dec 02:16` **aljazeera** — What will the end of the UN mission in Lebanon mean?
+- `21 Dec 02:01` **gnews_centralbanks** — Global central banks enter 2027 at different hike speeds - Borneo Bulletin
 - `21 Dec 01:45` **gnews_fed** — Senate Falls Four Votes Short of Advancing Fiscal 2027 Defense Bill - www.tokenpost.com
 - `21 Dec 01:01` **aljazeera** — US Senate fails to pass defence policy budget maybe breaking 65-year streak
 - `21 Dec 01:00` **gnews_fed** — Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com
@@ -1023,51 +1039,51 @@ investing_news (31)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 18 | 8 | 10 | 7 | 0.0 |
+| investinglive | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 2 | 2 | 0 | 18 | 0.0 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.6 |
-| instaforex | OK | 25 | 7 | 5 | 2 | 18 | -0.2 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.3 |
+| actionforex | OK | 20 | 7 | 5 | 2 | 13 | 0.0 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.9 |
+| instaforex | OK | 25 | 25 | 19 | 6 | 0 | -0.2 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.4 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.6 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 54 | 54 | 19 | 35 | 0 | 0.0 |
-| gnews_geopolitics | OK | 36 | 36 | 7 | 29 | 0 | 0.0 |
-| gnews_centralbanks | OK | 51 | 51 | 20 | 31 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.5 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.7 |
-| boj_whatsnew | OK | 45 | 3 | 3 | 0 | 42 | 0.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.9 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
-| oilprice | OK | 15 | 6 | 1 | 5 | 9 | 0.1 |
-| investing_commodities | OK | 10 | 3 | 2 | 1 | 7 | 0.0 |
-| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 49 | 4 | 0 | 4 | 45 | 0.7 |
-| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
-| snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.7 |
+| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_geopolitics | OK | 33 | 33 | 18 | 15 | 0 | 0.0 |
+| gnews_centralbanks | OK | 46 | 46 | 20 | 26 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.6 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.8 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.0 |
+| boj_whatsnew | OK | 44 | 3 | 3 | 0 | 41 | 0.3 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 11.2 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.4 |
+| oilprice | OK | 15 | 10 | 4 | 6 | 5 | 0.0 |
+| investing_commodities | OK | 10 | 5 | 2 | 3 | 5 | 0.1 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.9 |
+| bbc_business | OK | 49 | 9 | 5 | 4 | 40 | 0.1 |
+| aljazeera | OK | 25 | 25 | 20 | 5 | 0 | 0.0 |
+| snb_press | OK | 20 | 5 | 4 | 1 | 15 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.0 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.5 |
-| wsj_world | OK | 72 | 7 | 0 | 7 | 65 | 0.2 |
-| wsj_markets | OK | 61 | 11 | 6 | 5 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.8 |
+| wsj_world | OK | 72 | 9 | 2 | 7 | 63 | 0.1 |
+| wsj_markets | OK | 60 | 14 | 3 | 11 | 46 | 0.0 |
+| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 8 | 0 | 8 | 2 | 0.4 |
-| cointelegraph | OK | 30 | 7 | 1 | 6 | 23 | 0.0 |
+| mw_topstories | OK | 10 | 9 | 1 | 8 | 1 | 0.0 |
+| cointelegraph | OK | 30 | 9 | 2 | 7 | 21 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 101d purana
+- cme_risk_management — STALE, cadence 10d, magar 102d purana
 - kitco_general — FAIL, koi item nahi
-- ing_think — FAIL, ConnectTimeout
+- gnews_fed — FAIL, HTTP 429
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
