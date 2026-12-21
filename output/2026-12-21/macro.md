@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 21 Dec 2026
 
-- Banaya gaya: **21 Dec 2026 18:34 PKT**
+- Banaya gaya: **22 Dec 2026 02:05 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -36,8 +36,8 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| VIX <br>`VIXCLS` | **20.38** | -3.39 | -5.85 | -8.06 | 82 | 2026-12-17 |
-| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.71%** | -0.18 | -0.05 | +0.19 | 96 | 2026-12-17 |
+| VIX <br>`VIXCLS` | **17.39** | -2.99 | -5.86 | -18.5 | 60 | 2026-12-18 |
+| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.65%** | -0.06 | -0.15 | -0.11 | 95 | 2026-12-18 |
 | Financial stress index <br>`STLFSI4` | **-0.22** | +0.2272 | +0.2656 | +0.6017 | 94 | 2026-12-11 |
 
 ---
@@ -80,9 +80,9 @@
 
 | Kya | Treasury | Tareekh | FRED | FRED ki tareekh |
 |---|---|---|---|---|
-| 10Y | **4.98** | 2026-12-18 **←nayi** | 4.99 | 2026-12-17 |
-| 2Y | **4.81** | 2026-12-18 **←nayi** | 4.81 | 2026-12-17 |
-| 30Y | **5.37** | 2026-12-18 **←nayi** | 5.38 | 2026-12-17 |
-| 10Y real | **2.84** | 2026-12-18 **←nayi** | 2.86 | 2026-12-17 |
-| 5Y real | **2.69** | 2026-12-18 **←nayi** | 2.71 | 2026-12-17 |
+| 10Y | **5.02** | 2026-12-21 **←nayi** | 4.99 | 2026-12-17 |
+| 2Y | **4.86** | 2026-12-21 **←nayi** | 4.81 | 2026-12-17 |
+| 30Y | **5.41** | 2026-12-21 **←nayi** | 5.38 | 2026-12-17 |
+| 10Y real | **2.87** | 2026-12-21 **←nayi** | 2.86 | 2026-12-17 |
+| 5Y real | **2.73** | 2026-12-21 **←nayi** | 2.71 | 2026-12-17 |
 
