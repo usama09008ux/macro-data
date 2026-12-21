@@ -1,9 +1,9 @@
 # News Pack — Trading Day 20 Dec 2026
 
 - Trading day: **20 Dec 03:00 -> 21 Dec 02:59 PKT**
-- Aakhri update: **21 Dec 04:23 PKT**
-- Kul khabrein: **312**
-- Feeds: 21/39 OK
+- Aakhri update: **21 Dec 07:27 PKT**
+- Kul khabrein: **334**
+- Feeds: 24/39 OK
 
 ---
 
@@ -34,10 +34,27 @@ FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast? Forex.c
 
 ### GOLD
 
+**How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai**
+`20 Dec 22:44 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_fed · **2 feeds mein**
+
+How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu LiveChennai
+  - `20 Dec 07:37` *gnews_fed* — How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai
+
+**Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week - BigGo Finance**
+`20 Dec 22:39 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_fed
+
+Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week BigGo Finance
+
 **Bullion outlook hinges on US inflation data, Fed signals, crude next week - TradingView**
 `20 Dec 18:25 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_fed
 
 Bullion outlook hinges on US inflation data, Fed signals, crude next week TradingView
+
+**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
+`20 Dec 18:15 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_fed · **2 feeds mein**
+
+Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
+  - `20 Dec 07:11` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
 
 **Gold Prices Drop: Is This the Right Time to Invest or Should Buyers Wait? - LiveChennai**
 `20 Dec 17:27 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_fed
@@ -89,16 +106,6 @@ Gold Price Crash: 3 Major Reasons Behind the Continuous Fall in Gold Rates LiveC
 `20 Dec 08:47 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_fed
 
 PRECIOUS METALS | State Street Sees Gold at $3,500-$4,000 in Early 2027, $4,500-$5,000 in Second Half TradingView
-
-**How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai**
-`20 Dec 07:37 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_fed
-
-How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu LiveChennai
-
-**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
-`20 Dec 07:11 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_fed
-
-Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
 
 **US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai**
 `20 Dec 06:27 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_fed
@@ -158,6 +165,11 @@ Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persiste
 `20 Dec 20:04 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_fed
 
 S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline Forex.com
+
+**Fed Rate Decision 27 January 2027 Preview: Will the Fed Hike Again? - Admirals**
+`20 Dec 19:13 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_fed
+
+Fed Rate Decision 27 January 2027 Preview: Will the Fed Hike Again? Admirals
 
 **Fed Forecasts Two Hikes for 2027, Cuts Thereafter - www.stonex.com**
 `20 Dec 19:08 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_fed
@@ -266,15 +278,30 @@ European Stocks Extend Losing Streak to 5 Days as AI Doubts, Sticky Inflation Bi
 
 ### EUR
 
+**ECB Rate Hike Fails to Sustain Euro Buying; EUR/USD Falls Back to 1.0691 as Rising US Yields Weigh - BigGo Finance**
+`21 Dec 01:39 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+ECB Rate Hike Fails to Sustain Euro Buying; EUR/USD Falls Back to 1.0691 as Rising US Yields Weigh BigGo Finance
+
 **BoE, Norges Bank and ECB Deliver Divergent Rate Signals - News and Statistics - IndexBox**
 `21 Dec 00:33 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_centralbanks
 
 BoE, Norges Bank and ECB Deliver Divergent Rate Signals - News and Statistics IndexBox
 
+**Dollar slips from 21-month high as tech rally steadies markets before ECB, BoE decisions - BigGo Finance**
+`20 Dec 23:53 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+Dollar slips from 21-month high as tech rally steadies markets before ECB, BoE decisions BigGo Finance
+
 **More than 60 Palestinians arrested in Israeli raids on occupied West Bank**
 `20 Dec 23:37 PKT` · pehli baar dekhi `21 Dec 00:59` · aljazeera
 
 The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.
+
+**EUR/USD Analysis: What's Next for the Euro After the ECB Decision? - Forex.com**
+`20 Dec 23:24 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+EUR/USD Analysis: What's Next for the Euro After the ECB Decision? Forex.com
 
 **Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises - Kathleen Hays Presents: Central Bank Central**
 `20 Dec 22:10 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_centralbanks
@@ -295,6 +322,11 @@ Lagarde Pushes Digital Euro Law as ECB Readies 2027 Pilot CoinMarketCap
 `20 Dec 15:30 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
 
 Has The ECB Finished Raising Rates? Banks Disagree On One Final Hike Exchange Rates UK
+
+**EUR/USD, FTSE 100 Forecast: Two trades to watch - Forex.com**
+`20 Dec 14:44 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+EUR/USD, FTSE 100 Forecast: Two trades to watch Forex.com
 
 **ECB: further monetary tightening subject to certain conditions - Paperjam.lu**
 `20 Dec 11:07 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
@@ -334,10 +366,21 @@ Bank of England surprises with a hold as ECB signals rate hikes may be over Ente
 
 ### GBP
 
+**FTSE 100 Watch: Explore Financial Stocks as the Bank of England Holds Bank Rate Steady - Kalkine Media**
+`21 Dec 01:55 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+FTSE 100 Watch: Explore Financial Stocks as the Bank of England Holds Bank Rate Steady Kalkine Media
+
+**Explore UK Blue-Chip Stocks as the FTSE 100 Gains After the Bank of England Pause - Kalkine Media**
+`21 Dec 01:02 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+Explore UK Blue-Chip Stocks as the FTSE 100 Gains After the Bank of England Pause Kalkine Media
+
 **Bank of England Holds Interest Rates at 4%: What It Means for UK ISA Savers - kalkine.co.uk**
-`20 Dec 15:15 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_centralbanks
+`20 Dec 15:15 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_centralbanks · **2 feeds mein**
 
 Bank of England Holds Interest Rates at 4%: What It Means for UK ISA Savers kalkine.co.uk
+  - `20 Dec 15:15` *gnews_centralbanks* — Bank of England Holds Interest Rates at 4%: What It Means for UK ISA Savers - kalkine.co.uk
 
 **Three Central Banks Raise Rates as Bank of England Holds at 4% - TOKENPOST**
 `20 Dec 04:22 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_centralbanks
@@ -346,15 +389,35 @@ Three Central Banks Raise Rates as Bank of England Holds at 4% TOKENPOST
 
 ### JPY
 
+**U.S., Japan and Europe Hike Rates, Testing Global Stocks Early Next Year - 파이낸셜뉴스**
+`21 Dec 02:38 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+U.S., Japan and Europe Hike Rates, Testing Global Stocks Early Next Year 파이낸셜뉴스
+
 **US Senate clears China chip curbs package, House faces two-thirds vote Monday**
 `21 Dec 02:28 PKT` · pehli baar dekhi `21 Dec 04:23` · investinglive
 
 The package adds headline risk for Nvidia and the wider US chip sector, whose China business is already under scrutiny. It is also a risk for chipmaking equipment suppliers facing tighter limits on overseas sales. Asian semiconductor stocks, which carry heavy weight in Japanese, South Korean and Taiwanese indexes, could react to any sign that allied export rules will be pushed into line with Washington's.
 
+**Nikkei 225 Surges to 59,765.96 as SoftBank Jumps 11% and Chip Stocks Rally Ahead of the Bank of Japan Decision - BBN Times**
+`21 Dec 01:50 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+Nikkei 225 Surges to 59,765.96 as SoftBank Jumps 11% and Chip Stocks Rally Ahead of the Bank of Japan Decision BBN Times
+
 **Bank of Japan Raises Rates to 1.5%: Policymakers Declare an End to Deflation - kalkine.com**
 `20 Dec 23:35 PKT` · pehli baar dekhi `21 Dec 00:59` · gnews_centralbanks
 
 Bank of Japan Raises Rates to 1.5%: Policymakers Declare an End to Deflation kalkine.com
+
+**Bank of Japan's Additional Rate Hike Sparks Early Yen Buying, but Caution Emerges at Ueda's Press Conference; Dollar-Yen Rebounds into the 161 Range - BigGo Finance**
+`20 Dec 23:01 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+Bank of Japan's Additional Rate Hike Sparks Early Yen Buying, but Caution Emerges at Ueda's Press Conference; Dollar-Yen Rebounds into the 161 Range BigGo Finance
+
+**Bank of Japan Rate Hike Lifts Megabank Ordinary Deposit Rates to 0.6%, Online Banks to as Much as 1.4% — Highest in 34 Years - BigGo Finance**
+`20 Dec 22:25 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_centralbanks
+
+Bank of Japan Rate Hike Lifts Megabank Ordinary Deposit Rates to 0.6%, Online Banks to as Much as 1.4% — Highest in 34 Years BigGo Finance
 
 **Japan Interest Rate Rise: Impact on the Yen Carry Trade - Finance Monthly**
 `20 Dec 16:26 PKT` · pehli baar dekhi `20 Dec 21:05` · gnews_centralbanks
@@ -576,6 +639,12 @@ Iran's parliament approves Hamid Bovard as oil minister Iran International
 
 Rubio: Iranian oil is the only oil not getting out through Hormuz Kurdistan24
 
+**Strait of Hormuz Energy Flows Restored to 80%, Only Iranian Oil Blocked from Leaving Middle East: Marco Rubio - Republic World**
+`20 Dec 11:54 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_geopolitics · **2 feeds mein**
+
+Strait of Hormuz Energy Flows Restored to 80%, Only Iranian Oil Blocked from Leaving Middle East: Marco Rubio Republic World
+  - `20 Dec 09:31` *gnews_geopolitics* — Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio - ANI News
+
 **Strait of Hormuz: Rubio Says Energy Flows Recover to 80%, Iranian Oil Remains Blocked - Dynamite News**
 `20 Dec 11:47 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_geopolitics
 
@@ -591,10 +660,10 @@ Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio
 
 'Only Iranian oil is blocked': Rubio claims Hormuz flows restored to 80% The Times of India
 
-**Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio - ANI News**
-`20 Dec 09:31 PKT` · pehli baar dekhi `20 Dec 10:30` · gnews_geopolitics
+**Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies | CNN Business - CNN**
+`20 Dec 08:00 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_geopolitics
 
-Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio ANI News
+Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies | CNN Business CNN
 
 **Rubio says Hormuz energy flows restored to 80% despite Iranian attacks - Iran International**
 `20 Dec 07:54 PKT` · pehli baar dekhi `20 Dec 16:05` · gnews_geopolitics
@@ -673,6 +742,13 @@ Bank of England unexpectedly holds rates in 5-4 vote Crypto Briefing
 
 Bank of England holds interest rate, below 4.25% estimate Crypto Briefing
 
+### RATES
+
+**Williams' Hawkish Remarks Take Effect as Goldman Sachs Bets Early on a January Fed Rate Hike - BigGo Finance**
+`20 Dec 10:15 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_fed
+
+Williams' Hawkish Remarks Take Effect as Goldman Sachs Bets Early on a January Fed Rate Hike BigGo Finance
+
 ### RISK
 
 **Opinion | Vladimir Putin Takes Questions**
@@ -734,6 +810,11 @@ Zelenskyy says Russia struck targets in seven regions overnight, including the r
 `20 Dec 17:46 PKT` · pehli baar dekhi `20 Dec 21:05` · aljazeera
 
 Before talks with US president, Israel's new prime minister says troops will remain entrenched in Gaza.
+
+**Iran orders nationwide closure of government offices to save energy - Iran International**
+`20 Dec 17:36 PKT` · pehli baar dekhi `21 Dec 07:27` · gnews_geopolitics
+
+Iran orders nationwide closure of government offices to save energy Iran International
 
 **How severe is Iran's energy crisis as winter sets in?**
 `20 Dec 17:08 PKT` · pehli baar dekhi `20 Dec 21:05` · aljazeera
@@ -797,13 +878,16 @@ Iran said nearly 500 smuggled weapons have been discovered and seized by the Min
 
 Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks Iran International
 
-### BINA TAG (121)
+### BINA TAG (124)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `21 Dec 02:54` **investinglive** — SpaceX retries Starship double catch Monday after ground leak, result lands at US close
+- `21 Dec 02:44` **gnews_fed** — Opinion | A Federal Reserve for Main Street - WSJ
 - `21 Dec 02:16` **aljazeera** — What will the end of the UN mission in Lebanon mean?
+- `21 Dec 01:45` **gnews_fed** — Senate Falls Four Votes Short of Advancing Fiscal 2027 Defense Bill - www.tokenpost.com
 - `21 Dec 01:01` **aljazeera** — US Senate fails to pass defence policy budget maybe breaking 65-year streak
+- `21 Dec 01:00` **gnews_fed** — Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com
 - `21 Dec 00:45` **investing_news** — Republic Bancorp CEO acquires $46.3 million in class A shares
 - `21 Dec 00:32` **aljazeera** — Beirut shooting leaves one person dead after Hezbollah rally
 - `21 Dec 00:06` **investing_news** — Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales
@@ -939,54 +1023,51 @@ investing_news (31)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 10 | 6 | 4 | 15 | 0.0 |
+| investinglive | OK | 25 | 18 | 8 | 10 | 7 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 0 | 0 | 0 | 20 | 1.4 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.5 |
-| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.4 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.0 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.2 |
+| actionforex | OK | 20 | 2 | 2 | 0 | 18 | 0.0 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.6 |
+| instaforex | OK | 25 | 7 | 5 | 2 | 18 | -0.2 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 101.3 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_geopolitics | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.3 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.6 |
-| boj_whatsnew | OK | 44 | 0 | 0 | 0 | 44 | 2.8 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.7 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.0 |
-| oilprice | OK | 15 | 5 | 1 | 4 | 10 | 0.1 |
-| investing_commodities | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
+| gnews_fed | OK | 54 | 54 | 19 | 35 | 0 | 0.0 |
+| gnews_geopolitics | OK | 36 | 36 | 7 | 29 | 0 | 0.0 |
+| gnews_centralbanks | OK | 51 | 51 | 20 | 31 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 11.3 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 2.4 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.5 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.7 |
+| boj_whatsnew | OK | 45 | 3 | 3 | 0 | 42 | 0.0 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 10.9 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.2 |
+| oilprice | OK | 15 | 6 | 1 | 5 | 9 | 0.1 |
+| investing_commodities | OK | 10 | 3 | 2 | 1 | 7 | 0.0 |
 | ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 49 | 4 | 0 | 4 | 45 | 0.6 |
-| aljazeera | OK | 25 | 25 | 6 | 19 | 0 | 0.0 |
+| bbc_business | OK | 49 | 4 | 0 | 4 | 45 | 0.7 |
+| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 11.7 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.4 |
-| wsj_world | OK | 72 | 7 | 1 | 6 | 65 | 0.1 |
-| wsj_markets | OK | 61 | 5 | 1 | 4 | 56 | 0.1 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 2.5 |
+| wsj_world | OK | 72 | 7 | 0 | 7 | 65 | 0.2 |
+| wsj_markets | OK | 61 | 11 | 6 | 5 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 8 | 2 | 6 | 2 | 0.3 |
-| cointelegraph | OK | 30 | 6 | 1 | 5 | 24 | 0.2 |
+| mw_topstories | OK | 10 | 8 | 0 | 8 | 2 | 0.4 |
+| cointelegraph | OK | 30 | 7 | 1 | 6 | 23 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 101d purana
-- kitco_general — FAIL, HTTP 503
-- gnews_fed — FAIL, HTTP 503
-- gnews_geopolitics — FAIL, HTTP 503
-- gnews_centralbanks — FAIL, HTTP 503
+- kitco_general — FAIL, koi item nahi
 - ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
