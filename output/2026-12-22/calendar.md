@@ -1,6 +1,6 @@
 # Calendar — Trading Day 22 Dec 2026
 
-- Banaya gaya: **22 Dec 2026 04:22 PKT**
+- Banaya gaya: **22 Dec 2026 08:28 PKT**
 - Trading day: **22 Dec 03:00 -> 23 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,7 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 05:30 | AUD | low | Monetary Policy Meeting Minutes | - | - |
 | 10:00 | JPY | low | BOJ Core CPI y/y | - | 2.3% |
 | 12:00 | GBP | low | Current Account | -20.1B | -19.9B |
 | 12:00 | GBP | low | Final GDP q/q | 0.7% | 0.7% |
@@ -25,6 +24,7 @@
 | 20:00 | USD | MED | CB Consumer Confidence | 101.6 | 103.3 |
 | 20:00 | USD | low | Richmond Manufacturing Index | 4 | 3 |
 | **23 Dec** 02:30 | USD | low | API Weekly Statistical Bulletin | - | - |
+| **23 Dec** 04:50 | JPY | low | Monetary Policy Meeting Minutes | - | - |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
