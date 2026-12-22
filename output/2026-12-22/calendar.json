@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "22 Dec 2026 08:28",
+  "generated_pkt": "22 Dec 2026 17:53",
   "trading_day": "2026-12-22",
   "feed_sources": {
     "thisweek": "live"
@@ -175,19 +175,6 @@
       "trading_day": "2026-12-22"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "ccy": "CNY",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "url": "https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy",
-      "all_day": false,
-      "utc": "2026-12-22T07:02Z",
-      "pkt": "22 Dec 12:02",
-      "pkt_iso": "2026-12-22T12:02:00+05:00",
-      "trading_day": "2026-12-22"
-    },
-    {
       "title": "ADP Weekly Employment Change",
       "ccy": "USD",
       "impact": "Low",
@@ -276,6 +263,19 @@
       "utc": "2026-12-22T23:50Z",
       "pkt": "23 Dec 04:50",
       "pkt_iso": "2026-12-23T04:50:00+05:00",
+      "trading_day": "2026-12-23"
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "ccy": "CNY",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
+      "url": "https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy",
+      "all_day": false,
+      "utc": "2026-12-23T07:02Z",
+      "pkt": "23 Dec 12:02",
+      "pkt_iso": "2026-12-23T12:02:00+05:00",
       "trading_day": "2026-12-23"
     },
     {

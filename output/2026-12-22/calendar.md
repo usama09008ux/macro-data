@@ -1,6 +1,6 @@
 # Calendar — Trading Day 22 Dec 2026
 
-- Banaya gaya: **22 Dec 2026 08:28 PKT**
+- Banaya gaya: **22 Dec 2026 17:53 PKT**
 - Trading day: **22 Dec 03:00 -> 23 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,12 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 10:00 | JPY | low | BOJ Core CPI y/y | - | 2.3% |
-| 12:00 | GBP | low | Current Account | -20.1B | -19.9B |
-| 12:00 | GBP | low | Final GDP q/q | 0.7% | 0.7% |
-| 12:00 | GBP | low | Public Sector Net Borrowing | 10.9B | 17.0B |
-| 12:00 | GBP | low | Revised Business Investment q/q | 0.4% | 0.4% |
-| 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
 | 18:15 | USD | low | ADP Weekly Employment Change | - | 1.3K |
 | 18:30 | CAD | low | NHPI m/m | -0.1% | -0.2% |
 | 19:00 | CNY | low | CB Leading Index m/m | - | -0.3% |
@@ -25,6 +19,8 @@
 | 20:00 | USD | low | Richmond Manufacturing Index | 4 | 3 |
 | **23 Dec** 02:30 | USD | low | API Weekly Statistical Bulletin | - | - |
 | **23 Dec** 04:50 | JPY | low | Monetary Policy Meeting Minutes | - | - |
+| **23 Dec** 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
+| **23 Dec** 14:00 | CHF | low | UBS Economic Expectations | - | 2.3 |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
