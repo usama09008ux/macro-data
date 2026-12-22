@@ -1,8 +1,8 @@
 # News Pack — Trading Day 21 Dec 2026
 
 - Trading day: **21 Dec 03:00 -> 22 Dec 02:59 PKT**
-- Aakhri update: **22 Dec 13:00 PKT**
-- Kul khabrein: **607**
+- Aakhri update: **22 Dec 20:47 PKT**
+- Kul khabrein: **614**
 - Feeds: 31/39 OK
 
 ---
@@ -155,9 +155,10 @@ Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easi
 Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook Traders Union
 
 **Gold slips to near three-week low as rate-hike bets lift yields - Kitco**
-`22 Dec 01:46 PKT` · pehli baar dekhi `22 Dec 06:44` · kitco_general
+`22 Dec 01:46 PKT` · pehli baar dekhi `22 Dec 06:44` · kitco_general · **2 feeds mein**
 
 Gold slips to near three-week low as rate-hike bets lift yields Kitco
+  - `22 Dec 00:18` *gnews_fed* — Gold slips to near three-week low as rate-hike bets lift yields - Reuters
 
 **Japan Raised Rates. What Should U.S. Gold Investors Watch in the Dollar? - GoldSilver**
 `22 Dec 01:29 PKT` · pehli baar dekhi `22 Dec 06:44` · gnews_centralbanks
@@ -730,6 +731,11 @@ The main event of the week is this data. The year-on-year core figure is where t
 
 ### EUR
 
+**German Federal Bonds: Yield at 3.21 Percent Before ECB Leadership Change – what changes for bond investors under Hernández de Cos? - AktienCheck.de**
+`22 Dec 02:13 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_centralbanks
+
+German Federal Bonds: Yield at 3.21 Percent Before ECB Leadership Change – what changes for bond investors under Hernández de Cos? AktienCheck.de
+
 **Higher prices, dearer loans: ECB raises key rate to 2.75 per cent - EU Perspectives**
 `22 Dec 01:57 PKT` · pehli baar dekhi `22 Dec 06:44` · gnews_centralbanks
 
@@ -1178,6 +1184,11 @@ The biggest international oil companies remain cautious about splurging the bill
 
 Crude oil futures settled at $81.67, up $0.98 or 1.21% on the day. The gain extends the recovery from the December low of $75.64, with the price now up approximately 7.5% from that low. Although the price action has been somewhat up and down since Thursday's break higher, the technical picture continues to favor the buyers.
 
+**Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping - TradingView**
+`22 Dec 01:13 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
+
+Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping TradingView
+
 **Can NABEP's Oil Expansion Help Revive Venezuela?**
 `22 Dec 01:00 PKT` · pehli baar dekhi `22 Dec 06:44` · oilprice
 
@@ -1208,15 +1219,30 @@ IRAN'S SEVEN DAY PLAN: Iran's Araqchi Says Now Up to U.S. to Accept 7-Day Plan t
 
 As winter kicks in, Central Asian states are grappling with fuel shortages. Kyrgyzstan, Tajikistan and Uzbekistan have all introduced emergency steps in recent days to address the brewing supply crisis. In Bishkek, Adylbek Kasymaliev, chairman of the Cabinet of Ministers, announced state subsidies will be extended for AI-92 grade gasoline, diesel and liquefied gas. The subsidies are needed to keep inflation in check, Kasymaliev told MPs during a December 16 parliamentary session.
 
+**Oil Prices Choppy as Market Assesses Middle East Attacks and Supply Expectations - GV Wire**
+`21 Dec 23:57 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
+
+Oil Prices Choppy as Market Assesses Middle East Attacks and Supply Expectations GV Wire
+
 **Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says - EnergyNow.com**
 `21 Dec 23:55 PKT` · pehli baar dekhi `22 Dec 06:44` · gnews_geopolitics
 
 Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says EnergyNow.com
 
+**Crude oil prices fall up to 3 pc as US-Iran talks ease supply concerns - DD News**
+`21 Dec 23:46 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
+
+Crude oil prices fall up to 3 pc as US-Iran talks ease supply concerns DD News
+
 **ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown**
 `21 Dec 23:30 PKT` · pehli baar dekhi `22 Dec 00:23` · oilprice
 
 A 1-million-barrel cargo of Brazilian government crude from the Bacalhau field is scheduled to load Jan. 28–29. It is the first government cargo from the 220,000-bpd field since output was halted on Nov. 18 after an incident damaged equipment aboard its floating production vessel. Equinor has given few details of the incident. ExxonMobil, which owns 40% of Bacalhau, won the cargo at a Dec. 17 auction held by Pré-Sal Petróleo SA (PPSA).
+
+**US Crude Exports Hit Record High in May as Iran War Tightens Global Oil Supplies - EnergyNow.com**
+`21 Dec 23:02 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
+
+US Crude Exports Hit Record High in May as Iran War Tightens Global Oil Supplies EnergyNow.com
 
 **Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis**
 `21 Dec 23:00 PKT` · pehli baar dekhi `22 Dec 00:23` · oilprice
@@ -1228,6 +1254,11 @@ From the security of Colombia's presidential palace, hard-right President Abelar
 
 Iran's Expanding Attacks Put Global Oil Supplies and Gas Prices at Risk Wahoo Newspaper
   - `21 Dec 22:20` *gnews_geopolitics* — Iran's Expanding Attacks Put Global Oil Supplies and Gas Prices at Risk - cheddar.com
+
+**Iran's Expanding Attacks Put Global Oil Supplies and Gas Prices at Risk - The Grand Island Independent**
+`21 Dec 22:31 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
+
+Iran's Expanding Attacks Put Global Oil Supplies and Gas Prices at Risk The Grand Island Independent
 
 **Washington Moves Against Cuba's Solar Supply**
 `21 Dec 22:30 PKT` · pehli baar dekhi `22 Dec 00:23` · oilprice
@@ -2018,50 +2049,50 @@ investing_news (9)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 10 | 15 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 3.9 |
-| instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 2 | 1 | 1 | 34 | 0.2 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.4 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 102.6 |
-| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 90 | 90 | 28 | 62 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 20 | 33 | 0 | 0.2 |
-| gnews_centralbanks | OK | 44 | 44 | 12 | 32 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.5 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 3.7 |
-| ecb_press | OK | 15 | 3 | 0 | 3 | 12 | 0.9 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.8 |
-| boj_whatsnew | OK | 45 | 6 | 2 | 4 | 39 | 0.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 12.1 |
-| mining_com | OK | 36 | 9 | 0 | 9 | 27 | 0.4 |
-| oilprice | OK | 15 | 15 | 2 | 13 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 17 | 3 | 0 | 0.0 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.2 |
+| instaforex | OK | 25 | 25 | 16 | 9 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 6 | 4 | 2 | 30 | 0.0 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_fx_video | OK | 10 | 3 | 1 | 2 | 7 | 0.0 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.0 |
+| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 102.9 |
+| kitco_general | OK | 30 | 29 | 13 | 16 | 1 | 0.0 |
+| gnews_fed | OK | 85 | 85 | 35 | 50 | 0 | 0.1 |
+| gnews_geopolitics | OK | 55 | 55 | 20 | 35 | 0 | 0.0 |
+| gnews_centralbanks | OK | 37 | 37 | 17 | 20 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 12.9 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.0 |
+| ecb_press | OK | 15 | 3 | 0 | 3 | 12 | 1.2 |
+| boe_news | OK | 50 | 2 | 1 | 1 | 48 | 0.3 |
+| boj_whatsnew | OK | 45 | 6 | 0 | 6 | 39 | 0.3 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 12.4 |
+| mining_com | OK | 36 | 11 | 2 | 9 | 25 | 0.1 |
+| oilprice | OK | 15 | 15 | 8 | 7 | 0 | 0.0 |
 | investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
-| bbc_business | OK | 50 | 13 | 4 | 9 | 37 | 0.0 |
-| aljazeera | OK | 25 | 25 | 18 | 7 | 0 | 0.0 |
-| snb_press | OK | 20 | 7 | 2 | 5 | 13 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 12.9 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 50 | 17 | 4 | 13 | 33 | 0.0 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 7 | 0 | 7 | 13 | 0.0 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.3 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 3.8 |
-| wsj_world | OK | 72 | 20 | 6 | 14 | 52 | 0.0 |
-| wsj_markets | OK | 61 | 30 | 3 | 27 | 31 | 0.1 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.1 |
+| wsj_world | OK | 70 | 24 | 4 | 20 | 46 | 0.0 |
+| wsj_markets | OK | 61 | 35 | 15 | 20 | 26 | 0.0 |
 | investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 22 | 1 | 21 | 8 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 10 | 20 | 0 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 103d purana
-- kitco_general — FAIL, HTTP 429
+- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
