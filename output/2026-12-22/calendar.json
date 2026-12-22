@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "22 Dec 2026 17:53",
+  "generated_pkt": "22 Dec 2026 23:32",
   "trading_day": "2026-12-22",
   "feed_sources": {
     "thisweek": "live"
@@ -266,6 +266,19 @@
       "trading_day": "2026-12-23"
     },
     {
+      "title": "German Import Prices m/m",
+      "ccy": "EUR",
+      "impact": "Low",
+      "forecast": "-0.4%",
+      "previous": "1.8%",
+      "url": "https://www.forexfactory.com/calendar/257-ge-import-prices-mm",
+      "all_day": false,
+      "utc": "2026-12-23T07:00Z",
+      "pkt": "23 Dec 12:00",
+      "pkt_iso": "2026-12-23T12:00:00+05:00",
+      "trading_day": "2026-12-23"
+    },
+    {
       "title": "Foreign Direct Investment ytd/y",
       "ccy": "CNY",
       "impact": "Low",
@@ -360,7 +373,7 @@
       "title": "Durable Goods Orders m/m",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "-0.5%",
+      "forecast": "-0.7%",
       "previous": "0.2%",
       "url": "https://www.forexfactory.com/calendar/349-us-durable-goods-orders-mm",
       "all_day": false,
@@ -412,7 +425,7 @@
       "title": "Crude Oil Inventories",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-0.9M",
       "previous": "-2.1M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
       "all_day": false,
@@ -425,7 +438,7 @@
       "title": "Natural Gas Storage",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-100B",
       "previous": "-55B",
       "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
       "all_day": false,
@@ -656,5 +669,20 @@
       "trading_day": "2026-12-25"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US December consumer confidence 92.2 vs 102.0 expected",
+      "actual_raw": "92.2",
+      "forecast_raw": "102.0",
+      "beat": false,
+      "raw_diff": "-9.80",
+      "sign_flip": false,
+      "diff_pct": -9.6,
+      "when_pkt": "22 Dec 20:00",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }

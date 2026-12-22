@@ -201,6 +201,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/306-jn-monetary-policy-meeting-minutes]]></url>
 	</event>
 	<event>
+		<title>German Import Prices m/m</title>
+		<country>EUR</country>
+		<date><![CDATA[12-23-2026]]></date>
+		<time><![CDATA[7:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[-0.4%]]></forecast>
+		<previous><![CDATA[1.8%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/257-ge-import-prices-mm]]></url>
+	</event>
+	<event>
 		<title>Foreign Direct Investment ytd/y</title>
 		<country>CNY</country>
 		<date><![CDATA[12-23-2026]]></date>
@@ -276,7 +286,7 @@
 		<date><![CDATA[12-23-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.5%]]></forecast>
+		<forecast><![CDATA[-0.7%]]></forecast>
 		<previous><![CDATA[0.2%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/349-us-durable-goods-orders-mm]]></url>
 	</event>
@@ -316,7 +326,7 @@
 		<date><![CDATA[12-23-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-0.9M]]></forecast>
 		<previous><![CDATA[-2.1M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
 	</event>
@@ -326,7 +336,7 @@
 		<date><![CDATA[12-23-2026]]></date>
 		<time><![CDATA[5:00pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-100B]]></forecast>
 		<previous><![CDATA[-55B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
 	</event>
