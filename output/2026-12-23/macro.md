@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 23 Dec 2026
 
-- Banaya gaya: **23 Dec 2026 17:42 PKT**
+- Banaya gaya: **24 Dec 2026 00:01 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -11,7 +11,7 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-22 |
+| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-23 |
 | US 2Y yield <br>`DGS2` | **4.86%** | +0.05 | +0.14 | +0.23 | 95 | 2026-12-21 |
 | US 10Y yield <br>`DGS10` | **5.02%** | +0.04 | +0.16 | +0.1 | 96 | 2026-12-21 |
 | US 30Y yield <br>`DGS30` | **5.41%** | +0.04 | +0.17 | +0.1 | 96 | 2026-12-21 |
@@ -36,9 +36,9 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| VIX <br>`VIXCLS` | **17.00** | -0.39 | -7.61 | -9.62 | 55 | 2026-12-21 |
-| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.57%** | -0.08 | -0.28 | -0.06 | 93 | 2026-12-21 |
-| Financial stress index <br>`STLFSI4` | **-0.22** | +0.2272 | +0.2656 | +0.6017 | 94 | 2026-12-11 |
+| VIX <br>`VIXCLS` | **17.35** | +0.35 | -8.05 | -9.01 | 59 | 2026-12-22 |
+| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.58%** | +0.01 | -0.33 | -0.14 | 93 | 2026-12-22 |
+| Financial stress index <br>`STLFSI4` | **-0.24** | -0.0115 | +0.6299 | +0.2666 | 92 | 2026-12-18 |
 
 ---
 
@@ -48,7 +48,7 @@
 |---|---|---|---|---|---|
 | CPI (headline) <br>`CPIAUCSL` | **337.20idx** | -0.08 | +3.73 | 94 | 2026-11-01 |
 | Core CPI <br>`CPILFESL` | **340.73idx** | +0.24 | +2.93 | 97 | 2026-11-01 |
-| Core PCE (Fed ka hadaf) <br>`PCEPILFE` | **131.31idx** | +0.29 | +3.26 | 97 | 2026-10-01 |
+| Core PCE (Fed ka hadaf) <br>`PCEPILFE` | **131.71idx** | +0.25 | +3.41 | 97 | 2026-11-01 |
 | PPI final demand <br>`PPIFIS` | **159.73idx** | -0.13 | +5.74 | 92 | 2026-11-01 |
 
 ---
@@ -70,7 +70,7 @@
 |---|---|---|---|---|---|---|
 | Retail sales <br>`RSAFS` | **748,738$m** | +0.01 | +6.25 |  | 97 | 2026-11-01 |
 | Industrial production <br>`INDPRO` | **102.29idx** | -0.12 | +1.84 |  | 92 | 2026-11-01 |
-| Real GDP <br>`GDPC1` | **24,665$b** |  | +2.29 | +1.05 | - | 2026-07-01 |
+| Real GDP <br>`GDPC1` | **24,663$b** |  | +2.28 | +1.05 | - | 2026-07-01 |
 
 ---
 
