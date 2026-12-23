@@ -1,6 +1,6 @@
 # Calendar — Trading Day 23 Dec 2026
 
-- Banaya gaya: **23 Dec 2026 17:34 PKT**
+- Banaya gaya: **23 Dec 2026 23:27 PKT**
 - Trading day: **23 Dec 03:00 -> 24 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,17 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 18:30 | CAD | **HIGH** | GDP m/m | 0.2% | -0.3% |
-| 18:30 | USD | **HIGH** | Core PCE Price Index m/m | 0.2% | 0.3% |
-| 18:30 | USD | **HIGH** | Final GDP q/q | 4.3% | 4.3% |
-| 18:30 | USD | MED | Final GDP Price Index q/q | 1.9% | 1.9% |
-| 18:30 | USD | low | Core Durable Goods Orders m/m | 0.4% | 0.5% |
-| 18:30 | USD | low | Durable Goods Orders m/m | -0.7% | 0.2% |
-| 18:30 | USD | low | Personal Income m/m | 0.3% | 0.7% |
-| 18:30 | USD | low | Personal Spending m/m | 0.3% | 0.3% |
-| 20:00 | USD | low | New Home Sales | 655K | 701K |
-| 20:30 | USD | low | Crude Oil Inventories | -0.9M | -2.1M |
-| 22:00 | USD | low | Natural Gas Storage | -100B | -55B |
 | 23:30 | CAD | low | BOC Summary of Deliberations | - | - |
 | **24 Dec** 04:50 | JPY | low | SPPI y/y | 4.0% | 4.2% |
 | **24 Dec** 06:05 | JPY | **HIGH** | BOJ Gov Ueda Speaks | - | - |
@@ -31,9 +20,6 @@
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
-- `23 Dec 18:30` **CAD GDP m/m**
-- `23 Dec 18:30` **USD Core PCE Price Index m/m**
-- `23 Dec 18:30` **USD Final GDP q/q**
 - `24 Dec 06:05` **JPY BOJ Gov Ueda Speaks**
 
 ---
@@ -48,5 +34,12 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 23 Dec 20:00 | US November new home sales | 562K | 650K | -88.0K (-14%) | neeche |
+| 23 Dec 18:32 | Canada October GDP | +0.2% | +0.2% | +0.00pp (+0%) | neeche |
+| 23 Dec 18:32 | US Durable Goods for the month of November | -1.6% | -0.6% | -1.00pp (-167%) | neeche |
+| 23 Dec 18:30 | US Initial jobless claims | 181K | 190K | -9.0K (-5%) | neeche |
 

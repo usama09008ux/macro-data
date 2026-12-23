@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "23 Dec 2026 17:34",
+  "generated_pkt": "23 Dec 2026 23:27",
   "trading_day": "2026-12-23",
   "feed_sources": {
     "thisweek": "live"
@@ -396,6 +396,19 @@
       "trading_day": "2026-12-23"
     },
     {
+      "title": "Unemployment Claims",
+      "ccy": "USD",
+      "impact": "Low",
+      "forecast": "190K",
+      "previous": "181K",
+      "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
+      "all_day": false,
+      "utc": "2026-12-23T13:30Z",
+      "pkt": "23 Dec 18:30",
+      "pkt_iso": "2026-12-23T18:30:00+05:00",
+      "trading_day": "2026-12-23"
+    },
+    {
       "title": "New Home Sales",
       "ccy": "USD",
       "impact": "Low",
@@ -497,19 +510,6 @@
       "utc": "2026-12-24T07:02Z",
       "pkt": "24 Dec 12:02",
       "pkt_iso": "2026-12-24T12:02:00+05:00",
-      "trading_day": "2026-12-24"
-    },
-    {
-      "title": "Unemployment Claims",
-      "ccy": "USD",
-      "impact": "Low",
-      "forecast": "190K",
-      "previous": "181K",
-      "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
-      "all_day": false,
-      "utc": "2026-12-24T13:30Z",
-      "pkt": "24 Dec 18:30",
-      "pkt_iso": "2026-12-24T18:30:00+05:00",
       "trading_day": "2026-12-24"
     },
     {
@@ -669,5 +669,62 @@
       "trading_day": "2026-12-25"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US November new home sales 562K vs 650K expected",
+      "actual_raw": "562K",
+      "forecast_raw": "650K",
+      "beat": false,
+      "raw_diff": "-88.0K",
+      "sign_flip": false,
+      "diff_pct": -13.5,
+      "when_pkt": "23 Dec 20:00",
+      "source": "investinglive",
+      "tags": []
+    },
+    {
+      "title": "Canada October GDP +0.2% vs +0.2% expected",
+      "actual_raw": "+0.2%",
+      "forecast_raw": "+0.2%",
+      "beat": false,
+      "raw_diff": "+0.00pp",
+      "sign_flip": false,
+      "diff_pct": 0.0,
+      "when_pkt": "23 Dec 18:32",
+      "source": "investinglive",
+      "tags": [
+        "cad",
+        "oil",
+        "usd"
+      ]
+    },
+    {
+      "title": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+      "actual_raw": "-1.6%",
+      "forecast_raw": "-0.6%",
+      "beat": false,
+      "raw_diff": "-1.00pp",
+      "sign_flip": false,
+      "diff_pct": -166.7,
+      "when_pkt": "23 Dec 18:32",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    },
+    {
+      "title": "US Initial jobless claims 181K vs 190K estimate",
+      "actual_raw": "181K",
+      "forecast_raw": "190K",
+      "beat": false,
+      "raw_diff": "-9.0K",
+      "sign_flip": false,
+      "diff_pct": -4.7,
+      "when_pkt": "23 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }

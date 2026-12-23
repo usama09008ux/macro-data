@@ -301,6 +301,16 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/356-us-personal-spending-mm]]></url>
 	</event>
 	<event>
+		<title>Unemployment Claims</title>
+		<country>USD</country>
+		<date><![CDATA[12-23-2026]]></date>
+		<time><![CDATA[1:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[190K]]></forecast>
+		<previous><![CDATA[181K]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
+	</event>
+	<event>
 		<title>New Home Sales</title>
 		<country>USD</country>
 		<date><![CDATA[12-23-2026]]></date>
@@ -379,16 +389,6 @@
 		<forecast />
 		<previous />
 		<url><![CDATA[https://www.forexfactory.com/calendar/391-ge-bank-holiday]]></url>
-	</event>
-	<event>
-		<title>Unemployment Claims</title>
-		<country>USD</country>
-		<date><![CDATA[12-24-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[190K]]></forecast>
-		<previous><![CDATA[181K]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
 	</event>
 	<event>
 		<title>Bank Holiday</title>
