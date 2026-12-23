@@ -1,8 +1,8 @@
 # News Pack — Trading Day 22 Dec 2026
 
 - Trading day: **22 Dec 03:00 -> 23 Dec 02:59 PKT**
-- Aakhri update: **23 Dec 06:19 PKT**
-- Kul khabrein: **623**
+- Aakhri update: **23 Dec 12:28 PKT**
+- Kul khabrein: **634**
 - Feeds: 32/39 OK
 
 ---
@@ -145,6 +145,11 @@ Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike C
 `22 Dec 21:52 PKT` · pehli baar dekhi `23 Dec 02:05` · mining_com
 
 AI investor Leopold Aschenbrenner warns asteroid mining may drop gold prices by the 2030s, needing four tests first.
+
+**Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai**
+`22 Dec 21:44 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_fed
+
+Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? LiveChennai
 
 **AbraSilver study boosts Diablillos production potential**
 `22 Dec 21:40 PKT` · pehli baar dekhi `23 Dec 02:05` · mining_com
@@ -462,10 +467,11 @@ Taiwan's unemployment rate remained unchanged at 3.33% in November 2026, matchin
 
 Kevin Warsh has staked the Fed's reputation on inflation at 2%—Wall Street knows it may be impossible, but fears scrapping the target would be lethal Fortune
 
-**Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks - The Motley Fool**
-`22 Dec 17:15 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_fed
+**Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks - The Globe and Mail**
+`22 Dec 17:36 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_fed · **2 feeds mein**
 
-Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks The Motley Fool
+Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks The Globe and Mail
+  - `22 Dec 17:15` *gnews_fed* — Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks - The Motley Fool
 
 **Kevin Warsh May Kill the Fed's Dot Plot. It Was Badly Wrong in 6 of 14 Years - 24/7 Wall St.**
 `22 Dec 17:02 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_fed
@@ -1154,6 +1160,11 @@ Brent Crude Oil Price Jumps After Attack on Iran's South Pars Field EnergyNow.co
 
 An American firm has confirmed it is laying the groundwork for the construction of at least one small modular nuclear reactor (SMR) plant in Uzbekistan. Executives at Florida-based Holtec International revealed in a statement on December 16 that the company had signed a technical cooperation agreement with Uzatom, the Central Asian state's atomic energy agency.
 
+**OIL IN 2026 – Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside - EnergyNow.com**
+`22 Dec 23:44 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+OIL IN 2026 – Analysts Hike Oil Outlook on Geopolitical Risks, Oversupply Concerns Limit Upside EnergyNow.com
+
 **Trump Officials Urge Oil Industry to Boost Output Amid War - EnergyNow.com**
 `22 Dec 23:42 PKT` · pehli baar dekhi `23 Dec 06:19` · gnews_geopolitics
 
@@ -1168,6 +1179,11 @@ Oil Heads for Weekly Gains as Middle East Supply Risks Persist EnergyNow
 `22 Dec 23:30 PKT` · pehli baar dekhi `23 Dec 02:05` · oilprice
 
 Nigeria has approved a $2.5 billion floating LNG project that would allow it to sell natural gas that would otherwise be burned off at its oilfields. The country is one of the world's largest gas flarers, despite sitting on more than 200 trillion cubic feet of proven gas reserves. Yet it still relies on imports for some of its cooking gas.
+
+**Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply - EnergyNow.com**
+`22 Dec 23:22 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply EnergyNow.com
 
 **Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets**
 `22 Dec 23:00 PKT` · pehli baar dekhi `23 Dec 02:05` · oilprice
@@ -1271,6 +1287,11 @@ Oil prices are jumping today after Yemen's Houthis claimed three attacks: Saudi 
 
 The Americas' Oil Bonanza Will Outlast the Iran Conflict: Bousso EnergyNow
 
+**Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks - EnergyNow**
+`22 Dec 17:42 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Oil Prices Fall as Supply Concerns Ease on Hopes for US-Iran Talks EnergyNow
+
 **QatarEnergy Signs LNG Supply Deal with South Korea's KOGAS**
 `22 Dec 17:30 PKT` · pehli baar dekhi `22 Dec 20:47` · oilprice
 
@@ -1345,6 +1366,11 @@ UAE Will Double Oil Export Capacity Bypassing Hormuz by 2027 EnergyNow.com
 `22 Dec 14:33 PKT` · pehli baar dekhi `23 Dec 02:05` · gnews_geopolitics
 
 Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows EnergyNow.com
+
+**Occidental Oil Prices Jump as Supply Concerns Lift Crude - EnergyNow.com**
+`22 Dec 14:33 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Occidental Oil Prices Jump as Supply Concerns Lift Crude EnergyNow.com
 
 **Oil Prices Steady as Investors Weigh Peace Deal, IEA Glut Forecasts - EnergyNow.com**
 `22 Dec 14:29 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_geopolitics
@@ -1648,6 +1674,16 @@ Fighting spreads across the country causing more deaths and displacement.
 
 The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.
 
+**Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investment - EnergyNow**
+`22 Dec 23:58 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investment EnergyNow
+
+**Global Oil Output to Return to Pre-Iran War Level by Year's End, US EIA Says - EnergyNow.com**
+`22 Dec 23:56 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Global Oil Output to Return to Pre-Iran War Level by Year's End, US EIA Says EnergyNow.com
+
 **Iran War Raises Demand for US Fuel, Boosting Gulf Coast Refining Margins - EnergyNow.com**
 `22 Dec 23:20 PKT` · pehli baar dekhi `23 Dec 06:19` · gnews_geopolitics
 
@@ -1742,6 +1778,11 @@ Five challenges facing global central banks in 2027: Iran war inflation, AI risk
 
 Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.
 
+**Oil's Long View Darkens as Iran War Refuses to End: Bousso - EnergyNow.com**
+`22 Dec 15:14 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
+
+Oil's Long View Darkens as Iran War Refuses to End: Bousso EnergyNow.com
+
 **Edison Says Qatar Still Evaluating Impact of Iran Attack on LNG Supply - EnergyNow.com**
 `22 Dec 15:02 PKT` · pehli baar dekhi `23 Dec 02:05` · gnews_geopolitics
 
@@ -1820,7 +1861,7 @@ Trump imposes 100% tariff on US anthracite coal imports Kitco
 
 In Iran, war and U.S. sanctions lead to medicine shortages NPR
 
-### BINA TAG (235)
+### BINA TAG (237)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1831,6 +1872,7 @@ In Iran, war and U.S. sanctions lead to medicine shortages NPR
 - `23 Dec 02:25` **gnews_fed** — Federal Reserve Bank Of New York President Dudley Participates In Banking Culture Panel Discussion - Legal 500
 - `23 Dec 02:21` **aljazeera** — Blackouts and high prices dim Christmas in Cuba
 - `23 Dec 02:19` **aljazeera** — Ethiopia seeks $22.5bn compensation from Egypt over Nile projects
+- `23 Dec 02:19` **gnews_fed** — Why Big Banks and Online Banks Are Offering Very Different CD Rates - FinancialContent
 - `23 Dec 02:19` **gnews_fed** — Why Big Banks and Online Banks Are Offering Very Different CD Rates - FinancialContent
 - `23 Dec 02:18` **mw_topstories** — What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.
 - `23 Dec 02:09` **aljazeera** — UN raises Palestinian aid appeal as Israeli barriers hike costs
@@ -1885,6 +1927,7 @@ In Iran, war and U.S. sanctions lead to medicine shortages NPR
 - `22 Dec 21:35` **aljazeera** — Mystery drone attack kills one Iraqi and three Iranians: What do we know?
 - `22 Dec 21:30` **gnews_fed** — Federal Reserve to deliver more tightening in first half of 2027 - Financial Times
 - `22 Dec 21:20` **gnews_fed** — Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates - Coinpaper
+- `22 Dec 21:07` **gnews_fed** — The stock market rally is a false dawn - UnHerd
 - `22 Dec 21:03` **aljazeera** — Diego Maradona: The people's anti-colonial footballer
 - `22 Dec 21:00` **instaforex** — Brazil's FGV Consumer Confidence Edges Higher in December, Signals Slight Uptick in Sentiment
 - `22 Dec 20:55` **aljazeera** — India's coal mine disaster: Families clash with government over delays
@@ -2079,46 +2122,46 @@ investing_news (7)
 | investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 4 | 16 | 0 | 0.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.6 |
-| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.0 |
-| wsj_economy | OK | 36 | 5 | 0 | 5 | 31 | 0.4 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.2 |
-| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 103.3 |
-| kitco_general | OK | 27 | 27 | 5 | 22 | 0 | 0.1 |
-| gnews_fed | OK | 84 | 84 | 16 | 68 | 0 | 0.1 |
-| gnews_geopolitics | OK | 61 | 61 | 17 | 44 | 0 | 0.0 |
-| gnews_centralbanks | OK | 43 | 43 | 12 | 31 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.6 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 47 | 5 | 2 | 3 | 42 | 0.1 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 12.8 |
-| mining_com | OK | 36 | 8 | 0 | 8 | 28 | 0.2 |
-| oilprice | OK | 15 | 15 | 4 | 11 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 9 | 0 | 9 | 1 | 0.1 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.6 |
-| bbc_business | OK | 50 | 13 | 2 | 11 | 37 | 0.1 |
+| actionforex | OK | 20 | 20 | 15 | 5 | 0 | 0.0 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
+| instaforex | OK | 25 | 25 | 13 | 12 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 6 | 3 | 3 | 30 | 0.0 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.4 |
+| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 103.5 |
+| kitco_general | OK | 26 | 26 | 0 | 26 | 0 | 0.3 |
+| gnews_fed | OK | 85 | 85 | 22 | 63 | 0 | 0.1 |
+| gnews_geopolitics | OK | 60 | 60 | 21 | 39 | 0 | 0.0 |
+| gnews_centralbanks | OK | 39 | 39 | 10 | 29 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.5 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.9 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
+| boj_whatsnew | OK | 47 | 5 | 0 | 5 | 42 | 0.3 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 13.1 |
+| mining_com | OK | 36 | 8 | 0 | 8 | 28 | 0.5 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.1 |
+| investing_commodities | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| bbc_business | OK | 50 | 15 | 2 | 13 | 35 | 0.1 |
 | aljazeera | OK | 25 | 25 | 17 | 8 | 0 | 0.0 |
 | snb_press | OK | 20 | 3 | 0 | 3 | 17 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.9 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.5 |
-| wsj_world | OK | 70 | 22 | 4 | 18 | 48 | 0.1 |
-| wsj_markets | OK | 61 | 29 | 5 | 24 | 32 | 0.0 |
+| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.7 |
+| wsj_world | OK | 70 | 27 | 5 | 22 | 43 | 0.1 |
+| wsj_markets | OK | 61 | 30 | 3 | 27 | 31 | 0.1 |
 | investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 22 | 2 | 20 | 8 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
+| cointelegraph | OK | 30 | 23 | 1 | 22 | 7 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 103d purana
+- cme_risk_management — STALE, cadence 10d, magar 104d purana
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
