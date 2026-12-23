@@ -1,8 +1,8 @@
 # News Pack — Trading Day 22 Dec 2026
 
 - Trading day: **22 Dec 03:00 -> 23 Dec 02:59 PKT**
-- Aakhri update: **23 Dec 12:28 PKT**
-- Kul khabrein: **634**
+- Aakhri update: **23 Dec 20:07 PKT**
+- Kul khabrein: **643**
 - Feeds: 32/39 OK
 
 ---
@@ -120,16 +120,24 @@ Gold and silver prices decline for third straight session as investors brace for
 How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu LiveChennai
   - `22 Dec 21:37` *gnews_fed* — How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai
 
-**Gold hits more than three-week low as energy-driven inflation fears lift yields - Kitco**
-`23 Dec 01:43 PKT` · pehli baar dekhi `23 Dec 02:05` · kitco_general
-
-Gold hits more than three-week low as energy-driven inflation fears lift yields Kitco
-
 **Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai**
-`22 Dec 23:08 PKT` · pehli baar dekhi `23 Dec 02:05` · gnews_fed · **2 feeds mein**
+`23 Dec 02:13 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed · **3 feeds mein**
 
 Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai
+  - `22 Dec 23:08` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
   - `22 Dec 07:38` *gnews_fed* — Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai
+
+**Gold hits more than three-week low as energy-driven inflation fears lift yields - Kitco**
+`23 Dec 01:43 PKT` · pehli baar dekhi `23 Dec 02:05` · kitco_general · **2 feeds mein**
+
+Gold hits more than three-week low as energy-driven inflation fears lift yields Kitco
+  - `23 Dec 00:42` *gnews_fed* — Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters
+
+**Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai**
+`22 Dec 22:35 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed · **2 feeds mein**
+
+Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? LiveChennai
+  - `22 Dec 21:44` *gnews_fed* — Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai
 
 **Lloyds Metals signs term sheet to revive Panguna copper-gold mine**
 `22 Dec 22:06 PKT` · pehli baar dekhi `23 Dec 02:05` · mining_com
@@ -145,11 +153,6 @@ Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike C
 `22 Dec 21:52 PKT` · pehli baar dekhi `23 Dec 02:05` · mining_com
 
 AI investor Leopold Aschenbrenner warns asteroid mining may drop gold prices by the 2030s, needing four tests first.
-
-**Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai**
-`22 Dec 21:44 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_fed
-
-Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? LiveChennai
 
 **AbraSilver study boosts Diablillos production potential**
 `22 Dec 21:40 PKT` · pehli baar dekhi `23 Dec 02:05` · mining_com
@@ -253,6 +256,11 @@ Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, W
 
 ### USD
 
+**Trump adviser warns of a Fed recession after second rate hike - JournalArta**
+`23 Dec 02:36 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
+
+Trump adviser warns of a Fed recession after second rate hike JournalArta
+
 **The Fed's Dec. 9 rate hike changes what you pay and earn on money - qz.com**
 `23 Dec 02:25 PKT` · pehli baar dekhi `23 Dec 06:19` · gnews_fed
 
@@ -305,6 +313,11 @@ Fed raises rates again under Warsh after cuts, war and inflation qz.com
 `23 Dec 00:18 PKT` · pehli baar dekhi `23 Dec 06:19` · gnews_fed
 
 One-year inflation swap falls to 1.65% as Fed outlook stays hawkish JournalArta
+
+**Bank of America avoids $9.1B capital increase after Fed decision - The Business Journals**
+`23 Dec 00:09 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
+
+Bank of America avoids $9.1B capital increase after Fed decision The Business Journals
 
 **The US is paying for the AI boom. Two emerging markets own the bust**
 `23 Dec 00:02 PKT` · pehli baar dekhi `23 Dec 02:05` · investinglive
@@ -1550,6 +1563,11 @@ Iran Vows To Break US Naval Blockade As Bitcoin Drops Toward $45K Mena FN
 
 Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.
 
+**Fed may pause rate hikes before hitting 2% inflation target: Delphi Digital - Crypto Briefing**
+`22 Dec 22:08 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
+
+Fed may pause rate hikes before hitting 2% inflation target: Delphi Digital Crypto Briefing
+
 **How PCE Data Impacts Crypto Market: Will Bitcoin Price Rise or Fall - TradingKey**
 `22 Dec 18:35 PKT` · pehli baar dekhi `22 Dec 20:47` · gnews_fed
 
@@ -1674,6 +1692,11 @@ Fighting spreads across the country causing more deaths and displacement.
 
 The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.
 
+**Market Analysts React to US-Israel Strikes on Iran - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
+`23 Dec 00:01 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_geopolitics
+
+Market Analysts React to US-Israel Strikes on Iran - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
+
 **Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investment - EnergyNow**
 `22 Dec 23:58 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
 
@@ -1683,6 +1706,11 @@ Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investme
 `22 Dec 23:56 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_geopolitics
 
 Global Oil Output to Return to Pre-Iran War Level by Year's End, US EIA Says EnergyNow.com
+
+**How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil - EnergyNow.com**
+`22 Dec 23:47 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_geopolitics
+
+How 50 Days of the Iran War Led to the Loss of $50 Billion Worth of Oil EnergyNow.com
 
 **Iran War Raises Demand for US Fuel, Boosting Gulf Coast Refining Margins - EnergyNow.com**
 `22 Dec 23:20 PKT` · pehli baar dekhi `23 Dec 06:19` · gnews_geopolitics
@@ -1861,7 +1889,7 @@ Trump imposes 100% tariff on US anthracite coal imports Kitco
 
 In Iran, war and U.S. sanctions lead to medicine shortages NPR
 
-### BINA TAG (237)
+### BINA TAG (238)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1882,6 +1910,7 @@ In Iran, war and U.S. sanctions lead to medicine shortages NPR
 - `23 Dec 02:00` **mw_topstories** — 'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?
 - `23 Dec 01:58` **wsj_markets** — Opinion | Musk Sets an Example for the Buffetts
 - `23 Dec 01:57` **aljazeera** — Trump picks energy official Jarrod Agen as new White House comms director
+- `23 Dec 01:55` **gnews_fed** — Federal Reserve Board Executive Compensation Guidance - Legal 500
 - `23 Dec 01:46` **kitco_general** — Nornickel plans to recover metals from waste to support output - Kitco
 - `23 Dec 01:42` **investing_news** — Eagle Bancorp director A. Leslie Ludwig to retire from board in March
 - `23 Dec 01:40` **investing_news** — FDA approves two new OTC Advil ibuprofen products from Haleon
@@ -2119,45 +2148,45 @@ investing_news (7)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 15 | 5 | 0 | 0.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 25 | 13 | 12 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 6 | 3 | 3 | 30 | 0.0 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
-| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.4 |
-| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.4 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 103.5 |
-| kitco_general | OK | 26 | 26 | 0 | 26 | 0 | 0.3 |
-| gnews_fed | OK | 85 | 85 | 22 | 63 | 0 | 0.1 |
-| gnews_geopolitics | OK | 60 | 60 | 21 | 39 | 0 | 0.0 |
-| gnews_centralbanks | OK | 39 | 39 | 10 | 29 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.5 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 4.6 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.9 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
-| boj_whatsnew | OK | 47 | 5 | 0 | 5 | 42 | 0.3 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 13.1 |
-| mining_com | OK | 36 | 8 | 0 | 8 | 28 | 0.5 |
-| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
-| bbc_business | OK | 50 | 15 | 2 | 13 | 35 | 0.1 |
-| aljazeera | OK | 25 | 25 | 17 | 8 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 6 | 14 | 0 | 0.0 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.2 |
+| instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 10 | 6 | 4 | 26 | 0.0 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
+| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.8 |
+| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.7 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 103.9 |
+| kitco_general | OK | 30 | 29 | 14 | 15 | 1 | 0.0 |
+| gnews_fed | OK | 81 | 81 | 41 | 40 | 0 | 0.0 |
+| gnews_geopolitics | OK | 67 | 67 | 25 | 42 | 0 | 0.0 |
+| gnews_centralbanks | OK | 43 | 43 | 17 | 26 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 13.8 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
+| boe_news | OK | 50 | 2 | 1 | 1 | 48 | 0.0 |
+| boj_whatsnew | OK | 47 | 5 | 0 | 5 | 42 | 0.6 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 13.4 |
+| mining_com | OK | 36 | 11 | 3 | 8 | 25 | 0.1 |
+| oilprice | OK | 15 | 15 | 7 | 8 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
+| ing_think | OK | 10 | 3 | 2 | 1 | 7 | 0.2 |
+| bbc_business | OK | 50 | 18 | 3 | 15 | 32 | 0.1 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
 | snb_press | OK | 20 | 3 | 0 | 3 | 17 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 13.9 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 14.2 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 51 | 0 | 0 | 0 | 51 | 4.7 |
-| wsj_world | OK | 70 | 27 | 5 | 22 | 43 | 0.1 |
-| wsj_markets | OK | 61 | 30 | 3 | 27 | 31 | 0.1 |
+| bea_releases | OK | 52 | 2 | 2 | 0 | 50 | 0.1 |
+| wsj_world | OK | 70 | 30 | 4 | 26 | 40 | 0.0 |
+| wsj_markets | OK | 61 | 35 | 13 | 22 | 26 | 0.0 |
 | investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.3 |
-| cointelegraph | OK | 30 | 23 | 1 | 22 | 7 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 7 | 23 | 0 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
