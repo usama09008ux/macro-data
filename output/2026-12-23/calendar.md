@@ -1,6 +1,6 @@
 # Calendar — Trading Day 23 Dec 2026
 
-- Banaya gaya: **23 Dec 2026 23:27 PKT**
+- Banaya gaya: **24 Dec 2026 02:43 PKT**
 - Trading day: **23 Dec 03:00 -> 24 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,11 +12,12 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 23:30 | CAD | low | BOC Summary of Deliberations | - | - |
-| **24 Dec** 04:50 | JPY | low | SPPI y/y | 4.0% | 4.2% |
-| **24 Dec** 06:05 | JPY | **HIGH** | BOJ Gov Ueda Speaks | - | - |
-| **24 Dec** 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
-| **24 Dec** 12:02 | EUR | chhutti | German Bank Holiday | - | - |
+| 04:50 | JPY | low | SPPI y/y | 4.0% | 4.2% |
+| 06:05 | JPY | **HIGH** | BOJ Gov Ueda Speaks | - | - |
+| 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
+| 12:02 | EUR | chhutti | German Bank Holiday | - | - |
+| **25 Dec** 01:00 | NZD | chhutti | Bank Holiday | - | - |
+| **25 Dec** 02:00 | AUD | chhutti | Bank Holiday | - | - |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
