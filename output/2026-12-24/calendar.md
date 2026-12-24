@@ -1,6 +1,6 @@
 # Calendar — Trading Day 24 Dec 2026
 
-- Banaya gaya: **24 Dec 2026 17:42 PKT**
+- Banaya gaya: **24 Dec 2026 23:06 PKT**
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -23,6 +23,8 @@
 | **25 Dec** 12:02 | EUR | chhutti | German Bank Holiday | - | - |
 | **25 Dec** 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
 | **25 Dec** 13:00 | GBP | chhutti | Bank Holiday | - | - |
+| **25 Dec** 18:00 | CAD | chhutti | Bank Holiday | - | - |
+| **25 Dec** 18:00 | USD | chhutti | Bank Holiday | - | - |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
