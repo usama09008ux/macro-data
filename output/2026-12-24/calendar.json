@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "24 Dec 2026 07:53",
+  "generated_pkt": "24 Dec 2026 17:42",
   "trading_day": "2026-12-24",
   "feed_sources": {
     "thisweek": "live"
@@ -481,22 +481,9 @@
       "previous": "",
       "url": "https://www.forexfactory.com/calendar/892-jn-boj-gov-ueda-speaks",
       "all_day": false,
-      "utc": "2026-12-24T01:05Z",
-      "pkt": "24 Dec 06:05",
-      "pkt_iso": "2026-12-24T06:05:00+05:00",
-      "trading_day": "2026-12-24"
-    },
-    {
-      "title": "Foreign Direct Investment ytd/y",
-      "ccy": "CNY",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "url": "https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy",
-      "all_day": false,
-      "utc": "2026-12-24T07:02Z",
-      "pkt": "24 Dec 12:02",
-      "pkt_iso": "2026-12-24T12:02:00+05:00",
+      "utc": "2026-12-24T03:44Z",
+      "pkt": "24 Dec 08:44",
+      "pkt_iso": "2026-12-24T08:44:00+05:00",
       "trading_day": "2026-12-24"
     },
     {
@@ -601,6 +588,19 @@
       "utc": "2026-12-25T07:01Z",
       "pkt": "25 Dec 12:01",
       "pkt_iso": "2026-12-25T12:01:00+05:00",
+      "trading_day": "2026-12-25"
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "ccy": "CNY",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
+      "url": "https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy",
+      "all_day": false,
+      "utc": "2026-12-25T07:02Z",
+      "pkt": "25 Dec 12:02",
+      "pkt_iso": "2026-12-25T12:02:00+05:00",
       "trading_day": "2026-12-25"
     },
     {

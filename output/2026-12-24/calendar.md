@@ -1,6 +1,6 @@
 # Calendar — Trading Day 24 Dec 2026
 
-- Banaya gaya: **24 Dec 2026 07:53 PKT**
+- Banaya gaya: **24 Dec 2026 17:42 PKT**
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,12 +12,17 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
-| 12:02 | EUR | chhutti | German Bank Holiday | - | - |
 | **25 Dec** 01:00 | NZD | chhutti | Bank Holiday | - | - |
 | **25 Dec** 02:00 | AUD | chhutti | Bank Holiday | - | - |
 | **25 Dec** 04:30 | JPY | MED | Tokyo Core CPI y/y | 3.2% | 2.9% |
 | **25 Dec** 04:30 | JPY | low | Unemployment Rate | 2.4% | 2.4% |
+| **25 Dec** 10:00 | JPY | low | Housing Starts y/y | 0.5% | -10.0% |
+| **25 Dec** 12:00 | CHF | chhutti | Bank Holiday | - | - |
+| **25 Dec** 12:01 | EUR | chhutti | French Bank Holiday | - | - |
+| **25 Dec** 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
+| **25 Dec** 12:02 | EUR | chhutti | German Bank Holiday | - | - |
+| **25 Dec** 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
+| **25 Dec** 13:00 | GBP | chhutti | Bank Holiday | - | - |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
