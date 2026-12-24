@@ -1,9 +1,9 @@
 # News Pack — Trading Day 23 Dec 2026
 
 - Trading day: **23 Dec 03:00 -> 24 Dec 02:59 PKT**
-- Aakhri update: **24 Dec 12:06 PKT**
-- Kul khabrein: **709**
-- Feeds: 33/39 OK
+- Aakhri update: **24 Dec 19:48 PKT**
+- Kul khabrein: **718**
+- Feeds: 32/39 OK
 
 ---
 
@@ -358,6 +358,11 @@ The Dallas Federal Reserve's preferred inflation gauge, the trimmed mean PCE, ea
 
 Dollar gains as inflation, growth data back Fed hike bets Reuters
 
+**Key Inflation Measure Hits Three-Year High - Political Wire**
+`24 Dec 00:11 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
+
+Key Inflation Measure Hits Three-Year High Political Wire
+
 **Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Kitco**
 `24 Dec 00:08 PKT` · pehli baar dekhi `24 Dec 01:40` · kitco_general
 
@@ -406,10 +411,11 @@ The Fed's Anniversary: Should We Celebrate? The Daily Economy
 The Fed Is Poised for Its First January Rate Hike in 21 Years Barron's
 
 **Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - San Gabriel Valley Tribune**
-`23 Dec 22:31 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed · **3 feeds mein**
+`23 Dec 22:31 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed · **4 feeds mein**
 
 Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target San Gabriel Valley Tribune
   - `23 Dec 20:38` *gnews_fed* — Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS
+  - `23 Dec 19:49` *gnews_fed* — Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Trentonian
   - `23 Dec 19:09` *gnews_fed* — Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Chicago Tribune
 
 **Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy**
@@ -1487,6 +1493,11 @@ New Zealand's broad money supply (M3) continued to expand in November 2026, with
 
 Easing Middle East Tensions Hammer Crude Oil Prices Nasdaq
 
+**Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says - EnergyNow.com**
+`24 Dec 02:44 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Oil, Gas Recovery May Take Two Years After War, IEA's Birol Says EnergyNow.com
+
 **Oil Falls as Trump Eases Iran Strike Fears - Rigzone**
 `24 Dec 02:42 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
 
@@ -1496,6 +1507,11 @@ Oil Falls as Trump Eases Iran Strike Fears Rigzone
 `24 Dec 02:38 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
 
 US allows Countries to Buy Russian Oil Stranded at Sea for 30 Days EnergyNow.com
+
+**Iran Cut Back Oil Production by 400,000 bpd, US Energy Secretary Says - EnergyNow.com**
+`24 Dec 02:31 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Iran Cut Back Oil Production by 400,000 bpd, US Energy Secretary Says EnergyNow.com
 
 **Iran's Main Oil and Gas Production and Infrastructure - EnergyNow.com**
 `24 Dec 02:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
@@ -1511,6 +1527,11 @@ Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Marine Link
 `24 Dec 02:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
 
 Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil EnergyNow.com
+
+**Hormuz Oil Exodus Sets Stage for Chaotic Rebalancing Act: Bousso - EnergyNow.com**
+`24 Dec 02:25 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Hormuz Oil Exodus Sets Stage for Chaotic Rebalancing Act: Bousso EnergyNow.com
 
 **Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise - BigGo Finance**
 `24 Dec 02:25 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
@@ -1638,6 +1659,11 @@ Crude Oil Prices Retreat as Middle East Tensions Ease Nasdaq
 
 Oil prices drop about 3% after Trump rules out immediate military action against Iran The Korea Times
   - `23 Dec 19:36` *gnews_geopolitics* — Oil prices fall after Trump rules out immediate military action against Iran - Reuters
+
+**Oil Futures Plunge More Than 3% as Trump Rules Out Immediate Action Against Iran, Easing Supply Fears; U.S. Inventory Build Also Weighs - BigGo Finance**
+`23 Dec 22:35 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Oil Futures Plunge More Than 3% as Trump Rules Out Immediate Action Against Iran, Easing Supply Fears; U.S. Inventory Build Also Weighs BigGo Finance
 
 **Germany's Chemical Industry Braces for a Tougher 2027**
 `23 Dec 22:30 PKT` · pehli baar dekhi `24 Dec 01:40` · oilprice
@@ -2156,6 +2182,11 @@ S&P 500 futures rose 7.75 points despite aggressive selling. Was the decline los
 
 Fuel prices drop as Trump cools Iran war fears, crude falls 3% Gulf News
 
+**Trump Reviews Options to Curb Energy Prices as Iran Strikes Roil Markets - EnergyNow.com**
+`24 Dec 02:50 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Trump Reviews Options to Curb Energy Prices as Iran Strikes Roil Markets EnergyNow.com
+
 **World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks - EnergyNow.com**
 `24 Dec 02:41 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
 
@@ -2211,6 +2242,11 @@ IEA says war against Iran is durably reshaping the energy system energynews.pro
 
 LOOKING BEYOND THE STRAIT – Gulf Energy Giants Head Overseas to Hedge Iran War Risks: Bousso EnergyNow.com
 
+**Oil Falls to Lowest Since Start of Iran War After Ceasefire Deal Signed - EnergyNow.com**
+`23 Dec 21:49 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Oil Falls to Lowest Since Start of Iran War After Ceasefire Deal Signed EnergyNow.com
+
 **Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com**
 `23 Dec 21:16 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_geopolitics
 
@@ -2220,6 +2256,11 @@ Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says Ene
 `23 Dec 21:12 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_geopolitics
 
 Asia Hopes Democrats Can Provide Relief From Trump's Iran War, Tariffs: Russell EnergyNow.com
+
+**Iran War Brings US Close to Net Crude Exporter for First Time Since World War Two - EnergyNow.com**
+`23 Dec 21:08 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
+
+Iran War Brings US Close to Net Crude Exporter for First Time Since World War Two EnergyNow.com
 
 **Iran's strategy for a wider war and building economic resilience**
 `23 Dec 20:43 PKT` · pehli baar dekhi `24 Dec 01:40` · aljazeera
@@ -2597,49 +2638,50 @@ investing_news (8)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 7 | 18 | 0 | 0.1 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 6 | 14 | 0 | 0.0 |
-| marketpulse | OK | 4 | 2 | 0 | 2 | 2 | 0.4 |
-| instaforex | OK | 25 | 25 | 8 | 17 | 0 | -0.1 |
-| wsj_economy | OK | 36 | 11 | 1 | 10 | 25 | 0.1 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
-| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.4 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 104.5 |
-| kitco_general | OK | 28 | 28 | 0 | 28 | 0 | 0.3 |
-| gnews_fed | OK | 100 | 100 | 32 | 68 | 0 | 0.0 |
-| gnews_geopolitics | OK | 98 | 98 | 32 | 66 | 0 | 0.0 |
-| gnews_centralbanks | OK | 47 | 47 | 20 | 27 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.5 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 5.6 |
-| ecb_press | OK | 15 | 1 | 1 | 0 | 14 | 0.0 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
-| boj_whatsnew | OK | 50 | 5 | 3 | 2 | 45 | 0.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 14.1 |
-| mining_com | OK | 36 | 10 | 0 | 10 | 26 | 0.3 |
-| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.3 |
-| investing_commodities | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
-| bbc_business | OK | 50 | 12 | 6 | 6 | 38 | 0.0 |
-| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 4 | 16 | 0 | 0.1 |
+| marketpulse | OK | 4 | 2 | 0 | 2 | 2 | 0.7 |
+| instaforex | OK | 25 | 25 | 5 | 20 | 0 | -0.1 |
+| wsj_economy | OK | 36 | 12 | 2 | 10 | 24 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.8 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.7 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 104.8 |
+| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_fed | OK | 97 | 97 | 32 | 65 | 0 | 0.0 |
+| gnews_geopolitics | OK | 100 | 100 | 32 | 68 | 0 | 0.0 |
+| gnews_centralbanks | OK | 38 | 38 | 27 | 11 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.8 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 6.0 |
+| ecb_press | OK | 15 | 1 | 0 | 1 | 14 | 0.3 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 1.0 |
+| boj_whatsnew | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 14.4 |
+| mining_com | OK | 36 | 12 | 2 | 10 | 24 | 0.1 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.6 |
+| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
+| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 1.3 |
+| bbc_business | OK | 50 | 15 | 5 | 10 | 35 | 0.0 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 14.9 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 15.2 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 2 | 0 | 2 | 50 | 0.7 |
-| wsj_world | OK | 73 | 24 | 5 | 19 | 49 | 0.1 |
-| wsj_markets | OK | 61 | 28 | 5 | 23 | 33 | 0.1 |
+| bea_releases | OK | 52 | 2 | 0 | 2 | 50 | 1.1 |
+| wsj_world | OK | 73 | 30 | 6 | 24 | 43 | 0.1 |
+| wsj_markets | OK | 60 | 30 | 7 | 23 | 30 | 0.0 |
 | investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 19 | 3 | 16 | 11 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 4 | 6 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 22 | 3 | 19 | 8 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 105d purana
+- kitco_general — FAIL, HTTP 429
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
