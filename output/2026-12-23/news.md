@@ -1,8 +1,8 @@
 # News Pack — Trading Day 23 Dec 2026
 
 - Trading day: **23 Dec 03:00 -> 24 Dec 02:59 PKT**
-- Aakhri update: **24 Dec 05:54 PKT**
-- Kul khabrein: **677**
+- Aakhri update: **24 Dec 12:06 PKT**
+- Kul khabrein: **709**
 - Feeds: 33/39 OK
 
 ---
@@ -125,15 +125,16 @@ The price of gold has seen down-and-up price action today. Earlier in the sessio
 
 Seabridge Gold regained an environmental designation for its KSM gold-copper project.
 
+**Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com**
+`23 Dec 22:29 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed · **2 feeds mein**
+
+Gold price falls as US rate-hike bets persist despite soft inflation data Mining.com
+  - `23 Dec 21:42` *gnews_fed* — Gold falls as US rate-hike bets persist despite soft inflation data - Reuters
+
 **Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs - Traders Union**
 `23 Dec 22:23 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed
 
 Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs Traders Union
-
-**Gold falls as US rate-hike bets persist despite soft inflation data - Reuters**
-`23 Dec 21:42 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed
-
-Gold falls as US rate-hike bets persist despite soft inflation data Reuters
 
 **Nevada King extends gold mineralization at Atlanta**
 `23 Dec 20:30 PKT` · pehli baar dekhi `24 Dec 01:40` · mining_com
@@ -176,6 +177,12 @@ Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final G
 
 Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November Kitco
 
+**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
+`23 Dec 18:26 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed · **2 feeds mein**
+
+Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
+  - `23 Dec 03:40` *gnews_fed* — Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai
+
 **Gold holds steady ahead of key US inflation data - Kitco**
 `23 Dec 17:56 PKT` · pehli baar dekhi `23 Dec 20:07` · kitco_general
 
@@ -190,6 +197,11 @@ Brightstar has finished its first blast at Lord Byron, readying for gold mining 
 `23 Dec 16:40 PKT` · pehli baar dekhi `23 Dec 20:07` · wsj_markets
 
 Find insight on Gold, palm oil and more in the latest Market Talks covering Basic Materials.
+
+**Tech Stock Short Sellers Are Nearing Full Position Covers; Where Is Gold and the Federal Reserve Heading? - 深潮TechFlow**
+`23 Dec 15:59 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Tech Stock Short Sellers Are Nearing Full Position Covers; Where Is Gold and the Federal Reserve Heading? 深潮TechFlow
 
 **Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears - The Financial Express**
 `23 Dec 13:37 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
@@ -253,11 +265,6 @@ Gold was 0.1% higher in early Asian trade, battling pressure from a rebound in o
 `23 Dec 04:57 PKT` · pehli baar dekhi `23 Dec 06:19` · actionforex
 
 In this technical blog we're going to take a quick look at the Elliott Wave charts of GOLD published in the membership area of the elliottwave-forecast. As our members know, GOLD recently gave 3 waves recovery, that unfolded as Elliott Wave Double Three Pattern. The pair reached Equal Legs – Blue Box and [&#8230;] The post Gold (XAUUSD) Found Sellers After Completing a Double Three Pattern appeared first on ActionForex.
-
-**Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai**
-`23 Dec 03:40 PKT` · pehli baar dekhi `23 Dec 12:28` · gnews_fed
-
-Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai
 
 **Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks - Livemint**
 `23 Dec 03:08 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
@@ -381,10 +388,11 @@ Fed's inflation gauge rises to three-year high, odds of rate hike grow CFO Dive
 
 High yield: 2.712% vs the previous 2.367%. WI level at the time of the auction: 2.725% (implied). Stop-through: 1.3 basis points vs an average of 0.0 basis points. Bid to cover: 2.62X vs the average of 2.54X. Directs: 23.02% vs the average of 25.42%. Indirects: 72.31% vs the average of 67.44%. Dealers: 4.68% vs the average of 7.15%. Auction grade: A− It was a strong auction for the US Treasury.
 
-**If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - AOL.com**
-`23 Dec 23:05 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed · **2 feeds mein**
+**If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - The Globe and Mail**
+`23 Dec 23:10 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed · **3 feeds mein**
 
-If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market AOL.com
+If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market The Globe and Mail
+  - `23 Dec 23:05` *gnews_fed* — If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - AOL.com
   - `23 Dec 22:45` *gnews_fed* — If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - The Motley Fool
 
 **The Fed's Anniversary: Should We Celebrate? - The Daily Economy**
@@ -409,6 +417,11 @@ Fed's favored inflation measure shows prices climbed 3.8% last month, above cent
 
 Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike CEO Economy
 
+**Pacers exec joins Fed board - Indianapolis Business Journal**
+`23 Dec 21:42 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Pacers exec joins Fed board Indianapolis Business Journal
+
 **Monthly US PCE inflation slows in November, but price pressures remain elevated - Reuters**
 `23 Dec 21:30 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed
 
@@ -420,11 +433,12 @@ Monthly US PCE inflation slows in November, but price pressures remain elevated 
 Stock Market Today: S&P 500, Nasdaq Rise Despite Core Inflation Hitting 3.4% Coinpaper
 
 **Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business**
-`23 Dec 21:10 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed · **3 feeds mein**
+`23 Dec 21:10 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed · **4 feeds mein**
 
 Sticky US inflation keeps Fed on track for 2027 rate hikes Virginia Business
   - `23 Dec 19:51` *gnews_fed* — Sticky US inflation keeps Fed on track for 2027 rate hikes - WTVB
   - `23 Dec 19:25` *gnews_fed* — Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters
+  - `23 Dec 19:24` *gnews_fed* — Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance
 
 **Prices Rose 3.8% Last Month According to Fed's Preferred Metric - MeidasTouch News**
 `23 Dec 21:08 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed
@@ -592,6 +606,11 @@ US Inflation Cools, but the Federal Reserve's Next Move Remains Uncertain kalkin
 
 The Federal Reserve Faces a Difficult 2027 Inflation and Growth Balancing Act kalkine.ca
 
+**Sticky US inflation keeps Fed on track for 2027 rate hikes - 101 WIXX**
+`23 Dec 19:37 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Sticky US inflation keeps Fed on track for 2027 rate hikes 101 WIXX
+
 **Wall St opens subdued after inflation data; AI worries linger - Kitco**
 `23 Dec 19:35 PKT` · pehli baar dekhi `23 Dec 20:07` · kitco_general
 
@@ -628,6 +647,11 @@ S&P 500 set for subdued open after inflation data; AI worries linger Kitco
 
 U.S. Inflation Rate Hit 3.8% In November TradingView
 
+**US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz**
+`23 Dec 19:19 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+US inflation rises 3.8% in November, keeping Fed rate hikes in focus Invezz
+
 **FILE PHOTO: Federal Reserve Chair Warsh announces a hike in interest rates by a quarter of a percentage point, in Washington - The Daily News | Texas' Oldest Newspaper**
 `23 Dec 19:18 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_fed
 
@@ -659,10 +683,11 @@ The number of people who filed for unemployment benefits was 181,000 in the week
 The Commerce Department reported that GDP grew at an inflation-adjusted 4.3% annual rate in the third quarter. That is unchanged from its second estimate, but up from its initial estimate in October of 3.4%.
 
 **Traders bet on further Fed rate hikes in 2027 - Kitco**
-`23 Dec 18:54 PKT` · pehli baar dekhi `23 Dec 20:07` · kitco_general · **3 feeds mein**
+`23 Dec 18:54 PKT` · pehli baar dekhi `23 Dec 20:07` · kitco_general · **4 feeds mein**
 
 Traders bet on further Fed rate hikes in 2027 Kitco
   - `23 Dec 18:51` *gnews_fed* — Traders bet on further Fed rate hikes in 2027 - Rock Hill Herald
+  - `23 Dec 18:51` *gnews_fed* — Traders bet on further Fed rate hikes in 2027 - Bradenton Herald
   - `23 Dec 18:43` *gnews_fed* — Traders bet on further Fed rate hikes in 2027 - Yahoo
 
 **Federal Reserve Faces a Difficult 2027: Inflation, AI Investment and Debt Collide - kalkine.co.uk**
@@ -761,6 +786,12 @@ Dollar sits near 21-month high before last US inflation data of the year Kitco
 
 Excluding Fed decision days, the S&P 500 would be 55% lower — and that's just one of Goldman Sachs's wildest market stats MarketWatch
 
+**The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - Moomoo**
+`23 Dec 15:13 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed · **2 feeds mein**
+
+The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. Moomoo
+  - `23 Dec 12:21` *gnews_fed* — The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - 富途牛牛
+
 **10-year Treasury yield rises above 5.02% as inflation remains elevated - CNBC**
 `23 Dec 15:06 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
 
@@ -787,6 +818,11 @@ Answers To 3 Key Questions About Yields, The Fed, And AI Debt Seeking Alpha
 US Core PCE inflation seen easing slightly, unlikely to shift hawkish Federal Reserve outlook www.tmgm.com
   - `23 Dec 13:34` *gnews_fed* — US Core PCE inflation seen easing slightly, unlikely to shift hawkish Federal Reserve outlook - www.tmgm.com
 
+**Federal Reserve's hawkish outlook unlikely to change despite expected slight easing in US core PCE inflation - www.tmgm.com**
+`23 Dec 13:34 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Federal Reserve's hawkish outlook unlikely to change despite expected slight easing in US core PCE inflation www.tmgm.com
+
 **Sweden's Producer Price Inflation Accelerates to 13.5% in November 2026**
 `23 Dec 12:28 PKT` · instaforex
 
@@ -811,11 +847,6 @@ Singapore's core Consumer Price Index (CPI) rose 1.90% year-over-year in Novembe
 `23 Dec 12:28 PKT` · instaforex
 
 Indonesia's broad money supply (M2) growth slowed in November 2026, with the year-over-year rate easing to 8.50%, down from 9.30% in October 2026. The data, updated on 23 December 2026, reflects a moderation in liquidity growth in Southeast Asia's largest economy. Both November's "actual" figure and October's "previous" figure represent year-over-year comparisons, measuring how M2 changed relative to the same month a year earlier.
-
-**The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - 富途牛牛**
-`23 Dec 12:21 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_fed
-
-The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. 富途牛牛
 
 **Naughty or Nice? Final US Inflation Print Before the Holidays**
 `23 Dec 11:57 PKT` · pehli baar dekhi `23 Dec 12:28` · actionforex
@@ -944,6 +975,11 @@ Schnabel: ECB recognized inflation pressure too late Breakingthenews.net
 
 The EURUSD is back down testing the lows from the last week of trading near the 1.0662 level. That is the lowest level going back to March 2025. The price is trading near 1.06674 as I type. Looking at the hourly chart, the trend has been decidedly to the downside since the high reached in early November. Along the way, there have been corrective moves higher, but the buyers have not been able to wrestle control away from the sellers for any extended time.
 
+**EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's - FXStreet**
+`23 Dec 20:38 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's FXStreet
+
 **Treasury, European Bond Yields Climb After U.S. PCE Data**
 `23 Dec 20:03 PKT` · pehli baar dekhi `23 Dec 20:07` · wsj_economy · **2 feeds mein**
 
@@ -984,6 +1020,11 @@ Fed ECB BoE Rate Decisions December 2026: Diverging Paths TechnoSports Media Gro
 `23 Dec 16:53 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_centralbanks
 
 Rising Cost of ECB Cash Signals Return to Pre-Covid Normality Bloomberg.com
+
+**Euro zone yields diverge as European equities weather AI doubts, oil price falls - BNN Bloomberg**
+`23 Dec 15:36 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+Euro zone yields diverge as European equities weather AI doubts, oil price falls BNN Bloomberg
 
 **ECB's Simkus 'concerned' over inflation pace in euro area - Breakingthenews.net**
 `23 Dec 14:16 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
@@ -1089,10 +1130,11 @@ More than 350 people across Switzerland, France and Germany traced after three c
 
 ### GBP
 
-**British Pound Forecast: Economists Expect February BoE Hike Ahead Of ECB - Exchange Rates UK**
-`23 Dec 20:30 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_centralbanks
+**British Pound Forecast: Economists Expect February BoE Hike Ahead Of ECB - Forex Factory**
+`23 Dec 22:38 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks · **2 feeds mein**
 
-British Pound Forecast: Economists Expect February BoE Hike Ahead Of ECB Exchange Rates UK
+British Pound Forecast: Economists Expect February BoE Hike Ahead Of ECB Forex Factory
+  - `23 Dec 20:30` *gnews_centralbanks* — British Pound Forecast: Economists Expect February BoE Hike Ahead Of ECB - Exchange Rates UK
 
 **Bank of England's December rate decision raises questions about sterling in 2027 - London Daily News**
 `23 Dec 18:20 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
@@ -1103,6 +1145,11 @@ Bank of England's December rate decision raises questions about sterling in 2027
 `23 Dec 16:05 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
 
 Bank of England committee expects year-end repo rate rise and tighter funding in 2027 Financial-News.co.uk
+
+**"The Euro is Doomed" says Noted Economist - Pound Sterling Live**
+`23 Dec 13:44 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+"The Euro is Doomed" says Noted Economist Pound Sterling Live
 
 **GBP/USD Daily Outlook**
 `23 Dec 11:09 PKT` · pehli baar dekhi `23 Dec 12:28` · actionforex · **2 feeds mein**
@@ -1149,6 +1196,11 @@ Japanese Yen approaches 162.00 as US PCE data leaves January Fed rate hike on th
 
 Japan more vulnerable to critical minerals supply risks than peers, PwC survey finds Kitco
 
+**Japanese Yen nears 162.00 as US PCE data keeps January Fed rate hike in play - FXStreet**
+`23 Dec 20:31 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Japanese Yen nears 162.00 as US PCE data keeps January Fed rate hike in play FXStreet
+
 **The yen stays weak after the Bank of Japan's 1.5% rate hike - qz.com**
 `23 Dec 19:59 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
 
@@ -1156,6 +1208,11 @@ The yen stays weak after the Bank of Japan's 1.5% rate hike qz.com
 
 **Altria, Japan Tobacco lift Imperial Brands bid to $40 billion as deadline looms**
 `23 Dec 19:48 PKT` · pehli baar dekhi `23 Dec 20:07` · investing_news
+
+**Bank of Japan Warns of Financial Risks from Artificial Intelligence Investment - International Business Times**
+`23 Dec 19:44 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+Bank of Japan Warns of Financial Risks from Artificial Intelligence Investment International Business Times
 
 **The Bank of Japan has raised rates step by step since 2024 - qz.com**
 `23 Dec 19:31 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
@@ -1171,6 +1228,11 @@ Bank of Japan to stick with quarterly rate rises for now Financial Times
 `23 Dec 18:10 PKT` · pehli baar dekhi `23 Dec 20:07` · aljazeera
 
 The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.
+
+**USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - www.stonex.com**
+`23 Dec 17:00 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike www.stonex.com
 
 **USD/JPY Approaches 162.00: Could Japan Spoil the Dollar's Christmas Rally?**
 `23 Dec 16:44 PKT` · pehli baar dekhi `23 Dec 20:07` · actionforex
@@ -1211,6 +1273,11 @@ Bank of Japan members back further rate hikes — Anadolu Agency UA.NEWS
 `23 Dec 12:33 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_centralbanks
 
 Bank of Japan members back further rate hikes, October minutes show Anadolu Ajansı
+
+**USD/JPY: Japan drafts record 151.7tn yen budget - Forextraders.com**
+`23 Dec 12:28 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
+
+USD/JPY: Japan drafts record 151.7tn yen budget Forextraders.com
 
 **Japan stocks lower at close of trade; Nikkei 225 down 1.32%**
 `23 Dec 12:05 PKT` · pehli baar dekhi `23 Dec 12:28` · investing_news
@@ -1425,10 +1492,35 @@ Easing Middle East Tensions Hammer Crude Oil Prices Nasdaq
 
 Oil Falls as Trump Eases Iran Strike Fears Rigzone
 
+**US allows Countries to Buy Russian Oil Stranded at Sea for 30 Days - EnergyNow.com**
+`24 Dec 02:38 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+US allows Countries to Buy Russian Oil Stranded at Sea for 30 Days EnergyNow.com
+
+**Iran's Main Oil and Gas Production and Infrastructure - EnergyNow.com**
+`24 Dec 02:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+Iran's Main Oil and Gas Production and Infrastructure EnergyNow.com
+
+**Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 - Marine Link**
+`24 Dec 02:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Marine Link
+
+**Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil - EnergyNow.com**
+`24 Dec 02:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil EnergyNow.com
+
 **Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise - BigGo Finance**
 `24 Dec 02:25 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
 
 Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise BigGo Finance
+
+**CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com**
+`24 Dec 02:22 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist EnergyNow.com
 
 **Oil Prices Slide As Trump's Iran Comments Ease Supply Concerns - Forbes Middle East**
 `24 Dec 02:01 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
@@ -1536,9 +1628,10 @@ Russia is on track to collect its lowest annual oil and gas revenue since 2020, 
 The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69 from this same time last year. The number of active oil rigs rose to 477 during the latest reporting period, according to the data. This is 68 above this same time last year. The number of gas rigs rose by 1 to 127, which is exactly what it was this time last year.
 
 **Crude Oil Prices Retreat as Middle East Tensions Ease - Nasdaq**
-`23 Dec 23:00 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
+`23 Dec 23:00 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics · **2 feeds mein**
 
 Crude Oil Prices Retreat as Middle East Tensions Ease Nasdaq
+  - `23 Dec 21:26` *gnews_geopolitics* — Crude Oil Prices Retreat as Middle East Tensions Ease - TradingView
 
 **Oil prices drop about 3% after Trump rules out immediate military action against Iran - The Korea Times**
 `23 Dec 22:39 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics · **2 feeds mein**
@@ -1570,6 +1663,11 @@ Phillips 66 Faces $900 Million Loss as Iran Crisis Lifts Oil Prices EnergyNow.co
 `23 Dec 21:36 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_geopolitics
 
 Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies Bloomberg.com
+
+**Oil Climbs Again as U.S.-Iran Fighting Raises Fresh Hormuz Supply Fears - EnergyNow.com**
+`23 Dec 21:34 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+Oil Climbs Again as U.S.-Iran Fighting Raises Fresh Hormuz Supply Fears EnergyNow.com
 
 **Crude Oil Futures Separate From Reality as Asia Physical Market Buckles: Russell - EnergyNow.com**
 `23 Dec 21:34 PKT` · pehli baar dekhi `24 Dec 01:40` · gnews_geopolitics
@@ -1635,6 +1733,11 @@ The price tracker used by the Federal Reserve to influence interest rates showed
 
 The current stalemate of "no peace, no war" in the Middle East could escalate if Iran's oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing the U.S. blockade in the Gulf of Oman. While the U.S.
 
+**Trump has no immediate plans to attack Iran again, oil prices fall - IDNFinancials**
+`23 Dec 18:30 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+Trump has no immediate plans to attack Iran again, oil prices fall IDNFinancials
+
 **Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown**
 `23 Dec 18:00 PKT` · pehli baar dekhi `23 Dec 20:07` · oilprice
 
@@ -1669,6 +1772,11 @@ Oil Drops as Trump Turns Softer on Iran Rigzone
 `23 Dec 16:07 PKT` · pehli baar dekhi `23 Dec 20:07` · gnews_geopolitics
 
 Oil snaps five-day rally as Trump says no immediate plan to attack Iran Investing.com
+
+**WTI oil falls to around $81.00 as Trump rules out immediate attacks on Iran - www.tmgm.com**
+`23 Dec 15:58 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+WTI oil falls to around $81.00 as Trump rules out immediate attacks on Iran www.tmgm.com
 
 **Oil Prices Ease After Trump Rules Out New Iran Action - Demokratis.co.id**
 `23 Dec 15:44 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
@@ -2021,6 +2129,11 @@ Bitcoin rises 6% to $47,580 Kitco
 
 ### RATES
 
+**Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets - TradingView**
+`24 Dec 02:21 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets TradingView
+
 **TSX climbs as economic data tempers near-term rate hike worries - Kitco**
 `24 Dec 01:11 PKT` · pehli baar dekhi `24 Dec 01:40` · kitco_general
 
@@ -2043,6 +2156,11 @@ S&P 500 futures rose 7.75 points despite aggressive selling. Was the decline los
 
 Fuel prices drop as Trump cools Iran war fears, crude falls 3% Gulf News
 
+**World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks - EnergyNow.com**
+`24 Dec 02:41 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks EnergyNow.com
+
 **Russia refuses to compromise ahead of Ukraine Christmas ceasefire**
 `24 Dec 01:45 PKT` · pehli baar dekhi `24 Dec 05:54` · aljazeera
 
@@ -2063,6 +2181,11 @@ Elon Musk's company says its Pentagon-contracted service for Ukrainian forces wa
 
 Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.
 
+**U.S.–Iran conflict reshapes global energy security and investment decisions - Inspenet**
+`24 Dec 00:06 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+U.S.–Iran conflict reshapes global energy security and investment decisions Inspenet
+
 **Are oil companies profiting from the Iran war? Experts explain - ABC News - Breaking News, Latest News and Videos**
 `23 Dec 23:43 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
 
@@ -2077,6 +2200,11 @@ Russian biathlon federation fails in Court of Arbitration for Sport challenge ov
 `23 Dec 23:18 PKT` · pehli baar dekhi `24 Dec 01:40` · investinglive
 
 Deutsche Bank is out with its big-picture themes for 2027 and the message is that the market never finished dealing with the shocks of the 2020s. The bank counts six of them: covid, Russia's invasion of Ukraine, the 2022 rate hikes, US tariffs, the Iran war and the AI explosion. Each left something unresolved, from sovereign debt to corporate refinancing to circular AI financing.
+
+**IEA says war against Iran is durably reshaping the energy system - energynews.pro**
+`23 Dec 22:35 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
+
+IEA says war against Iran is durably reshaping the energy system energynews.pro
 
 **LOOKING BEYOND THE STRAIT – Gulf Energy Giants Head Overseas to Hedge Iran War Risks: Bousso - EnergyNow.com**
 `23 Dec 22:32 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
@@ -2469,49 +2597,49 @@ investing_news (8)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 20 | 1 | 19 | 0 | 0.0 |
-| marketpulse | OK | 4 | 2 | 2 | 0 | 2 | 0.2 |
-| instaforex | OK | 25 | 25 | 3 | 22 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 10 | 1 | 9 | 26 | 0.1 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_fx_video | OK | 10 | 1 | 1 | 0 | 9 | 0.1 |
-| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
-| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
-| cme_daily_commentary | OK | 10 | 7 | 3 | 4 | 3 | 0.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 104.3 |
-| kitco_general | OK | 30 | 30 | 3 | 27 | 0 | 0.1 |
-| gnews_fed | OK | 90 | 90 | 22 | 68 | 0 | 0.0 |
-| gnews_geopolitics | OK | 92 | 92 | 28 | 64 | 0 | 0.0 |
-| gnews_centralbanks | OK | 42 | 42 | 7 | 35 | 0 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 5.4 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.6 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.5 |
-| boj_whatsnew | OK | 48 | 3 | 3 | 0 | 45 | 0.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 13.8 |
-| mining_com | OK | 36 | 10 | 1 | 9 | 26 | 0.0 |
-| oilprice | OK | 15 | 15 | 2 | 13 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
-| bbc_business | OK | 50 | 8 | 1 | 7 | 42 | 0.0 |
-| aljazeera | OK | 25 | 25 | 18 | 7 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 6 | 14 | 0 | 0.0 |
+| marketpulse | OK | 4 | 2 | 0 | 2 | 2 | 0.4 |
+| instaforex | OK | 25 | 25 | 8 | 17 | 0 | -0.1 |
+| wsj_economy | OK | 36 | 11 | 1 | 10 | 25 | 0.1 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
+| cme_daily_commentary | OK | 10 | 7 | 0 | 7 | 3 | 0.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 104.5 |
+| kitco_general | OK | 28 | 28 | 0 | 28 | 0 | 0.3 |
+| gnews_fed | OK | 100 | 100 | 32 | 68 | 0 | 0.0 |
+| gnews_geopolitics | OK | 98 | 98 | 32 | 66 | 0 | 0.0 |
+| gnews_centralbanks | OK | 47 | 47 | 20 | 27 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 14.5 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 5.6 |
+| ecb_press | OK | 15 | 1 | 1 | 0 | 14 | 0.0 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.7 |
+| boj_whatsnew | OK | 50 | 5 | 3 | 2 | 45 | 0.0 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 14.1 |
+| mining_com | OK | 36 | 10 | 0 | 10 | 26 | 0.3 |
+| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.3 |
+| investing_commodities | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| bbc_business | OK | 50 | 12 | 6 | 6 | 38 | 0.0 |
+| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 14.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 14.9 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 2 | 0 | 2 | 50 | 0.5 |
-| wsj_world | OK | 71 | 18 | 3 | 15 | 53 | 0.1 |
-| wsj_markets | OK | 61 | 25 | 2 | 23 | 36 | 0.1 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
+| bea_releases | OK | 52 | 2 | 0 | 2 | 50 | 0.7 |
+| wsj_world | OK | 73 | 24 | 5 | 19 | 49 | 0.1 |
+| wsj_markets | OK | 61 | 28 | 5 | 23 | 33 | 0.1 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 16 | 1 | 15 | 14 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
+| cointelegraph | OK | 30 | 19 | 3 | 16 | 11 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
-- cme_risk_management — STALE, cadence 10d, magar 104d purana
+- cme_risk_management — STALE, cadence 10d, magar 105d purana
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
