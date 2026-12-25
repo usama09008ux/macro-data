@@ -1,11 +1,11 @@
 {
-  "generated_pkt": "25 Dec 2026 17:39",
+  "generated_pkt": "25 Dec 2026 23:44",
   "trading_day": "2026-12-25",
   "series": {
     "DFEDTARU": {
       "latest": 4.25,
-      "latest_date": "2026-12-24",
-      "n_obs": 1105,
+      "latest_date": "2026-12-25",
+      "n_obs": 1106,
       "changes": {
         "1d": 0.0,
         "5d": 0.0,
