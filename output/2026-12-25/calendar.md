@@ -1,6 +1,6 @@
 # Calendar — Trading Day 25 Dec 2026
 
-- Banaya gaya: **25 Dec 2026 07:44 PKT**
+- Banaya gaya: **25 Dec 2026 17:28 PKT**
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,13 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 10:00 | JPY | low | Housing Starts y/y | 0.5% | -10.0% |
-| 12:00 | CHF | chhutti | Bank Holiday | - | - |
-| 12:01 | EUR | chhutti | French Bank Holiday | - | - |
-| 12:02 | CNY | low | Foreign Direct Investment ytd/y | - | -2.4% |
-| 12:02 | EUR | chhutti | German Bank Holiday | - | - |
-| 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
-| 13:00 | GBP | chhutti | Bank Holiday | - | - |
 | 18:00 | CAD | chhutti | Bank Holiday | - | - |
 | 18:00 | USD | chhutti | Bank Holiday | - | - |
 
