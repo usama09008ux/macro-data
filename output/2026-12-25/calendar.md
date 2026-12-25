@@ -1,6 +1,6 @@
 # Calendar — Trading Day 25 Dec 2026
 
-- Banaya gaya: **25 Dec 2026 17:28 PKT**
+- Banaya gaya: **25 Dec 2026 23:07 PKT**
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -10,12 +10,7 @@
 
 ## Aane wale 24 ghante
 
-| Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
-|---|---|---|---|---|---|
-| 18:00 | CAD | chhutti | Bank Holiday | - | - |
-| 18:00 | USD | chhutti | Bank Holiday | - | - |
-
-*Agle 24 ghante mein koi HIGH impact event nahi.*
+*Agle 24 ghante mein kuch nahi.*
 
 ---
 
