@@ -1,9 +1,9 @@
 # News Pack — Trading Day 25 Dec 2026
 
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
-- Aakhri update: **26 Dec 04:54 PKT**
-- Kul khabrein: **334**
-- Feeds: 29/39 OK
+- Aakhri update: **26 Dec 10:00 PKT**
+- Kul khabrein: **358**
+- Feeds: 27/39 OK
 
 ---
 
@@ -20,6 +20,11 @@
 ## Khabrein
 
 ### GOLD
+
+**Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 - LiveChennai**
+`26 Dec 02:44 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_fed
+
+Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 LiveChennai
 
 **Gold price forecast: UBS sees $3,500 support as two more Fed rate hikes threaten bullion in 2027 - Business Upturn**
 `25 Dec 18:40 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed
@@ -55,6 +60,11 @@ Gold fluctuates as traders weigh Fed rate outlook KLSE Screener
 `26 Dec 02:25 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_fed
 
 Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing BigGo Finance
+
+**Rising chip prices add to inflation and interest rate pressures - Chosunbiz**
+`26 Dec 02:00 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+Rising chip prices add to inflation and interest rate pressures Chosunbiz
 
 **Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper**
 `26 Dec 01:33 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_fed
@@ -101,6 +111,11 @@ Rupee ends little changed, focus turns to Fed policy decision bfsi.economictimes
 
 US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027 kalkine.co.uk
 
+**Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com**
+`25 Dec 14:50 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_fed
+
+Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow Forex.com
+
 **Donald Trump Just Told the Fed, "There Is No Inflation," but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - The Globe and Mail**
 `25 Dec 14:26 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed
 
@@ -131,6 +146,11 @@ FOMC Minutes Preview (Dec 30): 85% January Hike Odds MEXC
 
 Tokyo inflation hits 3.1% in December 2026 CEO Magazyn
 
+**Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates By Investing.com - Investing.com South Africa**
+`25 Dec 12:26 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates By Investing.com Investing.com South Africa
+
 **Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half - BigGo Finance**
 `25 Dec 11:55 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed
 
@@ -140,6 +160,11 @@ Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With U
 `25 Dec 11:52 PKT` · instaforex
 
 Thailand's custom-based trade balance deteriorated further in November 2026, with the deficit expanding to USD 14.770 billion, according to the latest official data updated on 25 December 2026. The November shortfall deepened from a revised deficit of USD 12.340 billion recorded in October 2026, pointing to a worsening external trade position.
+
+**Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Dunya News**
+`25 Dec 11:33 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Dunya News
 
 **What awaits Kevin Warsh and the Federal Reserve in 2027 - Invezz**
 `25 Dec 10:23 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed · **2 feeds mein**
@@ -266,6 +291,11 @@ US spending surges 5 percent this holiday season despite persistent concerns abo
 
 ### EUR
 
+**EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned - www.stonex.com**
+`26 Dec 02:11 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned www.stonex.com
+
 **EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - www.stonex.com**
 `25 Dec 20:53 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_centralbanks
 
@@ -352,6 +382,11 @@ Bank of England Decision 4 February 2027: 1 Vote From 4.25% Admirals
 
 Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike bloomingbit
 
+**Week Ahead 18-22 January 2027: China GDP, Netflix, BoJ - Admirals**
+`25 Dec 19:33 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+Week Ahead 18-22 January 2027: China GDP, Netflix, BoJ Admirals
+
 **Bank of Japan Sets Monthly JGB Purchases at ¥2.1 Trillion for Q1 2027 as Bond Taper Continues - MLQ.ai**
 `25 Dec 16:23 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_centralbanks
 
@@ -389,6 +424,11 @@ Bank of Japan Cuts Planned Monthly JGB Purchases to 2.1 Trillion Yen Securities.
 `25 Dec 12:47 PKT` · pehli baar dekhi `25 Dec 19:30` · aljazeera
 
 Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.
+
+**BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates - TradingView**
+`25 Dec 12:40 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates TradingView
 
 **Japan Housing Starts Rise for First Time in Three Months in November as Large Condominium Projects Lift Overall Total - BigGo Finance**
 `25 Dec 12:05 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_centralbanks
@@ -596,6 +636,11 @@ Trump stands by Russia diesel plan despite backlash: 'I made the right choice' A
 
 Oil Price Forecast January 2027: Iran Risk or Glut? Admirals
 
+**U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices - EnergyNow.com**
+`25 Dec 14:19 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices EnergyNow.com
+
 **Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com**
 `25 Dec 14:18 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
 
@@ -605,6 +650,11 @@ Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com
 `25 Dec 14:12 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
 
 Oil settles flat for the week even as Iran escalates ship attacks The National
+
+**Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally - EnergyNow.com**
+`25 Dec 14:12 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally EnergyNow.com
 
 **Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal - EnergyNow.com**
 `25 Dec 14:12 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
@@ -616,6 +666,11 @@ Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal EnergyNow.com
 
 Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel EnergyNow.com
 
+**ADNOC Sells at Least 30 Million Barrels Crude in Supply Boost, Sources Say - EnergyNow.com**
+`25 Dec 14:09 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+ADNOC Sells at Least 30 Million Barrels Crude in Supply Boost, Sources Say EnergyNow.com
+
 **RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com**
 `25 Dec 14:06 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
 
@@ -625,6 +680,11 @@ RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Co
 `25 Dec 14:00 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
 
 US Pain at the Pump Worsens After More US-Iran Fighting Lifts Oil Prices EnergyNow.com
+
+**Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say - EnergyNow.com**
+`25 Dec 14:00 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+Iran Can Go Up to Two Months Without Oil Exports Before Cutting Output, Analysts Say EnergyNow.com
 
 **COMMENTARY: Crude Oil and LNG Supply are at Risk of the Worst-Possible Scenario: Russell - EnergyNow.com**
 `25 Dec 13:58 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
@@ -636,10 +696,20 @@ COMMENTARY: Crude Oil and LNG Supply are at Risk of the Worst-Possible Scenario:
 
 Citi Sees Oil Prices Trending Lower to $60 to $65 Per Barrel by First Quarter of 2027 EnergyNow.com
 
+**Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com**
+`25 Dec 13:56 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz EnergyNow.com
+
 **US Oil Growth Faces Headwinds as Shale Producers Cut Spending - EnergyNow.com**
 `25 Dec 13:51 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
 
 US Oil Growth Faces Headwinds as Shale Producers Cut Spending EnergyNow.com
+
+**North Dakota Crude Output to Rise as Operators Eye High Oil Prices - EnergyNow.com**
+`25 Dec 13:48 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+North Dakota Crude Output to Rise as Operators Eye High Oil Prices EnergyNow.com
 
 **Crude Oil Pulls Back as Tanker Attacks Clash With U.S. Iran Comments - Dosya Haber**
 `25 Dec 13:06 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_geopolitics
@@ -665,6 +735,11 @@ Domestic fuel prices are expected to increase next week, reversing a two-week ro
 `25 Dec 10:35 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
 
 Guyana and Brazil test Europe's capacity to absorb more crude energynews.pro
+
+**Qatar halts LNG production, Saudi refinery, Iraqi Kurdish and Israeli oil, gas fields shut amid Mideast strikes - DD News**
+`25 Dec 10:23 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+Qatar halts LNG production, Saudi refinery, Iraqi Kurdish and Israeli oil, gas fields shut amid Mideast strikes DD News
 
 **Oil steadies as Trump eases Iran fears amid tanker attacks - The Financial Express**
 `25 Dec 10:04 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
@@ -761,10 +836,11 @@ Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in t
   - `25 Dec 10:15` *gnews_fed* — 1 FCR to XRP - Federal Crypto Reserve to Ripple Live Exchange Rate - Bleap
 
 **1 U to FCR - United Stables to Federal Crypto Reserve Live Exchange Rate - Bleap**
-`25 Dec 19:09 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_fed · **6 feeds mein**
+`25 Dec 19:09 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_fed · **7 feeds mein**
 
 1 U to FCR - United Stables to Federal Crypto Reserve Live Exchange Rate Bleap
   - `25 Dec 18:12` *gnews_fed* — 1 SOL to FCR - Solana to Federal Crypto Reserve Live Exchange Rate - Bleap
+  - `25 Dec 17:30` *gnews_fed* — 1 ASTER to FCR - Aster to Federal Crypto Reserve Live Exchange Rate - Bleap
   - `25 Dec 17:30` *gnews_fed* — 1 AAVE to FCR - Aave to Federal Crypto Reserve Live Exchange Rate - Bleap
   - `25 Dec 15:50` *gnews_fed* — 1 M to FCR - MemeCore to Federal Crypto Reserve Live Exchange Rate - Bleap
   - `25 Dec 15:50` *gnews_fed* — 1 TRX to FCR - Tron to Federal Crypto Reserve Live Exchange Rate - Bleap
@@ -785,6 +861,11 @@ Coinbase said a deposit processing bug led to the theft of corporate cash but sa
 
 1 PAXG to FCR - PAX Gold to Federal Crypto Reserve Live Exchange Rate Bleap
   - `25 Dec 15:50` *gnews_fed* — 1 DOGE to FCR - Dogecoin to Federal Crypto Reserve Live Exchange Rate - Bleap
+
+**1 PIEVERSE to FCR - Pieverse Token to Federal Crypto Reserve Live Exchange Rate - Bleap**
+`25 Dec 15:50 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_fed
+
+1 PIEVERSE to FCR - Pieverse Token to Federal Crypto Reserve Live Exchange Rate Bleap
 
 **Experts warned US-Israel attacks on Iran could push oil to $150 per barrel - Crypto Briefing**
 `25 Dec 15:06 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
@@ -927,10 +1008,20 @@ Gaza&#039;s small Christian community prays for normal life as dozens gather at 
 
 Iran's Guards warn 25mn barrels a day would stop DNE Africa
 
+**COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso - EnergyNow.com**
+`25 Dec 14:19 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso EnergyNow.com
+
 **Iran War is One 'TACO' Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com**
 `25 Dec 13:40 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
 
 Iran War is One 'TACO' Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com
+
+**What Issues Do The US And Iran Need to Resolve for Any Peace Deal? - EnergyNow.com**
+`25 Dec 13:27 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
+
+What Issues Do The US And Iran Need to Resolve for Any Peace Deal? EnergyNow.com
 
 **Oil's Long View Darkens as Iran War Refuses to End: Bousso - EnergyNow**
 `25 Dec 13:07 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_geopolitics
@@ -987,7 +1078,7 @@ Tehran uses public hangings, threats and forced confessions to stamp out opposit
 
 Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
 
-### BINA TAG (118)
+### BINA TAG (123)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1003,14 +1094,17 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 23:45` **aljazeera** — Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
 - `25 Dec 23:33` **mw_topstories** — Is it fair to ask a family member for a loan right before Christmas?
 - `25 Dec 23:23` **aljazeera** — Al Jazeera 'strongly condemns' Pakistan move to close its Islamabad bureau
+- `25 Dec 23:07` **kitco_general** — BASE-METALS News - Kitco
 - `25 Dec 22:57` **aljazeera** — Stampede at Nigeria Christmas charity event kills 19
 - `25 Dec 22:51` **aljazeera** — Air attack kills two at Yemen fuel port
 - `25 Dec 22:34` **gnews_centralbanks** — Small Caps Comeback 2027? MDAX lagging behind like in 2009 - AktienCheck.de
+- `25 Dec 22:08` **gnews_centralbanks** — Financial Calendar 2027: 10 Dates That Could Cost You Money - AktienCheck.de
 - `25 Dec 21:51` **wsj_world** — Opinion | The Blind Spots in Rahm Emanuel's Middle East Thinking
 - `25 Dec 21:50` **wsj_world** — Opinion | Cuba's Long Wait for Liberty
 - `25 Dec 21:36` **investing_news** — Hackers stole payment data in cyber incident at Italy's Nexi, company blog says
 - `25 Dec 21:34` **investing_news** — Projectile strikes tanker off Saudi Arabia's Al Jubail, UKMTO says
 - `25 Dec 21:09` **aljazeera** — Suspected AI hack compromises data of 860,000 travellers to South Korea
+- `25 Dec 21:08` **gnews_centralbanks** — Week Ahead 4-8 January 2027: Will the First Jobs Report of the Year Jolt Markets? - Admirals
 - `25 Dec 21:01` **gnews_fed** — Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision - INDIA New England News
 - `25 Dec 20:55` **investing_news** — Israel stocks lower at close of trade; TA 35 down 0.82%
 - `25 Dec 20:30` **investing_news** — Turkey stocks lower at close of trade; BIST 100 down 0.19%
@@ -1022,6 +1116,7 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 19:30` **instaforex** — India's Bank Deposit Growth Eases Slightly to 16.2% as of Late December
 - `25 Dec 19:30` **instaforex** — India's Bank Loan Growth Eases to 19.5%, Signalling Mild Cooling in Credit Demand
 - `25 Dec 19:28` **aljazeera** — China launches remote-sensing satellites
+- `25 Dec 19:22` **gnews_centralbanks** — DWP confirms new state pension and benefit rates for 2027 as millions set for rise - GB News
 - `25 Dec 19:15` **aljazeera** — Where is Santa: How a wrong phone call started a Christmas tradition
 - `25 Dec 19:01` **gnews_centralbanks** — Bankinter Earnings 21 January 2027: Profit Up, Stock Down in 2026? - Admirals
 - `25 Dec 19:01` **instaforex** — China's FDI Contraction Deepens in November, Signalling Growing Investor Caution
@@ -1035,6 +1130,7 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 17:05` **aljazeera** — Sudan accuses RSF of launching attacks from Ethiopia
 - `25 Dec 16:39` **gnews_fed** — Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos
 - `25 Dec 16:33` **gnews_centralbanks** — China Maintains Moderately Loose Monetary Policy - cwibc.co.id
+- `25 Dec 16:27` **gnews_centralbanks** — ZEW Index January 2027: Rebound After the December Drop? - Admirals
 - `25 Dec 16:20` **gnews_fed** — Jobs report shows hiring accelerated in October - ABC News - Breaking News, Latest News and Videos
 - `25 Dec 16:17` **aljazeera** — What's behind Russian workers' deaths at Bangladesh's nuclear power plant?
 - `25 Dec 16:13` **investing_news** — China's central bank vows to maintain financial market stability
@@ -1126,49 +1222,50 @@ investing_news (2)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 4 | 0 | 4 | 21 | 0.4 |
+| investinglive | OK | 25 | 4 | 0 | 4 | 21 | 0.6 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 2 | 0 | 2 | 18 | 0.9 |
-| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.1 |
-| instaforex | OK | 25 | 18 | 0 | 18 | 7 | 0.3 |
-| wsj_economy | OK | 36 | 2 | 0 | 2 | 34 | 0.8 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
-| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.1 |
-| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.2 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 106.2 |
-| kitco_general | OK | 3 | 3 | 0 | 3 | 0 | 0.3 |
-| gnews_fed | OK | 66 | 66 | 17 | 49 | 0 | 0.1 |
-| gnews_geopolitics | OK | 61 | 61 | 15 | 46 | 0 | 0.1 |
-| gnews_centralbanks | OK | 48 | 48 | 8 | 40 | 0 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 16.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 7.3 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.7 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.4 |
-| boj_whatsnew | OK | 52 | 2 | 0 | 2 | 50 | 0.7 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 15.8 |
-| mining_com | OK | 36 | 0 | 0 | 0 | 36 | 1.3 |
-| oilprice | OK | 15 | 2 | 1 | 1 | 13 | 0.1 |
-| investing_commodities | OK | 10 | 3 | 1 | 2 | 7 | 0.1 |
-| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
-| bbc_business | OK | 50 | 3 | 1 | 2 | 47 | 0.4 |
-| aljazeera | OK | 25 | 25 | 8 | 17 | 0 | 0.0 |
+| actionforex | OK | 20 | 3 | 1 | 2 | 17 | 0.2 |
+| marketpulse | OK | 2 | 0 | 0 | 0 | 2 | 2.3 |
+| instaforex | OK | 25 | 18 | 0 | 18 | 7 | 0.5 |
+| wsj_economy | OK | 36 | 2 | 0 | 2 | 34 | 1.0 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 1.5 |
+| cme_fx_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
+| cme_rates_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.4 |
+| cme_energy_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.4 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 106.4 |
+| kitco_general | OK | 3 | 2 | 1 | 1 | 1 | 0.5 |
+| gnews_fed | OK | 56 | 56 | 12 | 44 | 0 | 0.0 |
+| gnews_geopolitics | OK | 64 | 64 | 17 | 47 | 0 | 0.0 |
+| gnews_centralbanks | OK | 47 | 47 | 14 | 33 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 16.4 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 7.5 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 1.9 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.6 |
+| boj_whatsnew | OK | 52 | 2 | 0 | 2 | 50 | 0.9 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 16.0 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 1.5 |
+| oilprice | OK | 15 | 2 | 0 | 2 | 13 | 0.3 |
+| investing_commodities | OK | 10 | 4 | 1 | 3 | 6 | 0.0 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 50 | 3 | 0 | 3 | 47 | 0.6 |
+| aljazeera | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 16.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 16.8 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 2.4 |
-| wsj_world | OK | 73 | 8 | 0 | 8 | 65 | 0.0 |
-| wsj_markets | OK | 60 | 4 | 0 | 4 | 56 | 0.2 |
-| investing_news | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 2.6 |
+| wsj_world | OK | 72 | 10 | 2 | 8 | 62 | 0.1 |
+| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.4 |
+| investing_news | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 7 | 1 | 6 | 3 | 0.1 |
-| cointelegraph | OK | 30 | 8 | 1 | 7 | 22 | 0.1 |
+| mw_topstories | OK | 10 | 7 | 0 | 7 | 3 | 0.4 |
+| cointelegraph | OK | 30 | 8 | 0 | 8 | 22 | 0.3 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
 - fxstreet_analysis — FAIL, HTTP 403
 - cme_risk_management — STALE, cadence 10d, magar 106d purana
+- ing_think — FAIL, ConnectTimeout
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
