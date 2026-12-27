@@ -1,5 +1,5 @@
 {
-  "updated_pkt": "28 Dec 03:25",
+  "updated_pkt": "28 Dec 03:31",
   "feeds": [
     {
       "name": "investinglive",
@@ -124,54 +124,54 @@
     },
     {
       "name": "kitco_general",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
+      "status": "OK",
+      "fetched": 28,
+      "newest_age_days": 2.2,
+      "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 28
     },
     {
       "name": "gnews_fxstreet",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
+      "status": "OK",
+      "fetched": 7,
+      "newest_age_days": 0.2,
+      "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 7
     },
     {
       "name": "gnews_xauusd",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
+      "status": "OK",
+      "fetched": 20,
+      "newest_age_days": 0.1,
+      "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 20
     },
     {
       "name": "gnews_eia_crude",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
+      "status": "OK",
+      "fetched": 9,
+      "newest_age_days": 0.2,
+      "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 9
     },
     {
       "name": "gnews_fed",
       "status": "FAIL",
       "fetched": 0,
       "newest_age_days": null,
-      "note": "HTTP 503",
+      "note": "HTTP 429",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
@@ -179,25 +179,25 @@
     },
     {
       "name": "gnews_geopolitics",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
-      "in_window": 0,
+      "status": "OK",
+      "fetched": 52,
+      "newest_age_days": 0.0,
+      "note": "",
+      "in_window": 1,
       "new": 0,
-      "seen_before": 0,
-      "out_of_window": 0
+      "seen_before": 1,
+      "out_of_window": 51
     },
     {
       "name": "gnews_centralbanks",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "HTTP 503",
+      "status": "OK",
+      "fetched": 50,
+      "newest_age_days": 0.1,
+      "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 50
     },
     {
       "name": "fed_monetary",
@@ -291,7 +291,7 @@
       "name": "investing_commodities",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.2,
+      "newest_age_days": 0.3,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -370,10 +370,10 @@
       "fetched": 71,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 0,
+      "in_window": 1,
       "new": 0,
-      "seen_before": 0,
-      "out_of_window": 71
+      "seen_before": 1,
+      "out_of_window": 70
     },
     {
       "name": "wsj_markets",
@@ -393,8 +393,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 9
     },
     {
