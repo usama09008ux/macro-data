@@ -1,9 +1,9 @@
 # News Pack — Trading Day 27 Dec 2026
 
 - Trading day: **27 Dec 03:00 -> 28 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 03:15 PKT**
-- Kul khabrein: **378**
-- Feeds: 27/39 OK
+- Aakhri update: **28 Dec 03:20 PKT**
+- Kul khabrein: **380**
+- Feeds: 26/39 OK
 
 ---
 
@@ -625,7 +625,7 @@ Iran fuel crisis deepens amid war and sanctions DW.com
 
 Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Hadath Iran International
 
-### BINA TAG (51)
+### BINA TAG (53)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -641,6 +641,7 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `27 Dec 21:49` **wsj_markets** — Megacap Tech Stocks Are Back on Top. Just Don't Call Them the Magnificent Seven.
 - `27 Dec 21:48` **investing_news** — Israel's central bank governor to step down early in March after eight years
 - `27 Dec 21:23` **gnews_eia_crude** — Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus - TradingNEWS
+- `27 Dec 21:18` **gnews_fed** — Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run - NewsBreak: Local News & Alerts
 - `27 Dec 21:17` **aljazeera** — Hezbollah holds funeral for commander killed in Israeli strike
 - `27 Dec 20:25` **mw_topstories** — Why history gives the stock market a 74.1% chance of rising again in 2027
 - `27 Dec 20:23` **aljazeera** — 'US pressure on Cuba is causing enormous mental health crisis'
@@ -656,6 +657,7 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `27 Dec 17:13` **aljazeera** — Why have US lawmakers warned Trump over attacking Cuba?
 - `27 Dec 17:02` **gnews_centralbanks** — Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart - The Guardian
 - `27 Dec 17:00` **gnews_centralbanks** — Five reasons to be cheerful about a UK economy defying the pessimists - inkl
+- `27 Dec 16:54` **investing_news** — China completes US trade barrier probes, holds back findings
 - `27 Dec 16:16` **aljazeera** — Israel launches wave of attacks on eastern Lebanon's Bekaa Valley
 - `27 Dec 16:12` **investing_commodities** — Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander
 - `27 Dec 16:01` **gnews_centralbanks** — Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin
@@ -687,7 +689,7 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
 
-gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gnews_geopolitics (20), wsj_world (9), gnews_xauusd (8), wsj_markets (7), bbc_business (5), mw_topstories (4), wsj_economy (3), cointelegraph (2), gnews_fxstreet (2), instaforex (1), gnews_eia_crude (1)
+gnews_fed (47), aljazeera (45), gnews_centralbanks (27), gnews_geopolitics (21), investing_news (21), wsj_world (9), gnews_xauusd (8), wsj_markets (7), bbc_business (5), mw_topstories (4), wsj_economy (3), cointelegraph (2), gnews_fxstreet (2), instaforex (1), gnews_eia_crude (1)
 
 ---
 
@@ -707,14 +709,14 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
 | cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | OK | 27 | 0 | 0 | 0 | 27 | 2.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.2 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
 | gnews_fxstreet | OK | 7 | 5 | 0 | 5 | 2 | 0.2 |
-| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
+| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.2 |
 | gnews_eia_crude | OK | 9 | 6 | 0 | 6 | 3 | 0.2 |
-| gnews_fed | OK | 78 | 78 | 2 | 76 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 0 | 53 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 0 | 49 | 0 | 0.0 |
+| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_geopolitics | OK | 54 | 54 | 1 | 53 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -733,7 +735,7 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 | wsj_world | OK | 71 | 11 | 0 | 11 | 60 | 0.0 |
 | wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
 | investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
-| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.7 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
@@ -744,5 +746,6 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
+- gnews_fed — FAIL, HTTP 429
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana

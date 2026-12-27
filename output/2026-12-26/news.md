@@ -1,9 +1,9 @@
 # News Pack — Trading Day 26 Dec 2026
 
 - Trading day: **26 Dec 03:00 -> 27 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 03:15 PKT**
+- Aakhri update: **28 Dec 03:20 PKT**
 - Kul khabrein: **329**
-- Feeds: 27/39 OK
+- Feeds: 26/39 OK
 
 ---
 
@@ -620,14 +620,14 @@ aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21),
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
 | cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | OK | 27 | 0 | 0 | 0 | 27 | 2.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.2 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
 | gnews_fxstreet | OK | 7 | 5 | 0 | 5 | 2 | 0.2 |
-| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
+| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.2 |
 | gnews_eia_crude | OK | 9 | 6 | 0 | 6 | 3 | 0.2 |
-| gnews_fed | OK | 78 | 78 | 2 | 76 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 0 | 53 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 0 | 49 | 0 | 0.0 |
+| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_geopolitics | OK | 54 | 54 | 1 | 53 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -646,7 +646,7 @@ aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21),
 | wsj_world | OK | 71 | 11 | 0 | 11 | 60 | 0.0 |
 | wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
 | investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
-| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.7 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
@@ -657,5 +657,6 @@ aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21),
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
+- gnews_fed — FAIL, HTTP 429
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana

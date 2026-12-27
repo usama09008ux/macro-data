@@ -1,5 +1,5 @@
 {
-  "updated_pkt": "28 Dec 03:15",
+  "updated_pkt": "28 Dec 03:20",
   "feeds": [
     {
       "name": "investinglive",
@@ -115,7 +115,7 @@
       "name": "cme_risk_management",
       "status": "STALE",
       "fetched": 20,
-      "newest_age_days": 108.1,
+      "newest_age_days": 108.2,
       "note": "cadence 10d, magar 108d purana",
       "in_window": 0,
       "new": 0,
@@ -125,13 +125,13 @@
     {
       "name": "kitco_general",
       "status": "OK",
-      "fetched": 27,
+      "fetched": 28,
       "newest_age_days": 2.2,
       "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 27
+      "out_of_window": 28
     },
     {
       "name": "gnews_fxstreet",
@@ -148,7 +148,7 @@
       "name": "gnews_xauusd",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
       "in_window": 20,
       "new": 0,
@@ -168,34 +168,34 @@
     },
     {
       "name": "gnews_fed",
-      "status": "OK",
-      "fetched": 78,
-      "newest_age_days": 0.0,
-      "note": "",
-      "in_window": 78,
-      "new": 2,
-      "seen_before": 76,
+      "status": "FAIL",
+      "fetched": 0,
+      "newest_age_days": null,
+      "note": "HTTP 429",
+      "in_window": 0,
+      "new": 0,
+      "seen_before": 0,
       "out_of_window": 0
     },
     {
       "name": "gnews_geopolitics",
       "status": "OK",
-      "fetched": 53,
+      "fetched": 54,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 53,
-      "new": 0,
+      "in_window": 54,
+      "new": 1,
       "seen_before": 53,
       "out_of_window": 0
     },
     {
       "name": "gnews_centralbanks",
       "status": "OK",
-      "fetched": 49,
+      "fetched": 50,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 49,
-      "new": 0,
+      "in_window": 50,
+      "new": 1,
       "seen_before": 49,
       "out_of_window": 0
     },
@@ -401,7 +401,7 @@
       "name": "cnbc_economy",
       "status": "WARN",
       "fetched": 30,
-      "newest_age_days": 3.6,
+      "newest_age_days": 3.7,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
