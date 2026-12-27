@@ -1,5 +1,5 @@
 {
-  "updated_pkt": "28 Dec 04:06",
+  "updated_pkt": "28 Dec 04:09",
   "feeds": [
     {
       "name": "investinglive",
@@ -148,7 +148,7 @@
       "name": "goldsilver",
       "status": "WARN",
       "fetched": 10,
-      "newest_age_days": 3.2,
+      "newest_age_days": 3.3,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
@@ -203,7 +203,7 @@
       "name": "investing_forex",
       "status": "WARN",
       "fetched": 10,
-      "newest_age_days": 1.6,
+      "newest_age_days": 1.7,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
@@ -312,13 +312,13 @@
     {
       "name": "kitco_general",
       "status": "WARN",
-      "fetched": 28,
+      "fetched": 27,
       "newest_age_days": 3.1,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 28
+      "out_of_window": 27
     },
     {
       "name": "gnews_fxstreet",
@@ -334,13 +334,13 @@
     {
       "name": "gnews_xauusd",
       "status": "OK",
-      "fetched": 21,
+      "fetched": 20,
       "newest_age_days": 0.1,
       "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 21
+      "out_of_window": 20
     },
     {
       "name": "gnews_eia_crude",
@@ -356,24 +356,24 @@
     {
       "name": "gnews_fed",
       "status": "OK",
-      "fetched": 85,
+      "fetched": 83,
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 2,
-      "new": 1,
-      "seen_before": 1,
-      "out_of_window": 83
+      "new": 0,
+      "seen_before": 2,
+      "out_of_window": 81
     },
     {
       "name": "gnews_geopolitics",
       "status": "OK",
-      "fetched": 54,
+      "fetched": 53,
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 3,
-      "new": 2,
-      "seen_before": 1,
-      "out_of_window": 51
+      "new": 0,
+      "seen_before": 3,
+      "out_of_window": 50
     },
     {
       "name": "gnews_centralbanks",
@@ -514,8 +514,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 24
     },
     {
@@ -558,8 +558,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 2,
-      "new": 1,
-      "seen_before": 1,
+      "new": 0,
+      "seen_before": 2,
       "out_of_window": 69
     },
     {
@@ -602,8 +602,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 9
     },
     {
