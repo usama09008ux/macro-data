@@ -424,6 +424,47 @@ def is_noise(title, patterns):
     return any(p.search(title or "") for p in _NOISE_CACHE[key])
 
 
+def split_outlet(it):
+    """
+    Google News ki headline "Khabar - Outlet" hoti hai.
+    Wapas: (khabar, outlet). Baqi feeds mein outlet khali.
+    """
+    title = it.get("title", "") or ""
+    if it.get("group") != "feeds_google":
+        return title, ""
+    # ABC News ke apne naam ke andar bhi " - " hai
+    long_tail = " - ABC News - Breaking News, Latest News and Videos"
+    if title.endswith(long_tail):
+        return title[:-len(long_tail)], long_tail[3:]
+    for dash in (" - ", " \u2014 "):
+        head, sep, tail = title.rpartition(dash)
+        if sep:
+            return head, tail.strip()
+    return title, ""
+
+
+def is_blocked(it, cfg):
+    """
+    Fazool khabar? Teen jaanch:
+      1. headline noise_patterns se milti hai
+      2. outlet blocked_outlets mein hai
+      3. feed strict_feeds mein hai aur headline mein market ka
+         koi lafz (strict_terms) nahi
+    """
+    title, outlet = split_outlet(it)
+    if is_noise(it.get("title", ""), cfg.get("noise_patterns")):
+        return True
+    if outlet and outlet.lower() in {
+            str(o).lower() for o in cfg.get("blocked_outlets") or []}:
+        return True
+    terms = cfg.get("strict_terms") or []
+    if terms and it.get("source") in (cfg.get("strict_feeds") or []):
+        if not re.search(r"(?<![a-z0-9])(?:" + "|".join(terms)
+                         + r")(?![a-z0-9])", title.lower()):
+            return True
+    return False
+
+
 def _key_words(title):
     return {w for w in norm_title(title).split()
             if len(w) > 2 and w not in _STOP}
@@ -477,7 +518,10 @@ def cluster_items(items, thresh=0.85):
     # Zyada weight wali pehle — wahi jhund ki sarbarah banegi
     items = sorted(items, key=lambda x: (-x.get("weight", 5),
                                          -x["published_utc"].timestamp()))
-    words = [_key_words(i["title"]) for i in items]
+    # Outlet ka naam hata kar milate hain, warna "Oil falls - CNA" aur
+    # "Oil falls - Business Recorder" alag khabrein lagti hain.
+    heads = [split_outlet(i)[0] for i in items]
+    words = [_key_words(h) for h in heads]
 
     clusters, used = [], [False] * len(items)
     for a in range(len(items)):
@@ -506,8 +550,7 @@ def cluster_items(items, thresh=0.85):
             # Ab poora muqabla. Bar ooncha rakha hai —
             # kam jorna behtar hai, ghalat jorne se.
             r = difflib.SequenceMatcher(
-                None, norm_title(items[a]["title"]),
-                norm_title(items[b]["title"])).ratio()
+                None, norm_title(heads[a]), norm_title(heads[b])).ratio()
             if r >= thresh:
                 used[b] = True
                 group.append(items[b])
@@ -516,7 +559,9 @@ def cluster_items(items, thresh=0.85):
     return clusters
 
 
-def build_markdown(day, items, statuses, now_pkt, noise=None):
+def build_markdown(day, items, statuses, now_pkt, cfg=None):
+    cfg = cfg or {}
+    date_check = {str(o).lower() for o in cfg.get("date_check_outlets") or []}
     start, end = day_window_pkt(day)
     L = []
     L.append(f"# News Pack — Trading Day {day.strftime('%d %b %Y')}")
@@ -539,6 +584,8 @@ def build_markdown(day, items, statuses, now_pkt, noise=None):
         if first and first != pub:
             stamp += f" · pehli baar dekhi `{first}`"
         line = f"{stamp} · {it['source']}"
+        if split_outlet(it)[1].lower() in date_check:
+            line += " · **tareekh khud check karein**"
         if len(group) > 1:
             line += f" · **{len(group)} feeds mein**"
         L.append(line)
@@ -552,7 +599,7 @@ def build_markdown(day, items, statuses, now_pkt, noise=None):
         L.append("")
 
     # Shor alag kar do — mehfooz hai, bas dikhta nahi
-    noisy = [i for i in items if is_noise(i.get("title", ""), noise)]
+    noisy = [i for i in items if is_blocked(i, cfg)]
     noisy_ids = {id(i) for i in noisy}
     items = [i for i in items if id(i) not in noisy_ids]
 
@@ -628,8 +675,8 @@ def build_markdown(day, items, statuses, now_pkt, noise=None):
         L.append(f"## Shor — {len(noisy)} khabrein hatai gayin")
         L.append("")
         L.append("*Ye news.jsonl mein mehfooz hain, bas yahan nahi "
-                 "dikhaya gaya. Zyada tar US insider-trading filings "
-                 "aur earnings transcripts.*")
+                 "dikhaya gaya. Wajah: config.yaml mein noise_patterns, "
+                 "blocked_outlets aur strict_feeds.*")
         L.append("")
         L.append(", ".join(f"{k} ({v})" for k, v in by_src.most_common()))
         L.append("")
@@ -870,8 +917,7 @@ def main():
                 t = ["rates"]
             r["tags"] = t
         with open(os.path.join(d, "news.md"), "w", encoding="utf-8") as f:
-            f.write(build_markdown(td, recs, statuses, now_pkt,
-                                   cfg.get("noise_patterns")))
+            f.write(build_markdown(td, recs, statuses, now_pkt, cfg))
         with open(os.path.join(d, "feeds.json"), "w", encoding="utf-8") as f:
             json.dump({"updated_pkt": now_pkt.strftime("%d %b %H:%M"),
                        "feeds": statuses}, f, ensure_ascii=False, indent=2)

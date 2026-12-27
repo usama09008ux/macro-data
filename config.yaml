@@ -604,6 +604,170 @@ noise_patterns:
   - "(?i)^News Feed - FXStreet$"
   - "(?i)Live Exchange Rate & Trend Chart"
   - "(?i)^top \\d+ .*\\bbrokers\\b"
+  # --- 28 Dec 2026: 2,284 headlines parh kar ---
+  # Ek company ke share ki khabar
+  - "(?i)\\bstock (hits|reaffirmed|rating|gets|coverage)\\b"
+  - "(?i)\\b(initiates|reiterates|reaffirms)\\b.*\\b(stock|coverage|buy|overweight)\\b"
+  - "(?i)\\b(sells|buys|sold|bought|trims)\\b.*\\b(stock|shares|stake|major shareholder)\\b"
+  - "(?i)\\bmajor (shareholder|owner)\\b"
+  - "(?i)\\bsells \\$[\\d,.]+"
+  - "(?i)\\bInvestingPro"
+  - "(?i)\\b(private placement|closes first tranche|minimum bid price|compliance plan to nasdaq)\\b"
+  - "(?i)\\bnames top\\b.*\\b(picks|stocks)\\b"
+  - "(?i)\\bpicks top\\b"
+  - "(?i)\\braises .* price target\\b"
+  - "(?i)\\bshares? .*\\b(dividend yield|upside ahead)\\b"
+  - "(?i)^(why is|why are) .*\\b(stock|shares)\\b.*\\btoday"
+  - "(?i)\\b(Q[1-4] 20\\d\\d )?Commentary( \\([A-Z]+\\))? - Seeking Alpha$"
+  - "(?i)^(NatWest|Lloyds|Bankinter|ING Stock|JPMorgan Chase stock|Bank of America stock)\\b"
+  - "(?i)\\bMarket Talk$"
+  - "^Opinion \\|"
+  - "(?i)^The Morning Risk Report"
+  # Chhote mulkon ke index aur data — in mein trade nahi hota
+  - "(?i)^(Mexico|Colombia|Israel|Turkey|Morocco|Russia|Saudi Arabia|Taiwan|Brazil|India|Poland|Greece|Indonesia|Thailand)\\b.* stocks? (higher|lower|unchanged) at close"
+  - "(?i)^(Philippines?|Thailand|Indonesia|India|Turkey|Mexico|Brazil|Israel|Norway|Sweden|Singapore|Dutch|Bank of Thailand|South Korea)('s)?\\b.*\\b(M[23]|Deficit|CPI|Inflation|Unemployment|Reserves?|Deposit|Loan|Imports|Exports|GDP|Confidence|Producer Price|PPI|Industrial Output|FX Flows|Foreign Arrivals|Swap Holdings|Credit Indicator|Benchmark Rate|Policy Rate)\\b"
+  - "(?i)^Dutch Economy\\b"
+  # India ka local market
+  - "(?i)\\b(Sensex|Nifty|Dalal Street|MCX|FII mood|22[- ]carat|Indian (shares|markets?|rupee|investors)|rupee|Tamil Nadu)\\b"
+  - "(?i)\\bsovereign\\?"
+  - "(?i)^(Should You Buy Gold|Gold and Silver Rate Today)"
+  # Cricket: England Cricket Board ko bhi "ECB" kehte hain
+  - "(?i)\\b(IPL|PSL|BCCI|cricket|Richard Gould|Multan Sultans)\\b"
+  # Bank ki chhutti, mortgage, ghar ka kharcha
+  - "(?i)\\b(are|is) (the )?banks? (and post offices )?open\\b"
+  - "(?i)\\bbank holiday\\b"
+  - "(?i)\\b(mortgage (rates? today|payment|debt|fix|market)|ARM rates|mortgages in 20\\d\\d|home loan|state pension|benefit rates|golden visa|net worth)\\b"
+  - "(?i)\\bhouse prices\\b|\\b(property|housing) market\\b|\\bhome prices\\b"
+  - "(?i)\\bdebit card\\b|\\bcheck processing\\b|\\bcash reserve\\b.*\\bat home\\b|\\bcouldn't cover a month\\b|\\bPhD\\b"
+  - "(?i)\\b(my|our) (wife|husband|brother|sister|daughter|son|parents|friend|friends|nephew|co-worker)\\b"
+  - "(?i)^(I'm the|I retired|I put|Should I|Is it fair|It pays to book|'I'm|'I work|'We'll never|'My wife|'The house feels)"
+  # Local petrol pump ke rate
+  - "(?i)^Today's fuel prices|^Update on gasoline|^Gas, diesel prices across|petrol prices\\b"
+  # Crypto ke chhote token aur exchange
+  - "(?i)\\b(XRP|altcoins?|Solana|Dogecoin|WLFI|FCR|FCQR|Evernode|Paribu|Lido|Butter Network|Cielo|JPYSC)\\b"
+  - "(?i)\\bstablecoins?\\b"
+  - "(?i)^NewsBreak|^News by .* on TradingView|^Local News & Breaking News"
+  # TradingView ke aam users ki posts
+  - "(?i) for [A-Z_]+:[A-Z]+ by .* - TradingView$"
+  - "(?i)\\bStrategy by .* - TradingView$"
+  # Broker ke training / marketing mazmoon
+  - "(?i)\\bprop (traders?|trader)\\b|\\bCFD brokers\\b|\\bLook-Ahead Bias\\b"
+  # Trump-Fed gossip aur tasveeron ke caption
+  - "(?i)\\b(Jimmy Kimmel|Hollywood icon|FILE PHOTO|APTOPIX|photos:)"
+  # Mandi: aap in mein trade nahi karte
+  - "(?i)\\b(live cattle|soybeans?|wheat|biofuel|farm bill)\\b"
+  # Al Jazeera waghera: jang ke insani pehlu ki kahaniyan
+  - "(?i)^Jerusalem Daily|\\b(Christmas (message|eve celebrations|gifts?|tree|mass)|children|Christians|Gen Z|ski resort|Ebola|El Ni[nñ]o|cholera|deport|refugees?)\\b"
+  - "(?i)\\bAl Jazeera\\b"
+  - "(?i)\\b(Premier League|Manchester|Man City|NBA|T20|Ronaldo|Ballon d'Or|Eurovision)\\b"
+  - "(?i)^Bio-energie\\b"
+
+# ==========================================================
+# FAZOOL KHABAR KA FILTER — 28 Dec 2026
+# ----------------------------------------------------------
+# 23-27 Dec ki 2,284 headlines parh kar banaya gaya. Block hui
+# khabar news.md mein nahi aati, magar news.jsonl mein mehfooz
+# rehti hai, taake ghalti se block hui cheez wapas mil sake.
+# ==========================================================
+
+# Google News ki headline ke aakhir mein " - Outlet" hota hai.
+# Ye outlets poore block hain.
+blocked_outlets:
+  # --- PURANI khabar NAYI tareekh ke sath dete hain. KHATARNAK:
+  # June ki "Oil Falls to Lowest... Ceasefire Deal Signed" 23 Dec
+  # ki tareekh ke sath aayi thi.
+  - "EnergyNow.com"
+  - "EnergyNow"
+  - "DD News"
+  - "ABC News - Breaking News, Latest News and Videos"
+  - "clb.org.hk"
+  - "New Age BD"
+  - "INDIA New England News"
+  - "Mahomet Daily"
+  - "Stocktwits"
+  # --- market se koi taluq nahi
+  - "Radar Armenia"
+  - "Bleap"
+  - "stupidDOPE"
+  - "Digital Boom"
+  - "Nacionale"
+  - "Rolling Out"
+  - "Aktualita.co"
+  - "Baltic News Network"
+  - "This is Money"
+  - "GB News"
+  - "Mortgage Soup"
+  - "mpamag.com"
+  - "IFA Magazine"
+  - "CoStar"
+  - "OK! Magazine USA"
+  - "We Got This Covered"
+  - "MeidasTouch News"
+  - "primetimer.com"
+  - "Investopedia"
+  - "The Motley Fool"
+  - "NewsBreak: Local News & Alerts"
+  - "The Stray Ferret"
+  - "Yorkshire Post"
+  - "Business Matters"
+  - "Crisis Monitor"
+  - "The Facts"
+  - "McMillan LLP"
+  - "Consumer Finance Monitor"
+  - "The National Law Review"
+  - "Legal 500"
+  - "CoinNews"
+  - "Solarbytes"
+  - "NewsCord"
+  - "Ynetnews"
+  - "AD HOC NEWS"
+  - "londoninsider.co.uk"
+  - "London Insider"
+  - "Simply Wall St"
+  - "blue News"
+  - "Medium"
+  - "LiveChennai"
+  - "theopenpress.in"
+  - "rancakmedia.com"
+  - "cwibc.co.id"
+  - "Vietnam.vn"
+  - "Laodong.vn"
+  - "National Council of Resistance of Iran - NCRI"
+  # --- crypto ke chhote token
+  - "WEEX"
+  - "MEXC"
+  - "CoinCodex"
+  - "CaptainAltcoin"
+  - "CoinLaw"
+  - "OneBullEx"
+  - "Blockchainreporter"
+  - "The Cryptonomist"
+
+# In ki tareekh par bharosa na karein — news.md mein nishan lagta hai.
+# Forex.com ki "FOMC decision tomorrow" 26 Dec ki tareekh se aayi,
+# jabke FOMC us se pehle ho chuka tha.
+date_check_outlets:
+  - "Forex.com"
+  - "www.stonex.com"
+  - "TradingKey"
+  - "www.tmgm.com"
+
+# Ye feeds har mauzoo ki khabar dete hain. In se sirf wo khabar
+# aayegi jis ki HEADLINE mein strict_terms ka koi lafz ho.
+strict_feeds: [aljazeera, bbc_business, wsj_world, wsj_economy, wsj_markets,
+               mw_topstories, cointelegraph, mining_com, investing_news,
+               oilprice, ing_think, gnews_fxstreet]
+strict_terms:
+  - "fed|fomc|warsh|powell|treasur(y|ies)|yields?|bonds?|t-notes?|inflation|cpi|pce|ppi|gdp|jobless|payrolls?|durable goods|home sales|rate (hike|cut)s?|interest rates?|central bank|imf|recession|econom(y|ic)|fiscal|budget|debt"
+  - "ecb|schnabel|lagarde|boe|bank of (england|japan|canada|korea)|boj|ueda|snb|rba|rbnz|pboc"
+  - "dollar|usd|euro|eurozone|sterling|pound|yen|yuan|loonie|aussie|franc|currenc(y|ies)|fx"
+  - "gold|silver|bullion|platinum|precious metals|copper"
+  - "oil|crude|brent|wti|opec|petroleum|diesel|lng|natural gas|tankers?|hormuz|rig count|refiner(y|ies)"
+  - "iran|iranian|irgc|tehran|houthis?|riyadh|kataib|hezbollah|saudi"
+  - "nasdaq|s&p 500|wall street|wall st|stock futures|stock market|stocks|equities|nikkei|dax|ftse|santa (claus )?rally|vix|hedge funds?"
+  - "tariffs?|sanctions?|trade (truce|deal|war)|chips?|export (curbs|controls|ban|bill)|rare earth|taiwan|nvidia"
+  - "warships?|nato|ceasefire|cuba|missile|iraq|lebanon|yemen|airspace|fuel"
+  - "bitcoin|btc|ether|ethereum"
 
 # ==========================================================
 # CLEANUP
