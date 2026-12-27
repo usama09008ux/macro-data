@@ -1,9 +1,9 @@
 # News Pack — Trading Day 24 Dec 2026
 
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 02:48 PKT**
+- Aakhri update: **28 Dec 02:55 PKT**
 - Kul khabrein: **564**
-- Feeds: 23/39 OK
+- Feeds: 27/39 OK
 
 ---
 
@@ -1769,7 +1769,7 @@ Trump Denies Offering Iran Sanctions Relief, Tehran Says Ready for Talks EnergyN
 
 The extension removes an immediate tariff risk for Asian exporters, and should give some support to the yuan and regional equities in thin holiday trade. Chipmaking equipment names such as Tokyo Electron are more exposed to the bill than to the truce, so relief there may be cautious. Rare earth producers face the reverse: calmer relations weaken the case for non-Chinese supply, and fresh Chinese curbs would revive it.
 
-### BINA TAG (177)
+### BINA TAG (176)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1925,7 +1925,6 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 - `24 Dec 07:33` **aljazeera** — Can West Africa stay economically united after the Sahel split?
 - `24 Dec 07:03` **gnews_fed** — News by CNBC TV18 on TradingView, 2026-12-24 — cnbctv:35f148eaf094b:0 - TradingView
 - `24 Dec 07:01` **gnews_fed** — 'Bigger Problem Than China': Trump Slams US Federal Reserve Over 'Ridiculous' Interest Rates - News18
-- `24 Dec 06:36` **kitco_general** — TAG: Britain's FTSE 100 - Kitco
 - `24 Dec 06:28` **cointelegraph** — Evernode to shut down and relaunch after hack, warns against buying EVR
 - `24 Dec 06:12` **aljazeera** — US judge halts Trump administration's bid to expel Somali refugees
 - `24 Dec 05:54` **instaforex** — South Korea's Consumer Confidence Slips in December, Signalling Softer Household Sentiment
@@ -1953,11 +1952,11 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 
 ---
 
-## Shor — 5 khabrein hatai gayin
+## Shor — 6 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (5)
+investing_news (5), kitco_general (1)
 
 ---
 
@@ -1968,22 +1967,23 @@ investing_news (5)
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
 | investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
-| fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
 | instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
-| wsj_economy | OK | 36 | 3 | 1 | 2 | 33 | 0.1 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.1 |
 | cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 75 | 75 | 22 | 53 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 17 | 36 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 7 | 42 | 0 | 0.0 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
+| gnews_fxstreet | OK | 6 | 5 | 5 | 0 | 1 | 0.2 |
+| gnews_xauusd | OK | 20 | 20 | 18 | 2 | 0 | 0.0 |
+| gnews_eia_crude | OK | 9 | 6 | 4 | 2 | 3 | 0.2 |
+| gnews_fed | OK | 75 | 75 | 2 | 73 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 52 | 0 | 52 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -1995,29 +1995,23 @@ investing_news (5)
 | investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.1 |
-| aljazeera | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
-| eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.3 |
-| wsj_world | OK | 71 | 10 | 3 | 7 | 61 | 0.0 |
-| wsj_markets | OK | 60 | 10 | 4 | 6 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.4 |
+| wsj_world | OK | 71 | 11 | 1 | 10 | 60 | 0.0 |
+| wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
 **Jo feeds nahi aaye:**
-- fxstreet_news — FAIL, HTTP 403
-- fxstreet_analysis — FAIL, HTTP 403
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
 - cme_fx_video — STALE, cadence 1d, magar 4d purana
 - cme_rates_video — STALE, cadence 1d, magar 4d purana
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
-- kitco_general — FAIL, koi item nahi
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana
-- eia_energy — FAIL, HTTP 403
-- yahoo_finance — FAIL, HTTP 404

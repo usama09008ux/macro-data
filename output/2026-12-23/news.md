@@ -1,9 +1,9 @@
 # News Pack — Trading Day 23 Dec 2026
 
 - Trading day: **23 Dec 03:00 -> 24 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 02:48 PKT**
+- Aakhri update: **28 Dec 02:55 PKT**
 - Kul khabrein: **718**
-- Feeds: 23/39 OK
+- Feeds: 27/39 OK
 
 ---
 
@@ -2433,7 +2433,7 @@ Chip equipment makers carry the clearest risk, squeezed between lost Chinese sal
 
 Secretary Bessent Mocks Iran's Leadership For Another Nationwide Energy Shutdown — Says Tehran Can "Threaten The World" But "Cannot Even Keep The Lights On At Home" NewsBreak: Local News & Alerts
 
-### BINA TAG (184)
+### BINA TAG (181)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2487,7 +2487,6 @@ Secretary Bessent Mocks Iran's Leadership For Another Nationwide Energy Shutdown
 - `23 Dec 21:38` **aljazeera** — People in Lebanon adapt to protests and road closures
 - `23 Dec 21:34` **aljazeera** — Settler raids and demolitions mount as Israel pushes 'Greater Jerusalem'
 - `23 Dec 21:12` **aljazeera** — Spain withdraws from Eurovision over Gaza for second consecutive year
-- `23 Dec 21:12` **kitco_general** — TAG: S&P/TSX index futures - Kitco
 - `23 Dec 20:52` **aljazeera** — Kenya officially Ebola-free after 42 days with no new case: Health Ministry
 - `23 Dec 20:46` **gnews_fed** — Federal Reserve drove up home prices, then mortgage rates, AEI commentary says - Traders Union
 - `23 Dec 20:35` **aljazeera** — Chelsea's Cole Palmer has home burgled during Premier League game
@@ -2600,13 +2599,11 @@ Secretary Bessent Mocks Iran's Leadership For Another Nationwide Energy Shutdown
 - `23 Dec 07:55` **aljazeera** — Anthropic's safety controls cannot stop rogue AI, report finds
 - `23 Dec 07:50` **gnews_fed** — Dime calls Fair Finance Watch objections frivolous and won't commit to Empire State Bank's Bay Ridge and Bensonhurst branches - Bushwick Daily
 - `23 Dec 07:41` **gnews_fed** — Federal Government Introduces New Additions to Reserve Policy - McMillan LLP
-- `23 Dec 07:32` **kitco_general** — MINING-MINING News - Kitco
 - `23 Dec 07:11` **wsj_world** — Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96
 - `23 Dec 07:00` **wsj_world** — Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed
 - `23 Dec 06:48` **aljazeera** — Anti-Eisenkot government protests in Israel
 - `23 Dec 06:43` **gnews_fed** — Federal Reserve outlook keeps institutional demand for XRP in check as risk appetite remains subdued - Traders Union
 - `23 Dec 06:20` **aljazeera** — Eisenkot thanks 'best friend of Israel' Trump
-- `23 Dec 06:15` **kitco_general** — PGMS News - Kitco
 - `23 Dec 06:08` **aljazeera** — Lebanon's ex-PM among more than 50 accused of murder over Beirut blast
 - `23 Dec 05:47` **aljazeera** — SpaceX completes historic double-catch of orbital rocket
 - `23 Dec 05:33` **aljazeera** — IMF approves $2bn loan for Senegal as Olympic workers await pay
@@ -2624,11 +2621,11 @@ Secretary Bessent Mocks Iran's Leadership For Another Nationwide Energy Shutdown
 
 ---
 
-## Shor — 8 khabrein hatai gayin
+## Shor — 11 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (8)
+investing_news (8), kitco_general (3)
 
 ---
 
@@ -2639,22 +2636,23 @@ investing_news (8)
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
 | investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
-| fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
 | instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
-| wsj_economy | OK | 36 | 3 | 1 | 2 | 33 | 0.1 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.1 |
 | cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 75 | 75 | 22 | 53 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 17 | 36 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 7 | 42 | 0 | 0.0 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
+| gnews_fxstreet | OK | 6 | 5 | 5 | 0 | 1 | 0.2 |
+| gnews_xauusd | OK | 20 | 20 | 18 | 2 | 0 | 0.0 |
+| gnews_eia_crude | OK | 9 | 6 | 4 | 2 | 3 | 0.2 |
+| gnews_fed | OK | 75 | 75 | 2 | 73 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 52 | 0 | 52 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -2666,29 +2664,23 @@ investing_news (8)
 | investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.1 |
-| aljazeera | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
-| eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.3 |
-| wsj_world | OK | 71 | 10 | 3 | 7 | 61 | 0.0 |
-| wsj_markets | OK | 60 | 10 | 4 | 6 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.4 |
+| wsj_world | OK | 71 | 11 | 1 | 10 | 60 | 0.0 |
+| wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
 **Jo feeds nahi aaye:**
-- fxstreet_news — FAIL, HTTP 403
-- fxstreet_analysis — FAIL, HTTP 403
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
 - cme_fx_video — STALE, cadence 1d, magar 4d purana
 - cme_rates_video — STALE, cadence 1d, magar 4d purana
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
-- kitco_general — FAIL, koi item nahi
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana
-- eia_energy — FAIL, HTTP 403
-- yahoo_finance — FAIL, HTTP 404

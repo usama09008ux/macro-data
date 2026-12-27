@@ -1,9 +1,9 @@
 # News Pack — Trading Day 25 Dec 2026
 
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 02:48 PKT**
+- Aakhri update: **28 Dec 02:55 PKT**
 - Kul khabrein: **374**
-- Feeds: 23/39 OK
+- Feeds: 27/39 OK
 
 ---
 
@@ -1130,7 +1130,7 @@ Tehran uses public hangings, threats and forced confessions to stamp out opposit
 
 Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
 
-### BINA TAG (127)
+### BINA TAG (125)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1147,7 +1147,6 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 23:33` **mw_topstories** — Is it fair to ask a family member for a loan right before Christmas?
 - `25 Dec 23:23` **gnews_geopolitics** — IRGC Urges Americans to Oppose US Support for Israel in Christmas Message: 13 outlets compared - NewsCord
 - `25 Dec 23:23` **aljazeera** — Al Jazeera 'strongly condemns' Pakistan move to close its Islamabad bureau
-- `25 Dec 23:07` **kitco_general** — BASE-METALS News - Kitco
 - `25 Dec 23:05` **gnews_centralbanks** — FTSE 100 Falls 0.92% to 10,877.32 as Wall Street Sell-Off Ends London's Record Run - BBN Times
 - `25 Dec 22:57` **aljazeera** — Stampede at Nigeria Christmas charity event kills 19
 - `25 Dec 22:51` **aljazeera** — Air attack kills two at Yemen fuel port
@@ -1245,7 +1244,6 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 07:35` **gnews_fed** — Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance
 - `25 Dec 07:30` **aljazeera** — 'You've arrested Santa,' man dressed up as Santa Claus says after arrest
 - `25 Dec 07:30` **aljazeera** — Can Libya overcome its divisions and build a unified army?
-- `25 Dec 06:54` **kitco_general** — NEWS News - Kitco
 - `25 Dec 06:19` **aljazeera** — Gaza's Christians mark fourth Christmas amid genocide
 - `25 Dec 06:15` **aljazeera** — Libya reopens Tripoli International Airport after 12 years of closure
 - `25 Dec 06:00` **gnews_centralbanks** — Will the European Central Bank pause further hikes? Stournaras points to a "soft landing" - 재경일보
@@ -1264,11 +1262,11 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 
 ---
 
-## Shor — 2 khabrein hatai gayin
+## Shor — 4 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
 
-investing_news (2)
+investing_news (2), kitco_general (2)
 
 ---
 
@@ -1279,22 +1277,23 @@ investing_news (2)
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
 | investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
-| fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
 | instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
-| wsj_economy | OK | 36 | 3 | 1 | 2 | 33 | 0.1 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.1 |
 | cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 75 | 75 | 22 | 53 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 17 | 36 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 7 | 42 | 0 | 0.0 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
+| gnews_fxstreet | OK | 6 | 5 | 5 | 0 | 1 | 0.2 |
+| gnews_xauusd | OK | 20 | 20 | 18 | 2 | 0 | 0.0 |
+| gnews_eia_crude | OK | 9 | 6 | 4 | 2 | 3 | 0.2 |
+| gnews_fed | OK | 75 | 75 | 2 | 73 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 52 | 0 | 52 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -1306,29 +1305,23 @@ investing_news (2)
 | investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.1 |
-| aljazeera | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
-| eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.3 |
-| wsj_world | OK | 71 | 10 | 3 | 7 | 61 | 0.0 |
-| wsj_markets | OK | 60 | 10 | 4 | 6 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.4 |
+| wsj_world | OK | 71 | 11 | 1 | 10 | 60 | 0.0 |
+| wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
 **Jo feeds nahi aaye:**
-- fxstreet_news — FAIL, HTTP 403
-- fxstreet_analysis — FAIL, HTTP 403
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
 - cme_fx_video — STALE, cadence 1d, magar 4d purana
 - cme_rates_video — STALE, cadence 1d, magar 4d purana
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
-- kitco_general — FAIL, koi item nahi
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana
-- eia_energy — FAIL, HTTP 403
-- yahoo_finance — FAIL, HTTP 404

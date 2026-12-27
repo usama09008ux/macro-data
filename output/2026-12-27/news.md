@@ -1,20 +1,62 @@
 # News Pack — Trading Day 27 Dec 2026
 
 - Trading day: **27 Dec 03:00 -> 28 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 02:48 PKT**
-- Kul khabrein: **329**
-- Feeds: 23/39 OK
+- Aakhri update: **28 Dec 02:55 PKT**
+- Kul khabrein: **360**
+- Feeds: 27/39 OK
 
 ---
 
 ## Khabrein
 
+### MARKET WRAP
+
+**EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com**
+`27 Dec 19:55 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+EUR/USD, USD/CAD, Gold Weekly Technical Outlook www.stonex.com
+
 ### GOLD
+
+**Gold forecast: XAU/USD undermined by US dollar strength - Forex.com**
+`28 Dec 02:00 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold forecast: XAU/USD undermined by US dollar strength Forex.com
 
 **Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts - The Economic Times**
 `28 Dec 00:35 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
 
 Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts The Economic Times
+
+**Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - www.stonex.com**
+`27 Dec 23:17 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak www.stonex.com
+
+**Short gold swings expand fast after quiet hours for OANDA:XAUUSD by TheApexEdge - TradingView**
+`27 Dec 21:47 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Short gold swings expand fast after quiet hours for OANDA:XAUUSD by TheApexEdge TradingView
+
+**Gold and Silver – The great buy window - FXStreet**
+`27 Dec 21:37 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fxstreet
+
+Gold and Silver – The great buy window FXStreet
+
+**Digital disruptions put physical media and precious metals back in focus - FXStreet**
+`27 Dec 21:32 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fxstreet
+
+Digital disruptions put physical media and precious metals back in focus FXStreet
+
+**Gold Broke Yesterday's High 1,066 Times, Only 558 Closed Above for OANDA:XAUUSD by fx_Vladi - TradingView**
+`27 Dec 19:25 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold Broke Yesterday's High 1,066 Times, Only 558 Closed Above for OANDA:XAUUSD by fx_Vladi TradingView
+
+**Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com**
+`27 Dec 18:36 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold forecast: XAU/USD steadies as the dollar loses some momentum Forex.com
 
 **Gold, Silver Rates Face A Crucial Week: Fed Minutes, US Data And New Year Trading In Focus - Asianet Newsable**
 `27 Dec 18:22 PKT` · pehli baar dekhi `27 Dec 23:08` · gnews_fed
@@ -25,6 +67,11 @@ Gold, Silver Rates Face A Crucial Week: Fed Minutes, US Data And New Year Tradin
 `27 Dec 18:15 PKT` · pehli baar dekhi `27 Dec 23:08` · mw_topstories
 
 Oil and gold industries look particularly vulnerable to crashing, according to this research
+
+**Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - www.stonex.com**
+`27 Dec 17:53 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold Forecast: Dollar Strength Challenges XAU/USD Once Again www.stonex.com
 
 **Gold, Silver Volatility Expected Amid Fed Minutes, Holidays - Rediff MoneyWiz**
 `27 Dec 17:25 PKT` · pehli baar dekhi `27 Dec 23:08` · gnews_fed
@@ -41,20 +88,70 @@ Plus, immigration is already dividing Democrats ahead of 2028, and China's navy 
 
 Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? Livemint
 
+**Why 95% Accuracy Backtests Lie: Look-Ahead Bias Explained for OANDA:XAUUSD by Dr_Quant_Ai - TradingView**
+`27 Dec 15:39 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Why 95% Accuracy Backtests Lie: Look-Ahead Bias Explained for OANDA:XAUUSD by Dr_Quant_Ai TradingView
+
 **Gold price forecast 2027: A 32% rally would still leave gold below its record**
 `27 Dec 15:31 PKT` · pehli baar dekhi `27 Dec 17:17` · investinglive
 
 Where do you think spot gold (XAU/USD) will close on the last trading day of 2027? Save your guess with today's date. If you have a figure in mind for the year's high, put it on a separate line. The number to beat is $4,800 a troy ounce, the median of 13 year-end forecasts. That's 32.1% above the spot price of $3,632.41 on December 24, 2026. Even after a rally that big, anyone who bought at January's peak would still be about $795 an ounce short of breaking even.
+
+**Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com**
+`27 Dec 15:12 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk www.stonex.com
 
 **Latest Gold Price Forecast & Predictions - Gold Eagle**
 `27 Dec 15:00 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_centralbanks
 
 Latest Gold Price Forecast & Predictions Gold Eagle
 
+**XAU/USD Forecast 24/12: Rising Core PCE Weighs On Gold - Mena FN**
+`27 Dec 13:43 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+XAU/USD Forecast 24/12: Rising Core PCE Weighs On Gold Mena FN
+
+**Gold Price Forecast: XAU/USD Holds $3,598 Pivot Ahead of Fed Minutes - FXLeaders**
+`27 Dec 13:08 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold Price Forecast: XAU/USD Holds $3,598 Pivot Ahead of Fed Minutes FXLeaders
+
+**Two Matching Lows Look Like a Floor. 47 of 55 Broke for OANDA:XAUUSD by realtrademaster - TradingView**
+`27 Dec 12:01 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Two Matching Lows Look Like a Floor. 47 of 55 Broke for OANDA:XAUUSD by realtrademaster TradingView
+
+**Gold ATR Breakout Strategy by Damine5000 - TradingView**
+`27 Dec 09:46 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold ATR Breakout Strategy by Damine5000 TradingView
+
+**Why Can Gold and the US Dollar Rise at the Same Time? for TVC:GOLD by KABHI_TA_TRADING - TradingView**
+`27 Dec 07:49 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Why Can Gold and the US Dollar Rise at the Same Time? for TVC:GOLD by KABHI_TA_TRADING TradingView
+
+**Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com**
+`27 Dec 07:33 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold 2027 outlook: can XAU/USD regain its shine? www.stonex.com
+
+**Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com**
+`27 Dec 07:30 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? Forex.com
+
 **Gold & silver prices down on weekly basis amid Fed rate hike fears - The Shillong Times**
 `27 Dec 06:05 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_fed
 
 Gold & silver prices down on weekly basis amid Fed rate hike fears The Shillong Times
+
+**Asia, London, New York: Gold's Day in 3 Boxes (15M) for OANDA:XAUUSD by officialjackofalltrades - TradingView**
+`27 Dec 05:00 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd
+
+Asia, London, New York: Gold's Day in 3 Boxes (15M) for OANDA:XAUUSD by officialjackofalltrades TradingView
 
 ### USD
 
@@ -181,6 +278,11 @@ MNC arms lose access to interest-free parent funding under new ECB rules The Eco
 
 Euro to US Dollar Exchange Rate December 29 2026 Robinhood
 
+**Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data - FXStreet**
+`27 Dec 21:48 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fxstreet
+
+Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data FXStreet
+
 **Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany**
 `27 Dec 19:30 PKT` · pehli baar dekhi `27 Dec 23:08` · investing_news
 
@@ -299,6 +401,11 @@ With the Yen's historic slide: Takaichi administration faces a geopolitical trap
 
 China's industrial profit growth slows to 3-month low in November Nikkei Asia
 
+**Dollar-Yen Stuck in 161 Range as Fed Rate-Hike Bets and Intervention Jitters Pull in Opposite Directions; 170-Yen Scenario Eyed for Next Year - BigGo Finance**
+`27 Dec 04:25 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_centralbanks
+
+Dollar-Yen Stuck in 161 Range as Fed Rate-Hike Bets and Intervention Jitters Pull in Opposite Directions; 170-Yen Scenario Eyed for Next Year BigGo Finance
+
 ### CAD
 
 **Canada's Energy Supply 'Potential' Gets G7 Backing in Push for Global Pivot - EnergyNow**
@@ -334,6 +441,11 @@ NZD/USD Forecast 24/12: Fed Outlook Limits Recovery Mena FN
 `27 Dec 23:51 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_geopolitics
 
 Brent Crude Oil Price Jumps After Attack on Iran's South Pars Field EnergyNow.com
+
+**Oil inventories climb at Cushing and across the U.S. - Oklahoma Energy Today**
+`27 Dec 23:18 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_eia_crude
+
+Oil inventories climb at Cushing and across the U.S. Oklahoma Energy Today
 
 **Iran says four 'violating' oil tankers explode after hitting mines in Hormuz Strait - The Hawk**
 `27 Dec 20:11 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_geopolitics
@@ -405,6 +517,11 @@ Oil Minister: Iran Sells Oil in the Real World, Not Virtually WANA News Agency
 `27 Dec 14:03 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
 
 US-Israel-Iran War Latest Live News: Iran Says Two Oil Tankers Caught Fire After Striking Naval Mines Near Strait Of Hormuz, Warns Ships Against Entering Restricted Waters The Sunday Guardian
+
+**What will happen to global oil prices in 2028? Forecasts from leading banks and energy agencies - Latest news from Azerbaijan**
+`27 Dec 12:26 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_eia_crude
+
+What will happen to global oil prices in 2028? Forecasts from leading banks and energy agencies Latest news from Azerbaijan
 
 **Shafaq News..Iraq's oil exports to US climb 7% - شفق نيوز**
 `27 Dec 12:17 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
@@ -523,6 +640,11 @@ Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source
   - `27 Dec 15:01` *gnews_fed* — 1 UGR to FCR - United Gold Reserve to Federal Crypto Reserve Live Exchange Rate - Bleap
   - `27 Dec 12:18` *gnews_fed* — 1 QNT to FCR - Quant to Federal Crypto Reserve Live Exchange Rate - Bleap
 
+**1 FCR to UGR - Federal Crypto Reserve to United Gold Reserve Live Exchange Rate - Bleap**
+`27 Dec 16:10 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fed
+
+1 FCR to UGR - Federal Crypto Reserve to United Gold Reserve Live Exchange Rate Bleap
+
 **Solana's Yakovenko Sees No Fed Pivot in 2027, Keeps $1T Stablecoin Call - BigGo Finance**
 `27 Dec 15:35 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
 
@@ -565,6 +687,11 @@ Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Reboun
 US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 The Business Times
 
 ### RISK
+
+**Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill**
+`28 Dec 02:53 PKT` · pehli baar dekhi `28 Dec 02:55` · wsj_world
+
+Trump said the export control legislation Congress passed could lead to 'World War III' but will allow measure to become law
 
 **Russia stocks lower at close of trade; MOEX Russia Index unchanged**
 `28 Dec 02:20 PKT` · pehli baar dekhi `28 Dec 02:48` · investing_news
@@ -759,7 +886,7 @@ PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso EnergyNow.c
 
 Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Hadath Iran International
 
-### BINA TAG (149)
+### BINA TAG (154)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -767,6 +894,7 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `28 Dec 02:42` **wsj_world** — Opinion | A Judicial Power Grab Threatens Companies Everywhere
 - `28 Dec 02:42` **wsj_markets** — Opinion | A Judicial Power Grab Threatens Companies Everywhere
 - `28 Dec 02:38` **wsj_markets** — Opinion | How Founder CEOs Avoid Accountability
+- `28 Dec 02:17` **gnews_fed** — Why U.S. Growth May Miss the 2.3% Consensus in 2027 But Still Deliver a Good Outcome? - Substack
 - `28 Dec 02:17` **gnews_fed** — Why U.S. Growth May Miss the 2.3% Consensus in 2027 But Still Deliver a Good Outcome? - Substack
 - `28 Dec 01:54` **gnews_centralbanks** — Lloyds Banking Group (LLOY) Faces A 7% Slump In 2026 But Analysts Eye A Sharp 25% Recovery Next Year - londoninsider.co.uk
 - `28 Dec 01:51` **wsj_world** — Opinion | Does Trump Have a Plan for Cuba?
@@ -794,12 +922,15 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `27 Dec 21:49` **wsj_markets** — Megacap Tech Stocks Are Back on Top. Just Don't Call Them the Magnificent Seven.
 - `27 Dec 21:48` **investing_news** — Israel's central bank governor to step down early in March after eight years
 - `27 Dec 21:45` **mw_topstories** — 'I work full time': I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?
+- `27 Dec 21:42` **gnews_fxstreet** — 2027 market outlook: Cautious optimism as energy concerns persist - FXStreet
+- `27 Dec 21:40` **gnews_fxstreet** — Binance flags eight more altcoins: Why I take monitoring tags seriously - FXStreet
 - `27 Dec 21:36` **aljazeera** — Anti-drone netting installed on Kharkiv's outdoor ice rink
 - `27 Dec 21:35` **investing_news** — Why Piper Sandler thinks a surprise housing rebound could play out in 2027
 - `27 Dec 21:31` **wsj_world** — Opinion | Riyadh Sets Its Own Policy
 - `27 Dec 21:30` **gnews_centralbanks** — The Ujan connection, the RPA myth, the Prime Minister's superfan wife, clarinet lessons, Acemoglu's books, Milei and Trump's style, the $5 billion investment (VIDEO) - Radar Armenia
 - `27 Dec 21:26` **investing_news** — Bank of America Picks Top U.S. Consumer Staples Stocks for 2027
 - `27 Dec 21:25` **mw_topstories** — 'We'll never run out of money': My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?
+- `27 Dec 21:23` **gnews_eia_crude** — Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus - TradingNEWS
 - `27 Dec 21:18` **gnews_fed** — Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run - NewsBreak: Local News & Alerts
 - `27 Dec 21:17` **aljazeera** — Hezbollah holds funeral for commander killed in Israeli strike
 - `27 Dec 21:09` **bbc_business** — Historic Paris BHV department store closes after 170 years
@@ -907,11 +1038,20 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `27 Dec 05:24` **gnews_centralbanks** — A year of resilience despite another shock - Qatar Tribune
 - `27 Dec 05:12` **aljazeera** — Arab bus driver attacked by group of yeshiva Jews
 - `27 Dec 05:00` **gnews_centralbanks** — Why Bank's base rate hold could help inject confidence into housing market - Yorkshire Post
+- `27 Dec 04:53` **gnews_eia_crude** — Today's fuel prices (December 27): Unchanged - Vietnam.vn
 - `27 Dec 04:53` **aljazeera** — Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know
 - `27 Dec 04:26` **aljazeera** — Netanyahu rallies thousands against Israel's new government in Tel Aviv
 - `27 Dec 04:25` **aljazeera** — Man City beat Newcastle despite Donnarumma howler, while Brighton win again
 - `27 Dec 04:05` **aljazeera** — How Europe's security organisation narrowly avoided a breakdown
 - `27 Dec 03:19` **aljazeera** — Who are Manchester United's top five January transfer window targets?
+
+---
+
+## Shor — 1 khabrein hatai gayin
+
+*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Zyada tar US insider-trading filings aur earnings transcripts.*
+
+gnews_xauusd (1)
 
 ---
 
@@ -922,22 +1062,23 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
 | investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
-| fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
 | instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
-| wsj_economy | OK | 36 | 3 | 1 | 2 | 33 | 0.1 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.1 |
 | cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 75 | 75 | 22 | 53 | 0 | 0.0 |
-| gnews_geopolitics | OK | 53 | 53 | 17 | 36 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 7 | 42 | 0 | 0.0 |
+| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
+| gnews_fxstreet | OK | 6 | 5 | 5 | 0 | 1 | 0.2 |
+| gnews_xauusd | OK | 20 | 20 | 18 | 2 | 0 | 0.0 |
+| gnews_eia_crude | OK | 9 | 6 | 4 | 2 | 3 | 0.2 |
+| gnews_fed | OK | 75 | 75 | 2 | 73 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 52 | 0 | 52 | 0 | 0.0 |
+| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -949,29 +1090,23 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 | investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.1 |
-| aljazeera | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
-| eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.3 |
-| wsj_world | OK | 71 | 10 | 3 | 7 | 61 | 0.0 |
-| wsj_markets | OK | 60 | 10 | 4 | 6 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.4 |
+| wsj_world | OK | 71 | 11 | 1 | 10 | 60 | 0.0 |
+| wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.6 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
 | cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
 **Jo feeds nahi aaye:**
-- fxstreet_news — FAIL, HTTP 403
-- fxstreet_analysis — FAIL, HTTP 403
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
 - cme_fx_video — STALE, cadence 1d, magar 4d purana
 - cme_rates_video — STALE, cadence 1d, magar 4d purana
 - cme_energy_video — STALE, cadence 1d, magar 4d purana
 - cme_daily_commentary — STALE, cadence 1d, magar 3d purana
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
-- kitco_general — FAIL, koi item nahi
 - mining_com — STALE, cadence 1d, magar 3d purana
 - ing_think — STALE, cadence 1d, magar 5d purana
-- eia_energy — FAIL, HTTP 403
-- yahoo_finance — FAIL, HTTP 404
