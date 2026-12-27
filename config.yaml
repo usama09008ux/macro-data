@@ -672,7 +672,7 @@ noise_patterns:
 
 # Google News ki headline ke aakhir mein " - Outlet" hota hai.
 # Ye outlets poore block hain.
-blocked_outlets:
+stale_outlets:
   # --- PURANI khabar NAYI tareekh ke sath dete hain. KHATARNAK:
   # June ki "Oil Falls to Lowest... Ceasefire Deal Signed" 23 Dec
   # ki tareekh ke sath aayi thi.
@@ -685,6 +685,9 @@ blocked_outlets:
   - "INDIA New England News"
   - "Mahomet Daily"
   - "Stocktwits"
+
+# Ye market ke kaam ke nahi.
+blocked_outlets:
   # --- market se koi taluq nahi
   - "Radar Armenia"
   - "Bleap"
@@ -742,6 +745,16 @@ blocked_outlets:
   - "OneBullEx"
   - "Blockchainreporter"
   - "The Cryptonomist"
+
+# HAMESHA RAKHO — ye 3 qismein strict_feeds aur blocked_outlets se
+# bach jati hain. noise_patterns aur stale_outlets phir bhi lagte hain.
+always_keep:
+  # 1. US data ka schedule
+  - "(?i)\\b(among )?key (u\\.?s\\.? )?(economic )?data (due|this week|ahead)\\b"
+  # 2. US-China trade
+  - "(?=.*\\b(US|U\\.S\\.|Trump|Washington|America\\w*))(?=.*\\b(China|Chinese|Beijing)\\b)(?=.*\\b([Tt]rade|[Tt]ariffs?|[Cc]hips?|[Ee]xports?|[Rr]are [Ee]arths?|[Ss]anctions?|[Rr]etaliat\\w*)\\b)"
+  # 3. Market band hone ke auqat
+  - "(?i)\\b(bond|stock|treasury|futures|forex|fx|financial) markets?\\b.*\\bclose[sd]?\\b.*\\b(early|holiday|new year|christmas|thanksgiving|good friday|p\\.m)"
 
 # In ki tareekh par bharosa na karein — news.md mein nishan lagta hai.
 # Forex.com ki "FOMC decision tomorrow" 26 Dec ki tareekh se aayi,

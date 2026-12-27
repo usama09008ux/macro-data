@@ -447,15 +447,24 @@ def is_blocked(it, cfg):
     """
     Fazool khabar? Teen jaanch:
       1. headline noise_patterns se milti hai
-      2. outlet blocked_outlets mein hai
+      2. outlet stale_outlets ya blocked_outlets mein hai
       3. feed strict_feeds mein hai aur headline mein market ka
          koi lafz (strict_terms) nahi
     """
     title, outlet = split_outlet(it)
     if is_noise(it.get("title", ""), cfg.get("noise_patterns")):
         return True
-    if outlet and outlet.lower() in {
-            str(o).lower() for o in cfg.get("blocked_outlets") or []}:
+
+    def listed(key):
+        return bool(outlet) and outlet.lower() in {
+            str(o).lower() for o in cfg.get(key) or []}
+
+    if listed("stale_outlets"):
+        return True
+    # Ye qismein neeche wali jaanch se bach jati hain
+    if any(re.search(p, title) for p in cfg.get("always_keep") or []):
+        return False
+    if listed("blocked_outlets"):
         return True
     terms = cfg.get("strict_terms") or []
     if terms and it.get("source") in (cfg.get("strict_feeds") or []):
