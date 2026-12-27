@@ -1,7 +1,7 @@
 # News Pack — Trading Day 26 Dec 2026
 
 - Trading day: **26 Dec 03:00 -> 27 Dec 02:59 PKT**
-- Aakhri update: **27 Dec 23:08 PKT**
+- Aakhri update: **28 Dec 02:48 PKT**
 - Kul khabrein: **329**
 - Feeds: 23/39 OK
 
@@ -1001,45 +1001,45 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.3 |
+| investinglive | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.8 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 3.9 |
-| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.1 |
-| wsj_economy | OK | 36 | 2 | 1 | 1 | 34 | 0.0 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.1 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.8 |
-| cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.9 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
-| cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.0 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.0 |
+| actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
+| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.2 |
+| wsj_economy | OK | 36 | 3 | 1 | 2 | 33 | 0.1 |
+| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
+| cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
+| cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 68 | 56 | 22 | 34 | 12 | 0.1 |
-| gnews_geopolitics | OK | 52 | 37 | 13 | 24 | 15 | 0.0 |
-| gnews_centralbanks | OK | 50 | 42 | 13 | 29 | 8 | 0.1 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.0 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.1 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.5 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 4.2 |
-| boj_whatsnew | OK | 48 | 0 | 0 | 0 | 48 | 2.4 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 17.5 |
-| mining_com | STALE | 36 | 0 | 0 | 0 | 36 | 3.1 |
-| oilprice | OK | 15 | 1 | 0 | 1 | 14 | 0.8 |
-| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.4 |
-| bbc_business | OK | 50 | 5 | 3 | 2 | 45 | 0.1 |
-| aljazeera | OK | 25 | 25 | 19 | 6 | 0 | 0.0 |
+| gnews_fed | OK | 75 | 75 | 22 | 53 | 0 | 0.0 |
+| gnews_geopolitics | OK | 53 | 53 | 17 | 36 | 0 | 0.0 |
+| gnews_centralbanks | OK | 49 | 49 | 7 | 42 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.2 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 4.3 |
+| boj_whatsnew | OK | 48 | 0 | 0 | 0 | 48 | 2.6 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 17.7 |
+| mining_com | STALE | 36 | 0 | 0 | 0 | 36 | 3.2 |
+| oilprice | OK | 15 | 1 | 0 | 1 | 14 | 0.9 |
+| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
+| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
+| bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.1 |
+| aljazeera | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.3 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.2 |
-| wsj_world | OK | 71 | 7 | 3 | 4 | 64 | 0.0 |
-| wsj_markets | OK | 60 | 6 | 2 | 4 | 54 | 0.1 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.3 |
+| wsj_world | OK | 71 | 10 | 3 | 7 | 61 | 0.0 |
+| wsj_markets | OK | 60 | 10 | 4 | 6 | 50 | 0.0 |
+| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 3 | 2 | 1 | 27 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
+| cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
@@ -1052,6 +1052,6 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 - cme_risk_management — STALE, cadence 10d, magar 108d purana
 - kitco_general — FAIL, koi item nahi
 - mining_com — STALE, cadence 1d, magar 3d purana
-- ing_think — STALE, cadence 1d, magar 4d purana
+- ing_think — STALE, cadence 1d, magar 5d purana
 - eia_energy — FAIL, HTTP 403
 - yahoo_finance — FAIL, HTTP 404
