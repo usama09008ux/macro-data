@@ -1,5 +1,5 @@
 {
-  "updated_pkt": "28 Dec 03:57",
+  "updated_pkt": "28 Dec 04:06",
   "feeds": [
     {
       "name": "investinglive",
@@ -63,8 +63,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 7,
-      "new": 7,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 7,
       "out_of_window": 93
     },
     {
@@ -74,8 +74,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 10
     },
     {
@@ -104,7 +104,7 @@
       "name": "axios",
       "status": "OK",
       "fetched": 100,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -126,7 +126,7 @@
       "name": "ft_commodities",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.7,
+      "newest_age_days": 0.8,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -184,15 +184,15 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 24
     },
     {
       "name": "ft_central_banks",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.7,
+      "newest_age_days": 0.8,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -269,7 +269,7 @@
       "name": "cme_rates_video",
       "status": "STALE",
       "fetched": 10,
-      "newest_age_days": 4.1,
+      "newest_age_days": 4.2,
       "note": "cadence 1d, magar 4d purana",
       "in_window": 0,
       "new": 0,
@@ -311,10 +311,10 @@
     },
     {
       "name": "kitco_general",
-      "status": "OK",
+      "status": "WARN",
       "fetched": 28,
-      "newest_age_days": 2.2,
-      "note": "",
+      "newest_age_days": 3.1,
+      "note": "thora sust",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
@@ -334,13 +334,13 @@
     {
       "name": "gnews_xauusd",
       "status": "OK",
-      "fetched": 20,
+      "fetched": 21,
       "newest_age_days": 0.1,
       "note": "",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 20
+      "out_of_window": 21
     },
     {
       "name": "gnews_eia_crude",
@@ -356,24 +356,24 @@
     {
       "name": "gnews_fed",
       "status": "OK",
-      "fetched": 83,
+      "fetched": 85,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 1,
+      "in_window": 2,
       "new": 1,
-      "seen_before": 0,
-      "out_of_window": 82
+      "seen_before": 1,
+      "out_of_window": 83
     },
     {
       "name": "gnews_geopolitics",
       "status": "OK",
-      "fetched": 53,
+      "fetched": 54,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 1,
-      "new": 0,
+      "in_window": 3,
+      "new": 2,
       "seen_before": 1,
-      "out_of_window": 52
+      "out_of_window": 51
     },
     {
       "name": "gnews_centralbanks",
@@ -382,8 +382,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 51
     },
     {
@@ -490,7 +490,7 @@
       "status": "FAIL",
       "fetched": 0,
       "newest_age_days": null,
-      "note": "ConnectTimeout",
+      "note": "ReadTimeout",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
@@ -500,7 +500,7 @@
       "name": "bbc_business",
       "status": "OK",
       "fetched": 50,
-      "newest_age_days": -0.0,
+      "newest_age_days": 0.0,
       "note": "",
       "in_window": 1,
       "new": 0,
@@ -511,12 +511,12 @@
       "name": "aljazeera",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
-      "in_window": 0,
-      "new": 0,
+      "in_window": 1,
+      "new": 1,
       "seen_before": 0,
-      "out_of_window": 25
+      "out_of_window": 24
     },
     {
       "name": "snb_press",
@@ -533,7 +533,7 @@
       "name": "boc_press",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 18.5,
+      "newest_age_days": 18.6,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -557,10 +557,10 @@
       "fetched": 71,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 1,
-      "new": 0,
+      "in_window": 2,
+      "new": 1,
       "seen_before": 1,
-      "out_of_window": 70
+      "out_of_window": 69
     },
     {
       "name": "wsj_markets",
@@ -580,8 +580,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 3,
-      "new": 2,
-      "seen_before": 1,
+      "new": 0,
+      "seen_before": 3,
       "out_of_window": 7
     },
     {
@@ -601,10 +601,10 @@
       "fetched": 10,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 0,
-      "new": 0,
+      "in_window": 1,
+      "new": 1,
       "seen_before": 0,
-      "out_of_window": 10
+      "out_of_window": 9
     },
     {
       "name": "cointelegraph",
