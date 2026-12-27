@@ -1,15 +1,20 @@
 # News Pack — Trading Day 26 Dec 2026
 
 - Trading day: **26 Dec 03:00 -> 27 Dec 02:59 PKT**
-- Aakhri update: **27 Dec 05:10 PKT**
-- Kul khabrein: **294**
-- Feeds: 24/39 OK
+- Aakhri update: **27 Dec 10:49 PKT**
+- Kul khabrein: **309**
+- Feeds: 23/39 OK
 
 ---
 
 ## Khabrein
 
 ### GOLD
+
+**Gold, silver trade mixed amid hopes Fed may hold interest rates - DD News**
+`27 Dec 00:31 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_fed
+
+Gold, silver trade mixed amid hopes Fed may hold interest rates DD News
 
 **UBS sees gold reaching $6,000 in 2027 under bullish scenario: Silver could hit $120 - Business Upturn**
 `26 Dec 20:44 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_fed
@@ -77,6 +82,11 @@ U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Infla
 `26 Dec 23:59 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_fed
 
 Corporate Price Hikes Become Habit, Raising Risk Inflation Won't Fall 파이낸셜뉴스
+
+**Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus - Stocktwits**
+`26 Dec 22:12 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_fed
+
+Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus Stocktwits
 
 **DOGE Left Him Jobless. Now He Scours Africa for America's Next Basketball Star.**
 `26 Dec 22:00 PKT` · pehli baar dekhi `27 Dec 01:45` · wsj_world
@@ -295,6 +305,11 @@ President Trump&#039;s escalating pressure on Havana has raised fears of another
 
 USD/JPY Forecast: Will Yen Weakness Extend Into 2027? Forex.com
 
+**Dollar Reserve Holdings Fell $143.9 Billion as the Yen Gained Share - CEOWORLD magazine**
+`26 Dec 17:48 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_fed
+
+Dollar Reserve Holdings Fell $143.9 Billion as the Yen Gained Share CEOWORLD magazine
+
 **Japan's Rate at 1.5% and Yen at 161: What the BOJ Does Next - Howl.link**
 `26 Dec 17:22 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_centralbanks
 
@@ -367,6 +382,11 @@ A nuclear renaissance is taking place worldwide, as governments look to diversif
 `27 Dec 00:34 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_geopolitics
 
 Oil rally hits reverse as Trump says no immediate Iran strikes planned Digg
+
+**Iraq targets 29% increase in Kirkuk oil production capacity, approves new exploration - Rudaw**
+`26 Dec 23:24 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_geopolitics
+
+Iraq targets 29% increase in Kirkuk oil production capacity, approves new exploration Rudaw
 
 **Iran says oil tanker ablaze after sea mine collision in Hormuz**
 `26 Dec 21:55 PKT` · pehli baar dekhi `27 Dec 01:45` · aljazeera
@@ -596,6 +616,11 @@ Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039
 
 The strike comes as the kingdom targets Houthi energy infrastructure and war escalates.
 
+**Araghchi says Khamenei has not changed fatwa banning nuclear weapons - Iran International**
+`26 Dec 21:47 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_geopolitics
+
+Araghchi says Khamenei has not changed fatwa banning nuclear weapons Iran International
+
 **Iran's Industrial Decline: A Deepening Crisis of Production - National Council of Resistance of Iran - NCRI**
 `26 Dec 21:32 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
 
@@ -660,6 +685,11 @@ Iran Energy Dilemma: Long-term sanctions and damaged infrastructure trap Iran in
 `26 Dec 12:55 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
 
 Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.
+
+**LNG Canada Ramps Up Output as Iran War Threatens Global Gas Supplies - EnergyNow**
+`26 Dec 12:49 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_geopolitics
+
+LNG Canada Ramps Up Output as Iran War Threatens Global Gas Supplies EnergyNow
 
 **Oil Supply Shortfall Worsens Despite Hit to Demand From Iran War, Says IEA - EnergyNow**
 `26 Dec 12:32 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_geopolitics
@@ -734,14 +764,16 @@ Iran&#039;s Foreign Minister Abbas Araghchi says Washington has made no serious 
 
 Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
 
-### BINA TAG (139)
+### BINA TAG (148)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `27 Dec 02:37` **aljazeera** — Israel says it targeted Hezbollah's chief of staff ‌in Lebanon
+- `27 Dec 02:36` **gnews_fed** — Exclusive: 'Why Move?' Matters More Than Bank of Korea's Location, Scholars Assess Independence Concerns - 뉴스1
 - `27 Dec 02:21` **aljazeera** — Hand signal saves pregnant domestic abuse victim in the UK
 - `27 Dec 02:08` **gnews_centralbanks** — UK economic growth revised down - Business Recorder
 - `27 Dec 01:47` **aljazeera** — Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast
+- `27 Dec 01:41` **gnews_fed** — 5 Numbers From the Federal Reserve on How Americans Paid in 2025 - NewsBreak: Local News & Alerts
 - `27 Dec 01:22` **aljazeera** — Iraq on high alert after Kataib Hezbollah threatens US embassy
 - `27 Dec 00:58` **mw_topstories** — 'The house feels hostile as we age': We spent $35,000 making our 'forever' home safe for our retirement
 - `27 Dec 00:31` **aljazeera** — Paraguay announces evacuation of town before anticipated El Nino flooding
@@ -804,7 +836,9 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 - `26 Dec 16:00` **gnews_geopolitics** — Opinion: A year of living dangerously: Trump's quest for energy dominance, and its consequences - The Globe and Mail
 - `26 Dec 15:41` **gnews_geopolitics** — Trump Tells Allies to Fight for Jet Fuel or Buy From the U.S. - EnergyNow.com
 - `26 Dec 15:37` **gnews_centralbanks** — Fast Bank's New Approaches to Business Lending. Artavazd Taroyan - Radar Armenia
+- `26 Dec 15:36` **gnews_centralbanks** — The giant blue demon and the mysterious voice: what was discovered in the tomb - Radar Armenia
 - `26 Dec 15:35` **gnews_centralbanks** — BNN IN FOCUS | A political analyst's perspective: What can we expect from Latvia's 2027 budget? - Baltic News Network
+- `26 Dec 15:34` **gnews_centralbanks** — Armenia-Georgia Forum: Upcoming Programs Outlined - Radar Armenia
 - `26 Dec 15:31` **aljazeera** — 'The fish almost disappeared': At the Aral Sea's edge, a fight for survival
 - `26 Dec 15:30` **gnews_centralbanks** — My 2% mortgage fix ends this year and I'm earning less, what can I do? - This is Money
 - `26 Dec 15:25` **aljazeera** — Thousands protest in Bangladesh as ousted PM Hasina plans Monday return
@@ -813,13 +847,18 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 - `26 Dec 14:50` **bbc_business** — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 - `26 Dec 14:41` **gnews_fed** — Bank of America stock gets 2027 capital surcharge cap - AD HOC NEWS
 - `26 Dec 14:35` **aljazeera** — US warship seen near Cuba after Trump's latest threat: What we know so far
+- `26 Dec 14:26` **gnews_centralbanks** — Violence and political "victims" - Radar Armenia
 - `26 Dec 14:20` **gnews_centralbanks** — Armenia's temporary visa liberalization period has been extended - Radar Armenia
 - `26 Dec 14:19` **gnews_centralbanks** — Team Telecom Armenia will provide the communication and internet infrastructure for Firebird's AI megaproject - Radar Armenia
 - `26 Dec 14:12` **gnews_fed** — Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool
 - `26 Dec 14:11` **gnews_centralbanks** — Mortgage debt hits record £1.73trn as high-LTV lending rises - Mortgage Soup
 - `26 Dec 14:08` **aljazeera** — Chad says 56 soldiers killed in Boko Haram attack
 - `26 Dec 14:02` **gnews_centralbanks** — New biometric passports will be available in the fall - Radar Armenia
+- `26 Dec 14:00` **gnews_geopolitics** — How India strengthened its energy security in 2026 amid global supply chain disruptions - IANS LIVE
+- `26 Dec 13:53` **gnews_geopolitics** — $320bn LNG Investment Surge Raises Fears Of Global Supply Glut By 2032 - Arise News
 - `26 Dec 13:46` **aljazeera** — Dutch court bans sales of Meta smart glasses amid growing privacy concerns
+- `26 Dec 13:39` **gnews_centralbanks** — Beaches in Gelendzhik closed due to drone threat - Radar Armenia
+- `26 Dec 13:09` **gnews_centralbanks** — 17-year-old Edgar Papoyan has become the absolute world champion in workout sports. - Radar Armenia
 - `26 Dec 13:05` **investing_news** — Ethiopia rejects claims of RSF attacks launched from its territory
 - `26 Dec 13:00` **gnews_centralbanks** — Britain's Property Market Is Splitting in Two, and 2027 Could Widen the Gap - en.econostrum.info
 - `26 Dec 12:53` **gnews_centralbanks** — A year of resilience despite another shock: QNB | Gulf Times - Gulf Times
@@ -886,45 +925,45 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 1.4 |
+| investinglive | WARN | 25 | 0 | 0 | 0 | 25 | 1.6 |
 | fxstreet_news | FAIL | 0 | 0 | 0 | 0 | 0 | - |
 | fxstreet_analysis | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| actionforex | OK | 20 | 1 | 0 | 1 | 19 | 1.0 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 3.1 |
-| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 1.3 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.4 |
-| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.1 |
-| cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
-| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.3 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 107.2 |
+| actionforex | OK | 20 | 1 | 0 | 1 | 19 | 1.2 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 3.4 |
+| instaforex | OK | 25 | 1 | 1 | 0 | 24 | -0.0 |
+| wsj_economy | OK | 36 | 2 | 1 | 1 | 34 | 0.2 |
+| cme_metals_video | WARN | 10 | 0 | 0 | 0 | 10 | 2.6 |
+| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.3 |
+| cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.4 |
+| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.5 |
+| cme_daily_commentary | WARN | 10 | 0 | 0 | 0 | 10 | 2.5 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 107.5 |
 | kitco_general | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_fed | OK | 47 | 47 | 7 | 40 | 0 | 0.1 |
-| gnews_geopolitics | OK | 51 | 51 | 12 | 39 | 0 | 0.0 |
-| gnews_centralbanks | OK | 49 | 49 | 13 | 36 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 17.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 8.3 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 2.7 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.4 |
-| boj_whatsnew | OK | 50 | 0 | 0 | 0 | 50 | 1.7 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 16.8 |
-| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.3 |
-| oilprice | OK | 15 | 4 | 1 | 3 | 11 | 0.0 |
-| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.0 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 3.7 |
-| bbc_business | OK | 50 | 4 | 0 | 4 | 46 | 0.3 |
-| aljazeera | OK | 25 | 25 | 9 | 16 | 0 | 0.0 |
+| gnews_fed | OK | 46 | 46 | 8 | 38 | 0 | 0.1 |
+| gnews_geopolitics | OK | 54 | 54 | 8 | 46 | 0 | 0.1 |
+| gnews_centralbanks | OK | 53 | 53 | 14 | 39 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 17.5 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 8.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.0 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.7 |
+| boj_whatsnew | OK | 49 | 0 | 0 | 0 | 49 | 1.9 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 17.0 |
+| mining_com | WARN | 36 | 0 | 0 | 0 | 36 | 2.6 |
+| oilprice | OK | 15 | 4 | 0 | 4 | 11 | 0.2 |
+| investing_commodities | OK | 10 | 5 | 0 | 5 | 5 | 0.2 |
+| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 3.9 |
+| bbc_business | OK | 50 | 4 | 0 | 4 | 46 | 0.5 |
+| aljazeera | OK | 25 | 25 | 13 | 12 | 0 | 0.0 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 17.6 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 17.8 |
 | eia_energy | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 3.4 |
-| wsj_world | OK | 71 | 5 | 0 | 5 | 66 | 0.3 |
-| wsj_markets | OK | 60 | 0 | 0 | 0 | 60 | 1.2 |
-| investing_news | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 3.7 |
+| wsj_world | OK | 71 | 9 | 4 | 5 | 62 | 0.1 |
+| wsj_markets | OK | 60 | 2 | 2 | 0 | 58 | 0.2 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
 | yahoo_finance | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.2 |
-| cointelegraph | OK | 30 | 2 | 0 | 2 | 28 | 0.3 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.4 |
+| cointelegraph | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
 
 **Jo feeds nahi aaye:**
 - fxstreet_news — FAIL, HTTP 403
