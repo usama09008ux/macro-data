@@ -1,0 +1,73 @@
+name: Fetch COT
+
+# CFTC ki COT report Jumme ko aati hai (Saturday 1:30 AM PKT ke qareeb).
+# Chhutti wale hafte mein report Monday tak late ho sakti hai.
+on:
+  schedule:
+    - cron: "0 22 * * 5"     # Saturday 03:00 AM PKT
+    - cron: "0 6  * * 6"     # Saturday 11:00 AM PKT — dobara check
+    - cron: "0 22 * * 1"     # Tuesday  03:00 AM PKT — chhutti wala hafta
+  workflow_dispatch:
+  push:
+    paths:
+      - fetch_cot.py
+      - .github/workflows/cot.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-cot
+  cancel-in-progress: false
+
+jobs:
+  cot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Repo ki copy lo
+        uses: actions/checkout@v4
+
+      - name: Python lagao
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Libraries install karo
+        run: pip install -r requirements.txt
+
+      - name: COT uthao
+        run: python fetch_cot.py
+
+      - name: Data repo mein daalo
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name  "github-actions"
+          git config user.email "actions@github.com"
+          git add -A output/cot
+          if [ -f output/last_run_cot.txt ]; then git add output/last_run_cot.txt; fi
+
+          if git diff --staged --quiet; then
+            echo "Kuch naya nahi — commit nahi kiya"
+            exit 0
+          fi
+
+          if [ -f output/last_run_cot.txt ]; then
+            git commit -F output/last_run_cot.txt
+          else
+            git commit -m "cot update"
+          fi
+
+          for i in 1 2 3; do
+            if git push; then
+              echo "Push ho gaya"
+              exit 0
+            fi
+            echo "Push nakaam — dobara koshish ($i)"
+            git pull --rebase --autostash origin "$BRANCH" || true
+            sleep 5
+          done
+          exit 1
