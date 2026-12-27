@@ -1,8 +1,8 @@
 # News Pack — Trading Day 27 Dec 2026
 
 - Trading day: **27 Dec 03:00 -> 28 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 03:11 PKT**
-- Kul khabrein: **376**
+- Aakhri update: **28 Dec 03:15 PKT**
+- Kul khabrein: **378**
 - Feeds: 27/39 OK
 
 ---
@@ -125,6 +125,11 @@ US Bond Market Focus Turns to Fed Minutes in Last Week of Year Bloomberg.com
 
 Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.
 
+**Wall Street Week Ahead | Fed minutes to close out volatile year for US stocks - Business Day**
+`27 Dec 19:57 PKT` · pehli baar dekhi `28 Dec 03:15` · gnews_fed
+
+Wall Street Week Ahead | Fed minutes to close out volatile year for US stocks Business Day
+
 **Dollar on Track for Best Year Since 2015 - WSJ**
 `27 Dec 18:48 PKT` · pehli baar dekhi `27 Dec 23:08` · gnews_fed
 
@@ -150,6 +155,11 @@ Federal Reserve minutes dominate a holiday-shortened week, providing insight int
 `27 Dec 14:24 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_fed
 
 Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains The Business Times
+
+**Fed unexpectedly suspends reserve-management purchases; Wall Street expects pause to last at least through October - BigGo Finance**
+`27 Dec 13:41 PKT` · pehli baar dekhi `28 Dec 03:15` · gnews_fed
+
+Fed unexpectedly suspends reserve-management purchases; Wall Street expects pause to last at least through October BigGo Finance
 
 **Three Big Questions for the Cross-Year Week: Fed Minutes, China PMI, and Trump's Chip Bill Signing Deadline - BigGo Finance**
 `27 Dec 13:35 PKT` · pehli baar dekhi `27 Dec 23:08` · gnews_fed
@@ -687,7 +697,7 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 5 | 3 | 2 | 20 | 0.0 |
+| investinglive | OK | 25 | 5 | 0 | 5 | 20 | 0.0 |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
 | instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.3 |
@@ -698,13 +708,13 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 | cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.2 |
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.1 |
-| kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
-| gnews_fxstreet | OK | 6 | 5 | 0 | 5 | 1 | 0.2 |
-| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.0 |
+| kitco_general | OK | 27 | 0 | 0 | 0 | 27 | 2.2 |
+| gnews_fxstreet | OK | 7 | 5 | 0 | 5 | 2 | 0.2 |
+| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | gnews_eia_crude | OK | 9 | 6 | 0 | 6 | 3 | 0.2 |
-| gnews_fed | OK | 79 | 79 | 3 | 76 | 0 | 0.0 |
-| gnews_geopolitics | OK | 54 | 54 | 10 | 44 | 0 | 0.0 |
-| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
+| gnews_fed | OK | 78 | 78 | 2 | 76 | 0 | 0.0 |
+| gnews_geopolitics | OK | 53 | 53 | 0 | 53 | 0 | 0.0 |
+| gnews_centralbanks | OK | 49 | 49 | 0 | 49 | 0 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
@@ -715,7 +725,7 @@ gnews_fed (48), aljazeera (45), gnews_centralbanks (26), investing_news (22), gn
 | oilprice | OK | 15 | 1 | 0 | 1 | 14 | 0.9 |
 | investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
-| bbc_business | OK | 50 | 6 | 1 | 5 | 44 | 0.0 |
+| bbc_business | OK | 50 | 6 | 0 | 6 | 44 | 0.0 |
 | aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.1 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
