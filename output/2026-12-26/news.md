@@ -1,7 +1,7 @@
 # News Pack — Trading Day 26 Dec 2026
 
 - Trading day: **26 Dec 03:00 -> 27 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 03:20 PKT**
+- Aakhri update: **28 Dec 03:31 PKT**
 - Kul khabrein: **329**
 - Feeds: 26/39 OK
 
@@ -58,11 +58,6 @@ Corporate Price Hikes Become Habit, Raising Risk Inflation Won't Fall 파이낸�
 
 The Week Ahead: Blockbuster Nvidia Q3 Earnings Arrive as US October Retail Sales, FOMC Minutes and Walmart Earnings Follow TradingKey
 
-**DOGE Left Him Jobless. Now He Scours Africa for America's Next Basketball Star.**
-`26 Dec 22:00 PKT` · pehli baar dekhi `27 Dec 01:45` · wsj_world
-
-Two of the last eight international NBA MVPs have direct African roots. A former USAID economist is seeking out college recruits who could be next.
-
 **Trump-Fed Feud Poised to Intensify in 2027 - Newsmax**
 `26 Dec 21:55 PKT` · pehli baar dekhi `27 Dec 01:45` · gnews_fed · **2 feeds mein**
 
@@ -76,14 +71,7 @@ Federal Reserve minutes dominate a holiday-shortened week, providing insight int
   - `26 Dec 21:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - yoursun.com
   - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Toronto Star
   - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Herald Bulletin
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Marietta Daily Journal
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - couriernews.com
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Eagle-Tribune
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Clinton Herald
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Henry Herald
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Cumberland Times-News
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - thedailystar.com
-  - `26 Dec 14:00` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News
+  - ... aur 8 jagah yahi khabar
 
 **Fed's 2027 voter rotation may tilt policy toward the doves - Cryptopolitan**
 `26 Dec 21:18 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_fed
@@ -227,11 +215,6 @@ USD/JPY Forecast: Will Yen Weakness Extend Into 2027? Forex.com
 
 Dollar Reserve Holdings Fell $143.9 Billion as the Yen Gained Share CEOWORLD magazine
 
-**Japan's Rate at 1.5% and Yen at 161: What the BOJ Does Next - Howl.link**
-`26 Dec 17:22 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_centralbanks
-
-Japan's Rate at 1.5% and Yen at 161: What the BOJ Does Next Howl.link
-
 **Yen To Strengthen As BOJ Looks To Deliver Two More Rate Hikes In 2027 - BusinessToday Malaysia**
 `26 Dec 14:35 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_centralbanks
 
@@ -252,11 +235,6 @@ Japan's yen sits near 162 as holiday trading raises intervention risk Startup Fo
 `26 Dec 09:49 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
 
 Tokyo core inflation rises to 3.1%, keeping pressure on Bank of Japan Goa Chronicle
-
-**Bank of Japan Warns AI Demand Could Lift Inflation Further - Howl.link**
-`26 Dec 06:38 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
-
-Bank of Japan Warns AI Demand Could Lift Inflation Further Howl.link
 
 ### OIL
 
@@ -285,11 +263,6 @@ Iraq targets 29% increase in Kirkuk oil production capacity, approves new explor
 
 An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran's navy said.
 
-**7 Commodities That Could Choke the Clean Energy Boom - Crude Oil Prices Today | OilPrice.com**
-`26 Dec 21:00 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
-
-7 Commodities That Could Choke the Clean Energy Boom Crude Oil Prices Today | OilPrice.com
-
 **Oil prices surge in response to killing of Iranian commander - oEnergetice.cz**
 `26 Dec 20:10 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
 
@@ -305,11 +278,6 @@ Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from lea
 `26 Dec 17:06 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_geopolitics
 
 Iran may be forced to draft budget without oil revenue, MP says Iran International
-
-**Claims of Attacks on Oil Tankers in Hormuz Heighten India's Concerns - The Cliff News**
-`26 Dec 16:11 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
-
-Claims of Attacks on Oil Tankers in Hormuz Heighten India's Concerns The Cliff News
 
 **Iran's power crisis hits businesses despite oil wealth - 巴士的報**
 `26 Dec 15:48 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
@@ -430,29 +398,16 @@ Iran stands with Cuba against US threats, Araghchi says Iran International
 Iraqi delegation meets Iran's security chief, returns to Baghdad Iran International
 
 **Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague**
-`27 Dec 01:13 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
+`27 Dec 01:13 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics · **3 feeds mein**
 
 Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said Around Prague
-
-**Iran's power generation capacity hits 110,000 MW, driven by domestic manufacturing - PressTV**
-`27 Dec 00:39 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
-
-Iran's power generation capacity hits 110,000 MW, driven by domestic manufacturing PressTV
+  - `26 Dec 16:52` *gnews_geopolitics* — Iran threatens to hit US AI infrastructure in Middle East - Gulf News
+  - `26 Dec 09:35` *gnews_geopolitics* — Iran threatens to attack US AI sites in Middle East if war resumes - The Hans India
 
 **Houthi Attack Kills 2 in Saudi Capital**
 `26 Dec 21:49 PKT` · pehli baar dekhi `26 Dec 21:58` · wsj_world
 
 The strike comes as the kingdom targets Houthi energy infrastructure and war escalates.
-
-**Araghchi says Khamenei has not changed fatwa banning nuclear weapons - Iran International**
-`26 Dec 21:47 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_geopolitics
-
-Araghchi says Khamenei has not changed fatwa banning nuclear weapons Iran International
-
-**Iran's Industrial Decline: A Deepening Crisis of Production - National Council of Resistance of Iran - NCRI**
-`26 Dec 21:32 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
-
-Iran's Industrial Decline: A Deepening Crisis of Production National Council of Resistance of Iran - NCRI
 
 **Iraq tightens security across Baghdad as Iran-backed fighters issue threats**
 `26 Dec 17:38 PKT` · pehli baar dekhi `26 Dec 21:58` · aljazeera
@@ -463,16 +418,6 @@ Interior minister orders security units to deploy after Kataib Hezbollah threate
 `26 Dec 17:31 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
 
 Iraq orders security deployment across Baghdad as Iran-backed militia issues threats Iran International
-
-**Iran's Retirees Face Rising Healthcare Costs as Energy Crisis Threatens Industrial Jobs - Iran News Update**
-`26 Dec 17:00 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
-
-Iran's Retirees Face Rising Healthcare Costs as Energy Crisis Threatens Industrial Jobs Iran News Update
-
-**Iran threatens to hit US AI infrastructure in Middle East - Gulf News**
-`26 Dec 16:52 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
-
-Iran threatens to hit US AI infrastructure in Middle East Gulf News
 
 **Iran Energy Dilemma: Long-term sanctions and damaged infrastructure trap Iran in power supply crisis - CGTN**
 `26 Dec 14:06 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
@@ -503,11 +448,6 @@ Iran threatens US AI infrastructure and regional energy supplies amid renewed te
 `26 Dec 10:29 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
 
 Tehran says no serious ceasefire talks underway with US Iran International
-
-**Iran threatens to attack US AI sites in Middle East if war resumes - The Hans India**
-`26 Dec 09:35 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
-
-Iran threatens to attack US AI sites in Middle East if war resumes The Hans India
 
 **Kyiv attacked by missiles as Christmas ceasefire ends**
 `26 Dec 08:26 PKT` · pehli baar dekhi `26 Dec 10:00` · aljazeera
@@ -542,27 +482,23 @@ Iran&#039;s Foreign Minister Abbas Araghchi says Washington has made no serious 
 
 Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
 
-### BINA TAG (47)
+### BINA TAG (42)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `27 Dec 02:37` **aljazeera** — Israel says it targeted Hezbollah's chief of staff ‌in Lebanon
 - `27 Dec 02:36` **gnews_fed** — Exclusive: 'Why Move?' Matters More Than Bank of Korea's Location, Scholars Assess Independence Concerns - 뉴스1
 - `27 Dec 02:08` **gnews_centralbanks** — UK economic growth revised down - Business Recorder
-- `27 Dec 01:27` **gnews_geopolitics** — Pakistan's Energy Crisis: Excess Capacity and Iranian Power - Pakistan Today
 - `27 Dec 01:22` **aljazeera** — Iraq on high alert after Kataib Hezbollah threatens US embassy
 - `27 Dec 00:04` **aljazeera** — Can the US block China's access to AI chips?
 - `26 Dec 23:41` **gnews_fed** — Trump and Federal Reserve set for confrontation in 2027 - NewsNation
 - `26 Dec 22:54` **aljazeera** — Missile debris kills two women in Riyadh as Yemen fighting intensifies
-- `26 Dec 22:20` **gnews_centralbanks** — Global Cyberattack Alert: Banks and Government Agencies Under Threat - Kriptofoni
 - `26 Dec 22:08` **gnews_fed** — Companies Keep Raising Prices, and Customers Keep Paying - Newsmax
-- `26 Dec 21:06` **gnews_centralbanks** — This FTSE 100 stock has a 6.08% dividend yield and is tipped to rise 47% in the next 12 months - Yahoo Finance UK
 - `26 Dec 21:04` **investing_commodities** — Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports
 - `26 Dec 20:51` **investing_news** — Is Wall Street too bullish for 2027?
 - `26 Dec 20:42` **aljazeera** — Hezbollah supporters block Beirut airport road as protests resume
 - `26 Dec 20:24` **investing_commodities** — Iraq puts nationwide security forces on highest alert after militia threat
 - `26 Dec 19:20` **gnews_centralbanks** — S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News
-- `26 Dec 18:48` **gnews_centralbanks** — Boxing Day 26 December 2026: UK Footfall and Retailers - Admirals
 - `26 Dec 18:18` **investing_commodities** — Seven killed in strike on school in Yemen's Taiz, medical sources say
 - `26 Dec 18:01` **mw_topstories** — The S&P 500's earnings growth runs through Nvidia and Micron — for now
 - `26 Dec 17:17` **aljazeera** — As the US threatens Cuba, what are the possible scenarios?
@@ -571,7 +507,6 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 - `26 Dec 16:00` **gnews_geopolitics** — Opinion: A year of living dangerously: Trump's quest for energy dominance, and its consequences - The Globe and Mail
 - `26 Dec 15:24` **aljazeera** — China says US must 'stop threatening Cuba'
 - `26 Dec 14:35` **aljazeera** — US warship seen near Cuba after Trump's latest threat: What we know so far
-- `26 Dec 14:00` **gnews_geopolitics** — How India strengthened its energy security in 2026 amid global supply chain disruptions - IANS LIVE
 - `26 Dec 13:53` **gnews_geopolitics** — $320bn LNG Investment Surge Raises Fears Of Global Supply Glut By 2032 - Arise News
 - `26 Dec 12:53` **gnews_centralbanks** — A year of resilience despite another shock: QNB | Gulf Times - Gulf Times
 - `26 Dec 12:30` **gnews_centralbanks** — Memory prices, global tightening and AI backlash pose risks to Korea - Chosunbiz
@@ -596,11 +531,11 @@ Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as i
 
 ---
 
-## Shor — 165 khabrein hatai gayin
+## Shor — 179 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
 
-aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21), investing_news (14), mw_topstories (9), bbc_business (4), oilprice (3), cointelegraph (2), wsj_world (1), wsj_economy (1)
+aljazeera (48), gnews_centralbanks (40), gnews_geopolitics (35), gnews_fed (21), investing_news (14), mw_topstories (9), bbc_business (4), oilprice (3), wsj_world (2), cointelegraph (2), wsj_economy (1)
 
 ---
 
@@ -610,11 +545,11 @@ aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21),
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 5 | 0 | 5 | 20 | 0.0 |
+| investinglive | OK | 25 | 0 | 0 | 0 | 25 | 0.0 |
 | actionforex | WARN | 20 | 0 | 0 | 0 | 20 | 1.9 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.0 |
-| instaforex | OK | 25 | 2 | 0 | 2 | 23 | 0.3 |
-| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.1 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.1 |
+| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 0.3 |
+| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.1 |
 | cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.0 |
 | cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.1 |
@@ -622,33 +557,33 @@ aljazeera (48), gnews_centralbanks (35), gnews_geopolitics (27), gnews_fed (21),
 | cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.2 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.2 |
 | kitco_general | OK | 28 | 0 | 0 | 0 | 28 | 2.2 |
-| gnews_fxstreet | OK | 7 | 5 | 0 | 5 | 2 | 0.2 |
-| gnews_xauusd | OK | 20 | 20 | 0 | 20 | 0 | 0.2 |
-| gnews_eia_crude | OK | 9 | 6 | 0 | 6 | 3 | 0.2 |
+| gnews_fxstreet | OK | 7 | 0 | 0 | 0 | 7 | 0.2 |
+| gnews_xauusd | OK | 20 | 0 | 0 | 0 | 20 | 0.1 |
+| gnews_eia_crude | OK | 9 | 0 | 0 | 0 | 9 | 0.2 |
 | gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_geopolitics | OK | 54 | 54 | 1 | 53 | 0 | 0.0 |
-| gnews_centralbanks | OK | 50 | 50 | 1 | 49 | 0 | 0.0 |
+| gnews_geopolitics | OK | 52 | 1 | 0 | 1 | 51 | 0.0 |
+| gnews_centralbanks | OK | 50 | 0 | 0 | 0 | 50 | 0.1 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 3.6 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 4.3 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 4.4 |
 | boj_whatsnew | OK | 48 | 0 | 0 | 0 | 48 | 2.6 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 17.7 |
 | mining_com | STALE | 36 | 0 | 0 | 0 | 36 | 3.3 |
-| oilprice | OK | 15 | 1 | 0 | 1 | 14 | 0.9 |
-| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
+| oilprice | OK | 15 | 0 | 0 | 0 | 15 | 0.9 |
+| investing_commodities | OK | 10 | 0 | 0 | 0 | 10 | 0.3 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
-| bbc_business | OK | 50 | 6 | 0 | 6 | 44 | 0.0 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.1 |
+| bbc_business | OK | 50 | 1 | 0 | 1 | 49 | 0.0 |
+| aljazeera | OK | 25 | 0 | 0 | 0 | 25 | 0.1 |
 | snb_press | OK | 20 | 1 | 0 | 1 | 19 | 0.0 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 18.5 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 4.4 |
-| wsj_world | OK | 71 | 11 | 0 | 11 | 60 | 0.0 |
-| wsj_markets | OK | 60 | 10 | 0 | 10 | 50 | 0.0 |
-| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| wsj_world | OK | 71 | 1 | 0 | 1 | 70 | 0.0 |
+| wsj_markets | OK | 60 | 0 | 0 | 0 | 60 | 0.0 |
+| investing_news | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cnbc_economy | WARN | 30 | 0 | 0 | 0 | 30 | 3.7 |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 3 | 0 | 3 | 27 | 0.2 |
+| mw_topstories | OK | 10 | 0 | 0 | 0 | 10 | 0.0 |
+| cointelegraph | OK | 30 | 0 | 0 | 0 | 30 | 0.2 |
 
 **Jo feeds nahi aaye:**
 - cme_metals_video — STALE, cadence 1d, magar 3d purana
