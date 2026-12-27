@@ -1,389 +1,9 @@
 <?xml version="1.0" encoding="windows-1252"?>
 <weeklyevents>
 	<event>
-		<title>Private Sector Credit m/m</title>
-		<country>AUD</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[12:30am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.4%]]></forecast>
-		<previous><![CDATA[0.4%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/344-au-private-sector-credit-mm]]></url>
-	</event>
-	<event>
-		<title>1-y Loan Prime Rate</title>
-		<country>CNY</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[1:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[3.00%]]></forecast>
-		<previous><![CDATA[3.00%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/777-ch-1-y-loan-prime-rate]]></url>
-	</event>
-	<event>
-		<title>5-y Loan Prime Rate</title>
-		<country>CNY</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[1:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[3.50%]]></forecast>
-		<previous><![CDATA[3.50%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/898-ch-5-y-loan-prime-rate]]></url>
-	</event>
-	<event>
-		<title>Credit Card Spending y/y</title>
-		<country>NZD</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[2:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[5.0%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/184-nz-credit-card-spending-yy]]></url>
-	</event>
-	<event>
-		<title>German Buba Monthly Report</title>
-		<country>EUR</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[11:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/581-ge-buba-monthly-report]]></url>
-	</event>
-	<event>
-		<title>CBI Realized Sales</title>
-		<country>GBP</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[11:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[8]]></forecast>
-		<previous><![CDATA[9]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/329-uk-cbi-realized-sales]]></url>
-	</event>
-	<event>
-		<title>Consumer Confidence</title>
-		<country>EUR</country>
-		<date><![CDATA[12-21-2026]]></date>
-		<time><![CDATA[3:00pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-17]]></forecast>
-		<previous><![CDATA[-17]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/336-ez-consumer-confidence]]></url>
-	</event>
-	<event>
-		<title>Monetary Policy Meeting Minutes</title>
-		<country>AUD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[12:30am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/307-au-monetary-policy-meeting-minutes]]></url>
-	</event>
-	<event>
-		<title>BOJ Core CPI y/y</title>
-		<country>JPY</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[5:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[2.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/631-jn-boj-core-cpi-yy]]></url>
-	</event>
-	<event>
-		<title>Current Account</title>
-		<country>GBP</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-20.1B]]></forecast>
-		<previous><![CDATA[-19.9B]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/197-uk-current-account]]></url>
-	</event>
-	<event>
-		<title>Final GDP q/q</title>
-		<country>GBP</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.7%]]></forecast>
-		<previous><![CDATA[0.7%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/35-uk-final-gdp-qq]]></url>
-	</event>
-	<event>
-		<title>Public Sector Net Borrowing</title>
-		<country>GBP</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[10.9B]]></forecast>
-		<previous><![CDATA[17.0B]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/342-uk-public-sector-net-borrowing]]></url>
-	</event>
-	<event>
-		<title>Revised Business Investment q/q</title>
-		<country>GBP</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.4%]]></forecast>
-		<previous><![CDATA[0.4%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/187-uk-revised-business-investment-qq]]></url>
-	</event>
-	<event>
-		<title>ADP Weekly Employment Change</title>
-		<country>USD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[1:15pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[1.3K]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change]]></url>
-	</event>
-	<event>
-		<title>NHPI m/m</title>
-		<country>CAD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.1%]]></forecast>
-		<previous><![CDATA[-0.2%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/259-ca-nhpi-mm]]></url>
-	</event>
-	<event>
-		<title>CB Leading Index m/m</title>
-		<country>CNY</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[2:00pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[-0.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/495-ch-cb-leading-index-mm]]></url>
-	</event>
-	<event>
-		<title>CB Consumer Confidence</title>
-		<country>USD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[3:00pm]]></time>
-		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[101.6]]></forecast>
-		<previous><![CDATA[103.3]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence]]></url>
-	</event>
-	<event>
-		<title>Richmond Manufacturing Index</title>
-		<country>USD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[3:00pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[4]]></forecast>
-		<previous><![CDATA[3]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/186-us-richmond-manufacturing-index]]></url>
-	</event>
-	<event>
-		<title>API Weekly Statistical Bulletin</title>
-		<country>USD</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[9:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin]]></url>
-	</event>
-	<event>
-		<title>Monetary Policy Meeting Minutes</title>
-		<country>JPY</country>
-		<date><![CDATA[12-22-2026]]></date>
-		<time><![CDATA[11:50pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/306-jn-monetary-policy-meeting-minutes]]></url>
-	</event>
-	<event>
-		<title>German Import Prices m/m</title>
-		<country>EUR</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[7:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.4%]]></forecast>
-		<previous><![CDATA[1.8%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/257-ge-import-prices-mm]]></url>
-	</event>
-	<event>
-		<title>UBS Economic Expectations</title>
-		<country>CHF</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[9:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[2.3]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/315-sz-ubs-economic-expectations]]></url>
-	</event>
-	<event>
-		<title>GDP m/m</title>
-		<country>CAD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[0.2%]]></forecast>
-		<previous><![CDATA[-0.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/29-ca-gdp-mm]]></url>
-	</event>
-	<event>
-		<title>Core PCE Price Index m/m</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[0.2%]]></forecast>
-		<previous><![CDATA[0.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm]]></url>
-	</event>
-	<event>
-		<title>Final GDP q/q</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[High]]></impact>
-		<forecast><![CDATA[4.3%]]></forecast>
-		<previous><![CDATA[4.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/28-us-final-gdp-qq]]></url>
-	</event>
-	<event>
-		<title>Final GDP Price Index q/q</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[1.9%]]></forecast>
-		<previous><![CDATA[1.9%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq]]></url>
-	</event>
-	<event>
-		<title>Core Durable Goods Orders m/m</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.4%]]></forecast>
-		<previous><![CDATA[0.5%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/350-us-core-durable-goods-orders-mm]]></url>
-	</event>
-	<event>
-		<title>Durable Goods Orders m/m</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.7%]]></forecast>
-		<previous><![CDATA[0.2%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/349-us-durable-goods-orders-mm]]></url>
-	</event>
-	<event>
-		<title>Personal Income m/m</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.3%]]></forecast>
-		<previous><![CDATA[0.7%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/360-us-personal-income-mm]]></url>
-	</event>
-	<event>
-		<title>Personal Spending m/m</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[0.3%]]></forecast>
-		<previous><![CDATA[0.3%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/356-us-personal-spending-mm]]></url>
-	</event>
-	<event>
-		<title>Unemployment Claims</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[1:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[190K]]></forecast>
-		<previous><![CDATA[181K]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
-	</event>
-	<event>
-		<title>New Home Sales</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[3:00pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[655K]]></forecast>
-		<previous><![CDATA[701K]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/231-us-new-home-sales]]></url>
-	</event>
-	<event>
-		<title>Crude Oil Inventories</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[3:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.9M]]></forecast>
-		<previous><![CDATA[-2.1M]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
-	</event>
-	<event>
-		<title>Natural Gas Storage</title>
-		<country>USD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[5:00pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-100B]]></forecast>
-		<previous><![CDATA[-55B]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
-	</event>
-	<event>
-		<title>BOC Summary of Deliberations</title>
-		<country>CAD</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[6:30pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/891-ca-boc-summary-of-deliberations]]></url>
-	</event>
-	<event>
-		<title>SPPI y/y</title>
-		<country>JPY</country>
-		<date><![CDATA[12-23-2026]]></date>
-		<time><![CDATA[11:50pm]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[4.0%]]></forecast>
-		<previous><![CDATA[4.2%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/176-jn-sppi-yy]]></url>
-	</event>
-	<event>
-		<title>BOJ Gov Ueda Speaks</title>
-		<country>JPY</country>
-		<date><![CDATA[12-24-2026]]></date>
-		<time><![CDATA[3:44am]]></time>
-		<impact><![CDATA[High]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/892-jn-boj-gov-ueda-speaks]]></url>
-	</event>
-	<event>
-		<title>German Bank Holiday</title>
-		<country>EUR</country>
-		<date><![CDATA[12-24-2026]]></date>
-		<time><![CDATA[7:02am]]></time>
-		<impact><![CDATA[Holiday]]></impact>
-		<forecast />
-		<previous />
-		<url><![CDATA[https://www.forexfactory.com/calendar/391-ge-bank-holiday]]></url>
-	</event>
-	<event>
 		<title>Bank Holiday</title>
 		<country>NZD</country>
-		<date><![CDATA[12-24-2026]]></date>
+		<date><![CDATA[12-27-2026]]></date>
 		<time><![CDATA[8:00pm]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -393,7 +13,7 @@
 	<event>
 		<title>Bank Holiday</title>
 		<country>AUD</country>
-		<date><![CDATA[12-24-2026]]></date>
+		<date><![CDATA[12-27-2026]]></date>
 		<time><![CDATA[9:00pm]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -401,39 +21,289 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/394-au-bank-holiday]]></url>
 	</event>
 	<event>
-		<title>Tokyo Core CPI y/y</title>
+		<title>BOJ Summary of Opinions</title>
 		<country>JPY</country>
-		<date><![CDATA[12-24-2026]]></date>
-		<time><![CDATA[11:30pm]]></time>
-		<impact><![CDATA[Medium]]></impact>
-		<forecast><![CDATA[3.2%]]></forecast>
-		<previous><![CDATA[2.9%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/175-jn-tokyo-core-cpi-yy]]></url>
-	</event>
-	<event>
-		<title>Unemployment Rate</title>
-		<country>JPY</country>
-		<date><![CDATA[12-24-2026]]></date>
-		<time><![CDATA[11:30pm]]></time>
+		<date><![CDATA[12-27-2026]]></date>
+		<time><![CDATA[11:50pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[2.4%]]></forecast>
-		<previous><![CDATA[2.4%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/63-jn-unemployment-rate]]></url>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/633-jn-boj-summary-of-opinions]]></url>
 	</event>
 	<event>
-		<title>Housing Starts y/y</title>
+		<title>Prelim Industrial Production m/m</title>
 		<country>JPY</country>
-		<date><![CDATA[12-25-2026]]></date>
-		<time><![CDATA[5:00am]]></time>
+		<date><![CDATA[12-27-2026]]></date>
+		<time><![CDATA[11:50pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[1.3%]]></forecast>
+		<previous><![CDATA[-1.6%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/225-jn-prelim-industrial-production-mm]]></url>
+	</event>
+	<event>
+		<title>Retail Sales y/y</title>
+		<country>JPY</country>
+		<date><![CDATA[12-27-2026]]></date>
+		<time><![CDATA[11:50pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[2.7%]]></forecast>
+		<previous><![CDATA[3.6%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/115-jn-retail-sales-yy]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>GBP</country>
+		<date><![CDATA[12-28-2026]]></date>
+		<time><![CDATA[8:00am]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/390-uk-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>CAD</country>
+		<date><![CDATA[12-28-2026]]></date>
+		<time><![CDATA[1:00pm]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/389-ca-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Goods Trade Balance</title>
+		<country>USD</country>
+		<date><![CDATA[12-28-2026]]></date>
+		<time><![CDATA[1:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[-145.7B]]></forecast>
+		<previous><![CDATA[-149.5B]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/625-us-goods-trade-balance]]></url>
+	</event>
+	<event>
+		<title>Prelim Wholesale Inventories m/m</title>
+		<country>USD</country>
+		<date><![CDATA[12-28-2026]]></date>
+		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
 		<forecast><![CDATA[0.5%]]></forecast>
-		<previous><![CDATA[-10.0%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/228-jn-housing-starts-yy]]></url>
+		<previous><![CDATA[0.9%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/642-us-prelim-wholesale-inventories-mm]]></url>
+	</event>
+	<event>
+		<title>HPI m/m</title>
+		<country>USD</country>
+		<date><![CDATA[12-29-2026]]></date>
+		<time><![CDATA[2:00pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[0.1%]]></forecast>
+		<previous><![CDATA[0.0%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/239-us-hpi-mm]]></url>
+	</event>
+	<event>
+		<title><![CDATA[S&P/CS Composite-20 HPI y/y]]></title>
+		<country>USD</country>
+		<date><![CDATA[12-29-2026]]></date>
+		<time><![CDATA[2:00pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[2.4%]]></forecast>
+		<previous><![CDATA[2.6%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/240-us-spcs-composite-20-hpi-yy]]></url>
+	</event>
+	<event>
+		<title>API Weekly Statistical Bulletin</title>
+		<country>USD</country>
+		<date><![CDATA[12-29-2026]]></date>
+		<time><![CDATA[9:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin]]></url>
+	</event>
+	<event>
+		<title>Nationwide HPI m/m</title>
+		<country>GBP</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[7:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[-0.2%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm]]></url>
+	</event>
+	<event>
+		<title>KOF Economic Barometer</title>
+		<country>CHF</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[8:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[105.6]]></forecast>
+		<previous><![CDATA[106.1]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/301-sz-kof-economic-barometer]]></url>
+	</event>
+	<event>
+		<title>Spanish Flash CPI y/y</title>
+		<country>EUR</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[8:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[3.7%]]></forecast>
+		<previous><![CDATA[4.1%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/592-sp-flash-cpi-yy]]></url>
+	</event>
+	<event>
+		<title>M3 Money Supply y/y</title>
+		<country>EUR</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[9:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[3.5%]]></forecast>
+		<previous><![CDATA[3.6%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/375-ez-m3-money-supply-yy]]></url>
+	</event>
+	<event>
+		<title>Private Loans y/y</title>
+		<country>EUR</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[9:00am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[3.1%]]></forecast>
+		<previous><![CDATA[3.1%]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/365-ez-private-loans-yy]]></url>
+	</event>
+	<event>
+		<title>Chicago PMI</title>
+		<country>USD</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[2:45pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[56.1]]></forecast>
+		<previous><![CDATA[57.4]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/189-us-chicago-pmi]]></url>
+	</event>
+	<event>
+		<title>Crude Oil Inventories</title>
+		<country>USD</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[3:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[0.8M]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
+	</event>
+	<event>
+		<title>FOMC Meeting Minutes</title>
+		<country>USD</country>
+		<date><![CDATA[12-30-2026]]></date>
+		<time><![CDATA[7:00pm]]></time>
+		<impact><![CDATA[High]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>JPY</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[12:00am]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/393-jn-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Manufacturing PMI</title>
+		<country>CNY</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[1:30am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[49.3]]></forecast>
+		<previous><![CDATA[49.4]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/449-ch-manufacturing-pmi]]></url>
+	</event>
+	<event>
+		<title>Non-Manufacturing PMI</title>
+		<country>CNY</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[1:30am]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[49.7]]></forecast>
+		<previous><![CDATA[49.7]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/520-ch-non-manufacturing-pmi]]></url>
+	</event>
+	<event>
+		<title>German Bank Holiday</title>
+		<country>EUR</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[7:02am]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/391-ge-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Unemployment Claims</title>
+		<country>USD</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[1:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast><![CDATA[189K]]></forecast>
+		<previous><![CDATA[181K]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
+	</event>
+	<event>
+		<title>Natural Gas Storage</title>
+		<country>USD</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[3:30pm]]></time>
+		<impact><![CDATA[Low]]></impact>
+		<forecast />
+		<previous><![CDATA[-101B]]></previous>
+		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>NZD</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[8:00pm]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/395-nz-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>AUD</country>
+		<date><![CDATA[12-31-2026]]></date>
+		<time><![CDATA[9:00pm]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/394-au-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>JPY</country>
+		<date><![CDATA[01-01-2027]]></date>
+		<time><![CDATA[12:00am]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/393-jn-bank-holiday]]></url>
+	</event>
+	<event>
+		<title>Bank Holiday</title>
+		<country>CNY</country>
+		<date><![CDATA[01-01-2027]]></date>
+		<time><![CDATA[12:01am]]></time>
+		<impact><![CDATA[Holiday]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/468-ch-bank-holiday]]></url>
 	</event>
 	<event>
 		<title>Bank Holiday</title>
 		<country>CHF</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[7:00am]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -443,7 +313,7 @@
 	<event>
 		<title>French Bank Holiday</title>
 		<country>EUR</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[7:01am]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -453,7 +323,7 @@
 	<event>
 		<title>German Bank Holiday</title>
 		<country>EUR</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[7:02am]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -463,7 +333,7 @@
 	<event>
 		<title>Italian Bank Holiday</title>
 		<country>EUR</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[7:03am]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -473,7 +343,7 @@
 	<event>
 		<title>Bank Holiday</title>
 		<country>GBP</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[8:00am]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -481,19 +351,9 @@
 		<url><![CDATA[https://www.forexfactory.com/calendar/390-uk-bank-holiday]]></url>
 	</event>
 	<event>
-		<title>Foreign Direct Investment ytd/y</title>
-		<country>CNY</country>
-		<date><![CDATA[12-25-2026]]></date>
-		<time><![CDATA[9:00am]]></time>
-		<impact><![CDATA[Low]]></impact>
-		<forecast />
-		<previous><![CDATA[-2.4%]]></previous>
-		<url><![CDATA[https://www.forexfactory.com/calendar/457-ch-foreign-direct-investment-ytdy]]></url>
-	</event>
-	<event>
 		<title>Bank Holiday</title>
 		<country>CAD</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[1:00pm]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
@@ -503,7 +363,7 @@
 	<event>
 		<title>Bank Holiday</title>
 		<country>USD</country>
-		<date><![CDATA[12-25-2026]]></date>
+		<date><![CDATA[01-01-2027]]></date>
 		<time><![CDATA[1:00pm]]></time>
 		<impact><![CDATA[Holiday]]></impact>
 		<forecast />
