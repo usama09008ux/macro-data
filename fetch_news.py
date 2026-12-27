@@ -64,7 +64,7 @@ HEADERS = {
     "Accept": "application/rss+xml, application/xml, text/xml, */*",
 }
 
-FEED_GROUPS = ["feeds_tier1", "feeds_cme", "feeds_google",
+FEED_GROUPS = ["feeds_tier1", "feeds_gold_usd", "feeds_cme", "feeds_google",
                "feeds_centralbank", "feeds_unverified", "feeds_support"]
 
 TAG_ORDER = ["gold", "usd", "eur", "gbp", "jpy", "chf",
@@ -370,6 +370,7 @@ def fetch_feed(feed, cfg, now_utc):
             dt = now_utc
 
         title = clean_html(e.get("title", ""))
+        title = re.sub(r"^FinancialJuice:\s*", "", title)
         if not title:
             continue
 
@@ -891,7 +892,8 @@ def main():
             all_items.extend(items)
             print(f"  {st['status']:<6} {feed['name']:<22} "
                   f"{st['fetched']:>3}   {st['note']}")
-            time.sleep(0.3)
+            # Google ek sath zyada sawal pasand nahi karta (429/503)
+            time.sleep(3 if "news.google.com" in feed["url"] else 0.3)
 
     print(f"\nKul uthai: {len(all_items)}")
 
