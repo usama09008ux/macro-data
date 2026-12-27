@@ -1,99 +1,373 @@
 
-## kitco/news 2d | HTTP 200 | items 0
+## mining_gold | 200 | items 36 | newest 79h | <3d 0 | <7d 18 | body 116
+   - The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013
+   - Gold demand holds firm in India; China trade subdued ahead of holidays
+   - One miner dies, 26 rescued from flooded Bolivia gold mine, local media says
+   - Seabridge regains KSM approval, faces new legal challenge
+   - Gold price falls as US rate-hike bets persist despite soft inflation data
+   - Nevada King extends gold mineralization at Atlanta
 
-## kitco/news 3d | HTTP 200 | items 4 | newest 51.8h | <24h 0
-   - BASE-METALS News - Kitco
-   - TAG: Outlook 2027 - Kitco
-   - TAG: The Federal Deposit Insurance Corp. - Kitco
-   - TAG: Black Friday sale - Kitco
+## bullionvault | 400 | items 0 | no date
 
-## kitco/news 4d | HTTP 200 | items 28 | newest 51.8h | <24h 0
-   - BASE-METALS News - Kitco
-   - Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper und
-   - Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report - Kitco
-   - Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco
-   - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Kitco
-   - Private credit roundup: As 2026 closes, redemptions ease and loan stress rises - Kitco
-   - Trump to sign chip export controls into law 'soon,' NBC News reports - Kitco
-   - Canadian dollar edges higher, clawing back some of its annual decline - Kitco
-   - Ownership of logistics firm Access World reverts to Glencore, sources say - Kitco
+## bullionvault2 | 404 | items 0 | no date
 
-## kitco/news 5d | HTTP 200 | items 64 | newest 51.8h | <24h 0
-   - BASE-METALS News - Kitco
-   - Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper und
-   - Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report - Kitco
-   - Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco
-   - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Kitco
-   - Private credit roundup: As 2026 closes, redemptions ease and loan stress rises - Kitco
-   - Trump to sign chip export controls into law 'soon,' NBC News reports - Kitco
-   - Canadian dollar edges higher, clawing back some of its annual decline - Kitco
-   - Ownership of logistics firm Access World reverts to Glencore, sources say - Kitco
+## wgc | 404 | items 0 | no date
 
-## fxs 2d | HTTP 200 | items 6 | newest 5.1h | <24h 5
-   - Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data - FXStreet
-   - 2027 market outlook: Cautious optimism as energy concerns persist - FXStreet
-   - Binance flags eight more altcoins: Why I take monitoring tags seriously - FXStreet
-   - Gold and Silver – The great buy window - FXStreet
-   - Digital disruptions put physical media and precious metals back in focus - FXStreet
-   - News Feed - FXStreet
+## goldbroker | 200 | items 18 | newest 88h | <3d 0 | <7d 1 | body 224
+   - Commodities: Physical Reality Catches Up With Paper Markets
+   - Is the dollar’s surge setting the stage for the next commodities rally?
+   - The Euro Is Built On Thin Air, Here's The Proof
+   - In the event of a systemic crisis, are you certain you can recover your assets?
+   - 2027: The Return to Physical Realities
+   - Gold and Money Creation: China's Growing Role
 
-## fxs 4d | HTTP 200 | items 100 | newest 5.1h | <24h 2
-   - Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data - FXStreet
-   - Gold and Silver – The great buy window - FXStreet
-   - Where is Bitcoin price headed now? - FXStreet
-   - Dollar Index Spot - Live Exchange Rate & Trend Chart - FXStreet
-   - GBP/NZD - Live Exchange Rate & Trend Chart - FXStreet
-   - USD/JPY - Live Exchange Rate & Trend Chart - FXStreet
-   - EUR/USD - Live Exchange Rate & Trend Chart - FXStreet
-   - EUR/AUD - Live Exchange Rate & Trend Chart - FXStreet
-   - GBP/USD - Live Exchange Rate & Trend Chart - FXStreet
+## goldseek | 200 | items 10 | newest 1h | <3d 5 | <7d 10 | body 572
+   - Gold in a Box with Upside to Unlock
+   - The Reckoning, Part II: What I Got Right in 2026
+   - Digital Disruptions Put Physical Media and Precious Metals Back in Focus
+   - Gold Stocks: Santa Is Here
+   - The Problem with Cutting Medicare, Part 1
+   - 25 Million Ounces of Silver Leave COMEX Vaults in Two Weeks as Asian Imports Surge
 
-## fxs n+a 2d | HTTP 200 | items 4 | newest 5.2h | <24h 3
-   - 2027 market outlook: Cautious optimism as energy concerns persist - FXStreet
-   - Gold and Silver – The great buy window - FXStreet
-   - Digital disruptions put physical media and precious metals back in focus - FXStreet
-   - News Feed - FXStreet
+## goldsilver | 200 | items 10 | newest 78h | <3d 0 | <7d 10 | body 416
+   - November’s Median New U.S. Home Price Was About 108 Ounces of Gold
+   - 5-Year TIPS Yield Rises to 2.712% in December. What Changes for Gold Owners?
+   - COMEX Silver Inventory Fell by 2 Million Ounces. Why Did Registered Stocks Rise?
+   - How to Read U.S. Mint Bullion Sales: What Silver Eagle Numbers Actually Measure
+   - How to Store 1,000 Ounces of Silver: What Ten 100-Ounce Bars Change
+   - How to Store Inherited Gold and Silver Coins When You Don’t Have the Receipt
 
-## fxs 7d | HTTP 200 | items 100 | newest 59.8h | <24h 0
-   - Where is Bitcoin price headed now? - FXStreet
-   - Japanese Yen underperforms amid wide interest rate differentials - FXStreet
-   - Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet
-   - British Pound climbs above 1.2800 but Fed rate hike bets limit upside - FXStreet
-   - Forecasting the upcoming week: Nothing but the FOMC Minutes - FXStreet
-   - Euro climbs toward 1.0700 as US Dollar rally stalls - FXStreet
-   - US Dollar shows signs of exhaustion after its run to a 21-month record high - FXStreet
-   - United States Dollar Index remains range-bound near 21-month highs - FXStreet
-   - Is the S&P 500’s H2 2026 correction a springboard for a double-digit year ahead? - FXStreet
+## gata | 200 | items 10 | newest 53h | <3d 1 | <7d 6 | body 4785
+   - Vincent B: Lanci: The Christmas Krugerrand wrapped in a $2 bill
+   - Hong Kong launches gold and specie insurance pool
+   - Alasdair Macleod: Rigging paper gold & silver prices, Part 2
+   - Alasdair Macleod: 2027 -- The year credit implodes
+   - Hong Kong and Indonesia bypass U.S. dollar with direct yuan-rupiah trade settlement
+   - Mike Maharrey: India's central bank hints at Orwellian future with central bank digital currency
 
-## xauusd 1d | HTTP 200 | items 20 | newest 0.9h | <24h 20
-   - Gold forecast: XAU/USD undermined by US dollar strength - Forex.com
-   - Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - www.stonex.com
-   - Top 10 XAUUSD Brokers in 2027: A Security Comparison - shattered.io
-   - Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data - FXStreet
-   - Short gold swings expand fast after quiet hours for OANDA:XAUUSD by TheApexEdge - TradingView
-   - Gold and Silver – The great buy window - FXStreet
-   - EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com
-   - Gold Broke Yesterday's High 1,066 Times, Only 558 Closed Above for OANDA:XAUUSD by fx_Vladi - TradingView
-   - Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com
+## fxempire_news | 200 | items 20 | newest 227h | <3d 0 | <7d 0 | body 152
+   - Natural Gas News: Warmer January Forecast Gives Sellers the Edge
+   - Nasdaq 100: Short-Term Forecast Points Lower Ahead of Oracle, Micron Earnings
+   - Global Broker Elev8 Enables AI Assistants for Trading Analytics
+   - SpaceX Stock Slides as Lock-Up Expiry Overshadows 92% Revenue Beat
+   - From Currencies to Commodities: Leveraging Gold Ratios in Trading
+   - First Light News: Trump Puts Pen to Paper & the Fed Comes in Hawkish
 
-## xauusd 2d | HTTP 200 | items 29 | newest 0.9h | <24h 18
-   - Gold forecast: XAU/USD undermined by US dollar strength - Forex.com
-   - Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - www.stonex.com
-   - Top 10 XAUUSD Brokers in 2027: A Security Comparison - shattered.io
-   - Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD data - FXStreet
-   - Short gold swings expand fast after quiet hours for OANDA:XAUUSD by TheApexEdge - TradingView
-   - Digital disruptions put physical media and precious metals back in focus - FXStreet
-   - EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com
-   - Gold Broke Yesterday's High 1,066 Times, Only 558 Closed Above for OANDA:XAUUSD by fx_Vladi - TradingView
-   - Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - www.stonex.com
+## fxempire_forecasts | 200 | items 20 | newest 4h | <3d 10 | <7d 20 | body 150
+   - AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test
+   - Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175
+   - Nasdaq 100 Forecast: AI Rally Faces US-China Trade Risks in 2027
+   - Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control
+   - Zeta Global’s Agentic AI, Record Sales Gain Have Shares Up 81% in 2026
+   - Sales, Earnings Gains Push Palo Alto Shares Higher – Up 170% YTD
 
-## eia 2d | HTTP 200 | items 9 | newest 3.6h | <24h 5
-   - Oil inventories climb at Cushing and across the U.S. - Oklahoma Energy Today
-   - The Week Ahead: Fed December Minutes Due, Tesla Deliveries Poised for Record as US Stocks Wrap Up Year - TradingKey
-   - US diesel prices fall below $5, but Gulf refinery damage keeps fuel supply risks in focus - Business Upturn
-   - What will happen to global oil prices in 2028? Forecasts from leading banks and energy agencies - Latest news from Azerb
-   - Today's fuel prices (December 27): Unchanged - Vietnam.vn
-   - 5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 - BeInCrypto
-   - Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı
-   - US Natgas Output and Demand to Hit Record Highs in 2026, EIA Says - EnergyNow.com
-   - Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand - FXEmpire
+## dailyforex_news | 404 | items 0 | no date
+
+## dailyforex_tech | 404 | items 0 | no date
+
+## dailyforex_fund | 404 | items 0 | no date
+
+## financialjuice | 200 | items 100 | newest 0h | <3d 100 | <7d 100 | body 0
+   - FinancialJuice: Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region
+   - FinancialJuice: Saudi-led coalition: Intercepts and destroys two drones launched by Yemen's Houthis towards we
+   - FinancialJuice: Ukmto: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound
+   - FinancialJuice: UKMTO: reports incident 18nm northeast of Khasab, Oman
+   - FinancialJuice: Trump: I will not sign export controls modernization act of 2026 as it is unnecessary
+   - FinancialJuice: Trump: I will let this misguided bill advance but won't sign it
+
+## babypips | 200 | items 14 | newest 58h | <3d 3 | <7d 14 | body 139
+   - Taking a Trading Break Without the FOMO
+   - Your Three Trades Might Be One Trade in Disguise
+   - What a 6-Month US-China Trade Truce Means for Markets
+   - What Is a Carry Trade? A Simple Explainer for Early 2027
+   - Closing the Books on 2026: Your Year-End Trading Checklist
+   - Financial & Forex Market Recap: Dec. 23, 2026
+
+## forexcrunch | 200 | items 10 | newest 19h | <3d 3 | <7d 7 | body 809
+   - CME clearing firms must fund weekend Bitcoin futures by New Year’s Eve
+   - Coinbase confirms corporate cash stolen via platform bug after analysts flag $80M withdrawals
+   - 21Shares and ProShares to close eight U.S. crypto ETFs by early January 2027
+   - France’s central bank is already running a €300 billion tokenised commercial paper market
+   - Bitcoin slides toward $45,000 as Iran vows to break US naval blockade
+   - House passes DEATH BETS Act as states and CFTC fight over prediction markets
+
+## bloomberg_markets | 200 | items 11 | newest 1h | <3d 11 | <7d 11 | body 329
+   - Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap
+   - 12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit
+   - Japan Life Insurers Revamp Products in Battle for Savings
+   - US Bond Market Focus Turns to Fed Minutes in Last Week of Year
+   - Guyana to Decide Whether to Downgrade Cuba Ties After Summit
+   - Christmas Sunday Special
+
+## bloomberg_economics | 200 | items 5 | newest 9h | <3d 5 | <7d 5 | body 187
+   - Bank of Israel Governor Yaron to Step Down by March
+   - China Completes Its US Trade-Barrier Investigations
+   - BOK Drops Reference to Rate Direction in Annual Statement
+   - China’s Industrial Profits Rise 14.8% on Continued Demand for AI
+   - Colombia’s De la Espriella Targets 40% Government Spending Cut
+
+## ft_markets | 200 | items 25 | newest 6h | <3d 11 | <7d 25 | body 83
+   - AI debt insurance cost surges to record level
+   - Wall Street’s value stocks beat growth by widest margin in decades
+   - Private equity deal with corporate climate data group causes investor disquiet
+   - Top trader raises alarm on ‘Balkanisation’ of food supply
+   - Hormuz attacks cause ‘catastrophic’ oil spills
+   - Revolut and Monzo account for a quarter of UK bank fraud complaints
+
+## ft_gold | 200 | items 25 | newest 57h | <3d 1 | <7d 1 | body 91
+   - Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks
+   - Australian central bank sells almost half its gold reserves
+   - Gold, the anti-robot trade?
+   - Gold Fields goes against the commodity M&A rule book
+   - Gold has taken a turn for the weird
+   - Elliott wants Northern Star to open $26bn takeover talks with Gold Fields
+
+## ft_currencies | 200 | items 25 | newest 90h | <3d 0 | <7d 6 | body 95
+   - Trump family crypto ventures hard hit in digital assets slump
+   - Investors backed by powerful UAE royal divest from Trump crypto firm
+   - Euro set for biggest yearly drop in more than a decade
+   - China is strengthening the plumbing for global use of the renminbi
+   - Argentina taps China facility to ease debt repayment concerns
+   - Dealing with the stronger dollar
+
+## ft_usecon | 200 | items 25 | newest 0h | <3d 4 | <7d 19 | body 93
+   - Trump says China export controls bill will become law without his signature
+   - Wall Street’s value stocks beat growth by widest margin in decades
+   - US chip controls would cause ‘massive shocks’ to supply chains, warns China
+   - Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
+   - US and China agree 6-month extension to trade truce
+   - Is the world heading for a debt crisis?
+
+## nyt_economy | 200 | items 20 | newest 75h | <3d 0 | <7d 4 | body 111
+   - U.S. and China Extend Trade Truce to July
+   - Price Increases Kept Pressure on U.S. Consumers in November
+   - Chip Export Bills Could Reorder Trade and Risk Retaliation
+   - A.I. Is Slowing the Hiring of Young Workers
+   - U.S. Adds Dozens of Companies to Trade Blacklist
+   - Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal
+
+## economist_fin | 200 | items 300 | newest 153h | <3d 0 | <7d 1 | body 56
+   - How private credit toughed out its annus horribilis
+   - Which economy did best in 2026?
+   - AI will redraw the boundaries of companies
+   - Indians are borrowing against their family gold
+   - How the Grinch stole China’s consumer spending
+   - Europe’s banks measure up to America’s better than you might think
+
+## guardian_econ | 403 | items 0 | no date
+
+## cnbc_bonds | 200 | items 30 | newest 33h | <3d 2 | <7d 28 | body 118
+   - Goldman Sachs says these stocks are too attractive to ignore in 2027
+   - Buffett's children remain in control at Berkshire... for now
+   - Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’
+   - From squishies to PAW Patrol, three ways investors can play the toy boom in 2027
+   - New Berkshire buys push its Delta stake above 10%
+   - This unloved retail stock is one of the great capital return stories. Investors are sticking with it
+
+## cnbc_top | 200 | items 30 | newest 0h | <3d 19 | <7d 30 | body 129
+   - Trump says he will let export-control bill become law without his signature
+   - 2 big things we're watching in the stock market in the week ahead
+   - Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander
+   - Iran's nuclear activities are 'stronger than before,' atomic energy chief says
+   - Pro-Netanyahu protesters clash with Israeli police, set fires
+   - China's lookalike cars are forcing Western automakers into a fight on two fronts
+
+## inv_forex | 200 | items 10 | newest 39h | <3d 2 | <7d 10 | body 0
+   - Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets
+   - Chinese yuan weakens as U.S. chip restrictions spur trade war fears
+   - Dollar eases as China trade truce lifts yuan, inflation limits losses
+   - Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve
+   - RBI sells net $23.8B in forex market in October
+   - U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears
+
+## inv_econ_ind | 200 | items 10 | newest 20h | <3d 3 | <7d 10 | body 0
+   - China’s industrial profit growth slows to 3-month low in November as demand stays weak
+   - US fire truck maker struggles to clear backlog despite expansion
+   - Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
+   - US weekly jobless claims unchanged at historically low levels
+   - Natural gas storage dips below forecast, signals rising demand
+   - Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows
+
+## inv_economy | 200 | items 10 | newest 0h | <3d 10 | <7d 10 | body 0
+   - US probed Susquehanna’s copper trades, closed case, document shows
+   - Israel central bank chief to step down nearly two years early
+   - Goldman’s 10 questions for 2026: What they predicted vs. what actually happened
+   - Iran prioritises military spending as war squeezes finances
+   - China completes US trade barrier probes, holds back findings
+   - China payment accounts hit by AI-assisted cyberattacks, Caixin reports
+
+## inv_cb | 200 | items 10 | no date
+   - Opening Remarks On Government Securities Settlement
+   - Japan's Economy and Monetary Policy
+   - Assessing The Implications Of Negative Interest Rates
+   - Brexit And Monetary Policy
+   - Whose Recovery?
+   - How The Bank Formulates And Assesses Its Monetary Policy Decisions
+
+## inv_metals | 200 | items 10 | no date
+   - Gold: The Calm Before the Storm
+   - Gold and Silver Under Pressure, But a Technical Rebound May Be Near
+   - Gold Caught in Trump’s Negotiation Impasse: Signs of an Impending Breakdown
+   - Chile’s Copper Rebound Is the Supply Story Nobody’s Pricing
+   - Gold, Oil Outlook: US-Iran Tensions Leave Markets at a Crossroads
+   - Can Gold Really Reach $20,000? The Market Conditions Behind the Forecast
+
+## inv_fx_analysis | 200 | items 10 | no date
+   - 10 Potential Market Surprises That Could Define 2027
+   - Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?
+   - Sterling Recovery Faces Risks From Slowing UK Growth and Rising Energy Costs
+   - EUR/USD Analysis: Falling Energy Prices Support Euro Recovery
+   - EUR/USD Under Christmas Pressure: Could the Euro Hit Fresh Lows Before Year-End?
+   - USD/JPY Eyes 162.36 as US Yield Advantage Keeps Yen Under Pressure
+
+## inv_bonds | 200 | items 10 | no date
+   - Bond Trend Failure
+   - $22 Trillion in New Bonds: Who Will Finance the Global Economy in 2027?
+   - Gold at $20,000: The Potential Implications for US Debt and Interest Costs
+   - Alternative Fixed Income: How Private Credit Platforms Are Reshaping Yield
+   - The Fed’s Rate Strategy Is Sending a Different Signal Than the Bond Market
+   - Rates Outlook: Ending on a High
+
+## il_centralbank | 200 | items 25 | newest 2h | <3d 2 | <7d 25 | body 3568
+   - BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus
+   - Tokyo core inflation tops 3% in December but falls just short of forecast
+   - Japan is open on 25 December 2026, Tokyo CPI data is due
+   - ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike
+   - BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates
+   - Two Tokyo CPI numbers to watch on Christmas Day, and why the smaller one matters more
+
+## il_technical | 200 | items 25 | newest 81h | <3d 0 | <7d 14 | body 6542
+   - NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas
+   - How high can Nasdaq go? Why 28,500 and 29,910 are on my radar
+   - Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump
+   - FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?
+   - S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?
+   - AUDUSD buyers make a play above 0.6500. Can the momentum continue?
+
+## il_news | 200 | items 25 | newest 77h | <3d 0 | <7d 25 | body 5032
+   - Trump says he will sign sweeping chip export controls. US stocks move lower
+   - Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?
+   - Heads up: Which markets are closed over the Christmas holidays?
+   - investingLive Asia-Pacific market news: oil shrugs off Houthi claims
+   - Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up
+   - US-China trade truce extended to July 10, but a January 1 chip deadline is the first test
+
+## fed_all | 200 | items 20 | newest 146h | <3d 0 | <7d 1 | body 120
+   - Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks
+   - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its ba
+   - Federal Reserve Board issues enforcement action with former employee of Heritage State Bank
+   - Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Pe
+   - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of
+   - Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the bank
+
+## fed_testimony | 200 | items 15 | newest 314h | <3d 0 | <7d 0 | body 99
+   - Bowman, Supervision and Regulation
+   - Bowman, Supervision and Regulation
+   - Warsh, Semiannual Monetary Policy Report to the Congress
+   - Bowman, Supervision and Regulation
+   - Guynn, Innovation
+   - Bowman, Supervision and Regulation
+
+## liberty_street | 200 | items 100 | newest 107h | <3d 0 | <7d 1 | body 857
+   - Who Pays, Who Gains: Our Top Five Posts of 2026
+   - Stablecoins, Tokenized Deposits, or Both?
+   - Creating Tokenized Money
+   - AI Exposure and the Rise of Labor Market Pessimism
+   - A Novel Way to Recover the Equity Term Structure
+   - When Flood Insurance Prices Reflect Risk, Who Stays Covered?
+
+## atl_gdpnow | 200 | items 15 | newest 102h | <3d 0 | <7d 1 | body 632
+   - Latest Fourth-Quarter GDP Growth Estimate 0.8 Percent
+   - Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent
+   - Latest Fourth-Quarter GDP Growth Estimate 1.7 Percent
+   - Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent
+   - Latest Fourth-Quarter GDP Growth Estimate 1.6 Percent
+   - Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent
+
+## atl_macroblog | 200 | items 15 | newest 243h | <3d 0 | <7d 0 | body 137
+   - What Do CFOs Expect for Prices during 2027?
+   - Does Regulation Encourage Bank Lending to Private Credit?
+   - Introducing Survey Practitioner’s Corner
+   - Beyond Health Care: Has Labor Market Improvement Broadened in 2026?
+   - Surveying Consumers' Use of Personal Checks
+   - Rising Labor Market Anxiety and Declining Quits
+
+## fredblog | ReadTimeout
+
+## stl_ontheecon | ReadTimeout
+
+## census | 200 | items 18 | newest 104h | <3d 0 | <7d 2 | body 286
+   - New Home Sales
+   - Advance Monthly Manufacturers' Shipments, Inventories, and Orders
+   - New Residential Construction
+   - Manufacturing and Trade Inventories and Sales
+   - Advance Monthly Sales for Retail and Food Services
+   - Business Formation Statistics
+
+## td_announced | 200 | items 19 | newest 80h | <3d 0 | <7d 16 | body 544
+   - Treasury announces 8-Week Bill
+   - Treasury announces 4-Week Bill
+   - Treasury announces 4-Year 10-Month TIPS
+   - Treasury announces 17-Week Bill
+   - Treasury announces 1-Year 10-Month FRN
+   - Treasury announces 5-Year Note
+
+## td_auctioned | 200 | items 16 | newest 80h | <3d 0 | <7d 10 | body 1267
+   - 8-Week Bill Treasury Auction Results
+   - 4-Week Bill Treasury Auction Results
+   - 4-Year 10-Month TIPS Treasury Auction Results
+   - 17-Week Bill Treasury Auction Results
+   - 1-Year 10-Month FRN Treasury Auction Results
+   - 19-Year 11-Month Bond Treasury Auction Results
+
+## bls_cpi | 403 | items 0 | no date
+
+## calculatedrisk | 200 | items 25 | newest 8385h | <3d 0 | <7d 0 | body 2696
+   - This is the End and a New Beginning
+   - Sunday Night Futures
+   - Hotels: Occupancy Rate Increased 4.4% Year-over-year
+   - Real Estate Newsletter Articles this Week:Housing Starts Decreased to 1.246 million Annual Rate
+   - Schedule for Week of January 11, 2026
+   - The "Home ATM" Mostly Closed in Q3
+
+## saxo | 404 | items 0 | no date
+
+## marketwatch_pulse | 200 | items 30 | newest 13018h | <3d 0 | <7d 0 | body 0
+   - Jobless claims fall to lowest level since mid-May
+   - Jobless claims stay low in latest week
+   - Consumer credit growth soars in December
+   - U.S. productivity slows down in fourth quarter while unit labor costs accelerate
+   - Beyond to buy rights to Buy Buy Baby brand and reunite it with Bed Bath & Beyond
+   - Trump asks Supreme Court to pause TikTok ban
+
+## seekingalpha_gold | 200 | items 20 | newest 1243h | <3d 0 | <7d 0 | body 0
+   - Gold.com, Inc. (GOLD) Q1 2027 Earnings Call Transcript
+   - Riverwater Micro Opportunities Strategy Q3 2026 Portfolio Activity
+   - The Next 24 Hours Will Be Crucial For The End Of The Year
+   - High-Yield And Tax-Advantaged Income Funds From NEOS (October Update)
+   - Consumer discretionary stocks with strong revenue growth and attractive valuations
+   - Gold.com Needs More Consistent Earnings To Justify A Buy
+
+## reuters_gold_g | 200 | items 100 | newest 3h | <3d 65 | <7d 97 | body 331
+   - China's lab-grown diamond boom, fading demand squeeze global industry - Reuters
+   - Gold Fields Limited (0QQ8.L) | Stock Price & Latest News - Reuters
+   - Abitibi Greenstone Gold Corp (8F1.F) | Stock Price & Latest News - Reuters
+   - IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News - Reuters
+   - Paramount Gold Nevada Corp (PZG.A) | Stock Price & Latest News - Reuters
+   - Eldorado Gold Corporation (EGO) | Stock Price & Latest News - Reuters
+
+## reuters_dollar_g | 200 | items 82 | newest 5h | <3d 56 | <7d 71 | body 362
+   - Trump seeks to ban remittances from US to Somalia - Reuters
+   - PODCAST: Israel strikes Lebanon, Serbian elections, US data centers - Reuters
+   - Witnesses describe chaos before Cameroon concert crush - Reuters
+   - Israel strikes Lebanon, Serbian elections, US data centers - Reuters
+   - TPG Inc (TPG.O) | Stock Price & Latest News - Reuters
+   - Southwest Airlines Co (LUV.P) | Stock Price & Latest News - Reuters
+
+## dxy_g | 200 | items 52 | newest 1h | <3d 52 | <7d 52 | body 389
+   - US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing
+   - US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com
+   - US Dollar Index Is Up 8% in 2026: Can the DXY Rally Extend Into 2027? - Benzinga
+   - Tiakola Show Stampede in Yaoundé Leaves at Least 21 Dead - JournalArta
+   - Saint-Jérôme Shoppers Leave Cars in Traffic - JournalArta
+   - Nusantara Plans 15 Smart City Services for 2028 - JournalArta
