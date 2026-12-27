@@ -661,6 +661,26 @@ noise_patterns:
   - "(?i)\\bAl Jazeera\\b"
   - "(?i)\\b(Premier League|Manchester|Man City|NBA|T20|Ronaldo|Ballon d'Or|Eurovision)\\b"
   - "(?i)^Bio-energie\\b"
+  # --- doosra audit, 28 Dec ---
+  # "History says..." wale click-bait aur taareekh ke sabaq
+  - "(?i)\\bhistory (says|indicates|gives)\\b"
+  - "(?i)\\b(La Follette|From the Front Page|primer on the Federal Reserve|Fed's Anniversary|7-Word Jab)\\b"
+  # Share ke mashware
+  - "(?i)\\b(dividend yield|top tech picks|under-the-radar stocks|these stocks could benefit|why I'm buying|heading into 20\\d\\d and the)\\b"
+  - "(?i)^(Netflix|Warren Buffett|Xerox)\\b"
+  # Lifestyle
+  - "(?i)\\b(Basketball|Youth Sport|Hotel Bill|TV prices|affordable-housing|Boxing Day|Davos)\\b"
+  # Mining companies aur un ke saude
+  - "(?i)\\b(gold mineralization|opens Stock Mine|gold mining start|development targets|copper projects value|miners rescued)\\b"
+  # India/Pakistan ki apni energy, aur local pump
+  - "(?i)\\bIndia('s)?\\b.*\\b(energy security|iran war|iran just|concerns)\\b|\\bPakistan's Energy\\b"
+  - "(?i)\\b(local fuel market|domestic fuel prices)\\b"
+  - "(?i)^(stock )?markets? (decline|fall|tank)s? (on|in early)\\b|^Why Stock Market is Down\\b"
+  # Iran/Gaza ke andaruni masail — oil par asar nahi
+  - "(?i)\\b(retirees|repression|industrial decline|freezing classrooms|fatwa|power generation capacity|Gaza hospitals|drone factories|giant museum|erase the scars)\\b"
+  - "(?i)\\b(Senegal|Alzheimer|mental health|surcharges|Sulphur|Clean Energy (Boom|Leader)|Electrostate|Visual Capitalist)\\b"
+  - "(?i)\\b(essential oil|Samolet|Web-TV|World Liberty|Pentagon faces|defense manufacturer)\\b"
+  - "(?i)^Sweden's Producer Prices\\b|^Portugal Inflation\\b"
 
 # ==========================================================
 # FAZOOL KHABAR KA FILTER — 28 Dec 2026
@@ -745,6 +765,24 @@ blocked_outlets:
   - "OneBullEx"
   - "Blockchainreporter"
   - "The Cryptonomist"
+  # --- doosra audit, 28 Dec ---
+  - "NCRI"
+  - "Iran News Update"
+  - "Britannica"
+  - "AktienCheck.de"
+  - "Kriptofoni"
+  - "Robinhood"
+  - "Gold Eagle"
+  - "Periskopi"
+  - "Substack"
+  - "Norada Real Estate Investments"
+  - "Quiver Quantitative"
+  - "Indianapolis Business Journal"
+  - "The Daily Economy"
+  - "Kotak Neo"
+  - "Howl.link"
+  - "Mirage News"
+  - "BTW21"
 
 # HAMESHA RAKHO — ye 3 qismein strict_feeds aur blocked_outlets se
 # bach jati hain. noise_patterns aur stale_outlets phir bhi lagte hain.
@@ -769,7 +807,8 @@ date_check_outlets:
 # aayegi jis ki HEADLINE mein strict_terms ka koi lafz ho.
 strict_feeds: [aljazeera, bbc_business, wsj_world, wsj_economy, wsj_markets,
                mw_topstories, cointelegraph, mining_com, investing_news,
-               oilprice, ing_think, gnews_fxstreet]
+               oilprice, ing_think, gnews_fxstreet, kitco_general,
+               investing_commodities]
 strict_terms:
   - "fed|fomc|warsh|powell|treasur(y|ies)|yields?|bonds?|t-notes?|inflation|cpi|pce|ppi|gdp|jobless|payrolls?|durable goods|home sales|rate (hike|cut)s?|interest rates?|central bank|imf|recession|econom(y|ic)|fiscal|budget|debt"
   - "ecb|schnabel|lagarde|boe|bank of (england|japan|canada|korea)|boj|ueda|snb|rba|rbnz|pboc"
