@@ -4,71 +4,88 @@ from datetime import datetime,timezone
 import requests,feedparser
 from fetch_news import HEADERS,entry_dt_utc
 I="https://www.investing.com/rss/"; C="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id="
-L='''mining_gold|https://www.mining.com/commodity/gold/feed/
-bullionvault|https://www.bullionvault.com/gold-news/rss.xml
-bullionvault2|https://www.bullionvault.com/gold-news/rss
-wgc|https://www.gold.org/rss
-goldbroker|https://goldbroker.com/news.rss
-goldseek|https://goldseek.com/rss.xml
-goldsilver|https://goldsilver.com/feed/
-gata|https://www.gata.org/rss.xml
-fxempire_news|https://www.fxempire.com/api/v1/en/articles/rss/news
-fxempire_forecasts|https://www.fxempire.com/api/v1/en/articles/rss/forecasts
-dailyforex_news|https://www.dailyforex.com/rss/forexnews.xml
-dailyforex_tech|https://www.dailyforex.com/rss/technicalanalysis.xml
-dailyforex_fund|https://www.dailyforex.com/rss/fundamentalanalysis.xml
-financialjuice|https://www.financialjuice.com/feed.ashx?xy=rss
-babypips|https://www.babypips.com/feed.rss
-forexcrunch|https://www.forexcrunch.com/feed/
-bloomberg_markets|https://feeds.bloomberg.com/markets/news.rss
-bloomberg_economics|https://feeds.bloomberg.com/economics/news.rss
-ft_markets|https://www.ft.com/markets?format=rss
-ft_gold|https://www.ft.com/gold?format=rss
-ft_currencies|https://www.ft.com/currencies?format=rss
-ft_usecon|https://www.ft.com/us-economy?format=rss
-nyt_economy|https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml
-economist_fin|https://www.economist.com/finance-and-economics/rss.xml
-guardian_econ|https://www.theguardian.com/business/economics/rss
-cnbc_bonds|'''+C+'''15839069
-cnbc_top|'''+C+'''100003114
-inv_forex|'''+I+'''news_1.rss
-inv_econ_ind|'''+I+'''news_95.rss
-inv_economy|'''+I+'''news_14.rss
-inv_cb|'''+I+'''central_banks.rss
-inv_metals|'''+I+'''commodities_Metals.rss
-inv_fx_analysis|'''+I+'''forex.rss
-inv_bonds|'''+I+'''bonds.rss
-il_centralbank|https://investinglive.com/feed/centralbank/
-il_technical|https://investinglive.com/feed/technicalanalysis/
-il_news|https://investinglive.com/feed/news/
-fed_all|https://www.federalreserve.gov/feeds/press_all.xml
-fed_testimony|https://www.federalreserve.gov/feeds/testimony.xml
-liberty_street|https://libertystreeteconomics.newyorkfed.org/feed/
-atl_gdpnow|https://www.atlantafed.org/rss/GDPNow
-atl_macroblog|https://www.atlantafed.org/rss/macroblog
-fredblog|https://fredblog.stlouisfed.org/feed/
-stl_ontheecon|https://www.stlouisfed.org/rss/page%20resources/publications/blog-entries
-census|https://www.census.gov/economic-indicators/indicator.xml
-td_announced|https://www.treasurydirect.gov/TA_WS/securities/announced/rss
-td_auctioned|https://www.treasurydirect.gov/TA_WS/securities/auctioned/rss
-bls_cpi|https://www.bls.gov/feed/cpi.rss
-calculatedrisk|https://www.calculatedriskblog.com/feeds/posts/default?alt=rss
-saxo|https://www.home.saxo/en-gb/insights/rss
-marketwatch_pulse|https://feeds.content.dowjones.io/public/rss/mw_marketpulse
-seekingalpha_gold|https://seekingalpha.com/tag/gold.xml
-reuters_gold_g|https://news.google.com/rss/search?q=site%3Areuters.com+gold+prices+when%3A3d&hl=en-US&gl=US&ceid=US:en
-reuters_dollar_g|https://news.google.com/rss/search?q=site%3Areuters.com+dollar+when%3A3d&hl=en-US&gl=US&ceid=US:en
-dxy_g|https://news.google.com/rss/search?q=%22dollar+index%22+OR+DXY+when%3A1d&hl=en-US&gl=US&ceid=US:en'''
+L='''bloomberg_commod|https://feeds.bloomberg.com/commodities/news.rss
+bloomberg_politics|https://feeds.bloomberg.com/politics/news.rss
+ft_fed|https://www.ft.com/federal-reserve?format=rss
+ft_usrates|https://www.ft.com/us-interest-rates?format=rss
+ft_commodities|https://www.ft.com/commodities?format=rss
+ft_centralbanks|https://www.ft.com/central-banks?format=rss
+ft_treasuries|https://www.ft.com/us-treasury-bonds?format=rss
+ft_iran|https://www.ft.com/iran?format=rss
+bis_speeches|https://www.bis.org/doclist/cbspeeches.rss
+bis_press|https://www.bis.org/doclist/all_pressrels.rss
+imf_news|https://www.imf.org/en/News/RSS?Language=ENG
+whitehouse_actions|https://www.whitehouse.gov/presidential-actions/feed/
+whitehouse_news|https://www.whitehouse.gov/news/feed/
+ustr|https://ustr.gov/rss.xml
+cftc_press|https://www.cftc.gov/RSS/RSSGP/rssgp.xml
+nyfed_press|https://www.newyorkfed.org/xml/feeds/press_release.xml
+dallasfed_releases|https://www.dallasfed.org/rss/releases.xml
+dallasfed_speeches|https://www.dallasfed.org/rss/speeches.xml
+sffed|https://www.frbsf.org/feed/
+sffed_econletter|https://www.frbsf.org/research-and-insights/publications/economic-letter/feed/
+clevelandfed|https://www.clevelandfed.org/rss
+chicagofed|https://www.chicagofed.org/rss
+richmondfed|https://www.richmondfed.org/rss/speeches
+bostonfed|https://www.bostonfed.org/feeds/news.xml
+philfed|https://www.philadelphiafed.org/rss/news
+kcfed|https://www.kansascityfed.org/rss/
+atl_speeches|https://www.atlantafed.org/rss/speeches
+axios|https://api.axios.com/feed/
+axios_econ|https://api.axios.com/feed/economy
+politico_econ|https://rss.politico.com/economy.xml
+thehill_fin|https://thehill.com/business/feed/
+npr_econ|https://feeds.npr.org/1017/rss.xml
+abc_business|https://abcnews.go.com/abcnews/moneyheadlines
+cbs_money|https://www.cbsnews.com/latest/rss/moneywatch
+nyt_business|https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+nyt_mideast|https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml
+bbc_mideast|https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+nikkei|https://asia.nikkei.com/rss/feed/nar
+scmp_economy|https://www.scmp.com/rss/318421/feed
+scmp_wgc|https://www.scmp.com/rss/522194/feed
+moneymetals|https://www.moneymetals.com/rss/news
+moneymetals2|https://www.moneymetals.com/news/feed
+usagold|https://www.usagold.com/feed/
+sprottmoney|https://www.sprottmoney.com/blog/feed
+sprott|https://sprott.com/rss/insights/
+lbma|https://www.lbma.org.uk/rss
+usfunds|https://www.usfunds.com/feed/
+schiffgold|https://www.schiffgold.com/feed/
+metalsfocus|https://www.metalsfocus.com/feed/
+snbchf_gold|https://snbchf.com/feed/
+goldbroker_tm|https://goldbroker.com/author/goldbroker-tm.rss
+northernminer|https://www.northernminer.com/feed/
+miningweekly_gold|https://www.miningweekly.com/page/gold/feed
+incrementum|https://ingoldwetrust.report/feed/?lang=en
+mufg|https://www.mufgresearch.com/feed/
+nordea|https://corporate.nordea.com/research/rss
+wellsfargo|https://wellsfargo.bluematrix.com/links2/rss/economics
+forexcom|https://www.forex.com/en-us/news-and-analysis/rss/
+ig|https://www.ig.com/uk/news-and-trade-ideas/rss
+forexfactory_news|https://www.forexfactory.com/rss.php
+fxnewsgroup|https://fxnewsgroup.com/feed/
+economies|https://www.economies.com/rss
+leaprate|https://www.leaprate.com/feed/
+conf_board|https://www.conference-board.org/rss/press-releases
+cnbc_politics|https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000113
+cnbc_energy|https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19836768
+inv_goldnews|https://www.investing.com/rss/news_301.rss
+inv_breaking|https://www.investing.com/rss/news_285.rss
+bea_all|https://apps.bea.gov/rss/rss.xml
+eia_wpsr|https://www.eia.gov/petroleum/supply/weekly/rss.xml
+opec|https://www.opec.org/opec_web/en/pressreleases.rss
+fed_h15|https://www.federalreserve.gov/feeds/h15.xml'''
 now=datetime.now(timezone.utc);out=[]
 for l in L.split('\n'):
     n,u=l.split('|',1)
     try:
-        r=requests.get(u,headers=HEADERS,timeout=20); e=feedparser.parse(io.BytesIO(r.content)).entries
+        r=requests.get(u,headers=HEADERS,timeout=12); e=feedparser.parse(io.BytesIO(r.content)).entries
         D=[(entry_dt_utc(x),x) for x in e]; D=sorted([d for d in D if d[0]],key=lambda d:d[0],reverse=True)
         a=[(now-d[0]).total_seconds()/3600 for d in D]
         body=sum(len(x.get('summary','') or '') for x in e)//max(1,len(e))
         out.append(f"\n## {n} | {r.status_code} | items {len(e)} | "+(f"newest {a[0]:.0f}h | <3d {sum(x<72 for x in a)} | <7d {sum(x<168 for x in a)} | body {body}" if a else "no date"))
         out+=["   - "+(x.get('title','') or '')[:110] for x in ([d[1] for d in D] or e)[:6]]
     except Exception as x: out.append(f"\n## {n} | {type(x).__name__}")
-    time.sleep(1.5 if 'google' not in u else 6)
+    time.sleep(0.7 if 'google' not in u else 6)
 open('_t/result.txt','w').write("\n".join(out))

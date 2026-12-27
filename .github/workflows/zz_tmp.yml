@@ -1,14 +1,14 @@
 name: tmp feed check
 on:
   push:
-    branches: [add-cot, temp-claude]
+    branches: [add-cot]
     paths: ["_t/t.py"]
 permissions:
   contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
