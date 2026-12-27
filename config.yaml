@@ -47,16 +47,6 @@ feeds_tier1:
     cadence_days: 1
     # Poora text + unwaan mein actual vs expected. Sab se ahem.
 
-  - name: fxstreet_news
-    url: "https://www.fxstreet.com/rss/news"
-    weight: 8
-    cadence_days: 1
-
-  - name: fxstreet_analysis
-    url: "https://www.fxstreet.com/rss/analysis"
-    weight: 7
-    cadence_days: 1
-
   - name: actionforex
     url: "https://www.actionforex.com/feed/"
     weight: 7
@@ -170,10 +160,34 @@ feeds_google:
   # redirect URL bhi sabit rehta hai.
 
 
+  # 28 Dec 2026: "when:1d" khali aa raha tha (0 items), "when:4d"
+  # par 28 items aaye. Purani khabar se farq nahi parta — script khud
+  # sirf current trading day ki khabar leti hai.
   - name: kitco_general
-    url: "https://news.google.com/rss/search?q=site%3Akitco.com%2Fnews+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    url: "https://news.google.com/rss/search?q=site%3Akitco.com%2Fnews+when%3A4d&hl=en-US&gl=US&ceid=US%3Aen"
+    weight: 7
+    cadence_days: 2
+
+  # ---------- 28 Dec 2026: band feeds ke badal ----------
+  # FXStreet aur EIA apna RSS GitHub ke server ko nahi dete (403),
+  # is liye un ki khabrein Google News se aati hain.
+
+  - name: gnews_fxstreet
+    url: "https://news.google.com/rss/search?q=site%3Afxstreet.com+when%3A1d&hl=en-US&gl=US&ceid=US:en"
     weight: 7
     cadence_days: 1
+
+  - name: gnews_xauusd
+    url: "https://news.google.com/rss/search?q=%22XAU%2FUSD%22+OR+XAUUSD+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+    weight: 5
+    cadence_days: 1
+    # StoneX, Forex.com waghera ka gold outlook
+
+  - name: gnews_eia_crude
+    url: "https://news.google.com/rss/search?q=EIA+crude+inventories+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    weight: 5
+    cadence_days: 2
+    # WTI ke liye hafta-war inventories
 
   - name: gnews_fed
     url: "https://news.google.com/rss/search?q=federal+reserve+OR+FOMC+when:1d&hl=en-US&gl=US&ceid=US:en"
@@ -311,10 +325,6 @@ feeds_unverified:
 
 
 
-  - name: eia_energy
-    url: "https://www.eia.gov/rss/todayinenergy.xml"
-    weight: 6
-    cadence_days: 2
 
 # ==========================================================
 # DATA / GEOPOLITICS — sahara feeds
@@ -342,10 +352,11 @@ feeds_support:
     weight: 3
     cadence_days: 1
 
-  - name: yahoo_finance
-    url: "https://finance.yahoo.com/news/rssindex"
-    weight: 3
-    cadence_days: 1
+  - name: cnbc_economy
+    url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+    weight: 6
+    cadence_days: 2
+    # yahoo_finance ki jagah — inflation, Fed, ECB, BOJ
 
   - name: mw_topstories
     url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"
@@ -361,6 +372,15 @@ feeds_support:
 # HATA DIYE GAYE — wajah test se nikli hai
 # ==========================================================
 feeds_rejected:
+  # --- 28 Dec 2026
+  - url: "https://www.fxstreet.com/rss/news"
+    reason: "HTTP 403 — site GitHub ke server ko rokti hai. Ab gnews_fxstreet."
+  - url: "https://www.fxstreet.com/rss/analysis"
+    reason: "HTTP 403 — wahi wajah. Ab gnews_fxstreet."
+  - url: "https://www.eia.gov/rss/todayinenergy.xml"
+    reason: "HTTP 403 — site GitHub ke server ko rokti hai. Ab gnews_eia_crude."
+  - url: "https://finance.yahoo.com/news/rssindex"
+    reason: "HTTP 404 — Yahoo ne link band kar diya. Ab cnbc_economy."
   # --- 21 Aug 2026 ke test mein nakaam. URL Claude ne andaze se
   # likhe the aur ghalat nikle. Sahi URL mil jaye to wapas laa
   # sakte hain — kitco (gold) aur us_treasury (buyback) dono
@@ -578,6 +598,12 @@ noise_patterns:
   - "(?i)\\bdeclares\\b.*\\bquarterly dividend\\b"
   - "(?i)^why is .* stock (surging|sliding|falling|rising)"
   - "(?i)\\bFY\\d{2} slides\\b"
+  # Google ke site: feeds kabhi khabar ki jagah aam safhe bhi de dete hain
+  - "(?i)^TAG: .* - Kitco$"
+  - "(?i)^[A-Z-]+ News - Kitco$"
+  - "(?i)^News Feed - FXStreet$"
+  - "(?i)Live Exchange Rate & Trend Chart"
+  - "(?i)^top \\d+ .*\\bbrokers\\b"
 
 # ==========================================================
 # CLEANUP
