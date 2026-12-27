@@ -73,6 +73,111 @@ feeds_tier1:
     # Test mein "U.S. Leading Indicators Ticked Up in July" — theek macro
 
 # ==========================================================
+# GOLD AUR DOLLAR — 28 Dec 2026
+# ----------------------------------------------------------
+# 120 se zyada sources GitHub ke server par test kar ke chune gaye.
+# Jo rok dete hain ya RSS nahi dete: World Gold Council, LBMA,
+# BullionVault, DailyForex, BLS, IMF, Money Metals, Forex Factory.
+# ==========================================================
+feeds_gold_usd:
+
+  # ---------- Dono ke liye ----------
+  - name: financialjuice
+    url: "https://www.financialjuice.com/feed.ashx?xy=rss"
+    weight: 9
+    cadence_days: 1
+    # Live headlines: Fed, Trump, Iran, tankers. Sirf headline deta hai.
+
+  - name: bloomberg_markets
+    url: "https://feeds.bloomberg.com/markets/news.rss"
+    weight: 9
+    cadence_days: 1
+
+  - name: bloomberg_economics
+    url: "https://feeds.bloomberg.com/economics/news.rss"
+    weight: 9
+    cadence_days: 1
+
+  - name: fxempire_forecasts
+    url: "https://www.fxempire.com/api/v1/en/articles/rss/forecasts"
+    weight: 6
+    cadence_days: 1
+
+  - name: axios
+    url: "https://api.axios.com/feed/"
+    weight: 7
+    cadence_days: 1
+    # Trump aur Iran ki andaruni khabrein aksar sab se pehle
+
+  # ---------- Gold ----------
+  - name: ft_gold
+    url: "https://www.ft.com/gold?format=rss"
+    weight: 9
+    cadence_days: 7
+    # Kam aati hain. Saath mein mining companies ki khabrein bhi.
+
+  - name: ft_commodities
+    url: "https://www.ft.com/commodities?format=rss"
+    weight: 8
+    cadence_days: 2
+
+  - name: usagold
+    url: "https://www.usagold.com/feed/"
+    weight: 7
+    cadence_days: 2
+    # Rozana gold/silver ka khulasa. Dealer hai — raaye aksar bullish.
+
+  - name: goldsilver
+    url: "https://goldsilver.com/feed/"
+    weight: 6
+    cadence_days: 2
+    # COMEX inventory, real yields. Dealer hai — raaye aksar bullish.
+
+  # ---------- Dollar ----------
+  - name: treasury_auctions
+    url: "https://www.treasurydirect.gov/TA_WS/securities/auctioned/rss"
+    weight: 8
+    cadence_days: 3
+    tag: usd
+
+  - name: atlanta_gdpnow
+    url: "https://www.atlantafed.org/rss/GDPNow"
+    weight: 8
+    cadence_days: 7
+    tag: usd
+
+  - name: ft_us_economy
+    url: "https://www.ft.com/us-economy?format=rss"
+    weight: 9
+    cadence_days: 1
+
+  - name: ft_central_banks
+    url: "https://www.ft.com/central-banks?format=rss"
+    weight: 9
+    cadence_days: 2
+
+  - name: investing_forex
+    url: "https://www.investing.com/rss/news_1.rss"
+    weight: 7
+    cadence_days: 1
+
+  - name: investing_econ_data
+    url: "https://www.investing.com/rss/news_95.rss"
+    weight: 7
+    cadence_days: 1
+
+  - name: investinglive_cb
+    url: "https://investinglive.com/feed/centralbank/"
+    weight: 9
+    cadence_days: 1
+
+  - name: whitehouse_actions
+    url: "https://www.whitehouse.gov/presidential-actions/feed/"
+    weight: 8
+    cadence_days: 7
+    # Tariff aur sanctions ke asal hukm-name
+
+# ==========================================================
 # CME — exchange ka apna rozana khulasa
 # ----------------------------------------------------------
 # Ye videos hain, magar UNWAAN khud ek line ka market summary
@@ -422,8 +527,6 @@ feeds_rejected:
     reason: "Feed nahi, feeds ki fehrist ka safha"
   - url: "https://cointelegraph.com/feed"
     reason: "cointelegraph.com/rss ki naqal"
-  - url: "https://www.investing.com/rss/news_1.rss"
-    reason: "news.rss mein pehle se shamil"
   - url: "https://www.benzinga.com/news/feed"
     reason: "naqal"
   - url: "https://www.myfxbook.com/rss/forex-community-recent-topics"
@@ -680,6 +783,9 @@ noise_patterns:
   - "(?i)\\b(retirees|repression|industrial decline|freezing classrooms|fatwa|power generation capacity|Gaza hospitals|drone factories|giant museum|erase the scars)\\b"
   - "(?i)\\b(Senegal|Alzheimer|mental health|surcharges|Sulphur|Clean Energy (Boom|Leader)|Electrostate|Visual Capitalist)\\b"
   - "(?i)\\b(essential oil|Samolet|Web-TV|World Liberty|Pentagon faces|defense manufacturer)\\b"
+  # Gold dealers ke grahkon wale mazmoon, aur mining takeover
+  - "(?i)\\b(certificate of authenticity|assay cards?|how to (store|read|buy|sell)|gold IRA|inherited gold|ounces of gold)\\b"
+  - "(?i)\\bGold Fields\\b|\\bNorthern Star\\b"
   - "(?i)^Sweden's Producer Prices\\b|^Portugal Inflation\\b"
 
 # ==========================================================
@@ -808,7 +914,8 @@ date_check_outlets:
 strict_feeds: [aljazeera, bbc_business, wsj_world, wsj_economy, wsj_markets,
                mw_topstories, cointelegraph, mining_com, investing_news,
                oilprice, ing_think, gnews_fxstreet, kitco_general,
-               investing_commodities]
+               investing_commodities, axios, whitehouse_actions, ft_commodities,
+               fxempire_forecasts, bloomberg_markets]
 strict_terms:
   - "fed|fomc|warsh|powell|treasur(y|ies)|yields?|bonds?|t-notes?|inflation|cpi|pce|ppi|gdp|jobless|payrolls?|durable goods|home sales|rate (hike|cut)s?|interest rates?|central bank|imf|recession|econom(y|ic)|fiscal|budget|debt"
   - "ecb|schnabel|lagarde|boe|bank of (england|japan|canada|korea)|boj|ueda|snb|rba|rbnz|pboc"

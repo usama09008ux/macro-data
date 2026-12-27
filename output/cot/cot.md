@@ -1,20 +1,20 @@
 # COT Pack — CFTC
 
 - Aakhri report ki tareekh: **2026-12-21**
-- Aakhri check: **28 Dec 2026 02:31 PKT**
+- Aakhri check: **28 Dec 2026 03:56 PKT**
 
 *Net = Non-Commercial (bare speculators) long minus short. Positions report wali tareekh ki hain, aaj ki nahi — CFTC inhein chand din baad jari karta hai. %ile = pichhle 3 saal mein muqam: 85 se ooper ya 15 se neeche positioning intiha par hai.*
 
-| Market | Net | Hafte ki tabdeeli | 4 report pehle | %ile (3y) | Long | Short | Open Interest | Tareekh |
+| Market | Net | Pichli report se | 4 hafte pehle | %ile (3y) | Long | Short | Open Interest | Tareekh |
 |---|---|---|---|---|---|---|---|---|
-| Gold | **+169,813** | +1,256 | +151,238 | 21 | 219,516 | 49,703 | 370,718 | 2026-12-21 |
-| Silver | **+11,837** | -1,690 | +14,527 | 0 **intiha** | 32,444 | 20,607 | 113,162 | 2026-12-21 |
-| Euro FX | **-83,079** | -2,785 | -95,094 | 6 **intiha** | 219,442 | 302,521 | 849,851 | 2026-12-21 |
-| British Pound | **-20,938** | -10,833 | -36,015 | 42 | 92,699 | 113,637 | 253,724 | 2026-12-21 |
-| Japanese Yen | **+17,512** | +12,688 | +90,615 | 56 | 162,988 | 145,476 | 371,632 | 2026-12-21 |
-| US Dollar Index | **+18,371** | +754 | +12,502 | 94 **intiha** | 32,635 | 14,264 | 50,343 | 2026-12-21 |
-| E-mini S&P 500 | **-112,151** | -65,917 | -41,410 | 41 | 256,862 | 369,013 | 1,873,642 | 2026-12-21 |
-| Bitcoin | **+32,447** | -1,487 | +18,891 | 96 **intiha** | 245,822 | 213,375 | 267,882 | 2026-12-21 |
+| Gold | **+169,813** | +1,256 | +157,349 | 20 | 219,516 | 49,703 | 370,718 | 2026-12-21 |
+| Silver | **+11,837** | -1,690 | +15,839 | 0 **intiha** | 32,444 | 20,607 | 113,162 | 2026-12-21 |
+| Euro FX | **-83,079** | -2,785 | -122,904 | 6 **intiha** | 219,442 | 302,521 | 849,851 | 2026-12-21 |
+| British Pound | **-20,938** | -10,833 | -36,613 | 41 | 92,699 | 113,637 | 253,724 | 2026-12-21 |
+| Japanese Yen | **+17,512** | +12,688 | +139,718 | 57 | 162,988 | 145,476 | 371,632 | 2026-12-21 |
+| US Dollar Index | **+18,371** | +754 | +13,151 | 94 **intiha** | 32,635 | 14,264 | 50,343 | 2026-12-21 |
+| E-mini S&P 500 | **-112,151** | -65,917 | -52,246 | 42 | 256,862 | 369,013 | 1,873,642 | 2026-12-21 |
+| Bitcoin | **+32,447** | -1,487 | +27,763 | 96 **intiha** | 245,822 | 213,375 | 267,882 | 2026-12-21 |
 
 ## Pichhli 8 reports — Net position
 

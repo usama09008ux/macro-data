@@ -1,7 +1,10 @@
 """
 fetch_cot.py
 ------------
-CFTC se COT (Commitments of Traders) uthata hai — haftawar.
+CFTC se COT (Commitments of Traders) uthata hai.
+16 Dec 2026 se report hafte mein DO dafa aati hai:
+    Wednesday = Monday ki positions,  Friday = Wednesday ki positions
+Is liye "3 saal" aur "4 hafte" TAREEKH se gine jate hain, ginti se nahi.
 Ye hissa pehle options-data repo mein tha (extras.py), wahan se
 yahan shift hua hai. CFTC ka data muft hai, koi key nahi chahiye.
 
@@ -16,7 +19,7 @@ isay nahi mitata.
 import csv
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import requests
 
@@ -48,7 +51,7 @@ COLUMNS = ["report_date", "market", "noncomm_long", "noncomm_short",
            "noncomm_net", "net_change", "comm_long", "comm_short",
            "comm_net", "open_interest"]
 
-PERCENTILE_REPORTS = 156     # taqreeban 3 saal
+PERCENTILE_DAYS = 365 * 3
 
 
 def num(v):
@@ -134,7 +137,7 @@ def build_markdown(hist, now):
          "Positions report wali tareekh ki hain, aaj ki nahi — CFTC inhein "
          "chand din baad jari karta hai. %ile = pichhle 3 saal mein muqam: "
          "85 se ooper ya 15 se neeche positioning intiha par hai.*", "",
-         "| Market | Net | Hafte ki tabdeeli | 4 report pehle | %ile (3y) "
+         "| Market | Net | Pichli report se | 4 hafte pehle | %ile (3y) "
          "| Long | Short | Open Interest | Tareekh |",
          "|---|---|---|---|---|---|---|---|---|"]
     for m in ORDER:
@@ -142,10 +145,13 @@ def build_markdown(hist, now):
         if not s:
             continue
         r = s[-1]
-        pc = percentile([x["noncomm_net"] for x in s[-PERCENTILE_REPORTS:]],
-                        r["noncomm_net"])
+        end = date.fromisoformat(r["report_date"])
+        age = lambda x: (end - date.fromisoformat(x["report_date"])).days
+        pc = percentile([x["noncomm_net"] for x in s
+                         if age(x) <= PERCENTILE_DAYS], r["noncomm_net"])
         mark = " **intiha**" if pc is not None and (pc > 85 or pc < 15) else ""
-        old = f"{s[-5]['noncomm_net']:+,}" if len(s) > 4 else "-"
+        near = min(s, key=lambda x: abs(age(x) - 28))
+        old = f"{near['noncomm_net']:+,}" if 21 <= age(near) <= 35 else "-"
         L.append(f"| {m} | **{r['noncomm_net']:+,}** | {r['net_change']:+,} "
                  f"| {old} | {pc if pc is not None else '-'}{mark} "
                  f"| {r['noncomm_long']:,} | {r['noncomm_short']:,} "

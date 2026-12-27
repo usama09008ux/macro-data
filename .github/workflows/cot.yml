@@ -1,12 +1,13 @@
 name: Fetch COT
 
-# CFTC ki COT report Jumme ko aati hai (Saturday 1:30 AM PKT ke qareeb).
-# Chhutti wale hafte mein report Monday tak late ho sakti hai.
+# 16 Dec 2026 se CFTC report hafte mein do dafa deta hai:
+# Wednesday aur Friday, 3:30 PM New York (1:30 AM PKT ke qareeb).
+# Chhutti wale hafte mein ek do din late ho sakti hai.
 on:
   schedule:
-    - cron: "0 22 * * 5"     # Saturday 03:00 AM PKT
-    - cron: "0 6  * * 6"     # Saturday 11:00 AM PKT — dobara check
-    - cron: "0 22 * * 1"     # Tuesday  03:00 AM PKT — chhutti wala hafta
+    - cron: "0 22 * * 3,5"    # Thursday aur Saturday 03:00 AM PKT
+    - cron: "0 6  * * 4,6"    # Thursday aur Saturday 11:00 AM PKT — dobara
+    - cron: "0 22 * * 1"      # Tuesday 03:00 AM PKT — chhutti ki dair
   workflow_dispatch:
   push:
     paths:
