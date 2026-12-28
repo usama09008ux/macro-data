@@ -582,6 +582,36 @@ keywords:
            margin]
 
 # ==========================================================
+# DOOSRA MAUQA (fallback_keywords) — 28 Dec 2026
+# ----------------------------------------------------------
+# Sirf un khabron par lagte hain jin par upar wale keywords se
+# KOI tag nahi laga. Is liye pehle se theek tag wali khabar kabhi
+# apni jagah se nahi hilti. "stocks" ka hissa INDICES kehlata hai.
+# ==========================================================
+fallback_keywords:
+  usd:    ["federal reserve", "goods trade", "trade deficit", "merchandise-trade deficit",
+           "wholesale inventories", "wholesale inventory", "retail inventories",
+           "secured overnight financing rate", "national debt", "u.s. debt", "texas factory",
+           "jobs report", "eco data", "weekly calendar", "week ahead", "key data", "keep raising prices",
+           "note high yield", "bill high yield", "bond high yield", "tips high yield"]
+  eur:    ["european central bank", zew, europe, "the eu"]
+  gbp:    ["uk economy", "uk economic"]
+  oil:    ["natural gas", "petroleum reserve", lng, "fuel prices", "energy shock", "fuel port",
+           "energy dominance"]
+  gold:   [platinum, copper]
+  stocks: ["wall street", "wall st", "s&p 500", nasdaq, "stock futures", stocks, equities,
+           "stock market", "ftse 100", "santa claus rally", "santa rally", "hedge funds", "hedge fund",
+           "fear and greed", "magnificent seven", chipmakers, "nvidia and micron", "year-end market",
+           "christmas rally", "us sentiment", "what's moving markets"]
+  rates:  ["central banks", "interest rate", "interest rates", "financial markets"]
+  risk:   [hezbollah, israel, israeli, lebanon, "lebanon's", beirut, "beirut's", houthi, houthis, yemen,
+           "yemen's", riyadh, saudi, iraq, "iraq's", iranian, cuba, "cuba's", cuban, cubans, havana,
+           tanker, missile, missiles, drone, drones, warship, warfare, airspace, nato, taiwan, "general caine",
+           "chip bill", "chip bills", "chip export", "chip-export", "chip curbs", "chip exports", "ai chips",
+           "export control", "export controls", "export bill", "trade truce", "trade barrier", "rare earth",
+           "rare earths", "1260h", megaspeed, china, "china's", "force is necessary", "all the way", rubio, hegseth, "before strikes"]
+
+# ==========================================================
 # FRED SERIES  —  Phase 2
 # ----------------------------------------------------------
 # kind: daily / weekly / monthly / quarterly
@@ -675,6 +705,7 @@ tag_weights:
   nzd:   1.0
   crypto: 1.2   # 1.0 par barabari hoti thi aur tarteeb se EUR jeet jata tha
   risk:  0.7
+  stocks: 2.0   # sirf fallback_keywords mein
   usd:   0.5
   rates: 0.4
 
@@ -928,7 +959,7 @@ must_keep:
   # Jang aur supply ka jhatka
   - "(?i)\\b(hormuz|refiner(y|ies)|pipeline|oil (field|terminal|facilit(y|ies))|tankers?)\\b.*\\b(attack(ed|s)?|hit|struck|strikes?|closed?|shut|blockade|mines?|explod|ablaze|seized?)"
   - "(?i)\\b(iran|israel|russia|china|taiwan|cuba|nato|houthis?)\\b.*\\b(retaliat\\w*|declares? war|invasion|invades?|nuclear|ceasefire (deal|collapses?|ends?|agreed)|peace deal|severs?|launch(es|ed) (missiles?|strikes?|attack))\\b"
-  - "(?i)\\b(us|u\\.s\\.|trump)\\b.*\\b(launch(es|ed)|strikes?|struck|attacks?|more strikes|could be more)\\b.*\\b(iran|cuba|venezuela|iran's)\\b"
+  - "(?i)^(?!.*\\b(explained in|world reacts|reacts to|celebrate|students|condemns?|cheers and rebukes|headed? off|what's behind)\\b).*\\b(us|u\\.s\\.|trump)\\b.*\\b(launch(es|ed)|strikes?|struck|attacks?|more strikes|could be more)\\b.*\\b(iran|cuba|venezuela|iran's)\\b"
   # Market ka jhatka
   - "(?i)\\b(circuit breaker|trading halt|flash crash|bank (run|failure|collapse)|credit rating|downgrades? (us|u\\.s\\.)|debt ceiling|government shutdown|state of emergency)\\b"
   - "(?i)\\b(tariffs?|sanctions?|export (curbs|controls|ban)|trade (deal|truce))\\b.*\\b(china|eu|canada|mexico|japan|russia|iran|imposes?|announces?)\\b"
@@ -960,6 +991,11 @@ soft_noise:
   - "(?i)\\bgold loans surge\\b|^gold price in (india|pakistan|uae|saudi|malaysia|philippines)\\b|\\bgas prices fall across\\b"
   # 7. Japan ki company khabrein
   - "(?i)\\b(insurers revamp|megabanks are betting|leapfrogs wall street|toyota stock|imperial brands)\\b"
+  # 8. Bina tag wali fazool khabrein (28 Dec, chautha audit)
+  - "(?i)\\b(condemns?|denounces?|violat(es|ed|ion of) international law)\\b.*\\b(us|u\\.s\\.)\\b.*\\bcuba\\b|\\b(us|u\\.s\\.)\\b.*\\bcuba\\b.*\\b(violated international law|not involved in the us military)\\b|^Russian Foreign Ministry: .*(irresponsible|political system)|^UK Government spokesperson on US strikes"
+  - "(?i)\\b(cheers and rebukes|little havana reacts|who is actually running cuba|most isolated|holds funeral)\\b"
+  - "(?i)\\bCLO market\\b|\\bbuybacks and dividend growth\\b|\\bSusquehanna|\\bGemini safeguards\\b|\\bAI bubble needs a monopoly\\b|\\bAmerica the unexceptional\\b|\\bthe fall will continue\\b|\\bInsights from Fortrade\\b|\\bchip stocks offer AI\\b|^\\d{4}-\\d\\d-\\d\\d - Data portal\\b"
+  - "(?i)\\b(SK Hynix|Dejan Soskic|copper mine (spill|halt)|major copper mine|licen[cs]e to thrill|energy-transition stocks|year of resilience|reasons to be cheerful|five themes for investors|wisdom of the crowd|who's treating in cyprus|crown(s|ed)? AI giants|tech stocks are back on top)\\b"
 
 # ==========================================================
 # DOHRAO (repeat_topics) — ek hi baat darjano outlets se
@@ -971,9 +1007,16 @@ soft_noise:
 # ==========================================================
 repeat_topics:
   - name: "Trump ki Fed par tanqeed"
-    match: "(?i)(?=.*\\btrump\\w*)(?=.*\\b(fed|fed's|federal reserve)\\b)(?=.*\\b(enem(y|ies)|biggest problem|bigger problem|problem than china|most dangerous|slams?|blasts?|lashes|rant|attacks?|criticism)\\b)"
+    match: "(?i)(?=.*\\btrump\\w*)(?=.*(\\b(fed|fed's|federal reserve)\\b|America's biggest enemy))(?=.*\\b(enem(y|ies)|biggest problem|bigger problem|problem than china|most dangerous|slams?|blasts?|lashes|rant|attacks?|criticism)\\b)"
     unless: "(?i)\\b(fires?|fired|sacks?|removes?|replaces?|ousts?|nominates?|resigns?|executive order|sues?|lawsuit|supreme court|swiss|switzerland|snb|traders|chance|warsh (says|responds|replies)|cuba|odds|markets?|dollar|gold|yields?)\\b"
     keep: 2
+  - name: "Cuba hamla: bayanat aur naqlein"
+    match: "(?i)\\b(cuba|cuba's|cuban|havana|caine|torpedoes|diaz-canel|díaz-can\\w*)\\b"
+    unless: "(?i)\\b(more (us )?(strikes|severe|attacks|action)|further (us )?(attacks|strikes)|retaliat\\w*|all the way|not finished|phase|severs|ready to (talk|respond|repel)|talks?|talking|willing|patience|not looking|force is necessary|remain overhead|respond(s|ed)?|peace|mediate|escalation|relations|sanctions|embargo|blockade|warships?|warns?|warned|weigh(s|ing)?|threat(s|en|ens|ened)?|bracing|possible|troops|killed|casualt\\w*|invasion|guantanamo|cuba (launch|fires|attack)\\w*|stocks?|futures|wall st(reet)?|dollar|gold|silver|oil|wti|brent|yields?|yen|euro|pound|bitcoin|btc|nasdaq|s&p|risk|sentiment|markets?|commodit\\w*|press conference|fed|china|russia|kremlin|moscow|beijing)\\b"
+    keep: 5
+  - name: "Megaspeed ka Nvidia chip muqadma"
+    match: "(?i)\\bmegaspeed\\b"
+    keep: 1
 
 # In ki tareekh par bharosa na karein — news.md mein nishan lagta hai.
 # Forex.com ki "FOMC decision tomorrow" 26 Dec ki tareekh se aayi,
