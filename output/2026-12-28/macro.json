@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "28 Dec 2026 18:33",
+  "generated_pkt": "28 Dec 2026 19:52",
   "trading_day": "2026-12-28",
   "series": {
     "DFEDTARU": {
@@ -124,15 +124,15 @@
       "percentile": 87
     },
     "VIXCLS": {
-      "latest": 15.68,
-      "latest_date": "2026-12-23",
-      "n_obs": 778,
+      "latest": 14.82,
+      "latest_date": "2026-12-24",
+      "n_obs": 779,
       "changes": {
-        "1d": -1.67,
-        "5d": -8.09,
-        "20d": -12.61
+        "1d": -0.86,
+        "5d": -5.56,
+        "20d": -11.98
       },
-      "percentile": 35
+      "percentile": 23
     },
     "BAMLH0A0HYM2": {
       "latest": 3.55,
