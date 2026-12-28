@@ -1,6 +1,6 @@
 # Calendar — Trading Day 28 Dec 2026
 
-- Banaya gaya: **28 Dec 2026 21:50 PKT**
+- Banaya gaya: **29 Dec 2026 02:50 PKT**
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,8 +12,9 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| **29 Dec** 19:00 | USD | low | HPI m/m | 0.1% | 0.0% |
-| **29 Dec** 19:00 | USD | low | S&P/CS Composite-20 HPI y/y | 2.4% | 2.6% |
+| 19:00 | USD | low | HPI m/m | 0.1% | 0.0% |
+| 19:00 | USD | low | S&P/CS Composite-20 HPI y/y | 2.4% | 2.6% |
+| **30 Dec** 02:30 | USD | low | API Weekly Statistical Bulletin | - | - |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
