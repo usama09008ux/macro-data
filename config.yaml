@@ -994,7 +994,7 @@ soft_noise:
   - "(?i)\\b(condemns?|denounces?|violat(es|ed|ion of) international law)\\b.*\\b(us|u\\.s\\.)\\b.*\\bcuba\\b|\\b(us|u\\.s\\.)\\b.*\\bcuba\\b.*\\b(violated international law|not involved in the us military)\\b|^Russian Foreign Ministry: .*(irresponsible|political system)|^UK Government spokesperson on US strikes"
   - "(?i)\\b(cheers and rebukes|little havana reacts|who is actually running cuba|most isolated|holds funeral)\\b"
   - "(?i)\\bCLO market\\b|\\bSusquehanna|\\bGemini safeguards\\b|\\bAI bubble needs a monopoly\\b|\\bAmerica the unexceptional\\b|\\bthe fall will continue\\b|\\bInsights from Fortrade\\b|\\bchip stocks offer AI\\b|^\\d{4}-\\d\\d-\\d\\d - Data portal\\b"
-  - "(?i)\\b(SK Hynix|Dejan Soskic|copper mine (spill|halt)|major copper mine|licen[cs]e to thrill|energy-transition stocks|year of resilience|reasons to be cheerful|five themes for investors|wisdom of the crowd|who's treating in cyprus|crown(s|ed)? AI giants|back on top)\\b"
+  - "(?i)\\b(SK Hynix|Dejan Soskic|copper mine (spill|halt)|major copper mine|licen[cs]e to thrill|energy-transition stocks|year of resilience|reasons to be cheerful|five themes for investors|wisdom of the crowd|who's treating in cyprus|crown(s|ed)? AI giants|tech stocks are back on top)\\b"
 
 # ==========================================================
 # DOHRAO (repeat_topics) — ek hi baat darjano outlets se
