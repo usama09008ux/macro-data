@@ -1,8 +1,8 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:41 PKT**
-- Kul khabrein: **896**
+- Aakhri update: **28 Dec 21:50 PKT**
+- Kul khabrein: **909**
 - Feeds: 52/56 OK
 
 ---
@@ -83,6 +83,11 @@ Key Highlights EUR/USD extended losses and tested the 1.0665 support zone. A new
 
 ### GOLD
 
+**COMEX Silver Delivery Notices Top 51 Million Ounces in December**
+`28 Dec 21:39 PKT` · pehli baar dekhi `28 Dec 21:50` · goldsilver
+
+CME's December silver delivery notices represented 51.03 million troy ounces through December 24. Here's what the tally means for buyers of physical silver. The post COMEX Silver Delivery Notices Top 51 Million Ounces in December appeared first on GoldSilver.
+
 **Gold slides over 1% as strong dollar, Fed hike bets weigh - Kitco**
 `28 Dec 20:59 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general · **3 feeds mein**
 
@@ -100,6 +105,11 @@ Gold's 2026 slide from a record high to its worst year since 2013 qz.com
 
 Gold starts the final trading week of 2026 below $3,600 as sellers return FXStreet
   - `28 Dec 08:59` *gnews_fxstreet* — $3,600 cracks as Gold sellers return in the final week of 2026 - FXStreet
+
+**Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com**
+`28 Dec 20:46 PKT` · pehli baar dekhi `28 Dec 21:50` · gnews_xauusd · **tareekh khud check karein**
+
+Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? www.stonex.com
 
 **Silver Price Forecast: Bearish structure remains intact below key SMAs - FXStreet**
 `28 Dec 20:40 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
@@ -306,6 +316,11 @@ Gold weakens as US inflation keeps rate hikes in play Bangkok Post
 
 ### USD
 
+**U.S. 2-Year Note Auction Yield Climbs to 4.864%, Signaling Firmer Short-Term Rate Expectations**
+`28 Dec 21:50 PKT` · instaforex
+
+The yield on the U.S. 2-Year Note rose at the latest auction, with the indicator reaching 4.864%, up from the previous level of 4.700%. The move, recorded on 28 December 2026, underscores a renewed uptick in short-term borrowing costs for the U.S. government. The increase of 0.164 percentage points suggests investors are demanding a higher return to hold short-dated U.S. debt, often seen as closely tied to expectations for Federal Reserve policy.
+
 **U.S. 6-Month Treasury Bill Yield Inches Up to 4.510% in Latest Auction**
 `28 Dec 21:41 PKT` · instaforex
 
@@ -384,9 +399,10 @@ Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook. Ma
   - `28 Dec 20:01` *mw_topstories* — Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook.
 
 **FOMC meeting schedule 2027: All Fed decision dates - Equiti Global**
-`28 Dec 19:49 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+`28 Dec 19:49 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **2 feeds mein**
 
 FOMC meeting schedule 2027: All Fed decision dates Equiti Global
+  - `28 Dec 19:49` *gnews_fed* — FOMC meeting schedule 2027: All Fed decision dates - Equiti Global
 
 **Fed minutes dominate holiday-shortened week - Bedford Gazette**
 `28 Dec 19:09 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **4 feeds mein**
@@ -849,6 +865,11 @@ Bank Rate hit 4% at the November 2026 meeting, and the forward curve that came o
 Six days in 2027 could transform the Bank of England The Telegraph
 
 ### JPY
+
+**Toyota Motor Shares Drop as Bank of Japan Policy Shift Weighs - 재경일보**
+`28 Dec 21:45 PKT` · pehli baar dekhi `28 Dec 21:50` · gnews_centralbanks
+
+Toyota Motor Shares Drop as Bank of Japan Policy Shift Weighs 재경일보
 
 **Weak yen complicates Japan's inflation fight despite 31-year-high rates: Are more BoJ hikes coming? - Livemint**
 `28 Dec 20:31 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_centralbanks
@@ -1563,6 +1584,9 @@ Iran's plan to sell oil to its own people may barely dent revenue losses Iran In
 
 ### INDICES
 
+**Denmark stocks higher at close of trade; OMX Copenhagen 20 up 1.65%**
+`28 Dec 21:30 PKT` · pehli baar dekhi `28 Dec 21:50` · investing_news
+
 **Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Kitco**
 `28 Dec 21:00 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
 
@@ -1620,6 +1644,11 @@ Asian equities fell Monday morning amid renewed concerns over U.S. restrictions 
 Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High fish4news.co.uk
 
 ### CRYPTO
+
+**Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks**
+`28 Dec 21:43 PKT` · pehli baar dekhi `28 Dec 21:50` · cointelegraph
+
+The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.
 
 **Fed Rate Decisions and Their Impact on Bitcoin and Crypto⁠ - FinanceFeeds**
 `28 Dec 21:12 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
@@ -1695,6 +1724,14 @@ Asian stocks were poised for a subdued start to the holiday-shortened week as in
 `28 Dec 21:31 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
 
 ### RISK
+
+**Trump is talking about Cuba like he talked about Iran**
+`28 Dec 21:48 PKT` · pehli baar dekhi `28 Dec 21:50` · axios
+
+President Trump said Monday's airstrikes on Cuba eliminated the military threat but signaled the U.S. wouldn't stop there, raising a familiar question from the Iran war: Is the goal really self-defense, or is it primarily regime change? Why it matters: Americans are once again confronting the prospect of an expanding military conflict without a clear understanding of its objectives, what achieving them might cost or when U.S. involvement would end.
+
+**Explainer-Here's what's in the China chip curbs bill Trump will let become law**
+`28 Dec 21:42 PKT` · pehli baar dekhi `28 Dec 21:50` · investing_news
 
 **US markets dip amid geopolitical tensions and Cuba military strike**
 `28 Dec 21:35 PKT` · pehli baar dekhi `28 Dec 21:41` · aljazeera
@@ -2080,11 +2117,11 @@ Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions bloom
 
 ---
 
-## Shor — 380 khabrein hatai gayin
+## Shor — 384 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (65), financialjuice (52), aljazeera (50), gnews_geopolitics (28), investing_news (26), bloomberg_markets (23), gnews_fxstreet (23), gnews_xauusd (15), instaforex (14), mw_topstories (12), cointelegraph (10), axios (9), wsj_world (7), gnews_centralbanks (6), kitco_general (6), wsj_markets (6), gnews_eia_crude (5), bloomberg_economics (4), oilprice (4), investinglive (3), fxempire_forecasts (3), bbc_business (2), cnbc_economy (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1), mining_com (1)
+gnews_fed (66), financialjuice (52), aljazeera (50), investing_news (29), gnews_geopolitics (28), bloomberg_markets (23), gnews_fxstreet (23), gnews_xauusd (15), instaforex (14), mw_topstories (12), cointelegraph (10), axios (9), wsj_world (7), gnews_centralbanks (6), kitco_general (6), wsj_markets (6), gnews_eia_crude (5), bloomberg_economics (4), oilprice (4), investinglive (3), fxempire_forecasts (3), bbc_business (2), cnbc_economy (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1), mining_com (1)
 
 ---
 
@@ -2094,7 +2131,7 @@ gnews_fed (65), financialjuice (52), aljazeera (50), gnews_geopolitics (28), inv
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
+| investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.1 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
 | instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
@@ -2103,11 +2140,11 @@ gnews_fed (65), financialjuice (52), aljazeera (50), gnews_geopolitics (28), inv
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
-| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.0 |
+| axios | OK | 100 | 11 | 1 | 10 | 89 | 0.0 |
 | ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
-| goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
+| goldsilver | OK | 10 | 3 | 1 | 2 | 7 | 0.0 |
 | treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
@@ -2122,34 +2159,34 @@ gnews_fed (65), financialjuice (52), aljazeera (50), gnews_geopolitics (28), inv
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
-| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
-| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| kitco_general | OK | 30 | 13 | 0 | 13 | 17 | 0.0 |
+| gnews_fxstreet | OK | 76 | 76 | 0 | 76 | 0 | 0.0 |
+| gnews_xauusd | OK | 36 | 34 | 1 | 33 | 2 | 0.0 |
 | gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
 | gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
-| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
-| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 0 | 63 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 1 | 37 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.5 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.1 |
 | oilprice | OK | 15 | 12 | 0 | 12 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
 | wsj_world | OK | 70 | 12 | 0 | 12 | 58 | 0.0 |
 | wsj_markets | OK | 61 | 16 | 0 | 16 | 45 | 0.0 |
-| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| investing_news | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
 | mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 14 | 0 | 14 | 16 | 0.1 |
+| cointelegraph | OK | 30 | 15 | 1 | 14 | 15 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 109d purana
