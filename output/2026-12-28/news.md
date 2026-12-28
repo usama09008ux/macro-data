@@ -1,13 +1,18 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 18:33 PKT**
-- Kul khabrein: **667**
-- Feeds: 46/56 OK
+- Aakhri update: **28 Dec 21:28 PKT**
+- Kul khabrein: **866**
+- Feeds: 52/56 OK
 
 ---
 
 ## Sarkari / Exchange
+
+**Stocks slip as Cuba tensions add to uncertainty.**
+`28 Dec 20:47 PKT` · pehli baar dekhi `28 Dec 21:28` · cme_metals_video
+
+Bob Iaccino of Path Trading Partners reviews a mostly lower start for U.S. stocks as tensions involving Cuba add to geopolitical uncertainty, with Nasdaq futures down 0.58% and Russell futures flat. Gold, silver and copper each fall more than 1%, the dollar edges higher and short-end yields hold steady. Google adds new safeguards to its Gemini AI models to prevent their use in breaking encryption, yet Bitcoin still trades lower near $48,500.
 
 **Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026**
 `28 Dec 04:50 PKT` · pehli baar dekhi `28 Dec 07:13` · boj_whatsnew
@@ -17,6 +22,21 @@
 ## Khabrein
 
 ### MARKET WRAP
+
+**What I Am Watching Today: EUR/USD, USD/JPY, Copper, and NASDAQ 100**
+`28 Dec 19:53 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
+
+Interest rate differentials continue to favor the US dollar against the euro and Japanese yen, while copper remains volatile amid mixed industrial data. The Nasdaq 100 attempts to recover as traders await Wednesday's FOMC minutes.
+
+**Chip Curbs and Cuba Strikes Sour Risk Sentiment, but Dollar Falls Short of a Breakout**
+`28 Dec 18:49 PKT` · pehli baar dekhi `28 Dec 21:28` · actionforex
+
+Global markets started the final trading week of 2026 on a defensive note, with US AI-chip export restrictions weighing on technology stocks and US strikes in Cuba adding geopolitical uncertainty. However, the deterioration in risk appetite has been relatively contained. Dollar is the primary beneficiary of defensive flows, strengthening against all other major currencies, while Yen, Gold and cryptocurrencies have come under pressure.
+
+**Morning Kickstart: US dollar rises and stocks slide as US strikes Cuba**
+`28 Dec 18:28 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+The US dollar is higher against all the major currencies as the final trading week of 2026 gets underway. US stock futures are pointing to a lower open as traders return from the Christmas break to a fresh geopolitical headline out of Cuba and renewed uncertainty surrounding the AI trade. US strikes Cuba. Is this Grenada 2.0? President Donald Trump announced that the US had carried out a military strike against Cuba, claiming that military facilities in Havana had been destroyed.
 
 **Canadian Dollar weakens amid fresh geopolitical tensions, hawkish Fed outlook - FXStreet**
 `28 Dec 17:45 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet
@@ -68,16 +88,78 @@ Key Highlights EUR/USD extended losses and tested the 1.0665 support zone. A new
 
 ### GOLD
 
+**How Does Gold Perform in Hyperinflation? Lessons From Weimar, Zimbabwe, and Venezuela**
+`28 Dec 21:11 PKT` · pehli baar dekhi `28 Dec 21:28` · usagold
+
+Does gold protect against hyperinflation? What happened to gold in Weimar Germany, Zimbabwe, and Venezuela, and the caveats. Call USAGOLD at 1-800-869-5115. <p>The post How Does Gold Perform in Hyperinflation? Lessons From Weimar, Zimbabwe, and Venezuela first appeared on USAGOLD.</p>
+
+**Gold slides over 1% as strong dollar, Fed hike bets weigh - Kitco**
+`28 Dec 20:59 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general · **3 feeds mein**
+
+Gold slides over 1% as strong dollar, Fed hike bets weigh Kitco
+  - `28 Dec 18:20` *kitco_general* — Firm dollar and Fed rate hike bets pressure gold - Kitco
+  - `28 Dec 10:55` *gnews_fed* — Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC
+
+**Gold's 2026 slide from a record high to its worst year since 2013 - qz.com**
+`28 Dec 20:54 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Gold's 2026 slide from a record high to its worst year since 2013 qz.com
+
+**Gold starts the final trading week of 2026 below $3,600 as sellers return - FXStreet**
+`28 Dec 20:50 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet · **2 feeds mein**
+
+Gold starts the final trading week of 2026 below $3,600 as sellers return FXStreet
+  - `28 Dec 08:59` *gnews_fxstreet* — $3,600 cracks as Gold sellers return in the final week of 2026 - FXStreet
+
+**Silver Price Forecast: Bearish structure remains intact below key SMAs - FXStreet**
+`28 Dec 20:40 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+Silver Price Forecast: Bearish structure remains intact below key SMAs FXStreet
+
+**Gold Slides to $3,600 as January Fed Hike Bets Extend Losing Streak; Platinum Jumps 2.2%**
+`28 Dec 19:37 PKT` · pehli baar dekhi `28 Dec 21:28` · usagold
+
+Daily precious metals market report: gold spot slips to $3,600.25 (-0.90%), silver steady at $42.47 as Fed hike bets weigh. Physical buyer insight for Dec. 28. <p>The post Gold Slides to $3,600 as January Fed Hike Bets Extend Losing Streak; Platinum Jumps 2.2% first appeared on USAGOLD.</p>
+
+**Gold loans surge 73% as bank credit to MSMEs grows 23.6% in FY26 - TradingView**
+`28 Dec 19:30 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_xauusd
+
+Gold loans surge 73% as bank credit to MSMEs grows 23.6% in FY26 TradingView
+
+**Gold giant Navoi starts $730 million Muruntau plant**
+`28 Dec 18:54 PKT` · pehli baar dekhi `28 Dec 21:28` · mining_com
+
+The investment aims to increase Navoi's annual gold production to more than 4 million oz. by 2030.
+
+**Silver Bearish as $40 Support Faces Another Test**
+`28 Dec 18:51 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
+
+Silver remains bearish as elevated real yields outweigh physical supply concerns and weakening London inventories. A break below the critical $40 support level could trigger a deeper correction.
+
+**China's Gold Imports via Hong Kong Fell. Shanghai Withdrawals Rose.**
+`28 Dec 18:50 PKT` · pehli baar dekhi `28 Dec 21:28` · goldsilver
+
+November gold flows through Hong Kong fell as more metal left Shanghai Gold Exchange vaults. Here's how U.S. bullion buyers can read the two figures. The post China's Gold Imports via Hong Kong Fell. Shanghai Withdrawals Rose. appeared first on GoldSilver.
+
+**Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report - Kitco**
+`28 Dec 18:49 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
+
+Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report Kitco
+
 **Gold Falls as Real Yields Weigh Ahead of Fed Minutes**
 `28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 18:33` · fxempire_forecasts
 
 Gold prices remain under pressure as elevated real yields and expectations of further Fed tightening weigh on demand. Wednesday's FOMC minutes could reinforce the bearish outlook, with $3,500 remaining a major support level.
 
-**Firm dollar and Fed rate hike bets pressure gold - Kitco**
-`28 Dec 18:20 PKT` · pehli baar dekhi `28 Dec 18:33` · kitco_general · **2 feeds mein**
+**Gold Records Third Consecutive Weekly Decline Amid Fed Rate Hike Expectations; Indian Equities Remain Under.. - bfsi.economictimes.indiatimes.com**
+`28 Dec 18:18 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
 
-Firm dollar and Fed rate hike bets pressure gold Kitco
-  - `28 Dec 10:55` *gnews_fed* — Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC
+Gold Records Third Consecutive Weekly Decline Amid Fed Rate Hike Expectations; Indian Equities Remain Under.. bfsi.economictimes.indiatimes.com
+
+**XAU/USD: Elliott Wave Analysis and Forecast for 28.12.26–04.01.27 - LiteFinance**
+`28 Dec 18:06 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_xauusd
+
+XAU/USD: Elliott Wave Analysis and Forecast for 28.12.26–04.01.27 LiteFinance
 
 **Gold and Silver Fall After Christmas as the Dollar Firms**
 `28 Dec 18:05 PKT` · pehli baar dekhi `28 Dec 18:33` · goldsilver
@@ -93,6 +175,11 @@ Gold price forecast: Why gold falls below $3,600 as January Fed rate hike bets r
 `28 Dec 17:29 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
 
 Gold, Silver Prices Slide on Strong Dollar, US Rate Hike Fears Rediff MoneyWiz
+
+**Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates - Livemint**
+`28 Dec 17:29 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates Livemint
 
 **Gold Price Today on December 28, 2026 - Detroit Free Press**
 `28 Dec 16:11 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_xauusd
@@ -135,6 +222,11 @@ Gold Spot (XAU) Price Prediction: Gold slips to $3,609 as momentum stays capped 
 
 Silver Price Forecast: XAG/USD trades weak below $42.00 amid firmer US Dollar FXStreet
 
+**Gold Price Forecast 2027: What Goldman Sachs, UBS, BofA, Standard Chartered Predict - TradingView**
+`28 Dec 13:00 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_xauusd
+
+Gold Price Forecast 2027: What Goldman Sachs, UBS, BofA, Standard Chartered Predict TradingView
+
 **Gold Price Forecast: XAU/USD Falls as Hawkish Fed Outlook Supports Dollar - FXLeaders**
 `28 Dec 12:01 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_xauusd
 
@@ -171,10 +263,10 @@ Gold price in India: Rates on December 28 FXStreet
 
 Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 FXStreet
 
-**$3,600 cracks as Gold sellers return in the final week of 2026 - FXStreet**
-`28 Dec 08:59 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
+**Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 28, 2026 - Mitrade**
+`28 Dec 09:05 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_xauusd
 
-$3,600 cracks as Gold sellers return in the final week of 2026 FXStreet
+Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 28, 2026 Mitrade
 
 **Gold Price Forecast: XAU/USD Opens Year-End Trading Under Bearish Pressure - www.tmgm.com**
 `28 Dec 08:08 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_xauusd · **tareekh khud check karein** · **2 feeds mein**
@@ -202,6 +294,11 @@ Plummeting price forces margin calls on millions of borrowers and adds to consum
 `28 Dec 07:35 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_xauusd
 
 Gold Price Falls as Fed Hikes Expected, XAU/USD Near 3616 KuCoin
+
+**Gold forecast: XAU/USD steadies as the dollar loses some momentum - www.stonex.com**
+`28 Dec 07:14 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_xauusd · **tareekh khud check karein**
+
+Gold forecast: XAU/USD steadies as the dollar loses some momentum www.stonex.com
 
 **Gold slips as Fed rate-hike bets dampen appeal - The Economic Times**
 `28 Dec 07:11 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **2 feeds mein**
@@ -239,6 +336,94 @@ Gold weakens as US inflation keeps rate hikes in play Bangkok Post
 
 ### USD
 
+**Dallas Fed Manufacturing Index Turns Negative in December, Signaling Cooling in Texas Factory Activity**
+`28 Dec 21:28 PKT` · instaforex
+
+The Dallas Fed Manufacturing Business Index for the United States slipped into negative territory in December 2026, indicating a contraction in Texas factory activity after a month of growth. The index fell to -1.9 in December from 6.8 in November 2026, underscoring a notable shift in sentiment among manufacturers in the region.
+
+**Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln**
+`28 Dec 21:16 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**US attack on Cuba pressures world stocks, lifts dollar**
+`28 Dec 21:06 PKT` · pehli baar dekhi `28 Dec 21:28` · investing_news
+
+**S&P 500 Forecast: AI Earnings Fuel Recovery Despite High Yields**
+`28 Dec 20:40 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
+
+Strong AI earnings support the S&P 500's 2027 outlook, but high bond yields could limit the next rally.
+
+**Dallas Fed December manufacturing business index -1.9 vs +6.8 prior**
+`28 Dec 20:37 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+Prior was +6.8 General business activity -1.9 vs +5.0 expected Prior was +6.8 Production 20.2 vs 4.4 prior New orders 5.1 vs -1.0 prior Shipments 16.2 vs 11.7 prior Employment 8.0 vs 11.6 prior Hours worked 10.9 vs 15.2 prior Prices paid 45.8 vs 41.7 prior Prices received 25.7 vs 29.4 prior Wages and benefits 22.8 vs 24.3 prior Company outlook 2.7 vs 3.3 prior Outlook uncertainty 18.0 vs 17.4 prior Six months ahead: General business activity 23.9 vs 30.3 prior Company outlook 21.6 vs 32.0 prior ...
+
+**Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)**
+`28 Dec 20:31 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Fed's Inflation Dilemma: Economics vs. Politics - Palisadian-Post**
+`28 Dec 20:20 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Fed's Inflation Dilemma: Economics vs. Politics Palisadian-Post
+
+**Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook. - MarketWatch**
+`28 Dec 20:01 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **2 feeds mein**
+
+Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook. MarketWatch
+  - `28 Dec 20:01` *mw_topstories* — Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook.
+
+**Trump Calls Fed America's 'Biggest Enemy' After 4.25% Hike - FinanceFeeds**
+`28 Dec 19:53 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **4 feeds mein**
+
+Trump Calls Fed America's 'Biggest Enemy' After 4.25% Hike FinanceFeeds
+  - `28 Dec 09:54` *gnews_fed* — Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom - Startup Fortune
+  - `28 Dec 07:55` *gnews_fed* — Trump Blasts Fed as 'America's Biggest Enemy,' Calls for World's Lowest Rates - BigGo Finance
+  - `28 Dec 04:32` *gnews_fed* — Trump calls the Fed America's 'biggest and most dangerous enemy' - TradingView
+
+**FOMC meeting schedule 2027: All Fed decision dates - Equiti Global**
+`28 Dec 19:49 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+FOMC meeting schedule 2027: All Fed decision dates Equiti Global
+
+**Fed minutes dominate holiday-shortened week - Bedford Gazette**
+`28 Dec 19:09 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **4 feeds mein**
+
+Fed minutes dominate holiday-shortened week Bedford Gazette
+  - `28 Dec 15:00` *gnews_fed* — Fed minutes dominate holiday-shortened wee - Bedford Gazette
+  - `28 Dec 09:45` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - GreenevilleSun.com
+  - `28 Dec 09:45` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - GreenevilleSun.com
+
+**Short Week Will Offer Insight Into Fed Moves as Trump Makes Limited Strike on Cuba | National News | U.S. News - U.S. News & World Report**
+`28 Dec 19:06 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Short Week Will Offer Insight Into Fed Moves as Trump Makes Limited Strike on Cuba | National News | U.S. News U.S. News & World Report
+
+**Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23**
+`28 Dec 18:59 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump Escalates Attacks On Fed, Calls It Nation's 'Most Dangerous Enemy' - CU Today**
+`28 Dec 18:56 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **2 feeds mein**
+
+Trump Escalates Attacks On Fed, Calls It Nation's 'Most Dangerous Enemy' CU Today
+  - `28 Dec 05:55` *gnews_fed* — Trump: Fed Is America's 'Most Dangerous Enemy' - Newsmax
+
+**US Goods Trade Deficit Widens to USD 162.7B as Capital Goods Imports Surge**
+`28 Dec 18:37 PKT` · pehli baar dekhi `28 Dec 21:28` · actionforex
+
+US goods trade deficit widened from a revised USD 149.7B to USD 162.7B in November, substantially exceeding expectations of USD 145.7B. According to advance data from the Census Bureau, exports fell 3.0% mom to USD 210.9B, while imports rose 1.8% mom to USD 373.6B. Capital goods accounted for more than half of the deterioration in [&#8230;] The post US Goods Trade Deficit Widens to USD 162.7B as Capital Goods Imports Surge appeared first on ActionForex.
+
+**US advanced good trade balance -162.7B vs -147.2B estimate**
+`28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+The US advanced goods trade balance balloons to -162.7B vs estimate of -147.20B. Advance goods trade deficit: $162.7 billion vs $149.7 billion last month. Goods exports: $210.9 billion, down $6.6 billion or 3.0%. Goods imports: $373.6 billion, up $6.5 billion or 1.8%. In other data: Wholesale inventories MoM: +0.2%. Prior revised to +1.1% from +1.0%. Wholesale inventories YoY: +8.5%. Retail inventories MoM: -0.1%. Prior revised to +0.7% from +0.8%. Retail inventories YoY: +4.6%.
+
+**Wholesale inventories rise less than expected, signaling potential USD strength**
+`28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · investing_econ_data
+
+**Stocks dip on chip worries; US attack on Cuba boosts dollar - Kitco**
+`28 Dec 18:28 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
+
+Stocks dip on chip worries; US attack on Cuba boosts dollar Kitco
+
 **Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes**
 `28 Dec 18:25 PKT` · pehli baar dekhi `28 Dec 18:33` · investing_news
 
@@ -252,15 +437,21 @@ Treasury yields fell amid risk-off sentiment and high demand for safe-haven asse
 
 Trump strikes Cuba, but says Warsh's Fed threatens US more than Russia, China Fortune
 
+**FOMC Minutes 30 December 2026: A January Fed Hike? - Admirals**
+`28 Dec 17:38 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+FOMC Minutes 30 December 2026: A January Fed Hike? Admirals
+
 **US Strike on Cuba Sends Dollar Higher, Equity Futures Lower**
 `28 Dec 16:26 PKT` · pehli baar dekhi `28 Dec 18:33` · bloomberg_markets
 
 The dollar rose after the US launched a "precision" strike on Cuba.
 
 **Economists raise 2027 inflation, interest rate fears ahead of New Year - AOL.com**
-`28 Dec 16:25 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
+`28 Dec 16:25 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed · **2 feeds mein**
 
 Economists raise 2027 inflation, interest rate fears ahead of New Year AOL.com
+  - `28 Dec 15:49` *gnews_fed* — Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year - Newsweek
 
 **AM Markets Need to Know: Trump targets Fed, Cuba strike, and more - TradingView**
 `28 Dec 16:15 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
@@ -281,13 +472,6 @@ Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts Briefs Finance
 `28 Dec 15:54 PKT` · pehli baar dekhi `28 Dec 18:33` · bloomberg_markets
 
 Emerging-market assets fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China's access to AI chips become law, reviving trade tensions.
-
-**Fed minutes dominate holiday-shortened wee - Bedford Gazette**
-`28 Dec 15:00 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed · **3 feeds mein**
-
-Fed minutes dominate holiday-shortened wee Bedford Gazette
-  - `28 Dec 09:45` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - GreenevilleSun.com
-  - `28 Dec 09:45` *gnews_fed* — Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - GreenevilleSun.com
 
 **Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front. - The Globe and Mail**
 `28 Dec 14:27 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed · **3 feeds mein**
@@ -315,6 +499,11 @@ Dow Jones futures slide on Cuba strikes, chip curbs, and Fed caution FXStreet
 `28 Dec 13:02 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
 
 Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO TradingView
+
+**Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates - Anadolu Ajansı**
+`28 Dec 13:02 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates Anadolu Ajansı
 
 **Fed's Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027 - Pasadena Now**
 `28 Dec 13:00 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
@@ -368,13 +557,6 @@ FOMC caution and US-China chip tensions lift United States Dollar Index www.tmgm
 United States Dollar Index rises on FOMC caution, US-China chip tensions FXStreet
   - `28 Dec 10:42` *gnews_fed* — United States Dollar Index gains as FOMC caution and US-China chip tensions lend support - www.tmgm.com
 
-**Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom - Startup Fortune**
-`28 Dec 09:54 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **3 feeds mein**
-
-Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom Startup Fortune
-  - `28 Dec 05:55` *gnews_fed* — Trump: Fed Is America's 'Most Dangerous Enemy' - Newsmax
-  - `28 Dec 04:32` *gnews_fed* — Trump calls the Fed America's 'biggest and most dangerous enemy' - TradingView
-
 **Morning briefing: The US treasury yields have dipped - FXStreet**
 `28 Dec 09:37 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
 
@@ -395,26 +577,23 @@ Why Is Trump Calling the Fed America's Biggest Enemy? Interest Rates Are the Fig
 
 British Pound stays pressured as US Dollar gains on Fed caution, US-China tensions FXStreet
 
-**Trump Blasts Fed as 'America's Biggest Enemy,' Calls for World's Lowest Rates - BigGo Finance**
-`28 Dec 07:55 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
-
-Trump Blasts Fed as 'America's Biggest Enemy,' Calls for World's Lowest Rates BigGo Finance
-
 **S&P 500 jumps 7.90% from low as chip bill and Fed minutes loom - scanx.trade**
 `28 Dec 07:17 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
 
 S&P 500 jumps 7.90% from low as chip bill and Fed minutes loom scanx.trade
 
 **Ringgit opens marginally higher vs US Dollar ahead of FOMC minutes - The Sun Malaysia**
-`28 Dec 06:36 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
+`28 Dec 06:36 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **2 feeds mein**
 
 Ringgit opens marginally higher vs US Dollar ahead of FOMC minutes The Sun Malaysia
+  - `28 Dec 06:29` *gnews_fed* — Ringgit opens marginally higher vs US Dollar ahead of FOMC minutes - Newswav
 
 **Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters**
-`28 Dec 06:28 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **3 feeds mein**
+`28 Dec 06:28 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **4 feeds mein**
 
 Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters
   - `28 Dec 06:28` *gnews_fed* — Investors eye Fed minutes to close out volatile US stocks year - The Lufkin Daily News
+  - `28 Dec 06:28` *gnews_fed* — Investors eye Fed minutes to close out volatile US stocks year - Tacoma News Tribune
   - `28 Dec 06:30` *investing_news* — Investors eye Fed minutes to close out volatile US stocks year
 
 **The Weekly Bottom Line: The Fed's New Year's Resolution – Taming Inflation**
@@ -444,6 +623,22 @@ U.S. Dollar Index Today – Dec. 27, 2026, 7 PM ET STL.News
 S'pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes The Straits Times
 
 ### EUR
+
+**EURUSD tests the floor. Can buyers hold 1.06626?**
+`28 Dec 19:21 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+The EURUSD continues to trade with a negative technical bias, but there is a floor that is giving the buyers something to lean against. The price has been moving lower since the November 25 consolidation high near 1.09907 (it was an area of consolidation), and the subsequent rebounds have generally found willing sellers at progressively lower levels. More recently, however, the price action has been defined by two very identifiable levels. On the downside is the floor at 1.06626.
+
+**Euro struggles near 21-month lows ahead of year-end - FXStreet**
+`28 Dec 19:12 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+Euro struggles near 21-month lows ahead of year-end FXStreet
+
+**US Dollar drives the Euro toward its worst year since 2015, and 1.0663 is next - FXStreet**
+`28 Dec 18:30 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet · **2 feeds mein**
+
+US Dollar drives the Euro toward its worst year since 2015, and 1.0663 is next FXStreet
+  - `28 Dec 08:22` *gnews_centralbanks* — Euro on course for worst year since 2015 as dollar strengthens - China Labour Bulletin
 
 **EUR/USD and USD/JPY spreads are about four times wider at 5 PM ET year end is usually no worse - FXStreet**
 `28 Dec 17:53 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet
@@ -547,10 +742,9 @@ Euro ends the year under pressure from new geopolitical risk Курс Украї
 1.0663: EUR/USD could enter a fresh downside leg below this level FXStreet
 
 **Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens - Firstpost**
-`28 Dec 09:58 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **2 feeds mein**
+`28 Dec 09:58 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
 
 Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens Firstpost
-  - `28 Dec 08:22` *gnews_centralbanks* — Euro on course for worst year since 2015 as dollar strengthens - China Labour Bulletin
 
 **Euro on course for worst year in a decade, trades below S$1.39 - 联合早报**
 `28 Dec 08:35 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_centralbanks
@@ -593,6 +787,11 @@ Euro moves little as Fed outlook, chip tensions weigh on sentiment FXStreet
 
 ### GBP
 
+**British Pound slides as US strikes on Cuba fuel USD demand - FXStreet**
+`28 Dec 21:10 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+British Pound slides as US strikes on Cuba fuel USD demand FXStreet
+
 **GBP/USD Daily Outlook**
 `28 Dec 12:41 PKT` · pehli baar dekhi `28 Dec 14:57` · actionforex
 
@@ -623,6 +822,21 @@ Six days in 2027 could transform the Bank of England The Telegraph
 
 ### JPY
 
+**Weak yen complicates Japan's inflation fight despite 31-year-high rates: Are more BoJ hikes coming? - Livemint**
+`28 Dec 20:31 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_centralbanks
+
+Weak yen complicates Japan's inflation fight despite 31-year-high rates: Are more BoJ hikes coming? Livemint
+
+**USD/JPY testing wedge line [Video] - FXStreet**
+`28 Dec 20:21 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+USD/JPY testing wedge line [Video] FXStreet
+
+**Japanese Yen underperforms amid wide interest rate differentials - FXStreet**
+`28 Dec 19:56 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+Japanese Yen underperforms amid wide interest rate differentials FXStreet
+
 **Dollar strengthens amid shaky sentiment, yen on intervention watch - Kitco**
 `28 Dec 18:23 PKT` · pehli baar dekhi `28 Dec 18:33` · kitco_general
 
@@ -642,6 +856,12 @@ USD/JPY is continuing to push higher again today, with the currency pair climbin
 `28 Dec 15:49 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet
 
 Japanese Yen dives to fresh lows near 163.00 and boosts intervention risks FXStreet
+
+**Bank of Japan Summary Shows Unease Over Weak Yen and Further Rate Hikes - StockInvest.us**
+`28 Dec 15:22 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_centralbanks · **2 feeds mein**
+
+Bank of Japan Summary Shows Unease Over Weak Yen and Further Rate Hikes StockInvest.us
+  - `28 Dec 05:55` *gnews_centralbanks* — Bank of Japan Divided on Further Rate Hike as Weak Yen Fears Clash With Wait-and-See Stance on Consumption - BigGo Finance
 
 **Dollar tops ¥162 as Bank of Japan weighs rate rises and intervention risk mounts - VT Markets**
 `28 Dec 14:47 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_centralbanks
@@ -715,13 +935,13 @@ USD/JPY Price Forecast: Rally extends to near 162.50 as Yen underperforms FXStre
 Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.
 
 **Euro set for worst year since 2015; yen on intervention watch - CNBC**
-`28 Dec 10:55 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed · **5 feeds mein**
+`28 Dec 10:55 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed · **6 feeds mein**
 
 Euro set for worst year since 2015; yen on intervention watch CNBC
+  - `28 Dec 07:30` *gnews_centralbanks* — Euro set for worst year since 2015, yen on intervention watch - Free Malaysia Today
   - `28 Dec 07:22` *gnews_centralbanks* — Euro Set for Worst Annual Performance Since 2015 as Yen Nears Japan's Intervention Threshold - TradingView
   - `28 Dec 07:16` *gnews_centralbanks* — Euro set for worst year since 2015; yen on intervention watch - The Economic Times
-  - `28 Dec 07:05` *gnews_centralbanks* — Euro set for worst year since 2015; yen on intervention watch - The Edge Malaysia
-  - ... aur 1 jagah yahi khabar
+  - ... aur 2 jagah yahi khabar
 
 **Bank of Japan Meeting Minutes Reveal: Multiple Board Members Warn Yen Weakness Fuels Inflation, Risk of Delaying Rate Hike Is Significant - BigGo Finance**
 `28 Dec 10:35 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_centralbanks
@@ -846,11 +1066,6 @@ The yen consolidated against the dollar in early trade but may be weighed by a w
 `28 Dec 06:05 PKT` · pehli baar dekhi `28 Dec 07:13` · gnews_centralbanks
 
 Main Opinions from the Bank of Japan's December Meeting: Continued Rate-Hike Arguments Coexist with Weak-Yen Warnings; Policy Rate Raised to 1.5% BigGo Finance
-
-**Bank of Japan Divided on Further Rate Hike as Weak Yen Fears Clash With Wait-and-See Stance on Consumption - BigGo Finance**
-`28 Dec 05:55 PKT` · pehli baar dekhi `28 Dec 07:13` · gnews_centralbanks
-
-Bank of Japan Divided on Further Rate Hike as Weak Yen Fears Clash With Wait-and-See Stance on Consumption BigGo Finance
 
 **Bank of Japan discussed weak yen's inflation impact - UA.NEWS**
 `28 Dec 05:41 PKT` · pehli baar dekhi `28 Dec 07:13` · gnews_centralbanks · **2 feeds mein**
@@ -987,6 +1202,11 @@ Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pus
 
 ### CHF
 
+**Trump Calls the Fed the "Most Dangerous Enemy" on 27 December 2026 and Points to the SNB's Zero Rate - Admirals**
+`28 Dec 18:57 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Trump Calls the Fed the "Most Dangerous Enemy" on 27 December 2026 and Points to the SNB's Zero Rate Admirals
+
 **Donald Trump singles out Switzerland once again in an attack on the Fed's key interest rates - Le Temps**
 `28 Dec 14:17 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
 
@@ -1082,6 +1302,36 @@ New Zealand Dollar declines on US-China tensions, economic outlook concerns FXSt
 
 ### OIL
 
+**Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass**
+`28 Dec 21:00 PKT` · pehli baar dekhi `28 Dec 21:28` · oilprice
+
+Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law without signing it.
+
+**Photos show Cuba's "somewhat crude" drone arsenal**
+`28 Dec 20:42 PKT` · pehli baar dekhi `28 Dec 21:28` · axios
+
+Images of Cuban weaponry shared Monday by U.S. officials show a handful of small drones equipped with what appear to be commercially available GPS modules and cameras. Why it matters: Little is publicly known about the island's drone program, which Axios previously reported was propped up by Iran and Russia.
+
+**U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982**
+`28 Dec 20:30 PKT` · pehli baar dekhi `28 Dec 21:28` · oilprice
+
+The U.S. has drained its emergency oil reserve to the lowest level in more than four decades, and the companies that borrowed the crude may not have to return most of it until 2028 or later. The Strategic Petroleum Reserve (SPR) held 255.7 million barrels as of December 25, according to the Department of Energy, the lowest in weekly records dating back to 1982. It has lost 38% of its crude since the end of February, when the Iran war began.
+
+**4 Middle East conflicts show how oil prices have reacted to war - qz.com**
+`28 Dec 19:53 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_geopolitics
+
+4 Middle East conflicts show how oil prices have reacted to war qz.com
+
+**How months of oil blockades, rhetoric preceded the US strikes on Cuba**
+`28 Dec 19:33 PKT` · pehli baar dekhi `28 Dec 21:28` · aljazeera
+
+Trump warned Cuba repeatedly in 2026, calling it a &#039;failed state&#039; and hinting at military action throughout the year.
+
+**Asia Bargains for Better Term Oil Supply Deals for 2027**
+`28 Dec 19:00 PKT` · pehli baar dekhi `28 Dec 21:28` · oilprice
+
+Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told Bloomberg on Monday.
+
 **US Crude Exports Fall to 3.961M Bpd as WTI Holds Near $81**
 `28 Dec 18:25 PKT` · pehli baar dekhi `28 Dec 18:33` · fxempire_forecasts
 
@@ -1089,6 +1339,13 @@ WTI holds near $81 as US crude exports decline and holiday liquidity limits pric
 
 **Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.**
 `28 Dec 18:06 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
+**Brent falls to $90.67 as US-Iran talks loom - grafa.com**
+`28 Dec 17:46 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_geopolitics · **3 feeds mein**
+
+Brent falls to $90.67 as US-Iran talks loom grafa.com
+  - `28 Dec 12:58` *gnews_geopolitics* — Brent falls to $90.67 as US-Iran talks loom - grafa.com
+  - `28 Dec 11:41` *gnews_geopolitics* — Brent Crude Oil Slips to $90.67 as Prospects of US–Iran Talks Ease Supply Concerns - Investors King
 
 **Oil Rises After U.S. Strike on Cuba**
 `28 Dec 17:00 PKT` · pehli baar dekhi `28 Dec 18:33` · wsj_world
@@ -1100,11 +1357,13 @@ Reports of the U.S. attack against Cuba sent oil benchmarks higher before paring
 
 Iran reports two oil tankers hit mines in Strait of Hormuz AzerNews
 
-**Oil futures stabilise after spike from US strike on Cuba - Reuters**
-`28 Dec 16:21 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_geopolitics · **2 feeds mein**
+**Oil futures stabilise after spike from US strike on Cuba - KLSE Screener**
+`28 Dec 16:39 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_geopolitics · **4 feeds mein**
 
-Oil futures stabilise after spike from US strike on Cuba Reuters
+Oil futures stabilise after spike from US strike on Cuba KLSE Screener
+  - `28 Dec 16:21` *gnews_geopolitics* — Oil futures stabilise after spike from US strike on Cuba - Reuters
   - `28 Dec 12:41` *gnews_geopolitics* — Oil Futures Stabilise as Cuba Strike Fuels Geopolitical Risks - Global Banking & Finance Review
+  - `28 Dec 12:39` *gnews_geopolitics* — Oil futures stabilise after spike from US strike on Cuba - 95.7 KELO-FM
 
 **Trump Attacks Cuba After Nearly a Year of Oil Blockade**
 `28 Dec 15:31 PKT` · pehli baar dekhi `28 Dec 18:33` · oilprice
@@ -1154,11 +1413,10 @@ Iraq has changed its oil marketing approach to get its oil to buyers, adopting a
 **Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met**
 `28 Dec 13:43 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
-**Brent falls to $90.67 as US-Iran talks loom - grafa.com**
-`28 Dec 12:58 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics · **2 feeds mein**
+**Oil Holds Near $90 as U.S. Floats Direct Talks With Iran - Dosya Haber**
+`28 Dec 13:17 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_geopolitics
 
-Brent falls to $90.67 as US-Iran talks loom grafa.com
-  - `28 Dec 11:41` *gnews_geopolitics* — Brent Crude Oil Slips to $90.67 as Prospects of US–Iran Talks Ease Supply Concerns - Investors King
+Oil Holds Near $90 as U.S. Floats Direct Talks With Iran Dosya Haber
 
 **Iran's Masjed Soleyman oil company saves $145,000 through equipment upgrades - Trend News Agency**
 `28 Dec 12:57 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics
@@ -1206,9 +1464,10 @@ US-Iran talks initiative sends global oil prices lower Bangladesh Post
 Natural gas and oil forecast: Brent holds the $87.51 pivot as Kpler sees Iran's blockade lasting, WTI eyes $82.92 and natural gas breaks below $3.35.
 
 **Oil Prices Hold Steady as US Pushes for Direct Talks With Iran**
-`28 Dec 10:55 PKT` · pehli baar dekhi `28 Dec 14:57` · oilprice
+`28 Dec 10:55 PKT` · pehli baar dekhi `28 Dec 14:57` · oilprice · **2 feeds mein**
 
 Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Intermediate was changing hands for $81.05 per barrel, up 0.15%, with both benchmarks on track for substantial annual gains.
+  - `28 Dec 10:55` *gnews_geopolitics* — Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Crude Oil Prices Today | OilPrice.com
 
 **Brent falls to $90.25 as traders weigh prospect of US–Iran talks - Goa Chronicle**
 `28 Dec 10:38 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics
@@ -1287,6 +1546,24 @@ Iran's plan to sell oil to its own people may barely dent revenue losses Iran In
 
 ### CRYPTO
 
+**Fed Rate Decisions and Their Impact on Bitcoin and Crypto⁠ - FinanceFeeds**
+`28 Dec 21:12 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Fed Rate Decisions and Their Impact on Bitcoin and Crypto⁠ FinanceFeeds
+
+**Crypto Fear and Greed Index: 13/100 = Extreme Fear**
+`28 Dec 20:23 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers**
+`28 Dec 19:28 PKT` · pehli baar dekhi `28 Dec 21:28` · bloomberg_markets
+
+On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law. - Coinbase (COIN) is falling amid other crypto stocks dip after hackers attacked Coinbase.
+
+**Bitcoin Price Prediction: BTC Could Resume Its Downtrend to $40K as Mt. Gox Transfers Billions**
+`28 Dec 18:58 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
+
+Bitcoin risks sliding toward $40,000 as Mt.Gox may have transferred $1.7 billion worth of BTC to creditors.
+
 **Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News**
 `28 Dec 18:27 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
 
@@ -1331,6 +1608,40 @@ Asian stocks were poised for a subdued start to the holiday-shortened week as in
 
 ### RISK
 
+**Trump calls the Fed America's 'biggest and most dangerous enemy' over China and Russia as he demands lower rates - New York Post**
+`28 Dec 20:39 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Trump calls the Fed America's 'biggest and most dangerous enemy' over China and Russia as he demands lower rates New York Post
+
+**Trump: Haven't seen activity at Iran's Pickaxe Mountain**
+`28 Dec 20:30 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Iran Rejects U.S. Move for Direct Negotiations Over War**
+`28 Dec 20:21 PKT` · pehli baar dekhi `28 Dec 21:28` · wsj_world
+
+New letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break monthslong deadlock.
+
+**Trump: Strikes were a complete success on Cuba**
+`28 Dec 20:05 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+Trump speaking on the Cuba strike: Strikes were a complete success Cuba was a direct threat to the homeland Operation destroyed all targeted buildings Military objective has been accomplished Don't think more action would be necessary If Cuba retaliates, they will be met with force like they've never seen Rubio outlined the US vision for future to Cuban leaders Cuba has been buildin a weapons program that was unbelievable sophisticated.
+
+**Trump: We're not fighting now with Iran, we're just waiting around to see.**
+`28 Dec 20:00 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: Iran is in final period.**
+`28 Dec 20:00 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump says there "could be more" strikes against Cuba**
+`28 Dec 19:35 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
+
+The FIFA Peace Prize winner says he could attack Cuba again. So far, the US has characterized the strikes as a one-off and a report even says that Cuba's leadership was warned in advance. S&P 500 futures are down 0.5% just after the open and eyes are on Cuba to see if we get any retaliation or the US to see if we get further escalation. European leaders and the others are making the usual calls for retraint and negotiation.
+
+**'No joy': Russia steps up attacks on Ukrainians, economy**
+`28 Dec 19:25 PKT` · pehli baar dekhi `28 Dec 21:28` · aljazeera
+
+In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.
+
 **Cuba denounces U.S. strikes as "completely unjustified"**
 `28 Dec 17:54 PKT` · pehli baar dekhi `28 Dec 18:33` · axios
 
@@ -1369,13 +1680,13 @@ Yemen&#039;s purchasing power collapses as war and economic challenges push basi
 Copper prices approach key support as supply concerns compete with US tariff uncertainty and a strong dollar ahead of 2027.
 
 **Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com**
-`28 Dec 14:23 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **16 feeds mein**
+`28 Dec 14:23 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed · **17 feeds mein**
 
 Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia Euronews.com
   - `28 Dec 13:33` *gnews_fed* — Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia - Türkiye Today
   - `28 Dec 13:26` *gnews_fed* — "Not China, Russia": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.com
   - `28 Dec 13:26` *gnews_fed* — "Not China, Russia": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.co.uk
-  - ... aur 12 jagah yahi khabar
+  - ... aur 13 jagah yahi khabar
 
 **Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree**
 `28 Dec 14:10 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
@@ -1439,14 +1750,79 @@ The explosions come a day after Israeli forces assassinated a Hezbollah commande
 
 Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.
 
-### BINA TAG (171)
+### BINA TAG (236)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `28 Dec 21:28` **instaforex** — US Retail Inventories ex-Autos Turn Negative in November, Hinting at Softer Year-End Stocking
+- `28 Dec 21:19` **gnews_fed** — Trump Calls Federal Reserve US Enemy in Rate Dispute - Peradaban.id
+- `28 Dec 21:13` **bloomberg_markets** — Gauging the Threat of Cuba's Military Capabilities
+- `28 Dec 21:12` **investing_news** — Factbox-Key mineral exports from Cuba
+- `28 Dec 21:09` **financialjuice** — WATCH LIVE: Trump at signing ceremony
+- `28 Dec 21:06` **aljazeera** — Did Cuba's missiles, drones really pose a threat to the US?
+- `28 Dec 21:02` **gnews_fed** — Texas factory output index jumps to 20.2 as business gauge turns negative - MLQ.ai
+- `28 Dec 21:00` **kitco_general** — Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Kitco
+- `28 Dec 21:00` **gnews_fed** — What Federal Reserve Data Says About Who Holds America's Wealth - AOL.com
+- `28 Dec 20:52` **bloomberg_markets** — Trump Calls Cuba Strike A Success, Warns Against Retaliation
+- `28 Dec 20:40` **financialjuice** — Trump ends news conference on Cuba
+- `28 Dec 20:35` **financialjuice** — Trump on Cuba: Phase one starts now, but it's not the end
+- `28 Dec 20:34` **aljazeera** — From Roosevelt to Trump, what's behind the US' anti-Cuba policy?
+- `28 Dec 20:29` **bloomberg_markets** — Trump Has 'Obligation' to Strike Cuba Over Weapons, Rubio Says
+- `28 Dec 20:23` **financialjuice** — Trump: Strategically we didn't have to 'go all the way'.
+- `28 Dec 20:23` **financialjuice** — Trump on Cuba: We may go 'all the way'
+- `28 Dec 20:22` **financialjuice** — Fear and Greed Index: 51/100 = Neutral
+- `28 Dec 20:22` **aljazeera** — US launches strike on Cuba: What we know
+- `28 Dec 20:22` **axios** — Trump cites Cuba's weapons development in defending U.S. strikes
+- `28 Dec 20:20` **financialjuice** — Trump on Cuba: Can't be confident we got every last drone.
+- `28 Dec 20:18` **investing_econ_data** — US goods trade deficit hits a record on AI-led imports surge
+- `28 Dec 20:18` **financialjuice** — Trump: If Cuba doesn't satisfy us, we're not finished
+- `28 Dec 20:13` **gnews_fxstreet** — Trump says US struck Cuba, warns Havana against retaliation - FXStreet
+- `28 Dec 20:11` **financialjuice** — Top US General Caine: US assets remain overhead, ready to respond.
+- `28 Dec 20:11` **financialjuice** — Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.
+- `28 Dec 20:09` **financialjuice** — Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.
+- `28 Dec 20:08` **financialjuice** — US General Caine: At 1:57 AM ET, the US conducted strikes.
+- `28 Dec 20:04` **aljazeera** — Indian students detained during protest against US strike on Cuba
+- `28 Dec 19:59` **financialjuice** — Trump on Cuba: Willing to talk to them for a short while.
+- `28 Dec 19:59` **financialjuice** — Trump: Patience with Cuba is not unlimited.
+- `28 Dec 19:58` **financialjuice** — Trump: Rubio outlined our vision for a new, free future for Cuba.
+- `28 Dec 19:57` **financialjuice** — Trump on Cuba: Don't think more action would be necessary
+- `28 Dec 19:57` **financialjuice** — Trump: We're ready to go if force is necessary
+- `28 Dec 19:57` **financialjuice** — Trump to Cuba: Would be foolish to retaliate.
+- `28 Dec 19:54` **financialjuice** — Trump: Shipping lane near Cuba is a powerful one.
+- `28 Dec 19:54` **financialjuice** — Trump: Will find out where Cuba got its torpedoes from.
+- `28 Dec 19:54` **financialjuice** — Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.
+- `28 Dec 19:54` **wsj_world** — What We Know About the U.S. Strike on Cuba
+- `28 Dec 19:53` **financialjuice** — Trump: The evolving nature of warfare created a deadly threat to the US.
+- `28 Dec 19:51` **financialjuice** — Trump: Cuba allowed its territory to be used as a spy base.
+- `28 Dec 19:51` **financialjuice** — Trump: The Cuban regime provided a foothold for our adversaries.
+- `28 Dec 19:50` **financialjuice** — Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.
+- `28 Dec 19:45` **aljazeera** — Cubans in Miami celebrate US strikes on Cuba
+- `28 Dec 19:44` **gnews_fed** — Trump condemns the Federal Reserve as the United States' 'most dangerous enemy' - MS NOW
+- `28 Dec 19:44` **fxempire_forecasts** — Nasdaq 100: Cuba Strikes Pressure Futures as Tech Stocks Face Resistance
+- `28 Dec 19:39` **kitco_general** — US strikes on Cuba: What we know so far - Kitco
+- `28 Dec 19:36` **kitco_general** — Trump's Cuba strikes defy voters' midterm rebuke - Kitco
+- `28 Dec 19:34` **financialjuice** — Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked
+- `28 Dec 19:30` **financialjuice** — MOO Imbalance
+- `28 Dec 19:29` **financialjuice** — Trump: There could be more US strikes against Cuba - NBC News.
+- `28 Dec 19:28` **wsj_markets** — U.S. Natural Gas Futures Fall on Warmer Weather Forecasts
+- `28 Dec 19:16` **kitco_general** — Cuba live: Trump says US has struck military targets in Havana - Kitco
+- `28 Dec 19:14` **financialjuice** — Trump asked about more attacks in Cuba: We'll see' - NBC.
+- `28 Dec 19:13` **financialjuice** — Trump: Some Congress leaders were contacted before strikes - NBC.
+- `28 Dec 19:11` **financialjuice** — Trump tells NBC nobody was shot in strikes against Cuba.
+- `28 Dec 19:08` **financialjuice** — Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.
+- `28 Dec 19:05` **gnews_fed** — What's up? The price of electronics! - Federal Reserve Bank of St. Louis
+- `28 Dec 19:02` **financialjuice** — US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite
+- `28 Dec 19:01` **financialjuice** — Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.
+- `28 Dec 18:59` **bloomberg_markets** — Miami's Little Havana Reacts to US Strikes on Cuba
+- `28 Dec 18:48` **financialjuice** — US removes Changxin Memory Technologies from China 1260H list.
+- `28 Dec 18:40` **gnews_fed** — How Pierre Jay Shaped the Federal Reserve From Rye - MyRye.com
+- `28 Dec 18:36` **kitco_general** — Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors - Kitco
 - `28 Dec 18:33` **instaforex** — US Wholesale Inventory Growth Cools Sharply in November
 - `28 Dec 18:33` **instaforex** — U.S. Goods Trade Deficit Widens to $162.7 Billion in November 2026
 - `28 Dec 18:33` **instaforex** — Brazil Bank Lending Growth Doubles in November, Signaling Firmer Credit Demand
 - `28 Dec 18:33` **instaforex** — India's Manufacturing Growth Cools Sharply in November, Slowing to 2.8% MoM
+- `28 Dec 18:32` **bloomberg_economics** — US Merchandise-Trade Deficit Unexpectedly Widens to Record
+- `28 Dec 18:32` **gnews_eia_crude** — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
 - `28 Dec 18:30` **financialjuice** — US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)
 - `28 Dec 18:30` **financialjuice** — US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)
 - `28 Dec 18:30` **financialjuice** — US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)
@@ -1617,11 +1993,11 @@ Oil fell as the US-Iran war entered its 11th month, with President Donald Trump 
 
 ---
 
-## Shor — 134 khabrein hatai gayin
+## Shor — 189 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
 
-aljazeera (27), gnews_fxstreet (16), bloomberg_markets (13), investing_news (12), gnews_fed (10), mw_topstories (8), cointelegraph (8), gnews_geopolitics (7), instaforex (6), gnews_xauusd (5), wsj_world (4), wsj_markets (4), axios (3), gnews_eia_crude (2), oilprice (2), kitco_general (2), bbc_business (1), gnews_centralbanks (1), bloomberg_economics (1), fxempire_forecasts (1), investing_econ_data (1)
+aljazeera (34), gnews_geopolitics (23), investing_news (18), gnews_fxstreet (17), bloomberg_markets (16), gnews_fed (13), mw_topstories (12), cointelegraph (10), gnews_xauusd (9), instaforex (6), wsj_world (5), gnews_eia_crude (4), axios (4), wsj_markets (4), oilprice (3), fxempire_forecasts (3), kitco_general (3), bbc_business (1), gnews_centralbanks (1), bloomberg_economics (1), investing_econ_data (1), mining_com (1)
 
 ---
 
@@ -1631,69 +2007,63 @@ aljazeera (27), gnews_fxstreet (16), bloomberg_markets (13), investing_news (12)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 15 | 3 | 12 | 10 | 0.0 |
-| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.2 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.7 |
-| instaforex | OK | 25 | 22 | 6 | 16 | 3 | -0.2 |
-| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.8 |
-| financialjuice | OK | 100 | 100 | 28 | 72 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 18 | 10 | 8 | 2 | 0.0 |
-| bloomberg_economics | OK | 8 | 7 | 3 | 4 | 1 | 0.0 |
-| fxempire_forecasts | OK | 20 | 12 | 4 | 8 | 8 | 0.0 |
-| axios | OK | 100 | 7 | 6 | 1 | 93 | 0.0 |
-| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.5 |
-| ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.5 |
-| usagold | OK | 10 | 0 | 0 | 0 | 10 | 2.9 |
-| goldsilver | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
-| treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 3.9 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 4.9 |
-| ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.4 |
-| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.4 |
-| investing_forex | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| investing_econ_data | OK | 10 | 5 | 1 | 4 | 5 | 0.1 |
-| investinglive_cb | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
-| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 3.8 |
-| cme_metals_video | STALE | 10 | 0 | 0 | 0 | 10 | 3.9 |
-| cme_fx_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.6 |
-| cme_rates_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.8 |
-| cme_energy_video | STALE | 10 | 0 | 0 | 0 | 10 | 4.8 |
-| cme_daily_commentary | STALE | 10 | 0 | 0 | 0 | 10 | 3.8 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.8 |
-| kitco_general | OK | 32 | 4 | 4 | 0 | 28 | 0.0 |
-| gnews_fxstreet | OK | 71 | 66 | 14 | 52 | 5 | 0.0 |
-| gnews_xauusd | OK | 38 | 29 | 8 | 21 | 9 | 0.0 |
-| gnews_eia_crude | OK | 11 | 3 | 1 | 2 | 8 | 0.1 |
-| gnews_fed | OK | 100 | 86 | 24 | 62 | 14 | 0.0 |
-| gnews_geopolitics | OK | 57 | 32 | 8 | 24 | 25 | 0.1 |
-| gnews_centralbanks | OK | 40 | 35 | 5 | 30 | 5 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.8 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 9.9 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.3 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.0 |
-| boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.6 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.3 |
-| mining_com | STALE | 36 | 0 | 0 | 0 | 36 | 3.9 |
-| oilprice | OK | 15 | 7 | 4 | 3 | 8 | 0.0 |
-| investing_commodities | OK | 10 | 6 | 1 | 5 | 4 | 0.1 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.2 |
-| bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.2 |
-| aljazeera | OK | 25 | 25 | 16 | 9 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.2 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.2 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.0 |
-| wsj_world | OK | 70 | 9 | 3 | 6 | 61 | 0.0 |
-| wsj_markets | OK | 61 | 15 | 7 | 8 | 46 | 0.0 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.4 |
-| mw_topstories | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 12 | 7 | 5 | 18 | 0.0 |
+| investinglive | OK | 25 | 21 | 6 | 15 | 4 | 0.0 |
+| actionforex | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
+| instaforex | OK | 25 | 24 | 2 | 22 | 1 | -0.2 |
+| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
+| financialjuice | OK | 100 | 100 | 42 | 58 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 18 | 8 | 10 | 2 | 0.0 |
+| bloomberg_economics | OK | 9 | 8 | 1 | 7 | 1 | 0.1 |
+| fxempire_forecasts | OK | 20 | 19 | 7 | 12 | 1 | 0.0 |
+| axios | OK | 100 | 10 | 3 | 7 | 90 | 0.0 |
+| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
+| ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
+| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.0 |
+| goldsilver | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
+| ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
+| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
+| investing_forex | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
+| investing_econ_data | OK | 10 | 7 | 2 | 5 | 3 | 0.0 |
+| investinglive_cb | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
+| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.0 |
+| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
+| cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
+| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
+| cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
+| kitco_general | OK | 31 | 13 | 9 | 4 | 18 | 0.0 |
+| gnews_fxstreet | OK | 80 | 75 | 9 | 66 | 5 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 9 | 25 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 3 | 3 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 92 | 28 | 64 | 8 | 0.0 |
+| gnews_geopolitics | OK | 81 | 59 | 22 | 37 | 22 | 0.1 |
+| gnews_centralbanks | OK | 40 | 37 | 3 | 34 | 3 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
+| boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
+| mining_com | OK | 36 | 2 | 2 | 0 | 34 | 0.0 |
+| oilprice | OK | 15 | 11 | 4 | 7 | 4 | 0.0 |
+| investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
+| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
+| bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
+| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
+| wsj_world | OK | 70 | 12 | 3 | 9 | 58 | 0.0 |
+| wsj_markets | OK | 61 | 16 | 1 | 15 | 45 | 0.0 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
+| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 14 | 2 | 12 | 16 | 0.1 |
 
 **Jo feeds nahi aaye:**
-- cme_metals_video — STALE, cadence 1d, magar 4d purana
-- cme_fx_video — STALE, cadence 1d, magar 5d purana
-- cme_rates_video — STALE, cadence 1d, magar 5d purana
-- cme_energy_video — STALE, cadence 1d, magar 5d purana
-- cme_daily_commentary — STALE, cadence 1d, magar 4d purana
 - cme_risk_management — STALE, cadence 10d, magar 109d purana
-- mining_com — STALE, cadence 1d, magar 4d purana
 - ing_think — STALE, cadence 1d, magar 5d purana
