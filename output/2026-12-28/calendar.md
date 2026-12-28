@@ -1,6 +1,6 @@
 # Calendar — Trading Day 28 Dec 2026
 
-- Banaya gaya: **28 Dec 2026 18:33 PKT**
+- Banaya gaya: **28 Dec 2026 19:42 PKT**
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -10,7 +10,12 @@
 
 ## Aane wale 24 ghante
 
-*Agle 24 ghante mein kuch nahi.*
+| Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
+|---|---|---|---|---|---|
+| **29 Dec** 19:00 | USD | low | HPI m/m | 0.1% | 0.0% |
+| **29 Dec** 19:00 | USD | low | S&P/CS Composite-20 HPI y/y | 2.4% | 2.6% |
+
+*Agle 24 ghante mein koi HIGH impact event nahi.*
 
 ---
 

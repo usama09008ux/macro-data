@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "28 Dec 2026 18:33",
+  "generated_pkt": "28 Dec 2026 19:42",
   "trading_day": "2026-12-28",
   "feed_sources": {
     "thisweek": "live"
@@ -120,6 +120,19 @@
       "utc": "2026-12-28T13:30Z",
       "pkt": "28 Dec 18:30",
       "pkt_iso": "2026-12-28T18:30:00+05:00",
+      "trading_day": "2026-12-28"
+    },
+    {
+      "title": "President Trump Speaks",
+      "ccy": "USD",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/645-us-president-trump-speaks",
+      "all_day": false,
+      "utc": "2026-12-28T14:30Z",
+      "pkt": "28 Dec 19:30",
+      "pkt_iso": "2026-12-28T19:30:00+05:00",
       "trading_day": "2026-12-28"
     },
     {
