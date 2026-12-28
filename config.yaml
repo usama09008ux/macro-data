@@ -592,7 +592,8 @@ fallback_keywords:
   usd:    ["federal reserve", "goods trade", "trade deficit", "merchandise-trade deficit",
            "wholesale inventories", "wholesale inventory", "retail inventories",
            "secured overnight financing rate", "national debt", "u.s. debt", "texas factory",
-           "jobs report", "eco data", "weekly calendar", "week ahead", "key data", "keep raising prices"]
+           "jobs report", "eco data", "weekly calendar", "week ahead", "key data", "keep raising prices",
+           "note high yield", "bill high yield", "bond high yield", "tips high yield"]
   eur:    ["european central bank", zew, europe, "the eu"]
   gbp:    ["uk economy", "uk economic"]
   oil:    ["natural gas", "petroleum reserve", lng, "fuel prices", "energy shock", "fuel port",
@@ -993,7 +994,7 @@ soft_noise:
   # 8. Bina tag wali fazool khabrein (28 Dec, chautha audit)
   - "(?i)\\b(condemns?|denounces?|violat(es|ed|ion of) international law)\\b.*\\b(us|u\\.s\\.)\\b.*\\bcuba\\b|\\b(us|u\\.s\\.)\\b.*\\bcuba\\b.*\\b(violated international law|not involved in the us military)\\b|^Russian Foreign Ministry: .*(irresponsible|political system)|^UK Government spokesperson on US strikes"
   - "(?i)\\b(cheers and rebukes|little havana reacts|who is actually running cuba|most isolated|holds funeral)\\b"
-  - "(?i)\\bCLO market\\b|\\bSusquehanna|\\bGemini safeguards\\b|\\bAI bubble needs a monopoly\\b|\\bAmerica the unexceptional\\b|\\bthe fall will continue\\b|\\bInsights from Fortrade\\b|\\bchip stocks offer AI\\b|^\\d{4}-\\d\\d-\\d\\d - Data portal\\b"
+  - "(?i)\\bCLO market\\b|\\bbuybacks and dividend growth\\b|\\bSusquehanna|\\bGemini safeguards\\b|\\bAI bubble needs a monopoly\\b|\\bAmerica the unexceptional\\b|\\bthe fall will continue\\b|\\bInsights from Fortrade\\b|\\bchip stocks offer AI\\b|^\\d{4}-\\d\\d-\\d\\d - Data portal\\b"
   - "(?i)\\b(SK Hynix|Dejan Soskic|copper mine (spill|halt)|major copper mine|licen[cs]e to thrill|energy-transition stocks|year of resilience|reasons to be cheerful|five themes for investors|wisdom of the crowd|who's treating in cyprus|crown(s|ed)? AI giants|tech stocks are back on top)\\b"
 
 # ==========================================================
