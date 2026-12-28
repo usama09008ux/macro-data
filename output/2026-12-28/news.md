@@ -1,8 +1,8 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:31 PKT**
-- Kul khabrein: **876**
+- Aakhri update: **28 Dec 21:39 PKT**
+- Kul khabrein: **891**
 - Feeds: 52/56 OK
 
 ---
@@ -310,6 +310,21 @@ Gold edged lower at the start of a holiday-shortened week as investors tracked r
 Gold weakens as US inflation keeps rate hikes in play Bangkok Post
 
 ### USD
+
+**US 6-Month Bill Auction**
+`28 Dec 21:34 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
+
+High Yield 4.510% Bid-to-cover 3.02 US sells $82 bln Awards 74.74% of bids at high
+
+**26-Week Bill Treasury Auction Results**
+`28 Dec 21:33 PKT` · pehli baar dekhi `28 Dec 21:39` · treasury_auctions
+
+CUSIP: 912797XP7 Term and Type: 26-Week Bill CMB: No High Rate: 4.510% Investment Rate: 4.679% Price: $97.719944 Allotted at High: 74.74% Total Tendered: $254,973,798,200 Total Accepted: $89,654,442,200 Auction Date: 12/28/2026 Issue Date: 12/31/2026 Maturity Date: 07/01/2027 CUSIP: 912797XP7 Term and Type: 26-Week Bill CMB: No High Rate: 4.510% Investment Rate: 4.679% Price: $97.719944 Allotted at High: 74.74% Total Tendered: $254,973,798,200 Total Accepted: $89,654,442,200 Auction Date ...
+
+**US 2-Year Note Auction**
+`28 Dec 21:32 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
+
+High yield 4.864%, 0.4bp tail (WI 4.860%) Bid-to-cover 2.47 Sells $69B Awarded at high 82.0% Primary dealers 9.86% Direct 34.14% Indirect 56.01%
 
 **Treasury WI 2-year yield about 4.86% before $69 billion auction.**
 `28 Dec 21:30 PKT` · pehli baar dekhi `28 Dec 21:31` · financialjuice
@@ -741,6 +756,11 @@ Euro moves little as Fed outlook, chip tensions weigh on sentiment FXStreet
   - `28 Dec 06:08` *gnews_fed* — Euro moves little as Fed outlook, chip tensions weigh on sentiment - www.tmgm.com
 
 ### GBP
+
+**Pound Sterling Price News and Forecast: GBP/USD slides as US strikes on Cuba fuel USD demand - FXStreet**
+`28 Dec 21:25 PKT` · pehli baar dekhi `28 Dec 21:39` · gnews_fxstreet
+
+Pound Sterling Price News and Forecast: GBP/USD slides as US strikes on Cuba fuel USD demand FXStreet
 
 **British Pound slides as US strikes on Cuba fuel USD demand - FXStreet**
 `28 Dec 21:10 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
@@ -1400,9 +1420,10 @@ Crude oil prices were little changed on Monday following a Reuters report citing
 Brent falls to $90.25 as traders weigh prospect of US–Iran talks Goa Chronicle
 
 **Oil Prices Fall Below $90 A Barrel On Hopes Of US-Iran Talks - WE News English**
-`28 Dec 10:17 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_eia_crude · **3 feeds mein**
+`28 Dec 10:17 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_eia_crude · **4 feeds mein**
 
 Oil Prices Fall Below $90 A Barrel On Hopes Of US-Iran Talks WE News English
+  - `28 Dec 21:28` *gnews_geopolitics* — Crude Oil Prices Dip on US-Iran Peace Hopes - Barchart.com
   - `28 Dec 12:48` *gnews_geopolitics* — Global Oil Prices fall amid hopes of US-Iran direct talks - Daily Ausaf
   - `28 Dec 09:27` *gnews_geopolitics* — Oil Prices Decline on Hopes of US-Iran talks - Bloom Pakistan
 
@@ -1530,6 +1551,14 @@ Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over
 `28 Dec 03:04 PKT` · pehli baar dekhi `28 Dec 03:57` · bloomberg_markets
 
 Asian stocks were poised for a subdued start to the holiday-shortened week as investors remained wary of the fallout from the US move to impose tighter restrictions on chip exports to China. Bitcoin climbed toward $50,000.
+
+### RATES
+
+**US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)**
+`28 Dec 21:32 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
+
+**US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)**
+`28 Dec 21:31 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
 
 ### RISK
 
@@ -1668,10 +1697,12 @@ The explosions come a day after Israeli forces assassinated a Hezbollah commande
 
 Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.
 
-### BINA TAG (172)
+### BINA TAG (176)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `28 Dec 21:31` **financialjuice** — US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)
+- `28 Dec 21:31` **financialjuice** — US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)
 - `28 Dec 21:28` **instaforex** — US Retail Inventories ex-Autos Turn Negative in November, Hinting at Softer Year-End Stocking
 - `28 Dec 21:13` **bloomberg_markets** — Gauging the Threat of Cuba's Military Capabilities
 - `28 Dec 21:06` **aljazeera** — Did Cuba's missiles, drones really pose a threat to the US?
@@ -1720,6 +1751,7 @@ Oil fell as the US-Iran war entered its 11th month, with President Donald Trump 
 - `28 Dec 19:13` **financialjuice** — Trump: Some Congress leaders were contacted before strikes - NBC.
 - `28 Dec 19:11` **financialjuice** — Trump tells NBC nobody was shot in strikes against Cuba.
 - `28 Dec 19:08` **financialjuice** — Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.
+- `28 Dec 19:04` **gnews_fed** — Can NTRS' Strong Liquidity Sustain Buybacks and Dividend Growth? - TradingView
 - `28 Dec 19:02` **financialjuice** — US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite
 - `28 Dec 19:01` **financialjuice** — Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.
 - `28 Dec 18:59` **bloomberg_markets** — Miami's Little Havana Reacts to US Strikes on Cuba
@@ -1728,6 +1760,7 @@ Oil fell as the US-Iran war entered its 11th month, with President Donald Trump 
 - `28 Dec 18:33` **instaforex** — US Wholesale Inventory Growth Cools Sharply in November
 - `28 Dec 18:33` **instaforex** — U.S. Goods Trade Deficit Widens to $162.7 Billion in November 2026
 - `28 Dec 18:32` **bloomberg_economics** — US Merchandise-Trade Deficit Unexpectedly Widens to Record
+- `28 Dec 18:32` **gnews_eia_crude** — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
 - `28 Dec 18:32` **gnews_eia_crude** — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
 - `28 Dec 18:30` **financialjuice** — US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)
 - `28 Dec 18:30` **financialjuice** — US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)
@@ -1847,11 +1880,11 @@ Oil fell as the US-Iran war entered its 11th month, with President Donald Trump 
 
 ---
 
-## Shor — 295 khabrein hatai gayin
+## Shor — 299 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (62), aljazeera (38), gnews_geopolitics (24), investing_news (22), gnews_fxstreet (20), bloomberg_markets (17), financialjuice (16), instaforex (14), gnews_xauusd (14), mw_topstories (12), cointelegraph (10), wsj_world (5), gnews_eia_crude (5), axios (5), gnews_centralbanks (4), bloomberg_economics (4), oilprice (4), kitco_general (4), wsj_markets (4), fxempire_forecasts (3), cnbc_economy (2), investinglive (2), bbc_business (1), investing_econ_data (1), usagold (1), mining_com (1)
+gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gnews_fxstreet (20), bloomberg_markets (17), financialjuice (16), instaforex (14), gnews_xauusd (14), mw_topstories (12), cointelegraph (10), wsj_world (5), gnews_eia_crude (5), gnews_centralbanks (5), axios (5), bloomberg_economics (4), oilprice (4), kitco_general (4), wsj_markets (4), fxempire_forecasts (3), cnbc_economy (2), investinglive (2), bbc_business (1), investing_econ_data (1), usagold (1), mining_com (1)
 
 ---
 
@@ -1866,7 +1899,7 @@ gnews_fed (62), aljazeera (38), gnews_geopolitics (24), investing_news (22), gne
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
 | instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -1875,7 +1908,7 @@ gnews_fed (62), aljazeera (38), gnews_geopolitics (24), investing_news (22), gne
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
+| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -1889,21 +1922,21 @@ gnews_fed (62), aljazeera (38), gnews_geopolitics (24), investing_news (22), gne
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 34 | 13 | 0 | 13 | 21 | 0.0 |
-| gnews_fxstreet | OK | 80 | 75 | 0 | 75 | 5 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 2 | 32 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 3 | 90 | 7 | 0.0 |
-| gnews_geopolitics | OK | 81 | 60 | 1 | 59 | 21 | 0.1 |
-| gnews_centralbanks | OK | 40 | 38 | 2 | 36 | 2 | 0.0 |
+| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
+| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
+| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
+| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.5 |
 | mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
-| oilprice | OK | 15 | 12 | 1 | 11 | 3 | 0.0 |
+| oilprice | OK | 15 | 12 | 0 | 12 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |

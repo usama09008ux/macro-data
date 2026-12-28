@@ -1,7 +1,7 @@
 # News Pack — Trading Day 24 Dec 2026
 
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:31 PKT**
+- Aakhri update: **28 Dec 21:39 PKT**
 - Kul khabrein: **564**
 - Feeds: 52/56 OK
 
@@ -1186,7 +1186,7 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
 | instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -1195,7 +1195,7 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
+| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -1209,21 +1209,21 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 34 | 13 | 0 | 13 | 21 | 0.0 |
-| gnews_fxstreet | OK | 80 | 75 | 0 | 75 | 5 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 2 | 32 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 3 | 90 | 7 | 0.0 |
-| gnews_geopolitics | OK | 81 | 60 | 1 | 59 | 21 | 0.1 |
-| gnews_centralbanks | OK | 40 | 38 | 2 | 36 | 2 | 0.0 |
+| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
+| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
+| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
+| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.5 |
 | mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
-| oilprice | OK | 15 | 12 | 1 | 11 | 3 | 0.0 |
+| oilprice | OK | 15 | 12 | 0 | 12 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
