@@ -1,7 +1,7 @@
 # News Pack — Trading Day 26 Dec 2026
 
 - Trading day: **26 Dec 03:00 -> 27 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:39 PKT**
+- Aakhri update: **28 Dec 21:41 PKT**
 - Kul khabrein: **329**
 - Feeds: 52/56 OK
 
@@ -53,10 +53,21 @@ U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Infla
 
 Corporate Price Hikes Become Habit, Raising Risk Inflation Won't Fall 파이낸셜뉴스
 
+**Trump and Federal Reserve set for confrontation in 2027 - NewsNation**
+`26 Dec 23:41 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_fed · **2 feeds mein**
+
+Trump and Federal Reserve set for confrontation in 2027 NewsNation
+  - `26 Dec 16:00` *gnews_fed* — Trump and Federal Reserve set for confrontation in 2027 - The Hill
+
 **The Week Ahead: Blockbuster Nvidia Q3 Earnings Arrive as US October Retail Sales, FOMC Minutes and Walmart Earnings Follow - TradingKey**
 `26 Dec 23:39 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_fed · **tareekh khud check karein**
 
 The Week Ahead: Blockbuster Nvidia Q3 Earnings Arrive as US October Retail Sales, FOMC Minutes and Walmart Earnings Follow TradingKey
+
+**Companies Keep Raising Prices, and Customers Keep Paying - Newsmax**
+`26 Dec 22:08 PKT` · pehli baar dekhi `27 Dec 01:45` · gnews_fed
+
+Companies Keep Raising Prices, and Customers Keep Paying Newsmax
 
 **Trump-Fed Feud Poised to Intensify in 2027 - Newsmax**
 `26 Dec 21:55 PKT` · pehli baar dekhi `27 Dec 01:45` · gnews_fed · **2 feeds mein**
@@ -82,6 +93,11 @@ Fed's 2027 voter rotation may tilt policy toward the doves Cryptopolitan
 `26 Dec 19:49 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_fed
 
 Fed Minutes Lead Holiday Week as Markets Watch Inflation Fight Dosya Haber
+
+**US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo**
+`26 Dec 17:15 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_fed
+
+US Federal Reserve Expected to Raise Rates in January and March www.jordannews.jo
 
 **S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - Forex.com**
 `26 Dec 16:01 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_fed · **tareekh khud check karein**
@@ -161,6 +177,16 @@ EUR/USD Analysis: What's Next for the Euro After the ECB Decision? www.stonex.co
 US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years BigGo Finance
 
 ### GBP
+
+**UK economic growth revised down - Business Recorder**
+`27 Dec 02:08 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_centralbanks
+
+UK economic growth revised down Business Recorder
+
+**Strong business investment cushions UK economy, but household strain grows - Cyprus Mail**
+`26 Dec 09:30 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_centralbanks
+
+Strong business investment cushions UK economy, but household strain grows Cyprus Mail
 
 **UK Economic Outlook: GDP, Energy Prices & BoE Rates - www.equiti.com**
 `26 Dec 07:04 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_centralbanks
@@ -258,6 +284,9 @@ Iraq targets 29% increase in Kirkuk oil production capacity, approves new explor
 
 An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran's navy said.
 
+**Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports**
+`26 Dec 21:04 PKT` · pehli baar dekhi `26 Dec 21:58` · investing_commodities
+
 **Oil prices surge in response to killing of Iranian commander - oEnergetice.cz**
 `26 Dec 20:10 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_geopolitics
 
@@ -273,6 +302,11 @@ Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from lea
 `26 Dec 17:06 PKT` · pehli baar dekhi `27 Dec 05:10` · gnews_geopolitics
 
 Iran may be forced to draft budget without oil revenue, MP says Iran International
+
+**Opinion: A year of living dangerously: Trump's quest for energy dominance, and its consequences - The Globe and Mail**
+`26 Dec 16:00 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
+
+Opinion: A year of living dangerously: Trump's quest for energy dominance, and its consequences The Globe and Mail
 
 **Iran's power crisis hits businesses despite oil wealth - 巴士的報**
 `26 Dec 15:48 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
@@ -291,6 +325,11 @@ Iran Threatens to Paralyze Middle East Oil and Gas Output If U.S. Airstrikes Res
 `26 Dec 15:21 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
 
 Ghalibaf courts China as Iran's oil exports to its biggest buyer dry up Iran International
+
+**$320bn LNG Investment Surge Raises Fears Of Global Supply Glut By 2032 - Arise News**
+`26 Dec 13:53 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_geopolitics
+
+$320bn LNG Investment Surge Raises Fears Of Global Supply Glut By 2032 Arise News
 
 **As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor**
 `26 Dec 12:27 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
@@ -353,6 +392,32 @@ US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near 
 
 Dollar Slips as Stocks Rally and Crude Prices Fall Nasdaq
 
+### INDICES
+
+**Is Wall Street too bullish for 2027?**
+`26 Dec 20:51 PKT` · pehli baar dekhi `26 Dec 21:58` · investing_news
+
+**S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News**
+`26 Dec 19:20 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_centralbanks
+
+S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce Antigua News
+
+**The S&P 500's earnings growth runs through Nvidia and Micron — for now**
+`26 Dec 18:01 PKT` · pehli baar dekhi `26 Dec 21:58` · mw_topstories
+
+Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.
+
+**A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times**
+`26 Dec 07:59 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_fed · **2 feeds mein**
+
+A year of market shocks leaves Wall Street split on 2027 trades The Economic Times
+  - `26 Dec 07:59` *gnews_fed* — A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
+
+**Why the $50,000 Mark Doesn't Warrant Optimism—A Look Behind the Year-End Market - Iolite（アイオライト）**
+`26 Dec 06:00 PKT` · pehli baar dekhi `26 Dec 21:58` · gnews_centralbanks
+
+Why the $50,000 Mark Doesn't Warrant Optimism—A Look Behind the Year-End Market Iolite（アイオライト）
+
 ### CRYPTO
 
 **US Warship Off Cuba: What Two Saturday Strikes This Year Did to Oil, Stocks and Bitcoin - FinanceFeeds**
@@ -377,6 +442,11 @@ Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup Bitcoin News
 
 ### RISK
 
+**Israel says it targeted Hezbollah's chief of staff ‌in Lebanon**
+`27 Dec 02:37 PKT` · pehli baar dekhi `27 Dec 05:10` · aljazeera
+
+Israel says it targeted Hezbollah's chief of staff ‌in Lebanon
+
 **Poland and Finland report new Russian military airspace violations**
 `27 Dec 02:25 PKT` · pehli baar dekhi `27 Dec 05:10` · aljazeera
 
@@ -386,6 +456,11 @@ The latest incidents raise more concerns that Russia's war in Ukraine could spre
 `27 Dec 02:22 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
 
 Iran stands with Cuba against US threats, Araghchi says Iran International
+
+**Iraq on high alert after Kataib Hezbollah threatens US embassy**
+`27 Dec 01:22 PKT` · pehli baar dekhi `27 Dec 01:45` · aljazeera
+
+Iraq on high alert after Kataib Hezbollah threatens US embassy
 
 **Iraqi delegation meets Iran's security chief, returns to Baghdad - Iran International**
 `27 Dec 01:14 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
@@ -399,10 +474,31 @@ Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said Ar
   - `26 Dec 16:52` *gnews_geopolitics* — Iran threatens to hit US AI infrastructure in Middle East - Gulf News
   - `26 Dec 09:35` *gnews_geopolitics* — Iran threatens to attack US AI sites in Middle East if war resumes - The Hans India
 
+**Can the US block China's access to AI chips?**
+`27 Dec 00:04 PKT` · pehli baar dekhi `27 Dec 01:45` · aljazeera
+
+Trump says he will sign a bill tightening export controls.
+
+**Missile debris kills two women in Riyadh as Yemen fighting intensifies**
+`26 Dec 22:54 PKT` · pehli baar dekhi `27 Dec 01:45` · aljazeera
+
+First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen's humanitarian crisis.
+
 **Houthi Attack Kills 2 in Saudi Capital**
 `26 Dec 21:49 PKT` · pehli baar dekhi `26 Dec 21:58` · wsj_world
 
 The strike comes as the kingdom targets Houthi energy infrastructure and war escalates.
+
+**Hezbollah supporters block Beirut airport road as protests resume**
+`26 Dec 20:42 PKT` · pehli baar dekhi `26 Dec 21:58` · aljazeera
+
+Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut's airport.
+
+**Iraq puts nationwide security forces on highest alert after militia threat**
+`26 Dec 20:24 PKT` · pehli baar dekhi `26 Dec 21:58` · investing_commodities
+
+**Seven killed in strike on school in Yemen's Taiz, medical sources say**
+`26 Dec 18:18 PKT` · pehli baar dekhi `26 Dec 21:58` · investing_commodities
 
 **Iraq tightens security across Baghdad as Iran-backed fighters issue threats**
 `26 Dec 17:38 PKT` · pehli baar dekhi `26 Dec 21:58` · aljazeera
@@ -414,10 +510,30 @@ Interior minister orders security units to deploy after Kataib Hezbollah threate
 
 Iraq orders security deployment across Baghdad as Iran-backed militia issues threats Iran International
 
+**As the US threatens Cuba, what are the possible scenarios?**
+`26 Dec 17:17 PKT` · pehli baar dekhi `26 Dec 21:58` · aljazeera
+
+Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.
+
+**China says US must 'stop threatening Cuba'**
+`26 Dec 15:24 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
+
+China's foreign ministry has condemned threats by the United States towards Cuba.
+
+**US warship seen near Cuba after Trump's latest threat: What we know so far**
+`26 Dec 14:35 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
+
+USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.
+
 **Iran Energy Dilemma: Long-term sanctions and damaged infrastructure trap Iran in power supply crisis - CGTN**
 `26 Dec 14:06 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
 
 Iran Energy Dilemma: Long-term sanctions and damaged infrastructure trap Iran in power supply crisis CGTN
+
+**Hezbollah supporters clash with security forces in Beirut after Christmas**
+`26 Dec 12:22 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
+
+Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.
 
 **Iran threatens to target US-linked AI centres and disrupt Middle East energy supplies - myind.net**
 `26 Dec 12:22 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
@@ -434,6 +550,11 @@ US-Israel-Iran War Latest Live News: Will Iran Target US AI Data Centres In The 
 
 Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.
 
+**Government versus Hezbollah: Can Lebanon's political system change?**
+`26 Dec 11:09 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
+
+The Lebanese political system could once again be in a period of transition, analysts say.
+
 **Iran threatens US AI infrastructure and regional energy supplies amid renewed tensions - Daijiworld**
 `26 Dec 10:51 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
 
@@ -444,15 +565,34 @@ Iran threatens US AI infrastructure and regional energy supplies amid renewed te
 
 Tehran says no serious ceasefire talks underway with US Iran International
 
+**US warship spotted near Cuba as military tensions escalate**
+`26 Dec 10:16 PKT` · pehli baar dekhi `26 Dec 16:36` · aljazeera
+
+US Navy warship Hershel "Woody" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.
+
+**U.S. Navy warship spotted off Cuba coast amid rising tensions - report**
+`26 Dec 09:29 PKT` · pehli baar dekhi `26 Dec 10:00` · investing_news
+
 **Kyiv attacked by missiles as Christmas ceasefire ends**
 `26 Dec 08:26 PKT` · pehli baar dekhi `26 Dec 10:00` · aljazeera
 
 Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.
 
+**Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears - Roya News English**
+`26 Dec 07:56 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics · **2 feeds mein**
+
+Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears Roya News English
+  - `26 Dec 07:56` *gnews_geopolitics* — Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears - Roya News English
+
 **Turkey holds a key to Trump's economic blockade of Iran - Iran International**
 `26 Dec 07:55 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_geopolitics
 
 Turkey holds a key to Trump's economic blockade of Iran Iran International
+
+**US warship spotted off Cuban coast as fears of strike grow**
+`26 Dec 07:38 PKT` · pehli baar dekhi `26 Dec 10:00` · aljazeera
+
+Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.
 
 **Russian missile attack hits Kyiv after Christmas truce ends, says mayor**
 `26 Dec 06:27 PKT` · pehli baar dekhi `26 Dec 10:00` · aljazeera
@@ -469,6 +609,9 @@ Iranians mark the Christmas season in Tehran, expressing hopes for peace and a b
 
 Iran&#039;s Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.
 
+**Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack**
+`26 Dec 04:16 PKT` · pehli baar dekhi `26 Dec 04:54` · investing_news
+
 **Russia strikes Kyiv within hours of Christmas ceasefire end**
 `26 Dec 04:09 PKT` · pehli baar dekhi `26 Dec 04:54` · investing_news
 
@@ -477,59 +620,27 @@ Iran&#039;s Foreign Minister Abbas Araghchi says Washington has made no serious 
 
 Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
 
-### BINA TAG (41)
+**China's FDI drops 4.6% in first 11 months, high-tech sector surges - China Labour Bulletin**
+`26 Dec 03:05 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+China's FDI drops 4.6% in first 11 months, high-tech sector surges China Labour Bulletin
+
+### BINA TAG (4)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
-- `27 Dec 02:37` **aljazeera** — Israel says it targeted Hezbollah's chief of staff ‌in Lebanon
-- `27 Dec 02:08` **gnews_centralbanks** — UK economic growth revised down - Business Recorder
-- `27 Dec 01:22` **aljazeera** — Iraq on high alert after Kataib Hezbollah threatens US embassy
-- `27 Dec 00:04` **aljazeera** — Can the US block China's access to AI chips?
-- `26 Dec 23:41` **gnews_fed** — Trump and Federal Reserve set for confrontation in 2027 - NewsNation
-- `26 Dec 22:54` **aljazeera** — Missile debris kills two women in Riyadh as Yemen fighting intensifies
-- `26 Dec 22:08` **gnews_fed** — Companies Keep Raising Prices, and Customers Keep Paying - Newsmax
-- `26 Dec 21:04` **investing_commodities** — Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports
-- `26 Dec 20:51` **investing_news** — Is Wall Street too bullish for 2027?
-- `26 Dec 20:42` **aljazeera** — Hezbollah supporters block Beirut airport road as protests resume
-- `26 Dec 20:24` **investing_commodities** — Iraq puts nationwide security forces on highest alert after militia threat
-- `26 Dec 19:20` **gnews_centralbanks** — S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News
-- `26 Dec 18:18` **investing_commodities** — Seven killed in strike on school in Yemen's Taiz, medical sources say
-- `26 Dec 18:01` **mw_topstories** — The S&P 500's earnings growth runs through Nvidia and Micron — for now
-- `26 Dec 17:17` **aljazeera** — As the US threatens Cuba, what are the possible scenarios?
-- `26 Dec 17:15` **gnews_fed** — US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo
-- `26 Dec 16:00` **gnews_fed** — Trump and Federal Reserve set for confrontation in 2027 - The Hill
-- `26 Dec 16:00` **gnews_geopolitics** — Opinion: A year of living dangerously: Trump's quest for energy dominance, and its consequences - The Globe and Mail
-- `26 Dec 15:24` **aljazeera** — China says US must 'stop threatening Cuba'
-- `26 Dec 14:35` **aljazeera** — US warship seen near Cuba after Trump's latest threat: What we know so far
-- `26 Dec 13:53` **gnews_geopolitics** — $320bn LNG Investment Surge Raises Fears Of Global Supply Glut By 2032 - Arise News
-- `26 Dec 12:53` **gnews_centralbanks** — A year of resilience despite another shock: QNB | Gulf Times - Gulf Times
 - `26 Dec 12:30` **gnews_centralbanks** — Memory prices, global tightening and AI backlash pose risks to Korea - Chosunbiz
-- `26 Dec 12:22` **aljazeera** — Hezbollah supporters clash with security forces in Beirut after Christmas
-- `26 Dec 11:09` **aljazeera** — Government versus Hezbollah: Can Lebanon's political system change?
-- `26 Dec 10:16` **aljazeera** — US warship spotted near Cuba as military tensions escalate
-- `26 Dec 09:43` **gnews_centralbanks** — A licence to thrill as investors face a world of uncertainty - The Herald
-- `26 Dec 09:30` **gnews_centralbanks** — Strong business investment cushions UK economy, but household strain grows - Cyprus Mail
-- `26 Dec 09:29` **investing_news** — U.S. Navy warship spotted off Cuba coast amid rising tensions - report
 - `26 Dec 09:24` **investing_commodities** — South Korea to begin work on nuclear-powered submarine, seeks US fuel
-- `26 Dec 08:00` **wsj_world** — Who Is Actually Running Cuba? These Are the Key Figures to Know
-- `26 Dec 07:59` **gnews_fed** — A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
-- `26 Dec 07:59` **gnews_fed** — A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
-- `26 Dec 07:56` **gnews_geopolitics** — Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears - Roya News English
-- `26 Dec 07:56` **gnews_geopolitics** — Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears - Roya News English
-- `26 Dec 07:38` **aljazeera** — US warship spotted off Cuban coast as fears of strike grow
 - `26 Dec 07:00` **gnews_centralbanks** — Year-End Economic Indicators Loom: Focus on Potential Rebound in Production and Consumption - 재경일보
-- `26 Dec 06:00` **gnews_centralbanks** — Why the $50,000 Mark Doesn't Warrant Optimism—A Look Behind the Year-End Market - Iolite（アイオライト）
 - `26 Dec 05:00` **actionforex** — Summary 12/28 – 1/1
-- `26 Dec 04:16` **investing_news** — Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack
-- `26 Dec 03:05` **gnews_centralbanks** — China's FDI drops 4.6% in first 11 months, high-tech sector surges - China Labour Bulletin
 
 ---
 
-## Shor — 181 khabrein hatai gayin
+## Shor — 184 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (48), gnews_centralbanks (41), gnews_geopolitics (35), gnews_fed (22), investing_news (14), mw_topstories (9), bbc_business (4), oilprice (3), wsj_world (2), cointelegraph (2), wsj_economy (1)
+aljazeera (48), gnews_centralbanks (43), gnews_geopolitics (35), gnews_fed (22), investing_news (14), mw_topstories (9), bbc_business (4), oilprice (3), wsj_world (3), cointelegraph (2), wsj_economy (1)
 
 ---
 
@@ -542,9 +653,9 @@ aljazeera (48), gnews_centralbanks (41), gnews_geopolitics (35), gnews_fed (22),
 | investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
+| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 0 | 100 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -553,7 +664,7 @@ aljazeera (48), gnews_centralbanks (41), gnews_geopolitics (35), gnews_fed (22),
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
+| treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -567,13 +678,13 @@ aljazeera (48), gnews_centralbanks (41), gnews_geopolitics (35), gnews_fed (22),
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
-| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
-| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
-| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
+| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
+| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
+| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
@@ -585,7 +696,7 @@ aljazeera (48), gnews_centralbanks (41), gnews_geopolitics (35), gnews_fed (22),
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |

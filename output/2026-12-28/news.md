@@ -1,8 +1,8 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:39 PKT**
-- Kul khabrein: **891**
+- Aakhri update: **28 Dec 21:41 PKT**
+- Kul khabrein: **896**
 - Feeds: 52/56 OK
 
 ---
@@ -42,11 +42,6 @@ The US dollar is higher against all the major currencies as the final trading we
 `28 Dec 17:45 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet
 
 Canadian Dollar weakens amid fresh geopolitical tensions, hawkish Fed outlook FXStreet
-
-**Central Bank Decisions in December 2026: Insights from Fortrade**
-`28 Dec 13:38 PKT` · pehli baar dekhi `28 Dec 14:57` · investinglive
-
-Three of the world's major central banks announce their final decisions of 2026 this month. The Federal Reserve decides on December 9, and the European Central Bank and the Bank of England both announce on December 17. Each is coming off a different October or November decision, and the three committees describe their circumstances in different terms. This article reflects the position as of December 8.
 
 **Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff**
 `28 Dec 13:34 PKT` · pehli baar dekhi `28 Dec 14:57` · fxempire_forecasts
@@ -311,6 +306,11 @@ Gold weakens as US inflation keeps rate hikes in play Bangkok Post
 
 ### USD
 
+**U.S. 6-Month Treasury Bill Yield Inches Up to 4.510% in Latest Auction**
+`28 Dec 21:41 PKT` · instaforex
+
+The yield on U.S. 6-month Treasury bills edged higher in the latest government auction, rising to 4.510% from a previous level of 4.500%. The updated figure, reported on 28 December 2026, signals a slight increase in short-term borrowing costs for the U.S. government. While the change is modest, moves in the 6-month bill rate are closely watched by investors as a gauge of near-term interest rate expectations and overall funding conditions.
+
 **US 6-Month Bill Auction**
 `28 Dec 21:34 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
 
@@ -326,6 +326,12 @@ CUSIP: 912797XP7 Term and Type: 26-Week Bill CMB: No High Rate: 4.510% Investmen
 
 High yield 4.864%, 0.4bp tail (WI 4.860%) Bid-to-cover 2.47 Sells $69B Awarded at high 82.0% Primary dealers 9.86% Direct 34.14% Indirect 56.01%
 
+**US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)**
+`28 Dec 21:31 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
+
+**US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)**
+`28 Dec 21:31 PKT` · pehli baar dekhi `28 Dec 21:39` · financialjuice
+
 **Treasury WI 2-year yield about 4.86% before $69 billion auction.**
 `28 Dec 21:30 PKT` · pehli baar dekhi `28 Dec 21:31` · financialjuice
 
@@ -334,11 +340,21 @@ High yield 4.864%, 0.4bp tail (WI 4.860%) Bid-to-cover 2.47 Sells $69B Awarded a
 
 The Dallas Fed Manufacturing Business Index for the United States slipped into negative territory in December 2026, indicating a contraction in Texas factory activity after a month of growth. The index fell to -1.9 in December from 6.8 in November 2026, underscoring a notable shift in sentiment among manufacturers in the region.
 
+**US Retail Inventories ex-Autos Turn Negative in November, Hinting at Softer Year-End Stocking**
+`28 Dec 21:28 PKT` · instaforex
+
+Retail inventories excluding autos in the United States fell by 0.3% in November 2026, reversing direction after a 0.5% increase in October 2026. The latest data, updated on 28 December 2026, indicate that retailers scaled back inventories as the year drew to a close. The shift from positive to negative inventory growth suggests that businesses may have become more cautious about stocking levels, possibly responding to evolving demand patterns or aiming to avoid excess end-of-year inventory.
+
 **Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln**
 `28 Dec 21:16 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
 **US attack on Cuba pressures world stocks, lifts dollar**
 `28 Dec 21:06 PKT` · pehli baar dekhi `28 Dec 21:28` · investing_news
+
+**Texas factory output index jumps to 20.2 as business gauge turns negative - MLQ.ai**
+`28 Dec 21:02 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
+
+Texas factory output index jumps to 20.2 as business gauge turns negative MLQ.ai
 
 **S&P 500 Forecast: AI Earnings Fuel Recovery Despite High Yields**
 `28 Dec 20:40 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
@@ -357,6 +373,9 @@ Prior was +6.8 General business activity -1.9 vs +5.0 expected Prior was +6.8 Pr
 `28 Dec 20:20 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed
 
 Fed's Inflation Dilemma: Economics vs. Politics Palisadian-Post
+
+**US goods trade deficit hits a record on AI-led imports surge**
+`28 Dec 20:18 PKT` · pehli baar dekhi `28 Dec 21:28` · investing_econ_data
 
 **Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook. - MarketWatch**
 `28 Dec 20:01 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fed · **2 feeds mein**
@@ -390,6 +409,21 @@ Short Week Will Offer Insight Into Fed Moves as Trump Makes Limited Strike on Cu
 
 US goods trade deficit widened from a revised USD 149.7B to USD 162.7B in November, substantially exceeding expectations of USD 145.7B. According to advance data from the Census Bureau, exports fell 3.0% mom to USD 210.9B, while imports rose 1.8% mom to USD 373.6B. Capital goods accounted for more than half of the deterioration in [&#8230;] The post US Goods Trade Deficit Widens to USD 162.7B as Capital Goods Imports Surge appeared first on ActionForex.
 
+**US Wholesale Inventory Growth Cools Sharply in November**
+`28 Dec 18:33 PKT` · instaforex
+
+Wholesale inventories in the United States rose just 0.2% month-over-month in November 2026, a marked slowdown from the 1.1% increase recorded in October, according to data updated on 28 December 2026. The moderation suggests that inventory accumulation in the wholesale sector is losing momentum after a stronger build-up in the previous month.
+
+**U.S. Goods Trade Deficit Widens to $162.7 Billion in November 2026**
+`28 Dec 18:33 PKT` · instaforex
+
+The United States goods trade deficit expanded in November 2026, with the balance slipping further into negative territory to reach -$162.70 billion. This marks a deterioration from October 2026, when the goods trade gap stood at -$149.68 billion. The data, updated on 28 December 2026, indicate a notable month-on-month increase in the deficit, suggesting that the value of imported goods continued to outpace exports as year-end approached.
+
+**US Merchandise-Trade Deficit Unexpectedly Widens to Record**
+`28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · bloomberg_economics
+
+The US merchandise-trade deficit unexpectedly widened to a record in November as imports of capital goods continued to surge.
+
 **US advanced good trade balance -162.7B vs -147.2B estimate**
 `28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
 
@@ -397,6 +431,15 @@ The US advanced goods trade balance balloons to -162.7B vs estimate of -147.20B.
 
 **Wholesale inventories rise less than expected, signaling potential USD strength**
 `28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · investing_econ_data
+
+**US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)**
+`28 Dec 18:30 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
+**US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)**
+`28 Dec 18:30 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
+**US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)**
+`28 Dec 18:30 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
 **Stocks dip on chip worries; US attack on Cuba boosts dollar - Kitco**
 `28 Dec 18:28 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
@@ -410,6 +453,9 @@ Stocks dip on chip worries; US attack on Cuba boosts dollar Kitco
 `28 Dec 18:24 PKT` · pehli baar dekhi `28 Dec 18:33` · wsj_markets
 
 Treasury yields fell amid risk-off sentiment and high demand for safe-haven assets after Trump said the U.S. launched a strike against Cuba.
+
+**Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd**
+`28 Dec 18:00 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
 **Trump strikes Cuba, but says Warsh's Fed threatens US more than Russia, China - Fortune**
 `28 Dec 17:51 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fed
@@ -497,6 +543,11 @@ The AI trade has been under heavy scrutiny in the last two months and I reckon t
 **Fed Interest Rate Probabilties**
 `28 Dec 12:28 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
+**Weekly calendar: The last week of the year - Aposto**
+`28 Dec 11:27 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
+
+Weekly calendar: The last week of the year Aposto
+
 **Crypto Events This Week: Fed Minutes, Jobless Claims and Options Expiry - TradingView**
 `28 Dec 11:21 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fed
 
@@ -583,8 +634,19 @@ U.S. Dollar Index Today – Dec. 27, 2026, 7 PM ET STL.News
 **China PBOC to set yuan midpoint at 6.6841 per dollar: estimate**
 `28 Dec 05:22 PKT` · pehli baar dekhi `28 Dec 07:13` · financialjuice
 
+**Eco Data 12/28/26**
+`28 Dec 05:00 PKT` · pehli baar dekhi `28 Dec 07:13` · actionforex
+
+The post Eco Data 12/28/26 appeared first on ActionForex.
+
 **One member says must prioritise curbing inflation to stimulate consumption**
 `28 Dec 04:53 PKT` · pehli baar dekhi `28 Dec 07:13` · financialjuice
+
+**Trump calls Federal Reserve nation's 'most dangerous enemy'; renews demand for lowest interest | Hindustan Times - Hindustan Times**
+`28 Dec 03:41 PKT` · pehli baar dekhi `28 Dec 03:57` · gnews_fed · **2 feeds mein**
+
+Trump calls Federal Reserve nation's 'most dangerous enemy'; renews demand for lowest interest | Hindustan Times Hindustan Times
+  - `28 Dec 03:17` *gnews_fed* — Trump Calls Federal Reserve the U.S.'s Biggest and Most Dangerous "Enemy" - TradingView
 
 **S'pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes - The Straits Times**
 `28 Dec 03:00 PKT` · pehli baar dekhi `28 Dec 07:13` · gnews_fed
@@ -618,15 +680,6 @@ EUR/USD and USD/JPY spreads are about four times wider at 5 PM ET year end is us
 `28 Dec 17:32 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_centralbanks
 
 Eurozone Growth Outlook: Energy Costs, Jobs and ECB Rates - News and Statistics IndexBox
-
-**France's President Macron: Condemns US strikes against Cuba**
-`28 Dec 16:43 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
-
-**France's President Macron: US strikes against Cuba are a violation of international law**
-`28 Dec 16:42 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
-
-**France's President Macron: Military action in Cuba in violation of international law**
-`28 Dec 16:41 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
 **EUR/GBP Price Analysis: Euro ticks up within a symmetrical triangle - FXStreet**
 `28 Dec 14:43 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
@@ -849,9 +902,6 @@ Dollar tops ¥162 as Bank of Japan weighs rate rises and intervention risk mount
 USDJPY: Dollar on the Offensive with ¥163 in Sight as Intervention Memories Resurface TradingView
 
 **Japan's PM Takaichi: No plans for phone call with President Trump**
-`28 Dec 14:19 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
-
-**Japan's PM Takaichi: Gathering information about US strike on Cuba**
 `28 Dec 14:19 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **BOJ policymakers at Dec. meeting saw room for further interest rate hikes - 毎日新聞**
@@ -1272,10 +1322,21 @@ The U.S. has drained its emergency oil reserve to the lowest level in more than 
 
 Trump warned Cuba repeatedly in 2026, calling it a &#039;failed state&#039; and hinting at military action throughout the year.
 
+**U.S. Natural Gas Futures Fall on Warmer Weather Forecasts**
+`28 Dec 19:28 PKT` · pehli baar dekhi `28 Dec 21:28` · wsj_markets
+
+U.S. natural gas futures were sharply lower after short-term and longer-range weather forecasts turned warmer over the holiday weekend, reducing heating demand expectations.
+
 **Asia Bargains for Better Term Oil Supply Deals for 2027**
 `28 Dec 19:00 PKT` · pehli baar dekhi `28 Dec 21:28` · oilprice
 
 Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told Bloomberg on Monday.
+
+**US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn**
+`28 Dec 18:32 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_eia_crude · **2 feeds mein**
+
+US Strategic Petroleum Reserve falls to record low of 255.7 million barrels Business Upturn
+  - `28 Dec 18:32` *gnews_eia_crude* — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
 
 **US Crude Exports Fall to 3.961M Bpd as WTI Holds Near $81**
 `28 Dec 18:25 PKT` · pehli baar dekhi `28 Dec 18:33` · fxempire_forecasts
@@ -1291,6 +1352,11 @@ WTI holds near $81 as US crude exports decline and holiday liquidity limits pric
 Brent falls to $90.67 as US-Iran talks loom grafa.com
   - `28 Dec 12:58` *gnews_geopolitics* — Brent falls to $90.67 as US-Iran talks loom - grafa.com
   - `28 Dec 11:41` *gnews_geopolitics* — Brent Crude Oil Slips to $90.67 as Prospects of US–Iran Talks Ease Supply Concerns - Investors King
+
+**Natural Gas Forecast: $2.700 in Focus After February Futures Break Below $2.988**
+`28 Dec 17:06 PKT` · pehli baar dekhi `28 Dec 18:33` · fxempire_forecasts
+
+Natural gas futures break below key bottoms as a storage surplus pressures February and April contracts. December's outlook is neutral to bearish.
 
 **Oil Rises After U.S. Strike on Cuba**
 `28 Dec 17:00 PKT` · pehli baar dekhi `28 Dec 18:33` · wsj_world
@@ -1357,6 +1423,11 @@ Iraq has changed its oil marketing approach to get its oil to buyers, adopting a
 
 **Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met**
 `28 Dec 13:43 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**European Natural Gas Prices Rise as Weather Set to Turn Colder**
+`28 Dec 13:38 PKT` · pehli baar dekhi `28 Dec 14:57` · bloomberg_markets
+
+European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.
 
 **Oil Holds Near $90 as U.S. Floats Direct Talks With Iran - Dosya Haber**
 `28 Dec 13:17 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_geopolitics
@@ -1490,6 +1561,64 @@ Oil Falls After Trump Rules Out Immediate Military Action Against Iran WSJ
 
 Iran's plan to sell oil to its own people may barely dent revenue losses Iran International
 
+### INDICES
+
+**Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Kitco**
+`28 Dec 21:00 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
+
+Wall St drops on China bill jitters, Cuba strikes; chipmakers fall Kitco
+
+**Fear and Greed Index: 51/100 = Neutral**
+`28 Dec 20:22 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Nasdaq 100: Cuba Strikes Pressure Futures as Tech Stocks Face Resistance**
+`28 Dec 19:44 PKT` · pehli baar dekhi `28 Dec 21:28` · fxempire_forecasts
+
+Nasdaq-100 futures fell after the U.S. strikes on Cuba, putting the index's 50-day moving average in focus as chip stocks weaken.
+
+**US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite**
+`28 Dec 19:02 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**U.S. strikes Cuba. Why tech stocks were already falling.**
+`28 Dec 17:16 PKT` · pehli baar dekhi `28 Dec 18:33` · mw_topstories
+
+Who will get chips now that U.S. restrictions look like they're here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.
+
+**Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba**
+`28 Dec 14:45 PKT` · pehli baar dekhi `28 Dec 14:57` · wsj_markets
+
+Trump's decision not to veto chip bill weighs on semiconductor stocks
+
+**US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment**
+`28 Dec 14:37 PKT` · pehli baar dekhi `28 Dec 14:57` · bloomberg_markets
+
+US equity futures fell after President Donald Trump said he won't block new legislation that curbs China's access to AI chips and on news that the US launched an airstrike on military sites in Cuba.
+
+**Stock Futures Fall After Trump Says U.S. Struck Cuba**
+`28 Dec 14:29 PKT` · pehli baar dekhi `28 Dec 14:57` · wsj_world · **2 feeds mein**
+
+U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.
+  - `28 Dec 14:29` *wsj_markets* — Stock Futures Fall After Trump Says U.S. Struck Cuba
+
+**AI jitters, Trump escalates China chip curbs - What's moving markets**
+`28 Dec 13:52 PKT` · pehli baar dekhi `28 Dec 14:57` · investing_news
+
+**S&P 500 futures analysis: Sellers have the edge after the Christmas weekend, but here's where I'd look to buy the dip**
+`28 Dec 11:22 PKT` · pehli baar dekhi `28 Dec 14:57` · investinglive
+
+S&P 500 futures fell 39 points overnight. Why I'm still waiting to buy the dip Sellers have the upper hand after Christmas, but the next opportunity for day and prop traders could come from a failed attempt to push prices lower. Here are the levels and the reasoning behind my moderately bearish assessment. March 2027 E-mini S&P 500 futures (ES) traded at 7,464.75 at 00:52 ET on Monday, December 28. That's above 7,458, the level I want buyers to reclaim. So why am I still waiting?
+
+**Asian Stocks Fall as U.S. Chip-Export Curbs Loom**
+`28 Dec 10:12 PKT` · pehli baar dekhi `28 Dec 14:57` · wsj_world · **2 feeds mein**
+
+Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.
+  - `28 Dec 10:12` *wsj_markets* — Asian Stocks Fall as U.S. Chip-Export Curbs Loom
+
+**Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High - fish4news.co.uk**
+`28 Dec 06:39 PKT` · pehli baar dekhi `28 Dec 07:13` · gnews_fed
+
+Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High fish4news.co.uk
+
 ### CRYPTO
 
 **Fed Rate Decisions and Their Impact on Bitcoin and Crypto⁠ - FinanceFeeds**
@@ -1517,6 +1646,11 @@ Bitcoin risks sliding toward $40,000 as Mt.Gox may have transferred $1.7 billion
 `28 Dec 17:48 PKT` · pehli baar dekhi `28 Dec 18:33` · bloomberg_markets
 
 US equity-index futures fall after the US launched a "precision strike" against Cuba and President Donald Trump said he won't block new semiconductor export controls. Contracts on the S&P 500 Index are down 0.6% at 7:43 a.m. in New York.
+
+**Bitcoin Plunges Into $47,000s as Cuba Strike, Fed Tightening Cloud $50,000 Defense - BigGo Finance**
+`28 Dec 17:05 PKT` · pehli baar dekhi `28 Dec 21:41` · gnews_fed
+
+Bitcoin Plunges Into $47,000s as Cuba Strike, Fed Tightening Cloud $50,000 Defense BigGo Finance
 
 **Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week**
 `28 Dec 15:36 PKT` · pehli baar dekhi `28 Dec 18:33` · cointelegraph
@@ -1562,13 +1696,56 @@ Asian stocks were poised for a subdued start to the holiday-shortened week as in
 
 ### RISK
 
+**US markets dip amid geopolitical tensions and Cuba military strike**
+`28 Dec 21:35 PKT` · pehli baar dekhi `28 Dec 21:41` · aljazeera
+
+Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.
+
+**Gauging the Threat of Cuba's Military Capabilities**
+`28 Dec 21:13 PKT` · pehli baar dekhi `28 Dec 21:28` · bloomberg_markets
+
+President Donald Trump defended his attack on a Cuban naval shipyard Monday with claims that the government in Havana had been secretly building a weapons program he called a "direct threat to our homeland." Col. Wayne Sanders (Ret.) of Bloomberg Intelligence examines the potential extent of Cuba's weapons program and their ability to strike the US on Bloomberg Television. (Source: Bloomberg)
+
+**Did Cuba's missiles, drones really pose a threat to the US?**
+`28 Dec 21:06 PKT` · pehli baar dekhi `28 Dec 21:28` · aljazeera
+
+Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.
+
+**Trump Calls Cuba Strike A Success, Warns Against Retaliation**
+`28 Dec 20:52 PKT` · pehli baar dekhi `28 Dec 21:28` · bloomberg_markets
+
+President Donald Trump said the US had destroyed a facility in Havana where the military had been building air and sea attack drones that could threaten the US. He warned of a more severe attack if Cuba retaliates against the US. (Source: Bloomberg)
+
+**Trump on Cuba: Phase one starts now, but it's not the end**
+`28 Dec 20:35 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
 **Trump: Haven't seen activity at Iran's Pickaxe Mountain**
 `28 Dec 20:30 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: Strategically we didn't have to 'go all the way'.**
+`28 Dec 20:23 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump on Cuba: We may go 'all the way'**
+`28 Dec 20:23 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
 **Iran Rejects U.S. Move for Direct Negotiations Over War**
 `28 Dec 20:21 PKT` · pehli baar dekhi `28 Dec 21:28` · wsj_world
 
 New letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break monthslong deadlock.
+
+**Trump: If Cuba doesn't satisfy us, we're not finished**
+`28 Dec 20:18 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump says US struck Cuba, warns Havana against retaliation - FXStreet**
+`28 Dec 20:13 PKT` · pehli baar dekhi `28 Dec 21:28` · gnews_fxstreet
+
+Trump says US struck Cuba, warns Havana against retaliation FXStreet
+
+**Top US General Caine: US assets remain overhead, ready to respond.**
+`28 Dec 20:11 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.**
+`28 Dec 20:09 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
 **Trump: Strikes were a complete success on Cuba**
 `28 Dec 20:05 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
@@ -1581,20 +1758,77 @@ Trump speaking on the Cuba strike: Strikes were a complete success Cuba was a di
 **Trump: Iran is in final period.**
 `28 Dec 20:00 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
+**Trump on Cuba: Willing to talk to them for a short while.**
+`28 Dec 19:59 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: Patience with Cuba is not unlimited.**
+`28 Dec 19:59 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump on Cuba: Don't think more action would be necessary**
+`28 Dec 19:57 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: We're ready to go if force is necessary**
+`28 Dec 19:57 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump to Cuba: Would be foolish to retaliate.**
+`28 Dec 19:57 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: The evolving nature of warfare created a deadly threat to the US.**
+`28 Dec 19:53 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
 **Trump says there "could be more" strikes against Cuba**
 `28 Dec 19:35 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
 
 The FIFA Peace Prize winner says he could attack Cuba again. So far, the US has characterized the strikes as a one-off and a report even says that Cuba's leadership was warned in advance. S&P 500 futures are down 0.5% just after the open and eyes are on Cuba to see if we get any retaliation or the US to see if we get further escalation. European leaders and the others are making the usual calls for retraint and negotiation.
+
+**Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked**
+`28 Dec 19:34 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Trump: There could be more US strikes against Cuba - NBC News.**
+`28 Dec 19:29 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
 **'No joy': Russia steps up attacks on Ukrainians, economy**
 `28 Dec 19:25 PKT` · pehli baar dekhi `28 Dec 21:28` · aljazeera
 
 In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.
 
-**Cuba denounces U.S. strikes as "completely unjustified"**
-`28 Dec 17:54 PKT` · pehli baar dekhi `28 Dec 18:33` · axios
+**Trump asked about more attacks in Cuba: We'll see' - NBC.**
+`28 Dec 19:14 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
-Cuban President Miguel Díaz-Canel vigorously condemned the U.S. airstrikes on Havana Monday, calling them a "completely unjustified attack." Why it matters: Díaz-Canel said Cuba's defenses were ready and that the island country would take all legitimate measures to protect itself, but that he wanted to "prevent a military escalation." What they're saying: " This has been a limited but completely unjustified attack," Díaz-Canel wrote on X on Monday, according to the platform's automatic ...
+**Trump: Some Congress leaders were contacted before strikes - NBC.**
+`28 Dec 19:13 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.**
+`28 Dec 19:01 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**US removes Changxin Memory Technologies from China 1260H list.**
+`28 Dec 18:48 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
+
+**Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors - Kitco**
+`28 Dec 18:36 PKT` · pehli baar dekhi `28 Dec 21:28` · kitco_general
+
+Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors Kitco
+
+**Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET**
+`28 Dec 18:29 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
+**China warns of countermeasures over proposed US AI chip restrictions**
+`28 Dec 18:11 PKT` · pehli baar dekhi `28 Dec 18:33` · aljazeera
+
+China has warned of 'resolute countermeasures' if the US implements proposed restrictions on AI chip exports.
+
+**Trump: Cubans told Rubio they want peace - Fox News.**
+`28 Dec 18:09 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
+**Cuba warns it will respond forcefully to any further US attacks**
+`28 Dec 18:03 PKT` · pehli baar dekhi `28 Dec 18:33` · aljazeera
+
+Cuba&#039;s President Miguel Diaz-Canel says &#039;completely unjustified&#039; US attack on Havana injured one person.
+
+**With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan**
+`28 Dec 17:33 PKT` · pehli baar dekhi `28 Dec 18:33` · wsj_world
+
+Trump's protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.
 
 **China, Russia condemn U.S. strikes on Cuba, pledge support for Havana**
 `28 Dec 17:09 PKT` · pehli baar dekhi `28 Dec 18:33` · axios
@@ -1606,14 +1840,23 @@ The Chinese and Russian governments roundly condemned Monday's U.S. attack on Cu
 
 Iran's Gachsaran meets over 90% of equipment needs domestically Trend News Agency
 
+**Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba**
+`28 Dec 16:11 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
 **Cuba's Díaz-Canel: Cuba will do everything possible to avoid a military escalation**
 `28 Dec 16:10 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
 **Cuba's Díaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life**
 `28 Dec 16:09 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
+**Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression**
+`28 Dec 16:07 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
+
 **Iran says no talks with US unless sanctions lifted, naval blockade ended**
 `28 Dec 15:42 PKT` · pehli baar dekhi `28 Dec 18:33` · investing_commodities
+
+**Cuba does not represent any threat to the US - Foreign Ministry**
+`28 Dec 15:34 PKT` · pehli baar dekhi `28 Dec 18:33` · financialjuice
 
 **As Yemen's war escalates, consumers cut spending and businesses suffer**
 `28 Dec 15:15 PKT` · pehli baar dekhi `28 Dec 18:33` · aljazeera
@@ -1628,19 +1871,39 @@ Yemen&#039;s purchasing power collapses as war and economic challenges push basi
 
 Copper prices approach key support as supply concerns compete with US tariff uncertainty and a strong dollar ahead of 2027.
 
+**Megaspeed Charged in Singapore Probe of Nvidia Diversion**
+`28 Dec 14:37 PKT` · pehli baar dekhi `28 Dec 14:57` · bloomberg_markets
+
+Singapore has brought criminal charges against Megaspeed and granted the company's request for an eight-week extension before the next court hearing. (Source: Bloomberg)
+
 **Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree**
 `28 Dec 14:10 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Iran: No extraordinary development with regard to talks**
 `28 Dec 14:10 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
-**Trump orders "precision strikes" on attack drone sites in Cuba**
-`28 Dec 14:03 PKT` · pehli baar dekhi `28 Dec 14:57` · axios
+**Trump: Cuba is 'ready to talk' following US military strikes - Politico**
+`28 Dec 14:10 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
-U.S. fighter jets destroyed four facilities in Cuba suspected of housing attack drones, President Trump said in a Truth Social post early Monday morning. Why it matters: The strikes mark a significant — but so far limited — escalation in the U.S. pressure campaign to topple the island's weakened communist regime.
+**Taiwan rejects 'erroneous remarks' after Trump calls it part of China**
+`28 Dec 14:06 PKT` · pehli baar dekhi `28 Dec 14:57` · aljazeera
+
+Foreign Ministry insists Taiwan&#039;s identity is separate to China, emphasising &#039;made in Taiwan means made in Taiwan.&#039;
+
+**US ready to engage in talks with Cuba - Trump tells Politico**
+`28 Dec 14:03 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump: The strike on Cuba does not involve ground troops - NYT**
+`28 Dec 13:48 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Iran's state TV cites a security official as saying that a letter from the US requesting negotiations with Iran was sent to Iran through Qatar, the UAE, and Iraq**
 `28 Dec 13:42 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ**
+`28 Dec 13:42 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump: The US is not looking to strike Cuba again - WSJ**
+`28 Dec 13:38 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Dollar Advances as US Strike on Cuba Triggers Haven Demand**
 `28 Dec 13:29 PKT` · pehli baar dekhi `28 Dec 14:57` · bloomberg_markets
@@ -1654,8 +1917,14 @@ The dollar's rally got a fresh boost from geopolitical tensions after a US airst
   - `28 Dec 13:26` *gnews_fed* — "Not China, Russia": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.co.uk
   - `28 Dec 12:19` *gnews_fed* — Federal Reserve More Dangerous Than China or Russia, Says Trump - News of Bahrain
 
+**US official to Fox: We are talking to Cuban officials"**
+`28 Dec 13:17 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
 **Iran's foreign ministry spokesperson: If they want diplomacy, our written proposal is still existent, which can be a start that leads to a reasonable result**
 `28 Dec 13:08 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT**
+`28 Dec 12:59 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Iran's foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs**
 `28 Dec 12:55 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
@@ -1663,11 +1932,60 @@ The dollar's rally got a fresh boost from geopolitical tensions after a US airst
 **Iran's foreign ministry spokesperson: Iraqi government and political factions possess "necessary maturity to resolve their internal issues"**
 `28 Dec 12:55 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
+**China's Foreign Ministry on US export control bill: We are determined to safeguard our legitimate right - FXStreet**
+`28 Dec 12:53 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
+
+China's Foreign Ministry on US export control bill: We are determined to safeguard our legitimate right FXStreet
+
+**Uncertainty regarding US chip export policy persists - FXStreet**
+`28 Dec 12:51 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
+
+Uncertainty regarding US chip export policy persists FXStreet
+
 **Iran's foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter**
 `28 Dec 12:49 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Iran's foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations**
 `28 Dec 12:38 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US Sec. of Defense Hegseth: Strikes delivered by US F-35 fighter jets**
+`28 Dec 12:37 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland**
+`28 Dec 12:37 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US Sec. of Defense Hegseth: Strike destroyed specifically air and sea attack drones**
+`28 Dec 12:37 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones**
+`28 Dec 12:37 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States**
+`28 Dec 12:35 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**US operation in Cuba was limited, with no further strikes planned - CBS**
+`28 Dec 12:34 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**China's Mao: US chip bills contradict understanding of Xi and Trump**
+`28 Dec 12:14 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**China's foreign ministry, on US export control legislation: This act will deal a blow to relations**
+`28 Dec 12:11 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump: If Cuba makes moves, a more severe attack will come**
+`28 Dec 12:08 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump: Destroyed military facility and naval shipyard in Havana**
+`28 Dec 12:08 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**Trump: US military has launched a precision strike against Cuba**
+`28 Dec 12:08 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties**
+`28 Dec 12:07 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
+
+**China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development**
+`28 Dec 12:06 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
 
 **Oil Prices Fall as Hopes Grow for US-Iran De-escalation... - Jordan News**
 `28 Dec 10:45 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics
@@ -1679,212 +1997,94 @@ Oil Prices Fall as Hopes Grow for US-Iran De-escalation... Jordan News
 
 Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.
 
+**Grains Plunge as US Chip Curbs Risk China Trade Retaliation**
+`28 Dec 10:14 PKT` · pehli baar dekhi `28 Dec 18:33` · bloomberg_economics
+
+Grain futures plunged on concerns that US legislation restricting China's access to advanced chips could threaten agricultural trade between the world's two biggest economies.
+
+**Trump Signals He'll Allow China Chip Curbs to Become Law**
+`28 Dec 07:45 PKT` · pehli baar dekhi `28 Dec 14:57` · bloomberg_markets
+
+Donald Trump signaled he'll allow legislation that restricts China's ability to access artificial intelligence chips to become law but won't sign it, as it's 'hostile and insulting' to China. Bloomberg's Avril Hong reports. (Source: Bloomberg)
+
+**US President Trump: Will not veto bill to toughen controls on AI chip exports - FXStreet**
+`28 Dec 07:43 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_fxstreet
+
+US President Trump: Will not veto bill to toughen controls on AI chip exports FXStreet
+
 **US asked Iran for direct talks, says senior Iranian official**
 `28 Dec 07:42 PKT` · pehli baar dekhi `28 Dec 14:57` · investing_commodities
+
+**China's economy is entering 2027 burdened by consumers who won't spend**
+`28 Dec 07:04 PKT` · pehli baar dekhi `28 Dec 14:57` · aljazeera
+
+The world&#039;s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.
+
+**Three blasts destroy buildings in Lebanon's Beirut suburbs**
+`28 Dec 06:52 PKT` · pehli baar dekhi `28 Dec 07:13` · aljazeera
+
+Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.
 
 **How Trump's fuel embargo is devastating healthcare in Cuba**
 `28 Dec 05:17 PKT` · pehli baar dekhi `28 Dec 07:13` · aljazeera
 
 UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.
 
+**Trump refuses to sign US Congress's effort to restrict chip sales to China**
+`28 Dec 05:09 PKT` · pehli baar dekhi `28 Dec 07:13` · aljazeera
+
+The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.
+
 **Iran war live: Explosions hit Beirut's Hay Madi amid Hezbollah protests**
 `28 Dec 05:00 PKT` · pehli baar dekhi `28 Dec 07:13` · aljazeera
 
 The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.
+
+**Three israeli attacks hit beirut's southern suburbs: two lebanese security sources**
+`28 Dec 04:36 PKT` · pehli baar dekhi `28 Dec 07:13` · financialjuice
 
 **Latest Oil Market News and Analysis for Dec. 28**
 `28 Dec 04:05 PKT` · pehli baar dekhi `28 Dec 07:13` · bloomberg_markets
 
 Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.
 
-### BINA TAG (176)
+**Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region**
+`28 Dec 03:37 PKT` · pehli baar dekhi `28 Dec 03:57` · financialjuice
+
+**Saudi-led coalition: Intercepts and destroys two drones launched by Yemen's Houthis towards western Saudi Arabia**
+`28 Dec 03:36 PKT` · pehli baar dekhi `28 Dec 03:57` · financialjuice
+
+**Trump says China export controls bill will become law without his signature**
+`28 Dec 03:18 PKT` · pehli baar dekhi `28 Dec 03:57` · ft_us_economy
+
+President reverses pledge to sign legislation on the grounds that it is 'bad and dangerous' for the US
+
+**Trump says he won't sign China chip bill but will let it become law**
+`28 Dec 03:16 PKT` · pehli baar dekhi `28 Dec 03:25` · investing_news
+
+**Trump says he will not sign bill that puts tight limits on AI chip exports**
+`28 Dec 03:09 PKT` · pehli baar dekhi `28 Dec 03:11` · bbc_business
+
+In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is "not necessary".
+
+**Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions - bloomingbit**
+`28 Dec 03:05 PKT` · pehli baar dekhi `28 Dec 03:11` · gnews_geopolitics
+
+Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions bloomingbit
+
+### BINA TAG (1)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
-- `28 Dec 21:31` **financialjuice** — US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)
-- `28 Dec 21:31` **financialjuice** — US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)
-- `28 Dec 21:28` **instaforex** — US Retail Inventories ex-Autos Turn Negative in November, Hinting at Softer Year-End Stocking
-- `28 Dec 21:13` **bloomberg_markets** — Gauging the Threat of Cuba's Military Capabilities
-- `28 Dec 21:06` **aljazeera** — Did Cuba's missiles, drones really pose a threat to the US?
-- `28 Dec 21:02` **gnews_fed** — Texas factory output index jumps to 20.2 as business gauge turns negative - MLQ.ai
-- `28 Dec 21:00` **kitco_general** — Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Kitco
-- `28 Dec 20:52` **bloomberg_markets** — Trump Calls Cuba Strike A Success, Warns Against Retaliation
-- `28 Dec 20:40` **financialjuice** — Trump ends news conference on Cuba
-- `28 Dec 20:35` **financialjuice** — Trump on Cuba: Phase one starts now, but it's not the end
-- `28 Dec 20:29` **bloomberg_markets** — Trump Has 'Obligation' to Strike Cuba Over Weapons, Rubio Says
-- `28 Dec 20:23` **financialjuice** — Trump: Strategically we didn't have to 'go all the way'.
-- `28 Dec 20:23` **financialjuice** — Trump on Cuba: We may go 'all the way'
-- `28 Dec 20:22` **financialjuice** — Fear and Greed Index: 51/100 = Neutral
-- `28 Dec 20:22` **aljazeera** — US launches strike on Cuba: What we know
-- `28 Dec 20:22` **axios** — Trump cites Cuba's weapons development in defending U.S. strikes
-- `28 Dec 20:20` **financialjuice** — Trump on Cuba: Can't be confident we got every last drone.
-- `28 Dec 20:18` **investing_econ_data** — US goods trade deficit hits a record on AI-led imports surge
-- `28 Dec 20:18` **financialjuice** — Trump: If Cuba doesn't satisfy us, we're not finished
-- `28 Dec 20:13` **gnews_fxstreet** — Trump says US struck Cuba, warns Havana against retaliation - FXStreet
-- `28 Dec 20:11` **financialjuice** — Top US General Caine: US assets remain overhead, ready to respond.
-- `28 Dec 20:11` **financialjuice** — Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.
-- `28 Dec 20:09` **financialjuice** — Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.
-- `28 Dec 20:08` **financialjuice** — US General Caine: At 1:57 AM ET, the US conducted strikes.
-- `28 Dec 20:04` **aljazeera** — Indian students detained during protest against US strike on Cuba
-- `28 Dec 19:59` **financialjuice** — Trump on Cuba: Willing to talk to them for a short while.
-- `28 Dec 19:59` **financialjuice** — Trump: Patience with Cuba is not unlimited.
-- `28 Dec 19:58` **financialjuice** — Trump: Rubio outlined our vision for a new, free future for Cuba.
-- `28 Dec 19:57` **financialjuice** — Trump on Cuba: Don't think more action would be necessary
-- `28 Dec 19:57` **financialjuice** — Trump: We're ready to go if force is necessary
-- `28 Dec 19:57` **financialjuice** — Trump to Cuba: Would be foolish to retaliate.
-- `28 Dec 19:54` **financialjuice** — Trump: Shipping lane near Cuba is a powerful one.
-- `28 Dec 19:54` **financialjuice** — Trump: Will find out where Cuba got its torpedoes from.
-- `28 Dec 19:54` **financialjuice** — Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.
-- `28 Dec 19:54` **wsj_world** — What We Know About the U.S. Strike on Cuba
-- `28 Dec 19:53` **financialjuice** — Trump: The evolving nature of warfare created a deadly threat to the US.
-- `28 Dec 19:51` **financialjuice** — Trump: Cuba allowed its territory to be used as a spy base.
-- `28 Dec 19:51` **financialjuice** — Trump: The Cuban regime provided a foothold for our adversaries.
-- `28 Dec 19:50` **financialjuice** — Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.
-- `28 Dec 19:45` **aljazeera** — Cubans in Miami celebrate US strikes on Cuba
-- `28 Dec 19:44` **fxempire_forecasts** — Nasdaq 100: Cuba Strikes Pressure Futures as Tech Stocks Face Resistance
-- `28 Dec 19:39` **kitco_general** — US strikes on Cuba: What we know so far - Kitco
-- `28 Dec 19:34` **financialjuice** — Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked
-- `28 Dec 19:29` **financialjuice** — Trump: There could be more US strikes against Cuba - NBC News.
-- `28 Dec 19:28` **wsj_markets** — U.S. Natural Gas Futures Fall on Warmer Weather Forecasts
-- `28 Dec 19:16` **kitco_general** — Cuba live: Trump says US has struck military targets in Havana - Kitco
-- `28 Dec 19:14` **financialjuice** — Trump asked about more attacks in Cuba: We'll see' - NBC.
-- `28 Dec 19:13` **financialjuice** — Trump: Some Congress leaders were contacted before strikes - NBC.
-- `28 Dec 19:11` **financialjuice** — Trump tells NBC nobody was shot in strikes against Cuba.
-- `28 Dec 19:08` **financialjuice** — Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.
-- `28 Dec 19:04` **gnews_fed** — Can NTRS' Strong Liquidity Sustain Buybacks and Dividend Growth? - TradingView
-- `28 Dec 19:02` **financialjuice** — US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite
-- `28 Dec 19:01` **financialjuice** — Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.
-- `28 Dec 18:59` **bloomberg_markets** — Miami's Little Havana Reacts to US Strikes on Cuba
-- `28 Dec 18:48` **financialjuice** — US removes Changxin Memory Technologies from China 1260H list.
-- `28 Dec 18:36` **kitco_general** — Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors - Kitco
-- `28 Dec 18:33` **instaforex** — US Wholesale Inventory Growth Cools Sharply in November
-- `28 Dec 18:33` **instaforex** — U.S. Goods Trade Deficit Widens to $162.7 Billion in November 2026
-- `28 Dec 18:32` **bloomberg_economics** — US Merchandise-Trade Deficit Unexpectedly Widens to Record
-- `28 Dec 18:32` **gnews_eia_crude** — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
-- `28 Dec 18:32` **gnews_eia_crude** — US Strategic Petroleum Reserve falls to record low of 255.7 million barrels - Business Upturn
-- `28 Dec 18:30` **financialjuice** — US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)
-- `28 Dec 18:30` **financialjuice** — US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)
-- `28 Dec 18:30` **financialjuice** — US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)
-- `28 Dec 18:29` **financialjuice** — Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET
-- `28 Dec 18:11` **aljazeera** — China warns of countermeasures over proposed US AI chip restrictions
-- `28 Dec 18:10` **financialjuice** — Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.
-- `28 Dec 18:09` **financialjuice** — Trump: Cubans told Rubio they want peace - Fox News.
-- `28 Dec 18:08` **financialjuice** — Trump: Rubio spoke with Cuba - Fox News.
-- `28 Dec 18:07` **investing_news** — Skies over Cuba empty after US strikes, airspace bans
-- `28 Dec 18:03` **aljazeera** — Cuba warns it will respond forcefully to any further US attacks
-- `28 Dec 18:00` **financialjuice** — Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd
-- `28 Dec 17:59` **axios** — Trump's Cuba strikes draw Republican cheers and rebukes
-- `28 Dec 17:45` **bloomberg_markets** — US Strike on Cuba Likely a 'One-Off Case,' CSIS's Roule Says
-- `28 Dec 17:38` **financialjuice** — UK Government Spokesperson on US strikes against Cuba: We are clear that the Cuban people must be free to choose their government and political system, and urge the government in Havana to respect their demands
-- `28 Dec 17:37` **financialjuice** — UK Government spokesperson on US strikes against Cuba: We were not involved in the US military operation
-- `28 Dec 17:33` **wsj_world** — With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan
-- `28 Dec 17:30` **aljazeera** — US strikes Cuba: What we know so far
-- `28 Dec 17:18` **gnews_fxstreet** — Just when you thought it was SAFE to dip your toes in the water - US strikes Cuba - FXStreet
-- `28 Dec 17:17` **bloomberg_markets** — South Africa Condemns US Attack on Cuba, Calls for UN Meeting
-- `28 Dec 17:16` **mw_topstories** — U.S. strikes Cuba. Why tech stocks were already falling.
-- `28 Dec 17:06` **fxempire_forecasts** — Natural Gas Forecast: $2.700 in Focus After February Futures Break Below $2.988
-- `28 Dec 16:43` **aljazeera** — World reacts to US military attack on Cuba
-- `28 Dec 16:30` **bloomberg_markets** — CLO Market's 'Next Version' Fueled by Wall Street-Backed Startup
-- `28 Dec 16:23` **gnews_fxstreet** — Singapore identifies 576 Nvidia servers in Megaspeed prosecution - FXStreet
-- `28 Dec 16:11` **financialjuice** — Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba
-- `28 Dec 16:10` **financialjuice** — Diaz-Canel: Cuba won't renounce its right to defend itself
-- `28 Dec 16:09` **financialjuice** — Cuba's Díaz-Cané: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so
-- `28 Dec 16:08` **financialjuice** — Cuba's Díaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future
-- `28 Dec 16:07` **financialjuice** — Cuba's Díaz-Canel: Pretext used by the US government is false
-- `28 Dec 16:07` **financialjuice** — Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression
-- `28 Dec 16:07` **financialjuice** — Cuba's Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire
-- `28 Dec 16:05` **financialjuice** — China condemns the US for attacking Cuba
-- `28 Dec 16:01` **wsj_markets** — Trump's Military Attack on Cuba
-- `28 Dec 16:00` **aljazeera** — Kremlin condemns US strike on Cuba, calling it 'unprovoked'
-- `28 Dec 15:34` **financialjuice** — Cuba does not represent any threat to the US - Foreign Ministry
-- `28 Dec 15:30` **wsj_markets** — These Chip Stocks Offer AI Rewards Without All the Risk
-- `28 Dec 15:29` **aljazeera** — Cuba's ambassador to Qatar strongly condemns US attack on Cuba
-- `28 Dec 15:22` **financialjuice** — Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations
-- `28 Dec 14:50` **aljazeera** — US strikes Cuba: The Caribbean island explained in maps and charts
-- `28 Dec 14:49` **financialjuice** — Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system
-- `28 Dec 14:48` **financialjuice** — Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America
-- `28 Dec 14:48` **financialjuice** — Russian Foreign Ministry: US strike on Cuba violated international law
-- `28 Dec 14:45` **wsj_markets** — Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba
-- `28 Dec 14:37` **bloomberg_markets** — Megaspeed Charged in Singapore Probe of Nvidia Diversion
-- `28 Dec 14:37` **bloomberg_markets** — US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment
-- `28 Dec 14:29` **wsj_world** — Stock Futures Fall After Trump Says U.S. Struck Cuba
-- `28 Dec 14:29` **wsj_markets** — Stock Futures Fall After Trump Says U.S. Struck Cuba
-- `28 Dec 14:10` **financialjuice** — Trump: Cuba is 'ready to talk' following US military strikes - Politico
-- `28 Dec 14:06` **aljazeera** — Taiwan rejects 'erroneous remarks' after Trump calls it part of China
-- `28 Dec 14:06` **investing_news** — U.S. launches 'precision strike' against Cuba, Trump says
-- `28 Dec 14:03` **financialjuice** — US ready to engage in talks with Cuba - Trump tells Politico
-- `28 Dec 14:00` **snb_press** — 2026-12-28 - Data portal - Important monetary policy data, 28 December 2026
-- `28 Dec 13:53` **financialjuice** — The US was in touch with Cuba leaders hours before strikes - WSJ citing phone interview with Trump
-- `28 Dec 13:52` **investing_news** — AI jitters, Trump escalates China chip curbs - What's moving markets
-- `28 Dec 13:50` **bloomberg_markets** — Trump Says US Launched 'Precision Strike' Against Cuba
-- `28 Dec 13:48` **financialjuice** — Trump: The strike on Cuba does not involve ground troops - NYT
-- `28 Dec 13:48` **financialjuice** — Trump tells Fox Cuba had 'a lot of torpedoes and big ones'
-- `28 Dec 13:47` **financialjuice** — Trump administration expected to hold news briefing on US strike in Cuba on Monday morning from Mar-a-Lago - US official
-- `28 Dec 13:42` **financialjuice** — Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ
-- `28 Dec 13:38` **financialjuice** — Trump: The US is not looking to strike Cuba again - WSJ
-- `28 Dec 13:38` **gnews_centralbanks** — Central Bank Decisions in December 2026: Insights from Fortrade - investingLive
-- `28 Dec 13:38` **bloomberg_markets** — European Natural Gas Prices Rise as Weather Set to Turn Colder
-- `28 Dec 13:35` **aljazeera** — Smoke rises and explosions heard above Cuba after US strikes
-- `28 Dec 13:17` **financialjuice** — US official to Fox: We did not enter Cuban airspace
-- `28 Dec 13:17` **financialjuice** — US official to Fox: We are talking to Cuban officials"
-- `28 Dec 12:59` **financialjuice** — Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT
-- `28 Dec 12:53` **gnews_fxstreet** — China's Foreign Ministry on US export control bill: We are determined to safeguard our legitimate right - FXStreet
-- `28 Dec 12:51` **gnews_fxstreet** — Uncertainty regarding US chip export policy persists - FXStreet
-- `28 Dec 12:49` **financialjuice** — Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine - CBS reporter on X
-- `28 Dec 12:37` **financialjuice** — US Sec. of Defense Hegseth: Strikes delivered by US F-35 fighter jets
-- `28 Dec 12:37` **financialjuice** — US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland
-- `28 Dec 12:37` **financialjuice** — US Sec. of Defense Hegseth: Strike destroyed specifically air and sea attack drones
-- `28 Dec 12:37` **financialjuice** — US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones
-- `28 Dec 12:35` **financialjuice** — US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States
-- `28 Dec 12:34` **financialjuice** — US operation in Cuba was limited, with no further strikes planned - CBS
-- `28 Dec 12:28` **gnews_xauusd** — The fall will continue until 2027 - Moomoo
-- `28 Dec 12:26` **gnews_fxstreet** — Breaking: US military launches precision strikes against Cuba - FXStreet
-- `28 Dec 12:15` **aljazeera** — US strikes Cuba live: Trump announces Havana port attacks
-- `28 Dec 12:14` **financialjuice** — China's Mao: US chip bills contradict understanding of Xi and Trump
-- `28 Dec 12:14` **aljazeera** — Trump says US launched strike against Cuba
-- `28 Dec 12:11` **financialjuice** — China's foreign ministry, on US export control legislation: This act will deal a blow to relations
-- `28 Dec 12:08` **financialjuice** — Trump: If Cuba makes moves, a more severe attack will come
-- `28 Dec 12:08` **financialjuice** — Trump: Destroyed military facility and naval shipyard in Havana
-- `28 Dec 12:08` **financialjuice** — Trump: US military has launched a precision strike against Cuba
-- `28 Dec 12:07` **financialjuice** — China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties
-- `28 Dec 12:06` **financialjuice** — China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development
-- `28 Dec 11:27` **gnews_fed** — Weekly calendar: The last week of the year - Aposto
-- `28 Dec 11:22` **investinglive** — S&P 500 futures analysis: Sellers have the edge after the Christmas weekend, but here's where I'd look to buy the dip
-- `28 Dec 11:07` **wsj_world** — Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips
-- `28 Dec 10:14` **bloomberg_economics** — Grains Plunge as US Chip Curbs Risk China Trade Retaliation
-- `28 Dec 10:12` **wsj_world** — Asian Stocks Fall as U.S. Chip-Export Curbs Loom
-- `28 Dec 10:12` **wsj_markets** — Asian Stocks Fall as U.S. Chip-Export Curbs Loom
-- `28 Dec 10:00` **ft_us_economy** — America the unexceptional
-- `28 Dec 08:37` **bbc_business** — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
-- `28 Dec 08:36` **aljazeera** — Singapore charges Megaspeed with illegally transferring Nvidia chips
-- `28 Dec 07:45` **bloomberg_markets** — Trump Signals He'll Allow China Chip Curbs to Become Law
-- `28 Dec 07:44` **gnews_fed** — Trump Names America's Biggest Enemy—and It's Not China - The Daily Beast
-- `28 Dec 07:43` **gnews_fxstreet** — US President Trump: Will not veto bill to toughen controls on AI chip exports - FXStreet
-- `28 Dec 07:04` **aljazeera** — China's economy is entering 2027 burdened by consumers who won't spend
-- `28 Dec 06:52` **aljazeera** — Three blasts destroy buildings in Lebanon's Beirut suburbs
-- `28 Dec 06:39` **gnews_geopolitics** — The AI Bubble Needs a Monopoly - Michael Hudson
-- `28 Dec 06:39` **gnews_fed** — Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High - fish4news.co.uk
-- `28 Dec 05:09` **aljazeera** — Trump refuses to sign US Congress's effort to restrict chip sales to China
-- `28 Dec 05:00` **actionforex** — Eco Data 12/28/26
-- `28 Dec 04:36` **financialjuice** — Three israeli attacks hit beirut's southern suburbs: two lebanese security sources
-- `28 Dec 03:41` **gnews_fed** — Trump calls Federal Reserve nation's 'most dangerous enemy'; renews demand for lowest interest | Hindustan Times - Hindustan Times
-- `28 Dec 03:37` **financialjuice** — Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region
-- `28 Dec 03:36` **financialjuice** — Saudi-led coalition: Intercepts and destroys two drones launched by Yemen's Houthis towards western Saudi Arabia
-- `28 Dec 03:30` **investing_news** — US probed Susquehanna's copper trades, closed case, document shows
-- `28 Dec 03:30` **investing_news** — Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street
-- `28 Dec 03:18` **ft_us_economy** — Trump says China export controls bill will become law without his signature
-- `28 Dec 03:17` **gnews_fed** — Trump Calls Federal Reserve the U.S.'s Biggest and Most Dangerous "Enemy" - TradingView
-- `28 Dec 03:16` **investing_news** — Trump says he won't sign China chip bill but will let it become law
-- `28 Dec 03:09` **bbc_business** — Trump says he will not sign bill that puts tight limits on AI chip exports
-- `28 Dec 03:05` **gnews_geopolitics** — Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions - bloomingbit
+- `28 Dec 12:34` **gnews_fed** — Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought - Cryptonews.net
 
 ---
 
-## Shor — 299 khabrein hatai gayin
+## Shor — 380 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gnews_fxstreet (20), bloomberg_markets (17), financialjuice (16), instaforex (14), gnews_xauusd (14), mw_topstories (12), cointelegraph (10), wsj_world (5), gnews_eia_crude (5), gnews_centralbanks (5), axios (5), bloomberg_economics (4), oilprice (4), kitco_general (4), wsj_markets (4), fxempire_forecasts (3), cnbc_economy (2), investinglive (2), bbc_business (1), investing_econ_data (1), usagold (1), mining_com (1)
+gnews_fed (65), financialjuice (52), aljazeera (50), gnews_geopolitics (28), investing_news (26), bloomberg_markets (23), gnews_fxstreet (23), gnews_xauusd (15), instaforex (14), mw_topstories (12), cointelegraph (10), axios (9), wsj_world (7), gnews_centralbanks (6), kitco_general (6), wsj_markets (6), gnews_eia_crude (5), bloomberg_economics (4), oilprice (4), investinglive (3), fxempire_forecasts (3), bbc_business (2), cnbc_economy (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1), mining_com (1)
 
 ---
 
@@ -1897,9 +2097,9 @@ gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gne
 | investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
+| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 0 | 100 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -1908,7 +2108,7 @@ gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gne
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
+| treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -1922,13 +2122,13 @@ gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gne
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
-| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
-| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
-| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
+| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
+| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
+| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
@@ -1940,7 +2140,7 @@ gnews_fed (63), aljazeera (38), gnews_geopolitics (26), investing_news (22), gne
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |

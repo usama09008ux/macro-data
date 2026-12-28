@@ -1,7 +1,7 @@
 # News Pack — Trading Day 27 Dec 2026
 
 - Trading day: **27 Dec 03:00 -> 28 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:39 PKT**
+- Aakhri update: **28 Dec 21:41 PKT**
 - Kul khabrein: **380**
 - Feeds: 52/56 OK
 
@@ -91,6 +91,11 @@ Gold & silver prices down on weekly basis amid Fed rate hike fears The Shillong 
 
 ### USD
 
+**US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? - Coinpaper**
+`28 Dec 01:44 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
+
+US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? Coinpaper
+
 **US Bond Market Focus Turns to Fed Minutes in Last Week of Year - Bloomberg.com**
 `28 Dec 01:00 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
 
@@ -100,6 +105,11 @@ US Bond Market Focus Turns to Fed Minutes in Last Week of Year Bloomberg.com
 `27 Dec 22:54 PKT` · pehli baar dekhi `28 Dec 02:48` · aljazeera
 
 Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.
+
+**Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run - NewsBreak: Local News & Alerts**
+`27 Dec 21:18 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
+
+Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run NewsBreak: Local News & Alerts
 
 **Wall Street Week Ahead | Fed minutes to close out volatile year for US stocks - Business Day**
 `27 Dec 19:57 PKT` · pehli baar dekhi `28 Dec 03:15` · gnews_fed · **2 feeds mein**
@@ -153,6 +163,11 @@ Federal Reserve takes its fight against inflation into 2027 Hürriyet Daily News
 
 New York stock market kicks off Santa rally, focus turns to FOMC minutes this week 재경일보
 
+**Trump, US Federal Reserve Set for Confrontation in 2027 - اسلام تايمز**
+`27 Dec 09:57 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
+
+Trump, US Federal Reserve Set for Confrontation in 2027 اسلام تايمز
+
 **Fed Minutes to Lead Holiday-Shortened Week for U.S. Markets - TOKENPOST**
 `27 Dec 09:27 PKT` · pehli baar dekhi `27 Dec 10:49` · gnews_fed
 
@@ -205,6 +220,11 @@ Does a cross-pair hedge protect you when it matters? Twelve years of EUR/USD dat
 
 Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone SFG Media
 
+**"Baptism of fire": New debt crisis looms over the EU - De Último Minuto**
+`27 Dec 18:06 PKT` · pehli baar dekhi `27 Dec 23:08` · gnews_centralbanks
+
+"Baptism of fire": New debt crisis looms over the EU De Último Minuto
+
 **Economists warn of debt crisis risk ahead of ECB leadership change - Traders Union**
 `27 Dec 15:06 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_centralbanks
 
@@ -224,6 +244,11 @@ Economists predicted the new head of the ECB "baptism of battle" · EIA eia.medi
 `27 Dec 13:22 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_centralbanks
 
 ECB: Debt and inflation at the centre of challenges for the new president Ink.com
+
+**Economists WARN Europe: Debt is rising, borrowing costs are increasing - TodayPress.tv**
+`27 Dec 12:18 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_centralbanks
+
+Economists WARN Europe: Debt is rising, borrowing costs are increasing TodayPress.tv
 
 **ECB leadership faces eurozone debt risks as inflation stays above target - Traders Union**
 `27 Dec 11:11 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_centralbanks
@@ -316,6 +341,11 @@ Brent falls 3.5% as Iran fears ease The Morning
 
 Oil inventories climb at Cushing and across the U.S. Oklahoma Energy Today
 
+**Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus - TradingNEWS**
+`27 Dec 21:23 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_eia_crude
+
+Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus TradingNEWS
+
 **Iran says four 'violating' oil tankers explode after hitting mines in Hormuz Strait - The Hawk**
 `27 Dec 20:11 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_geopolitics
 
@@ -398,6 +428,26 @@ Dominican authorities confiscate diesel from Comoros-flagged vessel with help fr
 As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields.
   - `27 Dec 05:00` *gnews_geopolitics* — Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset - Crude Oil Prices Today | OilPrice.com
 
+### INDICES
+
+**The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE**
+`27 Dec 23:30 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_centralbanks
+
+The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds Il Sole 24 ORE
+
+**Wall Street's big year-end worry: Will Santa skip town for the 4th year in a row?**
+`27 Dec 19:00 PKT` · pehli baar dekhi `27 Dec 23:08` · mw_topstories
+
+The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?
+
+**China securities group urges coordinated support to stabilize stock market: report**
+`27 Dec 11:41 PKT` · pehli baar dekhi `27 Dec 17:17` · investing_news
+
+**Nasdaq Returns to Correction Territory, Poised to Challenge 27,000 Again by End of 2026 - TradingKey**
+`27 Dec 08:28 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed · **tareekh khud check karein**
+
+Nasdaq Returns to Correction Territory, Poised to Challenge 27,000 Again by End of 2026 TradingKey
+
 ### CRYPTO
 
 **Trump calls Federal Reserve 'biggest and most dangerous enemy' - Crypto Briefing**
@@ -447,6 +497,11 @@ US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 
 
 Trump said the export control legislation Congress passed could lead to 'World War III' but will allow measure to become law
 
+**Beijing's "No rare earth's for you!" option hangs over Trump's AI chip decision**
+`28 Dec 02:20 PKT` · pehli baar dekhi `28 Dec 03:11` · investinglive
+
+Market impact: Chip stocks in Tokyo, Seoul and Taiwan are the first Asian test, with chipmaking equipment firms arguably more exposed than Nvidia because they face pressure from both governments. Rare earth producers outside China could find support if traders see a greater chance of supply limits. Nvidia fell around 4.5% on Tuesday to about $135, then recovered to around $141 on Wednesday, which shows how quickly sentiment is shifting.
+
 **US push for diplomacy goes unanswered amid Iran's taboo on direct talks - Iran International**
 `28 Dec 02:11 PKT` · pehli baar dekhi `28 Dec 03:11` · gnews_geopolitics
 
@@ -473,10 +528,25 @@ Iran ignored US proposal for direct talks to avoid escalation: IRGC media Rudaw
 
 Vance proposed direct talks to Iran; Tehran has not yet responded - media Українські Національні Новини (УНН)
 
+**Houthis launch 14 ballistic missiles, drones towards Yemen's Taiz**
+`28 Dec 01:37 PKT` · pehli baar dekhi `28 Dec 02:48` · aljazeera
+
+Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
+
 **Trump: The Federal Reserve, not China, Russia, or anyone else, is our country's biggest and most dangerous enemy - Forex Factory**
 `28 Dec 01:27 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
 
 Trump: The Federal Reserve, not China, Russia, or anyone else, is our country's biggest and most dangerous enemy Forex Factory
+
+**Can Iraq's PM bring armed factions under government control?**
+`28 Dec 00:53 PKT` · pehli baar dekhi `28 Dec 02:48` · aljazeera
+
+He has pledged to end their activities within six months.
+
+**CARICOM offers to mediate between Cuba and the US amid rising tensions**
+`28 Dec 00:20 PKT` · pehli baar dekhi `28 Dec 02:48` · aljazeera
+
+Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.
 
 **Fed survey: just 16% of firms are passing tariff refunds to customers, not prices - CEO Economy**
 `27 Dec 23:18 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_fed
@@ -491,6 +561,26 @@ Iran's war economy: As oil revenues squeeze, how Tehran plans to fund missiles, 
 **Iraq appoints new military commanders amid rising tensions with Iran-backed militia**
 `27 Dec 20:42 PKT` · pehli baar dekhi `27 Dec 23:08` · investing_news
 
+**Israel Kills Top Hezbollah Military Commander in Lebanon**
+`27 Dec 19:37 PKT` · pehli baar dekhi `27 Dec 23:08` · wsj_world
+
+The attack represented the first high-profile killing in Lebanon under Israel's new government headed by Prime Minister Gadi Eisenkot.
+
+**Tracking the US warship spotted off Cuba**
+`27 Dec 19:02 PKT` · pehli baar dekhi `27 Dec 23:08` · aljazeera
+
+On December 24 and 25, Al Jazeera tracked the USS Hershel &#039;Woody&#039; Williams as it approached the Cuban coast.
+
+**Iraq's PM walks a 'tightrope' in escalating Kataib Hezbollah standoff**
+`27 Dec 18:07 PKT` · pehli baar dekhi `27 Dec 23:08` · aljazeera
+
+Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.
+
+**Hezbollah commander's killing thrusts Lebanon into new round of uncertainty**
+`27 Dec 18:03 PKT` · pehli baar dekhi `27 Dec 23:08` · aljazeera
+
+Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.
+
 **Iran allocates nearly 13% of budget to military as war strains economy - Business Upturn**
 `27 Dec 17:31 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_geopolitics
 
@@ -502,15 +592,36 @@ Iran allocates nearly 13% of budget to military as war strains economy Business 
 Iran prioritises military spending as war squeezes finances Business Recorder
   - `27 Dec 16:55` *investing_news* — Iran prioritises military spending as war squeezes finances
 
+**Why have US lawmakers warned Trump over attacking Cuba?**
+`27 Dec 17:13 PKT` · pehli baar dekhi `27 Dec 23:08` · aljazeera
+
+Trump&#039;s threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.
+
+**China completes US trade barrier probes, holds back findings**
+`27 Dec 16:54 PKT` · pehli baar dekhi `27 Dec 17:17` · investing_news
+
 **Israel pounds Lebanon's Bekaa after killing top Hezbollah commander**
 `27 Dec 16:24 PKT` · pehli baar dekhi `27 Dec 17:17` · aljazeera
 
 President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.
 
+**Israel launches wave of attacks on eastern Lebanon's Bekaa Valley**
+`27 Dec 16:16 PKT` · pehli baar dekhi `27 Dec 17:17` · aljazeera
+
+Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.
+
+**Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander**
+`27 Dec 16:12 PKT` · pehli baar dekhi `27 Dec 17:17` · investing_commodities
+
 **'You think things can't get worse': Iran's civilians endure tumultuous year**
 `27 Dec 16:11 PKT` · pehli baar dekhi `27 Dec 17:17` · aljazeera
 
 Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.
+
+**Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin**
+`27 Dec 16:01 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_centralbanks
+
+Hong Kong export data kicks off holiday-shortened week China Labour Bulletin
 
 **War, sanctions and inflation are squeezing Iran... - Pluang**
 `27 Dec 15:09 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
@@ -522,6 +633,16 @@ War, sanctions and inflation are squeezing Iran... Pluang
 
 Iran has vast gas reserves, but winter is testing its supply: Ghalibaf thanks public for cutting use Business Upturn
 
+**Yemen gov't forces launch air raids on Houthi targets in several provinces**
+`27 Dec 14:41 PKT` · pehli baar dekhi `27 Dec 17:17` · aljazeera
+
+Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.
+
+**Israel kills Hezbollah commander, Lebanon protests suspended: What we know**
+`27 Dec 14:15 PKT` · pehli baar dekhi `27 Dec 17:17` · aljazeera
+
+The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.
+
 **Iran Warns US Military Action Could Threaten Billions In AI Investments And Disrupt Global Energy Supplies - Wake Up Singapore**
 `27 Dec 13:30 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
 
@@ -531,6 +652,24 @@ Iran Warns US Military Action Could Threaten Billions In AI Investments And Disr
 `27 Dec 12:10 PKT` · pehli baar dekhi `27 Dec 17:17` · gnews_geopolitics
 
 Iran wants missiles and drones rolling out 24/7 as Pezeshkian presents 2027 budget Business Upturn
+
+**China's Industrial Profit Growth Cools in November, Easing to 14.8% YTD**
+`27 Dec 10:49 PKT` · instaforex
+
+China's industrial sector recorded a moderation in profit growth in November 2026, with year‑to‑date earnings expanding by 14.8%, down from 16.0% a month earlier. The latest figures, reflecting performance through November, indicate a slowdown in the pace of recovery compared with October 2026. The change suggests that while Chinese industrial firms continue to post solid profit gains on a cumulative basis, momentum has softened heading into the final month of the year.
+
+**Israel kills Hezbollah military commander near Beirut**
+`27 Dec 10:28 PKT` · pehli baar dekhi `27 Dec 10:49` · investing_news
+
+**Israeli strike targeting Hezbollah commander threatens "fragile" truce**
+`27 Dec 08:21 PKT` · pehli baar dekhi `27 Dec 10:49` · aljazeera
+
+An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon's fragile truce.
+
+**Targeted Israeli strike kills Hezbollah's chief of staff near Beirut**
+`27 Dec 08:11 PKT` · pehli baar dekhi `27 Dec 10:49` · aljazeera
+
+The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.
 
 **US-Iran war still trails the 1979 oil shock by total losses - Awani International**
 `27 Dec 08:11 PKT` · pehli baar dekhi `28 Dec 02:48` · gnews_geopolitics
@@ -542,10 +681,20 @@ US-Iran war still trails the 1979 oil shock by total losses Awani International
 
 Iran warns it will target US artificial intelligence infrastructure and disrupt regional supply chains if conflict erupts. Erithazhal News
 
+**Beirut airport suspends flights as Hezbollah stages longest sit-in yet**
+`27 Dec 06:53 PKT` · pehli baar dekhi `27 Dec 10:49` · aljazeera
+
+Lebanon's national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
+
 **Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut**
 `27 Dec 05:00 PKT` · pehli baar dekhi `27 Dec 10:49` · aljazeera
 
 Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.
+
+**Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know**
+`27 Dec 04:53 PKT` · pehli baar dekhi `27 Dec 10:49` · aljazeera
+
+Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.
 
 **Iran fuel crisis deepens amid war and sanctions - DW.com**
 `27 Dec 04:35 PKT` · pehli baar dekhi `28 Dec 03:11` · gnews_geopolitics
@@ -557,59 +706,13 @@ Iran fuel crisis deepens amid war and sanctions DW.com
 
 Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Hadath Iran International
 
-### BINA TAG (41)
-
-*In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
-
-- `28 Dec 02:20` **investinglive** — Beijing's "No rare earth's for you!" option hangs over Trump's AI chip decision
-- `28 Dec 01:44` **gnews_fed** — US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? - Coinpaper
-- `28 Dec 01:37` **aljazeera** — Houthis launch 14 ballistic missiles, drones towards Yemen's Taiz
-- `28 Dec 00:53` **aljazeera** — Can Iraq's PM bring armed factions under government control?
-- `28 Dec 00:20` **aljazeera** — CARICOM offers to mediate between Cuba and the US amid rising tensions
-- `27 Dec 23:30` **gnews_centralbanks** — The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE
-- `27 Dec 21:49` **wsj_markets** — Megacap Tech Stocks Are Back on Top. Just Don't Call Them the Magnificent Seven.
-- `27 Dec 21:23` **gnews_eia_crude** — Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus - TradingNEWS
-- `27 Dec 21:18` **gnews_fed** — Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run - NewsBreak: Local News & Alerts
-- `27 Dec 21:17` **aljazeera** — Hezbollah holds funeral for commander killed in Israeli strike
-- `27 Dec 19:37` **wsj_world** — Israel Kills Top Hezbollah Military Commander in Lebanon
-- `27 Dec 19:02` **aljazeera** — Tracking the US warship spotted off Cuba
-- `27 Dec 19:00` **mw_topstories** — Wall Street's big year-end worry: Will Santa skip town for the 4th year in a row?
-- `27 Dec 18:07` **aljazeera** — Iraq's PM walks a 'tightrope' in escalating Kataib Hezbollah standoff
-- `27 Dec 18:06` **gnews_centralbanks** — "Baptism of fire": New debt crisis looms over the EU - De Último Minuto
-- `27 Dec 18:03` **aljazeera** — Hezbollah commander's killing thrusts Lebanon into new round of uncertainty
-- `27 Dec 17:13` **aljazeera** — Why have US lawmakers warned Trump over attacking Cuba?
-- `27 Dec 17:02` **gnews_centralbanks** — Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart - The Guardian
-- `27 Dec 17:00` **gnews_centralbanks** — Five reasons to be cheerful about a UK economy defying the pessimists - inkl
-- `27 Dec 16:54` **investing_news** — China completes US trade barrier probes, holds back findings
-- `27 Dec 16:16` **aljazeera** — Israel launches wave of attacks on eastern Lebanon's Bekaa Valley
-- `27 Dec 16:12` **investing_commodities** — Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander
-- `27 Dec 16:01` **gnews_centralbanks** — Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin
-- `27 Dec 14:41` **aljazeera** — Yemen gov't forces launch air raids on Houthi targets in several provinces
-- `27 Dec 14:30` **gnews_centralbanks** — Five themes for investors to watch in 2027 - AJ Bell
-- `27 Dec 14:15` **aljazeera** — Israel kills Hezbollah commander, Lebanon protests suspended: What we know
-- `27 Dec 12:18` **gnews_centralbanks** — Economists WARN Europe: Debt is rising, borrowing costs are increasing - TodayPress.tv
-- `27 Dec 11:41` **investing_news** — China securities group urges coordinated support to stabilize stock market: report
-- `27 Dec 10:49` **instaforex** — China's Industrial Profit Growth Cools in November, Easing to 14.8% YTD
-- `27 Dec 10:28` **investing_news** — Israel kills Hezbollah military commander near Beirut
-- `27 Dec 10:06` **aljazeera** — US ambassador says Cuba is the 'most isolated' it has ever been
-- `27 Dec 09:57` **gnews_fed** — Trump, US Federal Reserve Set for Confrontation in 2027 - اسلام تايمز
-- `27 Dec 08:28` **gnews_fed** — Nasdaq Returns to Correction Territory, Poised to Challenge 27,000 Again by End of 2026 - TradingKey
-- `27 Dec 08:21` **aljazeera** — Israeli strike targeting Hezbollah commander threatens "fragile" truce
-- `27 Dec 08:11` **aljazeera** — Targeted Israeli strike kills Hezbollah's chief of staff near Beirut
-- `27 Dec 07:00` **wsj_markets** — Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs.
-- `27 Dec 06:53` **aljazeera** — Beirut airport suspends flights as Hezbollah stages longest sit-in yet
-- `27 Dec 05:42` **investing_news** — SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
-- `27 Dec 05:25` **investing_news** — SK Hynix begins mass production of next-generation HBM4E chips
-- `27 Dec 05:24` **gnews_centralbanks** — A year of resilience despite another shock - Qatar Tribune
-- `27 Dec 04:53` **aljazeera** — Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know
-
 ---
 
-## Shor — 227 khabrein hatai gayin
+## Shor — 237 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29), investing_news (22), wsj_world (9), wsj_markets (8), gnews_xauusd (8), bbc_business (5), mw_topstories (5), wsj_economy (3), gnews_fxstreet (3), cointelegraph (2), instaforex (1), gnews_eia_crude (1)
+gnews_fed (54), aljazeera (49), gnews_centralbanks (33), gnews_geopolitics (30), investing_news (24), wsj_markets (10), wsj_world (9), gnews_xauusd (8), bbc_business (5), mw_topstories (5), wsj_economy (3), gnews_fxstreet (3), cointelegraph (2), instaforex (1), gnews_eia_crude (1)
 
 ---
 
@@ -622,9 +725,9 @@ gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29),
 | investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
+| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 0 | 100 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -633,7 +736,7 @@ gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29),
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
+| treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -647,13 +750,13 @@ gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29),
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
-| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
-| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
-| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
+| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
+| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
+| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
@@ -665,7 +768,7 @@ gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29),
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |

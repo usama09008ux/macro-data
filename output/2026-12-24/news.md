@@ -1,7 +1,7 @@
 # News Pack — Trading Day 24 Dec 2026
 
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:39 PKT**
+- Aakhri update: **28 Dec 21:41 PKT**
 - Kul khabrein: **564**
 - Feeds: 52/56 OK
 
@@ -83,6 +83,11 @@ Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve tradi
 
 Gold prices catch their breath for the second consecutive day and the Federal Reserve threatens gains المتداول العربي
 
+**China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say - Kitco**
+`24 Dec 21:57 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general
+
+China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say Kitco
+
 **Gold demand holds firm in India; China trade subdued ahead of holidays - Kitco**
 `24 Dec 21:48 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general
 
@@ -102,6 +107,11 @@ Gold Rebounds as Dollar Weakens, but Fed Rate Hike Expectations Put Bullion on T
 `24 Dec 17:23 PKT` · pehli baar dekhi `24 Dec 19:48` · actionforex
 
 Silver: ⬆️ Buy – Silver reversed from support level 40.00 – Likely to rise to resistance level 45.00 Silver recently reversed up from the support zone between the round support level 40.00 and the lower daily Bollinger Band. The level 40.00 reversed the price at the end of November (wave 3) and again this week, [&#8230;] The post Silver Rebounds from $40.00 Support appeared first on ActionForex.
+
+**Platinum Breaks Out of Down Channel**
+`24 Dec 17:22 PKT` · pehli baar dekhi `24 Dec 19:48` · actionforex
+
+Platinum: ⬆️ Buy – Platinum broke daily down channel – Likely to rise to resistance level 1505.00 Platinum recently broke the resistance trendline of the daily down channel from September, after the upward reversal from the support level 1285.00. The level 1285.00 reversed the price at the end of November (wave B) and again in [&#8230;] The post Platinum Breaks Out of Down Channel appeared first on ActionForex.
 
 **Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com**
 `24 Dec 16:24 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
@@ -198,6 +208,11 @@ The latest 4-week U.S. Treasury bill auction showed a modest rise in short-term 
 
 Dollar Holds Near 21-Month Peak as Holiday Trading Thins Ahead of PCE Data BigGo Finance
 
+**Two More Federal Reserve Hikes Could Derail His Bullish Forecast - Yahoo Finance**
+`24 Dec 23:38 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed
+
+Two More Federal Reserve Hikes Could Derail His Bullish Forecast Yahoo Finance
+
 **Trade Truce Helps Extend Stock Rally**
 `24 Dec 23:21 PKT` · pehli baar dekhi `25 Dec 01:20` · wsj_markets
 
@@ -226,9 +241,11 @@ Dollar eyes best year since 2022, yuan rises on trade truce Kitco
   - `24 Dec 19:42` *investing_news* — Dollar eyes best year since 2022, yuan rises on trade truce
 
 **Trump calls Fed "biggest problem," blasts rate hikes as January odds hit 86% - CEO Economy**
-`24 Dec 21:01 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **2 feeds mein**
+`24 Dec 21:01 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **4 feeds mein**
 
 Trump calls Fed "biggest problem," blasts rate hikes as January odds hit 86% CEO Economy
+  - `24 Dec 19:42` *gnews_fed* — Trump calls Federal Reserve biggest US problem - The Bangladesh Today
+  - `24 Dec 17:17` *gnews_fed* — Trump calls Federal Reserve biggest US problem - Free Malaysia Today
   - `24 Dec 17:05` *gnews_fed* — Trump Targets Fed as January Rate Hike Looms - Kalkine India
 
 **Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?**
@@ -298,6 +315,11 @@ Fed's Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases
 
 Greenback gains as inflation, growth data back Fed hike bets The Business Times
 
+**US Federal Reserve expected to raise rates in January, March - NewsBytes**
+`24 Dec 13:51 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
+
+US Federal Reserve expected to raise rates in January, March NewsBytes
+
 **US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated - The Economic Times**
 `24 Dec 13:34 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
 
@@ -307,6 +329,11 @@ US Fed seen raising interest rates twice more in early 2027 as inflation stays e
 `24 Dec 12:49 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed
 
 Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027 Free Press Journal
+
+**Morgan Stanley Suggests Federal Reserve May Limit Future Rate Hikes - Asianet Newsable**
+`24 Dec 12:30 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
+
+Morgan Stanley Suggests Federal Reserve May Limit Future Rate Hikes Asianet Newsable
 
 **Fed may have less room for rate hikes in 2027 as tighter conditions cool inflation: Morgan Stanley - Lokmat Times**
 `24 Dec 12:26 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed · **2 feeds mein**
@@ -329,6 +356,11 @@ Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Cour
 `24 Dec 09:58 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_centralbanks
 
 US inflation holds near 3.8% as economy grows 4.3% Daily Voice Of Asia
+
+**Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate - kalkine.co.uk**
+`24 Dec 09:27 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate kalkine.co.uk
 
 **Trump Blasts Fed's 'Absurd Rate Hikes' as Core Inflation Rebounds and Odds of a January Hike Surge Past 80% - BigGo Finance**
 `24 Dec 08:35 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_fed
@@ -400,6 +432,11 @@ US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer s
 `24 Dec 05:21 PKT` · pehli baar dekhi `24 Dec 12:06` · investinglive
 
 The People's Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets. China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC.
+
+**Eco Data 12/24/26**
+`24 Dec 05:00 PKT` · pehli baar dekhi `24 Dec 05:54` · actionforex
+
+The post Eco Data 12/24/26 appeared first on ActionForex.
 
 **Gold recovers after US inflation dip, and major banks see $4,500 to $5,000 by late 2027**
 `24 Dec 04:16 PKT` · pehli baar dekhi `24 Dec 05:54` · investinglive
@@ -811,6 +848,11 @@ Oil steadies as Trump eases Iran fears amid tanker attacks Bermuda Broadcasting 
   - `24 Dec 16:56` *gnews_geopolitics* — Oil steadies as Trump eases Iran fears amid tanker attacks - Business Recorder
   - ... aur 2 jagah yahi khabar
 
+**U.S. Natural Gas Futures Lower on Weather Outlook**
+`24 Dec 18:50 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_markets
+
+U.S. natural gas futures fell as the outlook for weather-driven demand remained subdued and inventories are comfortably above the five-year average for the time of year.
+
 **Trump remarks on Iran ease oil market concerns - PressReader**
 `24 Dec 18:35 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_geopolitics
 
@@ -947,6 +989,9 @@ Trump eases Iran tensions, sending oil prices down 3% IDNFinancials
 
 Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.
 
+**US drivers face highest pre-Christmas fuel prices since Y2K, data shows**
+`24 Dec 04:48 PKT` · pehli baar dekhi `24 Dec 05:54` · investing_commodities
+
 **Crude Oil Rebounds as Escalating Middle East Attacks Revive Supply Concerns; WTI in the $81 Range, Gold Extends Decline - BigGo Finance**
 `24 Dec 04:02 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_geopolitics
 
@@ -961,6 +1006,62 @@ Two months ago, the price of liquefied gas on the Asian spot market topped $30 p
 `24 Dec 03:25 PKT` · pehli baar dekhi `24 Dec 05:54` · gnews_geopolitics
 
 NY Crude Falls for First Time in Three Sessions to $81 Handle as President Trump's Iran Remarks Ease Supply Concerns BigGo Finance
+
+### INDICES
+
+**U.S. Stocks Climb as Santa Rally Window Opens**
+`24 Dec 23:42 PKT` · pehli baar dekhi `25 Dec 01:20` · wsj_markets
+
+U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House's trade truce with China.
+
+**Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Kitco**
+`24 Dec 23:33 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general · **3 feeds mein**
+
+Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Kitco
+  - `24 Dec 21:41` *kitco_general* — Wall Street rises on trade optimism, megacap gains ahead of Christmas - Kitco
+  - `25 Dec 02:42` *investing_news* — Wall Street ends higher on Christmas Eve on trade optimism, megacap gains
+
+**Trump says he will sign sweeping chip export controls. US stocks move lower**
+`24 Dec 22:58 PKT` · pehli baar dekhi `25 Dec 01:20` · investinglive
+
+US President Donald Trump told NBC News that he intends to sign the sweeping new export controls legislation that passed unanimously through Congress earlier this week. The president said: "I think it's a bill that can cause lots of problems but I'm going to sign it." Trump added that he would sign the legislation as soon as it reaches him. The initial reaction in the US stock market was to the downside. What is in the legislation?
+
+**Santa Claus rally gets off to a running start, but key technical hurdles remain**
+`24 Dec 21:44 PKT` · pehli baar dekhi `25 Dec 01:20` · investinglive
+
+Santa Claus is off and running in the US stock market today. The three major indices in focus are higher by around 0.70% to 0.80% as the market kicks off the traditional Santa Claus rally period — the last five trading days of the year and the first two trading days of the new year. Technically, the gains are encouraging for the buyers. However, the S&P 500, Nasdaq Composite and Nasdaq 100 are each at a slightly different stage in their recoveries from the November lows.
+
+**Wall St opens higher as US-China trade truce brings Christmas cheer**
+`24 Dec 19:42 PKT` · pehli baar dekhi `24 Dec 19:48` · investing_news
+
+**US stock futures rise as US-China trade truce lifts sentiment - Kitco**
+`24 Dec 18:36 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general
+
+US stock futures rise as US-China trade truce lifts sentiment Kitco
+
+**The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?**
+`24 Dec 17:06 PKT` · pehli baar dekhi `24 Dec 19:48` · mw_topstories
+
+Plus, check out who tops Citi's list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight.
+
+**How high can Nasdaq go? Why 28,500 and 29,910 are on my radar**
+`24 Dec 15:55 PKT` · pehli baar dekhi `24 Dec 19:48` · investinglive
+
+Nasdaq-100 futures held on to roughly 77% of Wednesday's 613.5-point rebound during their first overnight pullback. By Thursday morning, buyers had recovered the rest and pushed prices above Wednesday's high. March 2027 Nasdaq-100 futures (NQ) traded at 28,216.75 at 5:15 a.m. ET on December 24, 2026. My tradeCompass score is +3 on a scale of -10 to +10, with zero neutral. Buyers have a modest edge, but Monday's and Tuesday's highs are uncomfortably close.
+
+**US, China trade truce lends Christmas lift to stocks**
+`24 Dec 11:36 PKT` · pehli baar dekhi `24 Dec 12:06` · investing_news
+
+**Asia stocks gain as U.S.-China trade truce extension lifts sentiment**
+`24 Dec 11:22 PKT` · pehli baar dekhi `24 Dec 12:06` · investing_news
+
+**U.S. stock futures tick up after Wall St gains on trade truce extension**
+`24 Dec 11:02 PKT` · pehli baar dekhi `24 Dec 12:06` · investing_news
+
+**Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill**
+`24 Dec 10:29 PKT` · pehli baar dekhi `24 Dec 12:06` · wsj_markets
+
+Investors are hoping for a so-called "Santa Claus" rally, a seasonal trend where equities typically climb in the final weeks of the year.
 
 ### CRYPTO
 
@@ -1029,12 +1130,41 @@ Sticky US inflation keeps Fed on track for 2027 rate hikes Crypto Briefing
 
 ### RATES
 
+**Why central banks are losing control of the interest rate agenda - Money Marketing**
+`24 Dec 21:37 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_centralbanks
+
+Why central banks are losing control of the interest rate agenda Money Marketing
+
 **Why didn't Micron move with the trend?**
 `24 Dec 11:45 PKT` · pehli baar dekhi `24 Dec 12:06` · investinglive
 
 After weeks of losses, the US market has rebounded with the Nasdaq surging 5.5%, the S&P 500 rising 3.3%, and the Dow Jones gaining 1.2%. The recovery has also put S&P 500 and Dow Jones futures in focus as investors look for clues about whether the rally can continue. Ironically, the boost came from the very thing that had dragged down sentiment in the first place: AI.
 
 ### RISK
+
+**Explainer-Here's what's in the China chip curbs bill Trump will sign**
+`25 Dec 02:54 PKT` · pehli baar dekhi `25 Dec 05:29` · investing_news
+
+**Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq**
+`25 Dec 00:36 PKT` · pehli baar dekhi `25 Dec 01:20` · aljazeera
+
+Iraqi gov&#039;t reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.
+
+**Trump to sign China AI chip crackdown bill despite retaliation threat**
+`25 Dec 00:36 PKT` · pehli baar dekhi `25 Dec 01:20` · investing_news
+
+**Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China**
+`25 Dec 00:12 PKT` · pehli baar dekhi `25 Dec 01:20` · investing_news
+
+**Hezbollah pauses protests for Christmas as Lebanon's PM condemns rioters**
+`24 Dec 23:38 PKT` · pehli baar dekhi `25 Dec 01:20` · aljazeera
+
+Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.
+
+**Trump to sign chip export controls into law 'soon,' NBC News reports - Kitco**
+`24 Dec 23:26 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general
+
+Trump to sign chip export controls into law 'soon,' NBC News reports Kitco
 
 **US stocks close higher as the Santa Claus rally gets off to a positive start**
 `24 Dec 23:10 PKT` · pehli baar dekhi `25 Dec 01:20` · investinglive
@@ -1055,6 +1185,16 @@ Experts say al-Zaidi's push to curb Iran's influence and deepen US ties risks tu
 `24 Dec 16:43 PKT` · pehli baar dekhi `24 Dec 19:48` · aljazeera
 
 Ankara says the process of lifting US sanctions can take place once the transfer is completed.
+
+**Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore**
+`24 Dec 16:19 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_world
+
+The company of Alice Huang, Jensen Huang's former paramour, is also under investigation in the U.S.
+
+**Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks**
+`24 Dec 16:01 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_world
+
+Plus, the WSJ Sports staff shares the moments that defined the year, and our columnist hits the town for a night out with Gen Z.
 
 **Russia-Ukraine ceasefire begins. History suggests these deals rarely hold**
 `24 Dec 15:34 PKT` · pehli baar dekhi `24 Dec 19:48` · aljazeera
@@ -1094,10 +1234,25 @@ Carlson alleges Hegseth backed strikes on Iran energy sites scanx.trade
 
 Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.
 
+**Saudi forces down missile, drones as Houthis claim hits on energy sites**
+`24 Dec 09:36 PKT` · pehli baar dekhi `24 Dec 12:06` · aljazeera
+
+Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.
+
+**Finland shoots down flying object, probes suspected airspace violation**
+`24 Dec 08:46 PKT` · pehli baar dekhi `24 Dec 12:06` · aljazeera
+
+Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.
+
 **Iraq Feels the Squeeze as American Pressure on Iran Builds**
 `24 Dec 06:00 PKT` · pehli baar dekhi `24 Dec 12:06` · wsj_world
 
 U.S. pressure on Tehran and Iranian attacks on ships at anchor are posing a challenge for Baghdad's leaders as they try to disarm militias at home.
+
+**US-China trade truce extended by six months**
+`24 Dec 05:39 PKT` · pehli baar dekhi `24 Dec 05:54` · bbc_business
+
+The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 
 **IEA: Iran War Triggers Major Transformation in Global Energy Markets - Sada Elbalad English**
 `24 Dec 04:53 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_geopolitics
@@ -1109,69 +1264,34 @@ IEA: Iran War Triggers Major Transformation in Global Energy Markets Sada Elbala
 
 Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.
 
+**U.S. Extends Trade Truce With China to July**
+`24 Dec 04:23 PKT` · pehli baar dekhi `24 Dec 05:54` · wsj_world
+
+The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.
+
 **US-China trade truce extended to July 10, but a January 1 chip deadline is the first test**
 `24 Dec 03:08 PKT` · pehli baar dekhi `24 Dec 05:54` · investinglive
 
 The extension removes an immediate tariff risk for Asian exporters, and should give some support to the yuan and regional equities in thin holiday trade. Chipmaking equipment names such as Tokyo Electron are more exposed to the bill than to the truce, so relief there may be cautious. Rare earth producers face the reverse: calmer relations weaken the case for non-Chinese supply, and fresh Chinese curbs would revive it.
 
-### BINA TAG (46)
+**U.S. and China extend trade truce by six months as tensions mount over chip-export bill**
+`24 Dec 03:03 PKT` · pehli baar dekhi `24 Dec 05:54` · mw_topstories
+
+China is reportedly threatening to curb its rare-earth sales in the wake of Washington's move to restrict chip exports.
+
+### BINA TAG (1)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
-- `25 Dec 02:54` **investing_news** — Explainer-Here's what's in the China chip curbs bill Trump will sign
-- `25 Dec 02:42` **investing_news** — Wall Street ends higher on Christmas Eve on trade optimism, megacap gains
-- `25 Dec 00:36` **aljazeera** — Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq
-- `25 Dec 00:36` **investing_news** — Trump to sign China AI chip crackdown bill despite retaliation threat
-- `25 Dec 00:12` **investing_news** — Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China
-- `24 Dec 23:42` **wsj_markets** — U.S. Stocks Climb as Santa Rally Window Opens
-- `24 Dec 23:38` **gnews_fed** — Two More Federal Reserve Hikes Could Derail His Bullish Forecast - Yahoo Finance
-- `24 Dec 23:38` **aljazeera** — Hezbollah pauses protests for Christmas as Lebanon's PM condemns rioters
-- `24 Dec 23:33` **kitco_general** — Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Kitco
-- `24 Dec 23:26` **kitco_general** — Trump to sign chip export controls into law 'soon,' NBC News reports - Kitco
-- `24 Dec 22:58` **investinglive** — Trump says he will sign sweeping chip export controls. US stocks move lower
-- `24 Dec 21:57` **kitco_general** — China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say - Kitco
-- `24 Dec 21:44` **investinglive** — Santa Claus rally gets off to a running start, but key technical hurdles remain
-- `24 Dec 21:41` **kitco_general** — Wall Street rises on trade optimism, megacap gains ahead of Christmas - Kitco
-- `24 Dec 21:37` **gnews_centralbanks** — Why central banks are losing control of the interest rate agenda - Money Marketing
-- `24 Dec 19:42` **investing_news** — Wall St opens higher as US-China trade truce brings Christmas cheer
-- `24 Dec 19:42` **gnews_fed** — Trump calls Federal Reserve biggest US problem - The Bangladesh Today
-- `24 Dec 18:50` **wsj_markets** — U.S. Natural Gas Futures Lower on Weather Outlook
-- `24 Dec 18:36` **kitco_general** — US stock futures rise as US-China trade truce lifts sentiment - Kitco
 - `24 Dec 17:55` **mw_topstories** — How Nvidia tumbled from its perch as the world's most valuable company — in one chart
-- `24 Dec 17:22` **actionforex** — Platinum Breaks Out of Down Channel
-- `24 Dec 17:17` **gnews_fed** — Trump calls Federal Reserve biggest US problem - Free Malaysia Today
-- `24 Dec 17:06` **mw_topstories** — The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?
-- `24 Dec 16:19` **wsj_world** — Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore
-- `24 Dec 16:01` **wsj_world** — Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks
-- `24 Dec 15:55` **investinglive** — How high can Nasdaq go? Why 28,500 and 29,910 are on my radar
-- `24 Dec 13:51` **gnews_fed** — US Federal Reserve expected to raise rates in January, March - NewsBytes
-- `24 Dec 13:15` **wsj_world** — Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues
-- `24 Dec 12:30` **gnews_fed** — Morgan Stanley Suggests Federal Reserve May Limit Future Rate Hikes - Asianet Newsable
-- `24 Dec 11:55` **aljazeera** — Chilean police clash with protestors over copper mine spill
-- `24 Dec 11:42` **investing_news** — UBS sees 38% median upside across 33 European energy-transition stocks
-- `24 Dec 11:36` **investing_news** — US, China trade truce lends Christmas lift to stocks
-- `24 Dec 11:22` **investing_news** — Asia stocks gain as U.S.-China trade truce extension lifts sentiment
-- `24 Dec 11:02` **investing_news** — U.S. stock futures tick up after Wall St gains on trade truce extension
-- `24 Dec 10:29` **wsj_markets** — Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill
-- `24 Dec 10:21` **aljazeera** — Serbia's ex-central bank chief Dejan Soskic asked to form next government
-- `24 Dec 09:36` **aljazeera** — Saudi forces down missile, drones as Houthis claim hits on energy sites
-- `24 Dec 09:27` **gnews_fed** — Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate - kalkine.co.uk
-- `24 Dec 08:46` **aljazeera** — Finland shoots down flying object, probes suspected airspace violation
-- `24 Dec 05:39` **bbc_business** — US-China trade truce extended by six months
-- `24 Dec 05:00` **investinglive** — No, SK Hynix isn't spending $10 billion on chip plants. It's putting it in a fund
-- `24 Dec 05:00` **actionforex** — Eco Data 12/24/26
-- `24 Dec 04:48` **investing_commodities** — US drivers face highest pre-Christmas fuel prices since Y2K, data shows
-- `24 Dec 04:23` **wsj_world** — U.S. Extends Trade Truce With China to July
-- `24 Dec 03:32` **aljazeera** — Chile shuts down major copper mine amid environmental contamination crisis
-- `24 Dec 03:03` **mw_topstories** — U.S. and China extend trade truce by six months as tensions mount over chip-export bill
 
 ---
 
-## Shor — 241 khabrein hatai gayin
+## Shor — 247 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc_business (13), mw_topstories (11), instaforex (9), cointelegraph (9), wsj_world (8), kitco_general (8), gnews_centralbanks (6), wsj_markets (6), cme_daily_commentary (4), mining_com (4), oilprice (4), investinglive (3), wsj_economy (2), investing_commodities (2)
+gnews_fed (57), aljazeera (57), investing_news (25), gnews_geopolitics (17), bbc_business (13), mw_topstories (11), instaforex (9), wsj_world (9), cointelegraph (9), kitco_general (8), gnews_centralbanks (6), wsj_markets (6), investinglive (4), cme_daily_commentary (4), mining_com (4), oilprice (4), wsj_economy (2), investing_commodities (2)
 
 ---
 
@@ -1184,9 +1304,9 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
+| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 0 | 100 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -1195,7 +1315,7 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
+| treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -1209,13 +1329,13 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
-| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
-| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
-| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
+| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
+| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
+| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
@@ -1227,7 +1347,7 @@ gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |

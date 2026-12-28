@@ -1,7 +1,7 @@
 # News Pack — Trading Day 25 Dec 2026
 
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:39 PKT**
+- Aakhri update: **28 Dec 21:41 PKT**
 - Kul khabrein: **374**
 - Feeds: 52/56 OK
 
@@ -58,10 +58,18 @@ Rising chip prices add to inflation and interest rate pressures Chosunbiz
 
 Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? Coinpaper
 
+**Goods trade balance and retail inventories among key data due Monday**
+`26 Dec 00:00 PKT` · pehli baar dekhi `26 Dec 01:03` · investing_news
+
 **Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times**
 `25 Dec 23:21 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_fed
 
 Trump drags Fed into affordability debate, argues rate hikes are another form of inflation Washington Times
+
+**Week Ahead 4-8 January 2027: Will the First Jobs Report of the Year Jolt Markets? - Admirals**
+`25 Dec 21:08 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+Week Ahead 4-8 January 2027: Will the First Jobs Report of the Year Jolt Markets? Admirals
 
 **UK GDP November 2026: Preview of the 15 January 2027 Data - Admirals**
 `25 Dec 20:00 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_centralbanks
@@ -109,6 +117,11 @@ Tokyo inflation hits 3.1% in December 2026 CEO Magazyn
 
 Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates By Investing.com Investing.com South Africa
 
+**U.S. Debt Hits Record as Borrowing Rises by More Than $2.3 Trillion in 2026 - International Business Times**
+`25 Dec 12:10 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed
+
+U.S. Debt Hits Record as Borrowing Rises by More Than $2.3 Trillion in 2026 International Business Times
+
 **Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half - BigGo Finance**
 `25 Dec 11:55 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_fed
 
@@ -140,6 +153,11 @@ Wall Street Expects Fed to Raise Rates Twice Starting January 조선일보
 `25 Dec 09:05 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_fed
 
 Core PCE Surges to Three-Year High; Taiwan Index Futures Night Session Rises 397 Points Against the Trend as Philadelphia Semiconductor Index Weakens BigGo Finance
+
+**Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance**
+`25 Dec 07:35 PKT` · pehli baar dekhi `25 Dec 11:52` · gnews_fed
+
+Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable BigGo Finance
 
 **Tokyo Core CPI Hits 18-Month High of 3.1% as Underlying Inflation Firms Too**
 `25 Dec 07:25 PKT` · pehli baar dekhi `25 Dec 11:52` · actionforex
@@ -196,6 +214,11 @@ Dollar heads for best year since 2022 as Fed outlook shifts Azat TV
 
 Core inflation in Tokyo accelerated to 3.1% — Channel NewsAsia UA.NEWS
 
+**Eco Data 12/25/26**
+`25 Dec 05:00 PKT` · pehli baar dekhi `25 Dec 05:29` · actionforex
+
+The post Eco Data 12/25/26 appeared first on ActionForex.
+
 **US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper**
 `25 Dec 03:43 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed
 
@@ -247,6 +270,11 @@ EUR/USD Outlook for 28-31 December 2026: Weak Euro Faces One Last Fed Test Admir
 
 Eurozone GDP Q4 2026: Can Germany Catch Up With Spain on 29 January 2027? Admirals
 
+**ZEW Index January 2027: Rebound After the December Drop? - Admirals**
+`25 Dec 16:27 PKT` · pehli baar dekhi `26 Dec 10:00` · gnews_centralbanks
+
+ZEW Index January 2027: Rebound After the December Drop? Admirals
+
 **EUR/USD Analysis: What's Next for the Euro After the ECB Decision? - Forex.com**
 `25 Dec 15:57 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_centralbanks · **tareekh khud check karein**
 
@@ -272,6 +300,11 @@ Euro on the threshold of Christmas: results and prospects Курс Україн�
 `25 Dec 10:07 PKT` · pehli baar dekhi `26 Dec 04:54` · gnews_centralbanks
 
 CAC 40 Rises 0.77% to 8,074.45, Ending a Five-Day Losing Streak as Soitec and STMicroelectronics Soar After the ECB Hike BBN Times
+
+**Will the European Central Bank pause further hikes? Stournaras points to a "soft landing" - 재경일보**
+`25 Dec 06:00 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_centralbanks
+
+Will the European Central Bank pause further hikes? Stournaras points to a "soft landing" 재경일보
 
 ### GBP
 
@@ -443,6 +476,11 @@ US asserts naval blockade halts Iran&#039;s crude exports, while Tehran explores
 
 Oil prices settle mixed as Trump rules out immediate action against Iran Profit by Pakistan Today
 
+**Air attack kills two at Yemen fuel port**
+`25 Dec 22:51 PKT` · pehli baar dekhi `26 Dec 01:03` · aljazeera
+
+Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.
+
 **Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90 - International Business Times Australia**
 `25 Dec 20:05 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
 
@@ -485,6 +523,11 @@ Oil steadies as immediate Middle East supply fears cool Sharjah24
 `25 Dec 17:44 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_geopolitics
 
 Iran's IRGC wants to end dependence on crude oil exports as US blockade squeezes revenue Business Upturn
+
+**The Political Aftermath of This Year's Energy Shock - Foreign Policy**
+`25 Dec 17:01 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_geopolitics
+
+The Political Aftermath of This Year's Energy Shock Foreign Policy
 
 **Libya announces reopening of Hamada–Zawiya oil pipeline after eight weeks - energynews.pro**
 `25 Dec 16:04 PKT` · pehli baar dekhi `26 Dec 01:03` · gnews_geopolitics
@@ -550,6 +593,31 @@ Brent steadies at US$90.80 a barrel on Christmas Eve Nation Thailand
 `25 Dec 04:04 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_geopolitics
 
 Trump rules out immediate military action against Iran; Brent crude holds above $90 amid lingering supply disruption risks Moomoo
+
+### INDICES
+
+**FTSE 100 Falls 0.92% to 10,877.32 as Wall Street Sell-Off Ends London's Record Run - BBN Times**
+`25 Dec 23:05 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_centralbanks
+
+FTSE 100 Falls 0.92% to 10,877.32 as Wall Street Sell-Off Ends London's Record Run BBN Times
+
+**This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit**
+`25 Dec 15:30 PKT` · pehli baar dekhi `25 Dec 19:30` · wsj_markets
+
+Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.
+
+**Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk**
+`25 Dec 09:24 PKT` · pehli baar dekhi `25 Dec 11:52` · investing_news
+
+**A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - NDTV Profit**
+`25 Dec 05:55 PKT` · pehli baar dekhi `25 Dec 11:52` · gnews_fed
+
+A Year of Market Shocks Leaves Wall Street Split on 2027 Trades NDTV Profit
+
+**What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts - Українські Національні Новини (УНН)**
+`25 Dec 05:16 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed
+
+What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts Українські Національні Новини (УНН)
 
 ### CRYPTO
 
@@ -643,15 +711,33 @@ EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry 
 
 Iran threatens U.S. AI investments and regional energy supplies if attacked again Superpower Daily
 
+**China Central Bank Tightens Bond Oversight and Signals Policy Support - bsinews.id**
+`25 Dec 22:48 PKT` · pehli baar dekhi `26 Dec 16:36` · gnews_centralbanks
+
+China Central Bank Tightens Bond Oversight and Signals Policy Support bsinews.id
+
 **Finland Says It Shot Down a Russian Missile Violating NATO Airspace**
 `25 Dec 22:01 PKT` · pehli baar dekhi `26 Dec 01:03` · wsj_world
 
 European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.
 
+**Projectile strikes tanker off Saudi Arabia's Al Jubail, UKMTO says**
+`25 Dec 21:34 PKT` · pehli baar dekhi `26 Dec 01:03` · investing_news
+
 **Finland says it likely shot down an armed Russian cruise missile**
 `25 Dec 20:10 PKT` · pehli baar dekhi `26 Dec 01:03` · aljazeera
 
 Finland summons Russia's ambassador as its president says there is no evidence the country was deliberately targeted.
+
+**Supply chain 'chaos': China warns US against signing export bill**
+`25 Dec 20:02 PKT` · pehli baar dekhi `26 Dec 01:03` · aljazeera
+
+Beijing says the US export control bill risks creating chaos in international industrial and supply chains.
+
+**China's FDI Contraction Deepens in November, Signalling Growing Investor Caution**
+`25 Dec 19:01 PKT` · pehli baar dekhi `25 Dec 19:30` · instaforex
+
+China's foreign direct investment (FDI) downturn intensified in November 2026, with the indicator falling to -4.60%, compared with -2.40% in October 2026. The fresh data, updated on 25 December 2026, point to a widening decline in investment flows into the world's second‑largest economy. The sharper negative reading suggests that overseas investors have become more cautious, with the November figure almost doubling October's rate of contraction.
 
 **China warns of global economic chaos over US chip law**
 `25 Dec 19:01 PKT` · pehli baar dekhi `26 Dec 04:54` · bbc_business
@@ -681,10 +767,18 @@ Iran, China Eye Broader Economic Partnership Financial Tribune
 **Russia and Ukraine swap accusations over Christmas ceasefire**
 `25 Dec 16:18 PKT` · pehli baar dekhi `25 Dec 19:30` · investing_commodities
 
+**China's central bank vows to maintain financial market stability**
+`25 Dec 16:13 PKT` · pehli baar dekhi `25 Dec 19:30` · investing_news
+
 **Iran's Guards warn 25mn barrels a day would stop - DNE Africa**
 `25 Dec 15:16 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_geopolitics
 
 Iran's Guards warn 25mn barrels a day would stop DNE Africa
+
+**Trump set to sign bill seeking AI chip curbs on China: What we know**
+`25 Dec 13:54 PKT` · pehli baar dekhi `25 Dec 19:30` · aljazeera
+
+The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.
 
 **Russia launches blitz on Ukraine before ceasefire, insists it is winning**
 `25 Dec 12:26 PKT` · pehli baar dekhi `25 Dec 19:30` · aljazeera
@@ -696,67 +790,79 @@ Russia launches major air attacks on Ukraine before planned Christmas ceasefire,
 
 Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.
 
+**Iraq's prime minister says army to be deployed across country**
+`25 Dec 11:40 PKT` · pehli baar dekhi `25 Dec 11:52` · aljazeera
+
+This is a breaking news story.
+
+**China plans higher fiscal spending in 2027 to support economic growth**
+`25 Dec 11:18 PKT` · pehli baar dekhi `25 Dec 11:52` · investing_news
+
+**What has Trump said on bill passed by Congress to restrict China's access to AI chips?**
+`25 Dec 10:12 PKT` · pehli baar dekhi `25 Dec 11:52` · investing_news
+
+**China accuses US of 'weaponising' trade as Trump to sign chip export bill**
+`25 Dec 09:52 PKT` · pehli baar dekhi `25 Dec 11:52` · aljazeera
+
+Beijing&#039;s embassy warns of &#039;resolute countermeasures&#039; as Trump says he will sign a bill curbing AI chip sales to China.
+
+**China plans to boost spending next year to prop up economy**
+`25 Dec 09:36 PKT` · pehli baar dekhi `25 Dec 11:52` · investing_news
+
 **Trump welcomes Russia-Ukraine Christmas ceasefire**
 `25 Dec 08:58 PKT` · pehli baar dekhi `25 Dec 11:52` · aljazeera
 
 US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.
+
+**Extension for US-China Trade Truce | 24 Dec 2026 - www.tmgm.com**
+`25 Dec 08:21 PKT` · pehli baar dekhi `25 Dec 19:30` · gnews_centralbanks · **tareekh khud check karein**
+
+Extension for US-China Trade Truce | 24 Dec 2026 www.tmgm.com
 
 **While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home**
 `25 Dec 07:00 PKT` · pehli baar dekhi `25 Dec 11:52` · wsj_world
 
 Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.
 
+**Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills**
+`25 Dec 06:00 PKT` · pehli baar dekhi `25 Dec 11:52` · wsj_world
+
+Across the island, there is anxiety, uncertainty and, in some cases, optimism about the prospect of U.S. military action.
+
+**Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'**
+`25 Dec 05:21 PKT` · pehli baar dekhi `25 Dec 11:52` · aljazeera
+
+US president does not rule out seeking regime change during remarks on Christmas Eve.
+
 **Iran war live: US says Iran 'lying' about tankers hitting mines in Hormuz**
 `25 Dec 05:00 PKT` · pehli baar dekhi `25 Dec 05:29` · aljazeera
 
 Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
 
-### BINA TAG (34)
+**In call with Macron, Iranian president rejects cyberattack accusations**
+`25 Dec 04:37 PKT` · pehli baar dekhi `25 Dec 05:29` · aljazeera
+
+French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.
+
+**Trump Will Reluctantly Sign Chip-Export Bill**
+`25 Dec 03:26 PKT` · pehli baar dekhi `25 Dec 05:29` · wsj_world
+
+Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.
+
+### BINA TAG (2)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `26 Dec 01:26` **gnews_fed** — The Market That Underpins Global Finance Begins to Show Strain - International Business Times
-- `26 Dec 00:00` **investing_news** — Goods trade balance and retail inventories among key data due Monday
-- `25 Dec 23:05` **gnews_centralbanks** — FTSE 100 Falls 0.92% to 10,877.32 as Wall Street Sell-Off Ends London's Record Run - BBN Times
-- `25 Dec 22:51` **aljazeera** — Air attack kills two at Yemen fuel port
-- `25 Dec 22:48` **gnews_centralbanks** — China Central Bank Tightens Bond Oversight and Signals Policy Support - bsinews.id
-- `25 Dec 21:34` **investing_news** — Projectile strikes tanker off Saudi Arabia's Al Jubail, UKMTO says
-- `25 Dec 21:08` **gnews_centralbanks** — Week Ahead 4-8 January 2027: Will the First Jobs Report of the Year Jolt Markets? - Admirals
-- `25 Dec 20:02` **aljazeera** — Supply chain 'chaos': China warns US against signing export bill
-- `25 Dec 19:40` **investinglive** — Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test
-- `25 Dec 19:01` **instaforex** — China's FDI Contraction Deepens in November, Signalling Growing Investor Caution
-- `25 Dec 17:01` **gnews_geopolitics** — The Political Aftermath of This Year's Energy Shock - Foreign Policy
-- `25 Dec 16:27` **gnews_centralbanks** — ZEW Index January 2027: Rebound After the December Drop? - Admirals
-- `25 Dec 16:13` **investing_news** — China's central bank vows to maintain financial market stability
-- `25 Dec 15:30` **wsj_markets** — This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit
-- `25 Dec 14:55` **gnews_centralbanks** — Frankfurt raised interest rates, so who's treating in Cyprus? - Ink.com
-- `25 Dec 13:54` **aljazeera** — Trump set to sign bill seeking AI chip curbs on China: What we know
 - `25 Dec 13:31` **gnews_fed** — AI Boom Defies High Rates as Data Center Demand Outstrips Supply - 매일경제
-- `25 Dec 12:10` **gnews_fed** — U.S. Debt Hits Record as Borrowing Rises by More Than $2.3 Trillion in 2026 - International Business Times
-- `25 Dec 11:40` **aljazeera** — Iraq's prime minister says army to be deployed across country
-- `25 Dec 11:18` **investing_news** — China plans higher fiscal spending in 2027 to support economic growth
-- `25 Dec 10:12` **investing_news** — What has Trump said on bill passed by Congress to restrict China's access to AI chips?
-- `25 Dec 09:52` **aljazeera** — China accuses US of 'weaponising' trade as Trump to sign chip export bill
-- `25 Dec 09:36` **investing_news** — China plans to boost spending next year to prop up economy
-- `25 Dec 09:24` **investing_news** — Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
-- `25 Dec 08:21` **gnews_centralbanks** — Extension for US-China Trade Truce | 24 Dec 2026 - www.tmgm.com
-- `25 Dec 07:35` **gnews_fed** — Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance
-- `25 Dec 06:00` **gnews_centralbanks** — Will the European Central Bank pause further hikes? Stournaras points to a "soft landing" - 재경일보
-- `25 Dec 06:00` **wsj_world** — Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills
-- `25 Dec 05:55` **gnews_fed** — A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - NDTV Profit
-- `25 Dec 05:21` **aljazeera** — Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'
-- `25 Dec 05:16` **gnews_fed** — What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts - Українські Національні Новини (УНН)
-- `25 Dec 05:00` **actionforex** — Eco Data 12/25/26
-- `25 Dec 04:37` **aljazeera** — In call with Macron, Iranian president rejects cyberattack accusations
-- `25 Dec 03:26` **wsj_world** — Trump Will Reluctantly Sign Chip-Export Bill
 
 ---
 
-## Shor — 192 khabrein hatai gayin
+## Shor — 194 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gnews_centralbanks (14), instaforex (9), wsj_world (4), cointelegraph (3), bbc_business (2), mw_topstories (2), kitco_general (2), wsj_markets (2), snb_press (1), wsj_economy (1), oilprice (1)
+aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gnews_centralbanks (15), instaforex (9), wsj_world (4), cointelegraph (3), bbc_business (2), mw_topstories (2), kitco_general (2), wsj_markets (2), snb_press (1), wsj_economy (1), investinglive (1), oilprice (1)
 
 ---
 
@@ -769,9 +875,9 @@ aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gne
 | investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
+| instaforex | OK | 25 | 25 | 1 | 24 | 0 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 6 | 94 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 0 | 100 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
 | bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
 | fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
@@ -780,7 +886,7 @@ aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gne
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
-| treasury_auctions | OK | 18 | 2 | 1 | 1 | 16 | 0.0 |
+| treasury_auctions | OK | 18 | 2 | 0 | 2 | 16 | 0.0 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
@@ -794,13 +900,13 @@ aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gne
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 33 | 13 | 0 | 13 | 20 | 0.0 |
-| gnews_fxstreet | OK | 79 | 76 | 1 | 75 | 3 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 0 | 34 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 1 | 5 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 93 | 2 | 91 | 7 | 0.0 |
-| gnews_geopolitics | OK | 85 | 63 | 3 | 60 | 22 | 0.0 |
-| gnews_centralbanks | OK | 40 | 37 | 1 | 36 | 3 | 0.0 |
+| kitco_general | OK | 32 | 13 | 0 | 13 | 19 | 0.0 |
+| gnews_fxstreet | OK | 78 | 76 | 0 | 76 | 2 | 0.0 |
+| gnews_xauusd | OK | 36 | 33 | 0 | 33 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 83 | 63 | 1 | 62 | 20 | 0.0 |
+| gnews_centralbanks | OK | 40 | 38 | 0 | 38 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
@@ -812,7 +918,7 @@ aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gne
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
