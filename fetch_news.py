@@ -68,7 +68,11 @@ FEED_GROUPS = ["feeds_tier1", "feeds_gold_usd", "feeds_cme", "feeds_google",
                "feeds_centralbank", "feeds_unverified", "feeds_support"]
 
 TAG_ORDER = ["gold", "usd", "eur", "gbp", "jpy", "chf",
-             "cad", "aud", "nzd", "oil", "crypto", "rates", "risk"]
+             "cad", "aud", "nzd", "oil", "stocks", "crypto", "rates",
+             "risk"]
+
+# news.md mein hisse ka naam, agar tag se alag ho
+TAG_LABELS = {"stocks": "INDICES"}
 
 
 # ==========================================================
@@ -219,6 +223,20 @@ def find_tags(text, keywords, weights=None):
     scored.sort(key=lambda x: (-x[0], TAG_ORDER.index(x[1])
                                if x[1] in TAG_ORDER else 99))
     return [tag for _, tag in scored]
+
+
+def fallback_tags(title, body, cfg):
+    """
+    Jis khabar par find_tags se koi tag na lage, us ka doosra
+    mauqa: pehle headline mein dhoondo, phir matan mein. Zyada se
+    zyada 2 tag, taake khabar MARKET WRAP mein na chali jaye.
+    """
+    words = cfg.get("fallback_keywords") or {}
+    if not words:
+        return []
+    weights = cfg.get("tag_weights", {})
+    return (find_tags(title, words, weights)
+            or find_tags(body, words, weights))[:2]
 
 
 # ==========================================================
@@ -777,7 +795,7 @@ def build_markdown(day, items, statuses, now_pkt, cfg=None):
                    and id(i) not in used]
             if not grp:
                 continue
-            L.append(f"### {tag.upper()}")
+            L.append(f"### {TAG_LABELS.get(tag, tag.upper())}")
             L.append("")
             for g in sorted(cluster_items(grp),
                             key=lambda g: g[0]["published_utc"], reverse=True):
@@ -978,6 +996,9 @@ def main():
             tags.insert(0, ft)
         if not tags and it["group"] in exempt:
             tags = ["rates"]
+        if not tags:
+            tags = fallback_tags(it.get("title", ""),
+                                 it.get("body", ""), cfg)
 
         rec = {
             "id": iid,
@@ -1048,6 +1069,8 @@ def main():
                 t.insert(0, ft)
             if not t and r.get("group") in exempt:
                 t = ["rates"]
+            if not t:
+                t = fallback_tags(r["title"], r.get("body", ""), cfg)
             r["tags"] = t
         with open(os.path.join(d, "news.md"), "w", encoding="utf-8") as f:
             f.write(build_markdown(td, recs, statuses, now_pkt, cfg))
