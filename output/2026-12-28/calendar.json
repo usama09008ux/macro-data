@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "28 Dec 2026 19:42",
+  "generated_pkt": "28 Dec 2026 21:50",
   "trading_day": "2026-12-28",
   "feed_sources": {
     "thisweek": "live"
@@ -500,5 +500,20 @@
       "trading_day": "2027-01-01"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
+      "actual_raw": "-162.7B",
+      "forecast_raw": "-147.2B",
+      "beat": false,
+      "raw_diff": "-15.5B",
+      "sign_flip": false,
+      "diff_pct": -10.5,
+      "when_pkt": "28 Dec 18:32",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }

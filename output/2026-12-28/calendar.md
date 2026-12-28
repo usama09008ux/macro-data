@@ -1,6 +1,6 @@
 # Calendar — Trading Day 28 Dec 2026
 
-- Banaya gaya: **28 Dec 2026 19:42 PKT**
+- Banaya gaya: **28 Dec 2026 21:50 PKT**
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -29,5 +29,9 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 28 Dec 18:32 | US advanced good trade balance | -162.7B | -147.2B | -15.5B (-10%) | neeche |
 
