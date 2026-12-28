@@ -1,7 +1,7 @@
 # News Pack — Trading Day 24 Dec 2026
 
 - Trading day: **24 Dec 03:00 -> 25 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:28 PKT**
+- Aakhri update: **28 Dec 21:31 PKT**
 - Kul khabrein: **564**
 - Feeds: 52/56 OK
 
@@ -92,11 +92,6 @@ Gold demand holds firm in India; China trade subdued ahead of holidays Kitco
 `24 Dec 21:07 PKT` · pehli baar dekhi `25 Dec 01:20` · kitco_general
 
 Gold heads for third straight weekly loss on Fed rate hike concerns Kitco
-
-**The record, the plunge and the heists: Most popular stories of gold's worst year since 2013**
-`24 Dec 21:01 PKT` · pehli baar dekhi `25 Dec 01:20` · mining_com
-
-Gold set a record near $5,600 in January and suffered its worst one-day plunge since the 1980s before the month was out. Readers still found plenty to enjoy.
 
 **Gold Rebounds as Dollar Weakens, but Fed Rate Hike Expectations Put Bullion on Track for Third Weekly Loss - Tekedia**
 `24 Dec 20:08 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed
@@ -231,13 +226,10 @@ Dollar eyes best year since 2022, yuan rises on trade truce Kitco
   - `24 Dec 19:42` *investing_news* — Dollar eyes best year since 2022, yuan rises on trade truce
 
 **Trump calls Fed "biggest problem," blasts rate hikes as January odds hit 86% - CEO Economy**
-`24 Dec 21:01 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **5 feeds mein**
+`24 Dec 21:01 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **2 feeds mein**
 
 Trump calls Fed "biggest problem," blasts rate hikes as January odds hit 86% CEO Economy
-  - `24 Dec 18:28` *gnews_fed* — Why Trump Calls the Fed America's 'Biggest Problem' - Tempo.co English
   - `24 Dec 17:05` *gnews_fed* — Trump Targets Fed as January Rate Hike Looms - Kalkine India
-  - `24 Dec 07:56` *gnews_fed* — Trump calls the Fed the 'Biggest Problem' - The Hill
-  - ... aur 1 jagah yahi khabar
 
 **Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?**
 `24 Dec 20:35 PKT` · pehli baar dekhi `25 Dec 01:20` · investinglive
@@ -279,13 +271,6 @@ Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea
 `24 Dec 17:21 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_markets
 
 U.S. stock futures rose as investors continued to digest Wednesday's hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.
-
-**Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike - International Business Times UK**
-`24 Dec 17:15 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **3 feeds mein**
-
-Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike International Business Times UK
-  - `24 Dec 09:02` *gnews_fed* — 'Biggest problem isn't China, it's the Fed': Trump slams interest rate hikes - CNBC TV18
-  - `24 Dec 06:21` *gnews_fed* — Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates - Firstpost
 
 **U.S., China Extend Trade Truce to July**
 `24 Dec 16:56 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_economy · **2 feeds mein**
@@ -334,16 +319,6 @@ Fed may have less room for rate hikes in 2027 as tighter conditions cool inflati
 
 Federal Reserve Rate Path Repriced as Inflation Risks Challenge 2027 Outlook kalkine.co.uk
 
-**Trump Calls Fed America's Biggest Problem, Demands Lower Rates - Dainik Jagran MP CG**
-`24 Dec 10:38 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed
-
-Trump Calls Fed America's Biggest Problem, Demands Lower Rates Dainik Jagran MP CG
-
-**Our biggest problem is not China - Harsh accusation against the Fed from Trump - Modern.az**
-`24 Dec 10:30 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed
-
-Our biggest problem is not China - Harsh accusation against the Fed from Trump Modern.az
-
 **Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - TradingView**
 `24 Dec 10:13 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed · **2 feeds mein**
 
@@ -365,11 +340,6 @@ Trump Blasts Fed's 'Absurd Rate Hikes' as Core Inflation Rebounds and Odds of a 
 
 Inflation Remains Well Above Fed Target Political Wire
 
-**Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? - Open Magazine**
-`24 Dec 07:59 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
-
-Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? Open Magazine
-
 **Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - Longmont Times-Call**
 `24 Dec 07:35 PKT` · pehli baar dekhi `25 Dec 05:29` · gnews_fed
 
@@ -385,16 +355,15 @@ US economic growth accelerated to an annualized rate of 4.3% in the third quarte
 
 Strong demand for physical gold is not enough to lift the price. Gold's fate in 2027 depends on the US economy and the Fed's stance. In late December, old fears about gold returned. Rising oil prices and Treasury yields reflected the conflict in the Middle East and the tightening of Fed monetary policy. Because of [&#8230;] The post Will Gold Catch a Tailwind Next Year? appeared first on ActionForex.
 
-**Trump Insists the Country's 'Biggest Problem Isn't China,' But 'The Fed' - Mediaite**
-`24 Dec 06:41 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed · **2 feeds mein**
-
-Trump Insists the Country's 'Biggest Problem Isn't China,' But 'The Fed' Mediaite
-  - `24 Dec 06:41` *gnews_fed* — Trump Insists the Country's 'Biggest Problem Isn't China,' But 'The Fed' - AOL.co.uk
-
 **'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes - The Economic Times**
 `24 Dec 06:40 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
 
 'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes The Economic Times
+
+**Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates - Firstpost**
+`24 Dec 06:21 PKT` · pehli baar dekhi `24 Dec 12:06` · gnews_fed
+
+Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates Firstpost
 
 **Fed's preferred gauge shows core inflation hit 3-year high in November - Breitbart**
 `24 Dec 06:16 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed
@@ -599,11 +568,6 @@ USDJPY: ⬆️ Buy – USDJPY reversed from support zone – Likely to rise to r
 `24 Dec 16:39 PKT` · pehli baar dekhi `25 Dec 01:20` · gnews_fed · **tareekh khud check karein**
 
 Japanese Yen edges lower towards 162.00 on Fed tightening bets reinforced by US data www.tmgm.com
-
-**Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears**
-`24 Dec 15:44 PKT` · pehli baar dekhi `24 Dec 19:48` · wsj_markets
-
-Shares rose 5% after the U.K. company said it was prepared to recommend Altria and Japan Tobacco's latest proposal—should a formal offer be made.
 
 **Bank of Japan highlights AI as key factor affecting rate-hike schedule - Columbus Ledger-Enquirer**
 `24 Dec 15:02 PKT` · pehli baar dekhi `24 Dec 19:48` · gnews_centralbanks · **4 feeds mein**
@@ -1150,7 +1114,7 @@ Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone stri
 
 The extension removes an immediate tariff risk for Asian exporters, and should give some support to the yuan and regional equities in thin holiday trade. Chipmaking equipment names such as Tokyo Electron are more exposed to the bill than to the truce, so relief there may be cautious. Rare earth producers face the reverse: calmer relations weaken the case for non-Chinese supply, and fresh Chinese curbs would revive it.
 
-### BINA TAG (55)
+### BINA TAG (46)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -1169,11 +1133,6 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 - `24 Dec 21:44` **investinglive** — Santa Claus rally gets off to a running start, but key technical hurdles remain
 - `24 Dec 21:41` **kitco_general** — Wall Street rises on trade optimism, megacap gains ahead of Christmas - Kitco
 - `24 Dec 21:37` **gnews_centralbanks** — Why central banks are losing control of the interest rate agenda - Money Marketing
-- `24 Dec 21:18` **gnews_fed** — Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk
-- `24 Dec 21:18` **gnews_fed** — Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.com
-- `24 Dec 21:18` **gnews_fed** — Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent
-- `24 Dec 21:09` **gnews_fed** — Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - Tampa Free Press
-- `24 Dec 20:32` **gnews_fed** — Trump slams Federal Reserve as worse for America than China - Washington Times
 - `24 Dec 19:42` **investing_news** — Wall St opens higher as US-China trade truce brings Christmas cheer
 - `24 Dec 19:42` **gnews_fed** — Trump calls Federal Reserve biggest US problem - The Bangladesh Today
 - `24 Dec 18:50` **wsj_markets** — U.S. Natural Gas Futures Lower on Weather Outlook
@@ -1182,14 +1141,12 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 - `24 Dec 17:22` **actionforex** — Platinum Breaks Out of Down Channel
 - `24 Dec 17:17` **gnews_fed** — Trump calls Federal Reserve biggest US problem - Free Malaysia Today
 - `24 Dec 17:06` **mw_topstories** — The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?
-- `24 Dec 16:59` **bbc_business** — Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
 - `24 Dec 16:19` **wsj_world** — Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore
 - `24 Dec 16:01` **wsj_world** — Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks
 - `24 Dec 15:55` **investinglive** — How high can Nasdaq go? Why 28,500 and 29,910 are on my radar
 - `24 Dec 13:51` **gnews_fed** — US Federal Reserve expected to raise rates in January, March - NewsBytes
 - `24 Dec 13:15` **wsj_world** — Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues
 - `24 Dec 12:30` **gnews_fed** — Morgan Stanley Suggests Federal Reserve May Limit Future Rate Hikes - Asianet Newsable
-- `24 Dec 12:02` **gnews_fed** — Trump Calls Federal Reserve Bigger Problem Than China - JFeed
 - `24 Dec 11:55` **aljazeera** — Chilean police clash with protestors over copper mine spill
 - `24 Dec 11:42` **investing_news** — UBS sees 38% median upside across 33 European energy-transition stocks
 - `24 Dec 11:36` **investing_news** — US, China trade truce lends Christmas lift to stocks
@@ -1200,8 +1157,6 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 - `24 Dec 09:36` **aljazeera** — Saudi forces down missile, drones as Houthis claim hits on energy sites
 - `24 Dec 09:27` **gnews_fed** — Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate - kalkine.co.uk
 - `24 Dec 08:46` **aljazeera** — Finland shoots down flying object, probes suspected airspace violation
-- `24 Dec 08:01` **gnews_fed** — Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - 富途牛牛
-- `24 Dec 07:01` **gnews_fed** — 'Bigger Problem Than China': Trump Slams US Federal Reserve Over 'Ridiculous' Interest Rates - News18
 - `24 Dec 05:39` **bbc_business** — US-China trade truce extended by six months
 - `24 Dec 05:00` **investinglive** — No, SK Hynix isn't spending $10 billion on chip plants. It's putting it in a fund
 - `24 Dec 05:00` **actionforex** — Eco Data 12/24/26
@@ -1212,11 +1167,11 @@ The extension removes an immediate tariff risk for Asian exporters, and should g
 
 ---
 
-## Shor — 220 khabrein hatai gayin
+## Shor — 241 khabrein hatai gayin
 
-*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
+*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (54), gnews_fed (39), investing_news (24), gnews_geopolitics (17), bbc_business (12), mw_topstories (11), instaforex (9), cointelegraph (9), wsj_world (8), kitco_general (8), gnews_centralbanks (6), wsj_markets (5), cme_daily_commentary (4), oilprice (4), mining_com (3), investinglive (3), wsj_economy (2), investing_commodities (2)
+gnews_fed (57), aljazeera (54), investing_news (24), gnews_geopolitics (17), bbc_business (13), mw_topstories (11), instaforex (9), cointelegraph (9), wsj_world (8), kitco_general (8), gnews_centralbanks (6), wsj_markets (6), cme_daily_commentary (4), mining_com (4), oilprice (4), investinglive (3), wsj_economy (2), investing_commodities (2)
 
 ---
 
@@ -1226,62 +1181,62 @@ aljazeera (54), gnews_fed (39), investing_news (24), gnews_geopolitics (17), bbc
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 21 | 6 | 15 | 4 | 0.0 |
-| actionforex | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 2 | 22 | 1 | -0.2 |
+| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 42 | 58 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 18 | 8 | 10 | 2 | 0.0 |
-| bloomberg_economics | OK | 9 | 8 | 1 | 7 | 1 | 0.1 |
-| fxempire_forecasts | OK | 20 | 19 | 7 | 12 | 1 | 0.0 |
-| axios | OK | 100 | 10 | 3 | 7 | 90 | 0.0 |
+| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
+| bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
+| fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
+| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.0 |
 | ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
-| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.0 |
-| goldsilver | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
+| goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
 | treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
 | investing_forex | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| investing_econ_data | OK | 10 | 7 | 2 | 5 | 3 | 0.0 |
+| investing_econ_data | OK | 10 | 7 | 0 | 7 | 3 | 0.1 |
 | investinglive_cb | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
 | whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.0 |
-| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 31 | 13 | 9 | 4 | 18 | 0.0 |
-| gnews_fxstreet | OK | 80 | 75 | 9 | 66 | 5 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 9 | 25 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 3 | 3 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 92 | 28 | 64 | 8 | 0.0 |
-| gnews_geopolitics | OK | 81 | 59 | 22 | 37 | 22 | 0.1 |
-| gnews_centralbanks | OK | 40 | 37 | 3 | 34 | 3 | 0.0 |
+| kitco_general | OK | 34 | 13 | 0 | 13 | 21 | 0.0 |
+| gnews_fxstreet | OK | 80 | 75 | 0 | 75 | 5 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 2 | 32 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 93 | 3 | 90 | 7 | 0.0 |
+| gnews_geopolitics | OK | 81 | 60 | 1 | 59 | 21 | 0.1 |
+| gnews_centralbanks | OK | 40 | 38 | 2 | 36 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
-| mining_com | OK | 36 | 2 | 2 | 0 | 34 | 0.0 |
-| oilprice | OK | 15 | 11 | 4 | 7 | 4 | 0.0 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
+| oilprice | OK | 15 | 12 | 1 | 11 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
-| wsj_world | OK | 70 | 12 | 3 | 9 | 58 | 0.0 |
-| wsj_markets | OK | 61 | 16 | 1 | 15 | 45 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| wsj_world | OK | 70 | 12 | 0 | 12 | 58 | 0.0 |
+| wsj_markets | OK | 61 | 16 | 0 | 16 | 45 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 14 | 2 | 12 | 16 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 14 | 0 | 14 | 16 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 109d purana

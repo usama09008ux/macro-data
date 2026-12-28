@@ -1,7 +1,7 @@
 # News Pack — Trading Day 25 Dec 2026
 
 - Trading day: **25 Dec 03:00 -> 26 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:28 PKT**
+- Aakhri update: **28 Dec 21:31 PKT**
 - Kul khabrein: **374**
 - Feeds: 52/56 OK
 
@@ -711,7 +711,7 @@ Tehran uses public hangings, threats and forced confessions to stamp out opposit
 
 Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
 
-### BINA TAG (35)
+### BINA TAG (34)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -739,7 +739,6 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 - `25 Dec 09:52` **aljazeera** — China accuses US of 'weaponising' trade as Trump to sign chip export bill
 - `25 Dec 09:36` **investing_news** — China plans to boost spending next year to prop up economy
 - `25 Dec 09:24` **investing_news** — Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
-- `25 Dec 09:16` **aljazeera** — Trinidad and Tobago downgrades ties with Cuba as US tensions mount
 - `25 Dec 08:21` **gnews_centralbanks** — Extension for US-China Trade Truce | 24 Dec 2026 - www.tmgm.com
 - `25 Dec 07:35` **gnews_fed** — Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance
 - `25 Dec 06:00` **gnews_centralbanks** — Will the European Central Bank pause further hikes? Stournaras points to a "soft landing" - 재경일보
@@ -753,11 +752,11 @@ Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but t
 
 ---
 
-## Shor — 191 khabrein hatai gayin
+## Shor — 192 khabrein hatai gayin
 
-*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
+*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (51), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gnews_centralbanks (14), instaforex (9), wsj_world (4), cointelegraph (3), bbc_business (2), mw_topstories (2), kitco_general (2), wsj_markets (2), snb_press (1), wsj_economy (1), oilprice (1)
+aljazeera (52), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gnews_centralbanks (14), instaforex (9), wsj_world (4), cointelegraph (3), bbc_business (2), mw_topstories (2), kitco_general (2), wsj_markets (2), snb_press (1), wsj_economy (1), oilprice (1)
 
 ---
 
@@ -767,62 +766,62 @@ aljazeera (51), gnews_fed (43), gnews_geopolitics (36), investing_news (20), gne
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 21 | 6 | 15 | 4 | 0.0 |
-| actionforex | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 2 | 22 | 1 | -0.2 |
+| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 42 | 58 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 18 | 8 | 10 | 2 | 0.0 |
-| bloomberg_economics | OK | 9 | 8 | 1 | 7 | 1 | 0.1 |
-| fxempire_forecasts | OK | 20 | 19 | 7 | 12 | 1 | 0.0 |
-| axios | OK | 100 | 10 | 3 | 7 | 90 | 0.0 |
+| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
+| bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
+| fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
+| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.0 |
 | ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
-| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.0 |
-| goldsilver | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
+| goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
 | treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
 | investing_forex | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| investing_econ_data | OK | 10 | 7 | 2 | 5 | 3 | 0.0 |
+| investing_econ_data | OK | 10 | 7 | 0 | 7 | 3 | 0.1 |
 | investinglive_cb | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
 | whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.0 |
-| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 31 | 13 | 9 | 4 | 18 | 0.0 |
-| gnews_fxstreet | OK | 80 | 75 | 9 | 66 | 5 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 9 | 25 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 3 | 3 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 92 | 28 | 64 | 8 | 0.0 |
-| gnews_geopolitics | OK | 81 | 59 | 22 | 37 | 22 | 0.1 |
-| gnews_centralbanks | OK | 40 | 37 | 3 | 34 | 3 | 0.0 |
+| kitco_general | OK | 34 | 13 | 0 | 13 | 21 | 0.0 |
+| gnews_fxstreet | OK | 80 | 75 | 0 | 75 | 5 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 2 | 32 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 93 | 3 | 90 | 7 | 0.0 |
+| gnews_geopolitics | OK | 81 | 60 | 1 | 59 | 21 | 0.1 |
+| gnews_centralbanks | OK | 40 | 38 | 2 | 36 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
-| mining_com | OK | 36 | 2 | 2 | 0 | 34 | 0.0 |
-| oilprice | OK | 15 | 11 | 4 | 7 | 4 | 0.0 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
+| oilprice | OK | 15 | 12 | 1 | 11 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
-| wsj_world | OK | 70 | 12 | 3 | 9 | 58 | 0.0 |
-| wsj_markets | OK | 61 | 16 | 1 | 15 | 45 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| wsj_world | OK | 70 | 12 | 0 | 12 | 58 | 0.0 |
+| wsj_markets | OK | 61 | 16 | 0 | 16 | 45 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 14 | 2 | 12 | 16 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 14 | 0 | 14 | 16 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 109d purana

@@ -1,7 +1,7 @@
 # News Pack — Trading Day 27 Dec 2026
 
 - Trading day: **27 Dec 03:00 -> 28 Dec 02:59 PKT**
-- Aakhri update: **28 Dec 21:28 PKT**
+- Aakhri update: **28 Dec 21:31 PKT**
 - Kul khabrein: **380**
 - Feeds: 52/56 OK
 
@@ -38,11 +38,6 @@ Gold outlook: XAU/USD stays under pressure as the dollar extends its winning str
 `27 Dec 21:37 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fxstreet
 
 Gold and Silver – The great buy window FXStreet
-
-**Digital disruptions put physical media and precious metals back in focus - FXStreet**
-`27 Dec 21:32 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_fxstreet
-
-Digital disruptions put physical media and precious metals back in focus FXStreet
 
 **Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com**
 `27 Dec 18:36 PKT` · pehli baar dekhi `28 Dec 02:55` · gnews_xauusd · **tareekh khud check karein**
@@ -562,7 +557,7 @@ Iran fuel crisis deepens amid war and sanctions DW.com
 
 Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Hadath Iran International
 
-### BINA TAG (42)
+### BINA TAG (41)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -573,7 +568,6 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 - `28 Dec 00:20` **aljazeera** — CARICOM offers to mediate between Cuba and the US amid rising tensions
 - `27 Dec 23:30` **gnews_centralbanks** — The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE
 - `27 Dec 21:49` **wsj_markets** — Megacap Tech Stocks Are Back on Top. Just Don't Call Them the Magnificent Seven.
-- `27 Dec 21:48` **investing_news** — Israel's central bank governor to step down early in March after eight years
 - `27 Dec 21:23` **gnews_eia_crude** — Natural Gas Price Forecast — NG1! ($3.57) $3.70 Upside Target on Record LNG Feedgas vs Storage Surplus - TradingNEWS
 - `27 Dec 21:18` **gnews_fed** — Bond Markets Are Advised to Close at 2 p.m. on New Year's Eve, and the NYSE and Federal Reserve Take Jan. 1 Off: What to Know Before a Friday Bank Run - NewsBreak: Local News & Alerts
 - `27 Dec 21:17` **aljazeera** — Hezbollah holds funeral for commander killed in Israeli strike
@@ -611,11 +605,11 @@ Lebanese army gives Hezbollah ultimatum to reopen Beirut airport road – Al Had
 
 ---
 
-## Shor — 225 khabrein hatai gayin
+## Shor — 227 khabrein hatai gayin
 
-*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, blocked_outlets aur strict_feeds.*
+*Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29), investing_news (21), wsj_world (9), wsj_markets (8), gnews_xauusd (8), bbc_business (5), mw_topstories (5), wsj_economy (3), cointelegraph (2), gnews_fxstreet (2), instaforex (1), gnews_eia_crude (1)
+gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29), investing_news (22), wsj_world (9), wsj_markets (8), gnews_xauusd (8), bbc_business (5), mw_topstories (5), wsj_economy (3), gnews_fxstreet (3), cointelegraph (2), instaforex (1), gnews_eia_crude (1)
 
 ---
 
@@ -625,62 +619,62 @@ gnews_fed (54), aljazeera (47), gnews_geopolitics (30), gnews_centralbanks (29),
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 21 | 6 | 15 | 4 | 0.0 |
-| actionforex | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| investinglive | OK | 25 | 21 | 0 | 21 | 4 | 0.0 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 4.8 |
-| instaforex | OK | 25 | 24 | 2 | 22 | 1 | -0.2 |
+| instaforex | OK | 25 | 24 | 0 | 24 | 1 | -0.2 |
 | wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 0.9 |
-| financialjuice | OK | 100 | 100 | 42 | 58 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 18 | 8 | 10 | 2 | 0.0 |
-| bloomberg_economics | OK | 9 | 8 | 1 | 7 | 1 | 0.1 |
-| fxempire_forecasts | OK | 20 | 19 | 7 | 12 | 1 | 0.0 |
-| axios | OK | 100 | 10 | 3 | 7 | 90 | 0.0 |
+| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 18 | 0 | 18 | 2 | 0.0 |
+| bloomberg_economics | OK | 9 | 8 | 0 | 8 | 1 | 0.1 |
+| fxempire_forecasts | OK | 20 | 19 | 0 | 19 | 1 | 0.0 |
+| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.0 |
 | ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
 | ft_commodities | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
-| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.0 |
-| goldsilver | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
+| goldsilver | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
 | treasury_auctions | OK | 16 | 0 | 0 | 0 | 16 | 4.1 |
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.0 |
 | ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.5 |
 | ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
 | investing_forex | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| investing_econ_data | OK | 10 | 7 | 2 | 5 | 3 | 0.0 |
+| investing_econ_data | OK | 10 | 7 | 0 | 7 | 3 | 0.1 |
 | investinglive_cb | OK | 25 | 1 | 0 | 1 | 24 | 0.7 |
 | whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.0 |
-| cme_metals_video | OK | 10 | 1 | 1 | 0 | 9 | 0.0 |
+| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_daily_commentary | OK | 10 | 1 | 0 | 1 | 9 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 108.9 |
-| kitco_general | OK | 31 | 13 | 9 | 4 | 18 | 0.0 |
-| gnews_fxstreet | OK | 80 | 75 | 9 | 66 | 5 | 0.0 |
-| gnews_xauusd | OK | 37 | 34 | 9 | 25 | 3 | 0.0 |
-| gnews_eia_crude | OK | 12 | 6 | 3 | 3 | 6 | 0.1 |
-| gnews_fed | OK | 100 | 92 | 28 | 64 | 8 | 0.0 |
-| gnews_geopolitics | OK | 81 | 59 | 22 | 37 | 22 | 0.1 |
-| gnews_centralbanks | OK | 40 | 37 | 3 | 34 | 3 | 0.0 |
+| kitco_general | OK | 34 | 13 | 0 | 13 | 21 | 0.0 |
+| gnews_fxstreet | OK | 80 | 75 | 0 | 75 | 5 | 0.0 |
+| gnews_xauusd | OK | 37 | 34 | 2 | 32 | 3 | 0.0 |
+| gnews_eia_crude | OK | 12 | 6 | 0 | 6 | 6 | 0.1 |
+| gnews_fed | OK | 100 | 93 | 3 | 90 | 7 | 0.0 |
+| gnews_geopolitics | OK | 81 | 60 | 1 | 59 | 21 | 0.1 |
+| gnews_centralbanks | OK | 40 | 38 | 2 | 36 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 18.9 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.0 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.4 |
 | boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.1 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.7 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.4 |
-| mining_com | OK | 36 | 2 | 2 | 0 | 34 | 0.0 |
-| oilprice | OK | 15 | 11 | 4 | 7 | 4 | 0.0 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.0 |
+| oilprice | OK | 15 | 12 | 1 | 11 | 3 | 0.0 |
 | investing_commodities | OK | 10 | 6 | 0 | 6 | 4 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 5.3 |
 | bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.3 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.3 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.1 |
-| wsj_world | OK | 70 | 12 | 3 | 9 | 58 | 0.0 |
-| wsj_markets | OK | 61 | 16 | 1 | 15 | 45 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| wsj_world | OK | 70 | 12 | 0 | 12 | 58 | 0.0 |
+| wsj_markets | OK | 61 | 16 | 0 | 16 | 45 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 0.5 |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 14 | 2 | 12 | 16 | 0.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 14 | 0 | 14 | 16 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 109d purana
