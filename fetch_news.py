@@ -446,15 +446,16 @@ def split_outlet(it):
 
 def is_blocked(it, cfg):
     """
-    Fazool khabar? Teen jaanch:
-      1. headline noise_patterns se milti hai
-      2. outlet stale_outlets ya blocked_outlets mein hai
-      3. feed strict_feeds mein hai aur headline mein market ka
-         koi lafz (strict_terms) nahi
+    Fazool khabar? Jaanch isi tarteeb se hoti hai:
+      1. stale_outlets  -> block (purani khabar, nayi tareekh)
+      2. noise_patterns -> block, SIWAYE must_keep ke
+      3. always_keep    -> rakho
+      4. blocked_outlets -> block
+      5. must_keep      -> rakho
+      6. strict_feeds mein market ka lafz nahi -> block
+      7. soft_noise     -> block (sarkari aur CME feeds par nahi)
     """
     title, outlet = split_outlet(it)
-    if is_noise(it.get("title", ""), cfg.get("noise_patterns")):
-        return True
 
     def listed(key):
         return bool(outlet) and outlet.lower() in {
@@ -462,17 +463,43 @@ def is_blocked(it, cfg):
 
     if listed("stale_outlets"):
         return True
+    must = is_noise(title, cfg.get("must_keep"))
+    if not must and is_noise(it.get("title", ""),
+                             cfg.get("noise_patterns")):
+        return True
     # Ye qismein neeche wali jaanch se bach jati hain
     if any(re.search(p, title) for p in cfg.get("always_keep") or []):
         return False
     if listed("blocked_outlets"):
         return True
+    if must:
+        return False
     terms = cfg.get("strict_terms") or []
     if terms and it.get("source") in (cfg.get("strict_feeds") or []):
         if not re.search(r"(?<![a-z0-9])(?:" + "|".join(terms)
                          + r")(?![a-z0-9])", title.lower()):
             return True
-    return False
+    if it.get("group") in ("feeds_centralbank", "feeds_cme"):
+        return False
+    return is_noise(title, cfg.get("soft_noise"))
+
+
+def hide_repeats(items, cfg):
+    """
+    Ek hi baat darjano outlets se aaye to har mauzu (repeat_topics)
+    ki sirf 'keep' khabrein dikhao: pehle zyada weight wali feed,
+    phir jo pehle aayi. Wapas: chhupane wali khabrein.
+    """
+    out = []
+    for t in cfg.get("repeat_topics") or []:
+        hits = [i for i in items
+                if re.search(t["match"], split_outlet(i)[0])
+                and not (t.get("unless")
+                         and re.search(t["unless"], split_outlet(i)[0]))]
+        hits.sort(key=lambda i: (-(i.get("weight") or 0),
+                                 i.get("published_utc") or ""))
+        out.extend(hits[int(t.get("keep", 2)):])
+    return out
 
 
 def _key_words(title):
@@ -701,6 +728,11 @@ def build_markdown(day, items, statuses, now_pkt, cfg=None):
     noisy = [i for i in items if is_blocked(i, cfg)]
     noisy_ids = {id(i) for i in noisy}
     items = [i for i in items if id(i) not in noisy_ids]
+    # Dohrao: khabar rehti hai, us ki naqlein hat jati hain
+    rep = hide_repeats(items, cfg)
+    rep_ids = {id(i) for i in rep}
+    items = [i for i in items if id(i) not in rep_ids]
+    noisy += rep
 
     official = [i for i in items
                 if i["group"] in ("feeds_centralbank", "feeds_cme")]
@@ -775,7 +807,8 @@ def build_markdown(day, items, statuses, now_pkt, cfg=None):
         L.append("")
         L.append("*Ye news.jsonl mein mehfooz hain, bas yahan nahi "
                  "dikhaya gaya. Wajah: config.yaml mein noise_patterns, "
-                 "blocked_outlets aur strict_feeds.*")
+                 "soft_noise, repeat_topics, blocked_outlets aur "
+                 "strict_feeds.*")
         L.append("")
         L.append(", ".join(f"{k} ({v})" for k, v in by_src.most_common()))
         L.append("")

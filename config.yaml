@@ -900,6 +900,81 @@ always_keep:
   # 3. Market band hone ke auqat
   - "(?i)\\b(bond|stock|treasury|futures|forex|fx|financial) markets?\\b.*\\bclose[sd]?\\b.*\\b(early|holiday|new year|christmas|thanksgiving|good friday|p\\.m)"
 
+# ==========================================================
+# HIFAZAT KI LIST (must_keep) — 28 Dec 2026, teesra audit
+# ----------------------------------------------------------
+# Jo headline in mein se kisi se mile, usay noise_patterns,
+# soft_noise aur strict_feeds KABHI block nahi kar sakte.
+# Sirf stale_outlets (purani khabar nayi tareekh ke sath) aur
+# blocked_outlets phir bhi lagte hain: asli bari khabar kisi
+# bharose wale outlet se bhi aati hai.
+# ==========================================================
+must_keep:
+  # Central bank ka faisla ya bayan
+  - "(?i)\\b(fed|fomc|federal reserve|ecb|boe|boj|snb|rba|rbnz|boc|bank of (england|japan|canada)|reserve bank)\\b.*\\b(raises?|hikes?|cuts?|holds?|keeps?|leaves?|lowers?|unchanged|pauses?|emergency|surprise|decision|minutes)\\b.*\\b(rates?|bps|basis points?|policy)\\b"
+  - "(?i)\\b(powell|warsh|lagarde|schnabel|bailey|ueda|macklem|bullock|schlegel)\\b.*(:|\\b(says?|said|warns?|signals?|sees|speaks|resigns?|fired|ousted|steps? down|testif(y|ies))\\b)"
+  - "(?i)\\b(fires?|sacks?|removes?|ousts?|replaces?|nominates?|resigns?)\\b.*\\b(fed (chair|governor)|warsh|powell|boj governor|ecb president)\\b"
+  - "(?i)^(?!.*\\b(dalal|FII)\\b).*(\\bfomc (minutes|statement|meeting)\\b|\\bfed minutes\\b)"
+  - "(?i)\\b(fed|fomc|ecb|boe|boj|snb|warsh|powell|treasury secretary|bessent)\\b.*\\b(press conference|speech|testimony|speaks|remarks)\\b"
+  # Central banks ki gold khareed ya farokht
+  - "(?i)(?=.*\\b(central banks?|rbi|pboc|reserve bank)\\b)(?=.*\\b(gold|bullion)\\b)(?=.*\\b(buy(s|ing)?|bought|purchases?|sells?|sold|sales|adds?|added|reserves?|tonnes)\\b)"
+  # Kisi bare leader ki maut ya hamla
+  - "(?i)\\b(khamenei|supreme leader|netanyahu|putin|xi jinping|trump|president|prime minister)\\b.*\\b(killed|assassinat\\w*|shot|dies|dead|coup)\\b"
+  # Bara data
+  - "(?i)\\b(US|U\\.S\\.|core|tokyo|uk|eurozone|euro area|german|canada|canadian|australian?)\\b.*\\b(cpi|pce|ppi|inflation|gdp|jobless claims|unemployment|retail sales|pmi)\\b.*(\\d|\\b(actual|rises?|falls?|jumps?|slows?|beats?|misses|cools?|accelerates?)\\b)"
+  - "(?i)\\b(non-?farm|payrolls?|nfp|ism (manufacturing|services)|trade (balance|deficit)|durable goods)\\b.*\\b(us|u\\.s\\.|actual|forecast)\\b|\\b(us|u\\.s\\.)\\b.*\\b(payrolls?|jobs report|goods trade|trade deficit|durable goods|ism)\\b"
+  # Currency mein dakhal
+  - "(?i)\\b(yen|jpy|tokyo|mof|finance minister|franc|yuan)\\b.*\\b(intervention|intervenes?|intervened|rate check|excessive moves)\\b"
+  # Jang aur supply ka jhatka
+  - "(?i)\\b(hormuz|refiner(y|ies)|pipeline|oil (field|terminal|facilit(y|ies))|tankers?)\\b.*\\b(attack(ed|s)?|hit|struck|strikes?|closed?|shut|blockade|mines?|explod|ablaze|seized?)"
+  - "(?i)\\b(iran|israel|russia|china|taiwan|cuba|nato|houthis?)\\b.*\\b(retaliat\\w*|declares? war|invasion|invades?|nuclear|ceasefire (deal|collapses?|ends?|agreed)|peace deal|severs?|launch(es|ed) (missiles?|strikes?|attack))\\b"
+  - "(?i)\\b(us|u\\.s\\.|trump)\\b.*\\b(launch(es|ed)|strikes?|struck|attacks?|more strikes|could be more)\\b.*\\b(iran|cuba|venezuela|iran's)\\b"
+  # Market ka jhatka
+  - "(?i)\\b(circuit breaker|trading halt|flash crash|bank (run|failure|collapse)|credit rating|downgrades? (us|u\\.s\\.)|debt ceiling|government shutdown|state of emergency)\\b"
+  - "(?i)\\b(tariffs?|sanctions?|export (curbs|controls|ban)|trade (deal|truce))\\b.*\\b(china|eu|canada|mexico|japan|russia|iran|imposes?|announces?)\\b"
+
+# ==========================================================
+# NARAM FILTER (soft_noise) — 28 Dec 2026, teesra audit
+# ----------------------------------------------------------
+# noise_patterns se farq: must_keep ya always_keep se milne wali
+# khabar yahan se bach jati hai, aur central bank / CME ki apni
+# feeds par yeh lagta hi nahi. Naye words AB YAHAN likhein.
+# ==========================================================
+soft_noise:
+  # 1. Broker aur company ki mashhoori
+  - "(?i)\\b(demo trading account|brand-new licen[cs]e|new licen[cs]e from|impact award|technology-driven trading|trading vision|full service dealer)\\b"
+  - "(?i)\\b(completes|prices|closes) \\$?[\\d.,]+ ?(million|billion|m|bn)? (ipo|offering|private)"
+  - "(?i)^Trade XAUUSD\\b|\\bGold CFDs\\b|^XAU/USD chart\\b"
+  # 2. Khali heading: tasveer thi, likha hua number koi nahi
+  - "(?i)\\bcorrelation matrix\\b|^MOO imbalance$|^latility$|\\bimplied volatil\\w*$|^watch live\\b|^#"
+  # 3. Chhote mulkon ka data
+  - "(?i)^(Hong Kong|Finnish|Finland|Singapore|Brazil|India|Thailand|Turkey|Sweden|Swedish|Malaysia|Vietnam|Philippines?|Philippine|Indonesian?|Israel(?= *'s central bank governor))('s)?\\b.*\\b(trade (deficit|surplus)|(import|export) growth|industrial|manufacturing growth|factory output|bank lending|consumer confidence|central bank|rupiah)\\b"
+  # 4. Cuba/jang: ta'assurat, naqshe aur taareekh (karwai nahi)
+  - "(?i)\\b(explained in maps|maps and charts|a timeline of|photos show|world reacts|reacts to us strikes|celebrate us strikes|defy voters|midterm rebuke|from the bay of pigs|from roosevelt to trump|travel alert|students detained|key mineral exports)\\b"
+  - "(?i)\\b(south africa|italy|qatar|mexico|tajani|sheinbaum|caricom|dominican|trinidad)\\b.*\\b(condemns?|should cease|downgrades ties)\\b"
+  - "(?i)\\bshoe factory\\b|\\binterrupts live report\\b"
+  # 5. Aam maloomat aur taareekh, aaj ki khabar nahi
+  - "(?i)\\b(who holds america's wealth|pierre jay|price of electronics|gold perform in hyperinflation|weimar|k-pop|physical media|female governor|lone female|martin cid|heists: most popular)\\b"
+  - "(?i)\\b(bank of korea's location|cyber (responses|defenses|incident))\\b|^Mistral:"
+  # 6. Doosre mulkon ka gold/petrol rate aur loan
+  - "(?i)\\bgold loans surge\\b|^gold price in (india|pakistan|uae|saudi|malaysia|philippines)\\b|\\bgas prices fall across\\b"
+  # 7. Japan ki company khabrein
+  - "(?i)\\b(insurers revamp|megabanks are betting|leapfrogs wall street|toyota stock|imperial brands)\\b"
+
+# ==========================================================
+# DOHRAO (repeat_topics) — ek hi baat darjano outlets se
+# ----------------------------------------------------------
+# Khabar kaam ki hai is liye block nahi hoti: har trading day ki
+# sab se bharose wali 'keep' khabrein dikhti hain, baqi chhupti
+# hain. Jahan headline mein 'unless' wala lafz ho (yani baat aage
+# barhi ho) wo hamesha dikhti hai.
+# ==========================================================
+repeat_topics:
+  - name: "Trump ki Fed par tanqeed"
+    match: "(?i)(?=.*\\btrump\\w*)(?=.*\\b(fed|fed's|federal reserve)\\b)(?=.*\\b(enem(y|ies)|biggest problem|bigger problem|problem than china|most dangerous|slams?|blasts?|lashes|rant|attacks?|criticism)\\b)"
+    unless: "(?i)\\b(fires?|fired|sacks?|removes?|replaces?|ousts?|nominates?|resigns?|executive order|sues?|lawsuit|supreme court|swiss|switzerland|snb|traders|chance|warsh (says|responds|replies)|cuba|odds|markets?|dollar|gold|yields?)\\b"
+    keep: 2
+
 # In ki tareekh par bharosa na karein — news.md mein nishan lagta hai.
 # Forex.com ki "FOMC decision tomorrow" 26 Dec ki tareekh se aayi,
 # jabke FOMC us se pehle ho chuka tha.
