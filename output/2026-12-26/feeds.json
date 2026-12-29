@@ -1,15 +1,15 @@
 {
-  "updated_pkt": "29 Dec 23:58",
+  "updated_pkt": "30 Dec 01:37",
   "feeds": [
     {
       "name": "investinglive",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
       "in_window": 25,
-      "new": 7,
-      "seen_before": 18,
+      "new": 2,
+      "seen_before": 23,
       "out_of_window": 0
     },
     {
@@ -19,15 +19,15 @@
       "newest_age_days": 0.3,
       "note": "",
       "in_window": 20,
-      "new": 1,
-      "seen_before": 19,
+      "new": 0,
+      "seen_before": 20,
       "out_of_window": 0
     },
     {
       "name": "marketpulse",
       "status": "WARN",
       "fetched": 2,
-      "newest_age_days": 5.9,
+      "newest_age_days": 6.0,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
@@ -38,22 +38,22 @@
       "name": "instaforex",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": -0.2,
-      "note": "waqt aage ka tha, theek kiya waqt aage ka tha, theek kiya waqt aage ka tha, theek kiya",
+      "newest_age_days": -0.1,
+      "note": "waqt aage ka tha, theek kiya",
       "in_window": 25,
-      "new": 11,
-      "seen_before": 14,
+      "new": 0,
+      "seen_before": 25,
       "out_of_window": 0
     },
     {
       "name": "wsj_economy",
       "status": "OK",
       "fetched": 36,
-      "newest_age_days": 0.2,
+      "newest_age_days": 0.3,
       "note": "",
       "in_window": 1,
-      "new": 1,
-      "seen_before": 0,
+      "new": 0,
+      "seen_before": 1,
       "out_of_window": 35
     },
     {
@@ -63,41 +63,41 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 100,
-      "new": 31,
-      "seen_before": 69,
+      "new": 7,
+      "seen_before": 93,
       "out_of_window": 0
     },
     {
       "name": "bloomberg_markets",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
       "in_window": 20,
-      "new": 14,
-      "seen_before": 6,
+      "new": 0,
+      "seen_before": 20,
       "out_of_window": 0
     },
     {
       "name": "bloomberg_economics",
       "status": "OK",
       "fetched": 6,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
       "in_window": 6,
-      "new": 5,
-      "seen_before": 1,
+      "new": 0,
+      "seen_before": 6,
       "out_of_window": 0
     },
     {
       "name": "fxempire_forecasts",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
       "in_window": 20,
-      "new": 12,
-      "seen_before": 8,
+      "new": 4,
+      "seen_before": 16,
       "out_of_window": 0
     },
     {
@@ -106,10 +106,10 @@
       "fetched": 100,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 22,
-      "new": 2,
-      "seen_before": 20,
-      "out_of_window": 78
+      "in_window": 9,
+      "new": 1,
+      "seen_before": 8,
+      "out_of_window": 91
     },
     {
       "name": "ft_gold",
@@ -117,60 +117,60 @@
       "fetched": 25,
       "newest_age_days": 1.7,
       "note": "",
-      "in_window": 1,
+      "in_window": 0,
       "new": 0,
-      "seen_before": 1,
-      "out_of_window": 24
+      "seen_before": 0,
+      "out_of_window": 25
     },
     {
       "name": "ft_commodities",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.6,
+      "newest_age_days": 0.7,
       "note": "",
-      "in_window": 4,
+      "in_window": 3,
       "new": 0,
-      "seen_before": 4,
-      "out_of_window": 21
+      "seen_before": 3,
+      "out_of_window": 22
     },
     {
       "name": "usagold",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.2,
+      "newest_age_days": 0.3,
       "note": "",
-      "in_window": 3,
-      "new": 1,
-      "seen_before": 2,
-      "out_of_window": 7
+      "in_window": 1,
+      "new": 0,
+      "seen_before": 1,
+      "out_of_window": 9
     },
     {
       "name": "goldsilver",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 10,
-      "new": 6,
-      "seen_before": 4,
-      "out_of_window": 0
+      "in_window": 6,
+      "new": 0,
+      "seen_before": 6,
+      "out_of_window": 4
     },
     {
       "name": "treasury_auctions",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 6,
+      "in_window": 2,
       "new": 0,
-      "seen_before": 6,
-      "out_of_window": 14
+      "seen_before": 2,
+      "out_of_window": 18
     },
     {
       "name": "atlanta_gdpnow",
       "status": "OK",
       "fetched": 15,
-      "newest_age_days": 6.1,
+      "newest_age_days": 6.2,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -181,12 +181,12 @@
       "name": "ft_us_economy",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 5,
-      "new": 2,
+      "in_window": 3,
+      "new": 0,
       "seen_before": 3,
-      "out_of_window": 20
+      "out_of_window": 22
     },
     {
       "name": "ft_central_banks",
@@ -203,34 +203,34 @@
       "name": "investing_forex",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.2,
+      "newest_age_days": 0.0,
       "note": "",
-      "in_window": 6,
+      "in_window": 5,
       "new": 0,
-      "seen_before": 6,
-      "out_of_window": 4
+      "seen_before": 5,
+      "out_of_window": 5
     },
     {
       "name": "investing_econ_data",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 10,
-      "new": 2,
-      "seen_before": 8,
-      "out_of_window": 0
+      "in_window": 5,
+      "new": 0,
+      "seen_before": 5,
+      "out_of_window": 5
     },
     {
       "name": "investinglive_cb",
       "status": "OK",
       "fetched": 25,
-      "newest_age_days": 0.7,
+      "newest_age_days": 0.8,
       "note": "",
-      "in_window": 4,
+      "in_window": 3,
       "new": 0,
-      "seen_before": 4,
-      "out_of_window": 21
+      "seen_before": 3,
+      "out_of_window": 22
     },
     {
       "name": "whitehouse_actions",
@@ -247,62 +247,62 @@
       "name": "cme_metals_video",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 3,
-      "new": 1,
-      "seen_before": 2,
-      "out_of_window": 7
+      "in_window": 1,
+      "new": 0,
+      "seen_before": 1,
+      "out_of_window": 9
     },
     {
       "name": "cme_fx_video",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 3,
+      "in_window": 1,
       "new": 0,
-      "seen_before": 3,
-      "out_of_window": 7
+      "seen_before": 1,
+      "out_of_window": 9
     },
     {
       "name": "cme_rates_video",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 3,
+      "in_window": 1,
       "new": 0,
-      "seen_before": 3,
-      "out_of_window": 7
+      "seen_before": 1,
+      "out_of_window": 9
     },
     {
       "name": "cme_energy_video",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 3,
+      "in_window": 1,
       "new": 0,
-      "seen_before": 3,
-      "out_of_window": 7
+      "seen_before": 1,
+      "out_of_window": 9
     },
     {
       "name": "cme_daily_commentary",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
-      "in_window": 9,
-      "new": 0,
-      "seen_before": 9,
-      "out_of_window": 1
+      "in_window": 4,
+      "new": 3,
+      "seen_before": 1,
+      "out_of_window": 6
     },
     {
       "name": "cme_risk_management",
       "status": "STALE",
       "fetched": 20,
-      "newest_age_days": 110.0,
+      "newest_age_days": 110.1,
       "note": "cadence 10d, magar 110d purana",
       "in_window": 0,
       "new": 0,
@@ -312,46 +312,46 @@
     {
       "name": "kitco_general",
       "status": "OK",
-      "fetched": 50,
+      "fetched": 55,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 47,
-      "new": 21,
+      "in_window": 30,
+      "new": 4,
       "seen_before": 26,
-      "out_of_window": 3
+      "out_of_window": 25
     },
     {
       "name": "gnews_fxstreet",
       "status": "OK",
-      "fetched": 94,
+      "fetched": 93,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 94,
-      "new": 26,
-      "seen_before": 68,
-      "out_of_window": 0
+      "in_window": 90,
+      "new": 2,
+      "seen_before": 88,
+      "out_of_window": 3
     },
     {
       "name": "gnews_xauusd",
       "status": "OK",
-      "fetched": 44,
-      "newest_age_days": 0.0,
+      "fetched": 43,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 44,
-      "new": 32,
-      "seen_before": 12,
-      "out_of_window": 0
+      "in_window": 40,
+      "new": 4,
+      "seen_before": 36,
+      "out_of_window": 3
     },
     {
       "name": "gnews_eia_crude",
       "status": "OK",
-      "fetched": 22,
-      "newest_age_days": 0.2,
+      "fetched": 18,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 22,
-      "new": 7,
-      "seen_before": 15,
-      "out_of_window": 0
+      "in_window": 9,
+      "new": 1,
+      "seen_before": 8,
+      "out_of_window": 9
     },
     {
       "name": "gnews_fed",
@@ -359,38 +359,38 @@
       "fetched": 100,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 100,
-      "new": 53,
-      "seen_before": 47,
-      "out_of_window": 0
+      "in_window": 94,
+      "new": 11,
+      "seen_before": 83,
+      "out_of_window": 6
     },
     {
       "name": "gnews_geopolitics",
       "status": "OK",
-      "fetched": 75,
+      "fetched": 81,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 75,
-      "new": 26,
-      "seen_before": 49,
-      "out_of_window": 0
+      "in_window": 80,
+      "new": 8,
+      "seen_before": 72,
+      "out_of_window": 1
     },
     {
       "name": "gnews_centralbanks",
       "status": "OK",
-      "fetched": 51,
+      "fetched": 50,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 51,
-      "new": 12,
-      "seen_before": 39,
-      "out_of_window": 0
+      "in_window": 48,
+      "new": 2,
+      "seen_before": 46,
+      "out_of_window": 2
     },
     {
       "name": "fed_monetary",
       "status": "WARN",
       "fetched": 15,
-      "newest_age_days": 20.0,
+      "newest_age_days": 20.1,
       "note": "thora sust",
       "in_window": 0,
       "new": 0,
@@ -401,7 +401,7 @@
       "name": "fed_speeches",
       "status": "OK",
       "fetched": 15,
-      "newest_age_days": 11.1,
+      "newest_age_days": 11.2,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -412,7 +412,7 @@
       "name": "ecb_press",
       "status": "OK",
       "fetched": 15,
-      "newest_age_days": 5.5,
+      "newest_age_days": 5.6,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -434,12 +434,12 @@
       "name": "boj_whatsnew",
       "status": "OK",
       "fetched": 49,
-      "newest_age_days": 0.8,
+      "newest_age_days": 0.9,
       "note": "",
-      "in_window": 2,
+      "in_window": 1,
       "new": 0,
-      "seen_before": 2,
-      "out_of_window": 47
+      "seen_before": 1,
+      "out_of_window": 48
     },
     {
       "name": "rba_media",
@@ -456,12 +456,12 @@
       "name": "mining_com",
       "status": "OK",
       "fetched": 36,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 6,
-      "new": 2,
-      "seen_before": 4,
-      "out_of_window": 30
+      "in_window": 3,
+      "new": 0,
+      "seen_before": 3,
+      "out_of_window": 33
     },
     {
       "name": "oilprice",
@@ -470,8 +470,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 15,
-      "new": 10,
-      "seen_before": 5,
+      "new": 3,
+      "seen_before": 12,
       "out_of_window": 0
     },
     {
@@ -481,31 +481,31 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 10,
-      "new": 5,
-      "seen_before": 5,
+      "new": 1,
+      "seen_before": 9,
       "out_of_window": 0
     },
     {
       "name": "ing_think",
-      "status": "FAIL",
-      "fetched": 0,
-      "newest_age_days": null,
-      "note": "ConnectTimeout",
+      "status": "STALE",
+      "fetched": 10,
+      "newest_age_days": 6.5,
+      "note": "cadence 1d, magar 7d purana",
       "in_window": 0,
       "new": 0,
       "seen_before": 0,
-      "out_of_window": 0
+      "out_of_window": 10
     },
     {
       "name": "bbc_business",
       "status": "OK",
       "fetched": 50,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.2,
       "note": "",
-      "in_window": 8,
-      "new": 1,
-      "seen_before": 7,
-      "out_of_window": 42
+      "in_window": 3,
+      "new": 0,
+      "seen_before": 3,
+      "out_of_window": 47
     },
     {
       "name": "aljazeera",
@@ -514,26 +514,26 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 25,
-      "new": 25,
-      "seen_before": 0,
+      "new": 7,
+      "seen_before": 18,
       "out_of_window": 0
     },
     {
       "name": "snb_press",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 1.4,
+      "newest_age_days": 1.5,
       "note": "",
-      "in_window": 2,
+      "in_window": 0,
       "new": 0,
-      "seen_before": 2,
-      "out_of_window": 18
+      "seen_before": 0,
+      "out_of_window": 20
     },
     {
       "name": "boc_press",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 20.4,
+      "newest_age_days": 20.5,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -544,7 +544,7 @@
       "name": "bea_releases",
       "status": "OK",
       "fetched": 52,
-      "newest_age_days": 6.2,
+      "newest_age_days": 6.3,
       "note": "",
       "in_window": 0,
       "new": 0,
@@ -557,21 +557,21 @@
       "fetched": 73,
       "newest_age_days": 0.1,
       "note": "",
-      "in_window": 31,
-      "new": 8,
-      "seen_before": 23,
-      "out_of_window": 42
+      "in_window": 17,
+      "new": 0,
+      "seen_before": 17,
+      "out_of_window": 56
     },
     {
       "name": "wsj_markets",
       "status": "OK",
       "fetched": 61,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
-      "in_window": 32,
-      "new": 6,
-      "seen_before": 26,
-      "out_of_window": 29
+      "in_window": 18,
+      "new": 0,
+      "seen_before": 18,
+      "out_of_window": 43
     },
     {
       "name": "investing_news",
@@ -580,20 +580,20 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 10,
-      "new": 8,
-      "seen_before": 2,
+      "new": 9,
+      "seen_before": 1,
       "out_of_window": 0
     },
     {
       "name": "cnbc_economy",
       "status": "OK",
       "fetched": 30,
-      "newest_age_days": 1.6,
+      "newest_age_days": 1.7,
       "note": "",
-      "in_window": 2,
+      "in_window": 0,
       "new": 0,
-      "seen_before": 2,
-      "out_of_window": 28
+      "seen_before": 0,
+      "out_of_window": 30
     },
     {
       "name": "mw_topstories",
@@ -602,20 +602,20 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 10,
-      "new": 5,
-      "seen_before": 5,
+      "new": 1,
+      "seen_before": 9,
       "out_of_window": 0
     },
     {
       "name": "cointelegraph",
       "status": "OK",
       "fetched": 30,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
-      "in_window": 30,
-      "new": 6,
-      "seen_before": 24,
-      "out_of_window": 0
+      "in_window": 16,
+      "new": 2,
+      "seen_before": 14,
+      "out_of_window": 14
     }
   ]
 }
