@@ -593,23 +593,29 @@ fallback_keywords:
            "wholesale inventories", "wholesale inventory", "retail inventories",
            "secured overnight financing rate", "national debt", "u.s. debt", "texas factory",
            "jobs report", "eco data", "weekly calendar", "week ahead", "key data", "keep raising prices",
-           "note high yield", "bill high yield", "bond high yield", "tips high yield"]
-  eur:    ["european central bank", zew, europe, "the eu"]
-  gbp:    ["uk economy", "uk economic"]
+           "note high yield", "bill high yield", "bond high yield", "tips high yield",
+           # 30 Dec
+           "year high yield", "week bills", sofr, "house price index", "case-shiller", "case‑shiller", caseshiller,
+           redbook, "texas services", "us economy", "u.s. economy", "major currency pairs"]
+  eur:    ["european central bank", zew, europe, "the eu", "italian parliament", "italy's senate"]
+  gbp:    ["uk economy", "uk economic", "uk jobs"]
   oil:    ["natural gas", "petroleum reserve", lng, "fuel prices", "energy shock", "fuel port",
-           "energy dominance"]
+           "energy dominance", "nat gas", "nymex gasoline", "gasoline margins", tankers, ukmto]
   gold:   [platinum, copper]
   stocks: ["wall street", "wall st", "s&p 500", nasdaq, "stock futures", stocks, equities,
            "stock market", "ftse 100", "santa claus rally", "santa rally", "hedge funds", "hedge fund",
            "fear and greed", "magnificent seven", chipmakers, "nvidia and micron", "year-end market",
-           "christmas rally", "us sentiment", "what's moving markets"]
-  rates:  ["central banks", "interest rate", "interest rates", "financial markets"]
+           "christmas rally", "us sentiment", "what's moving markets",
+           # 30 Dec: Nasdaq ko chalane wali bari companies, aur index ke naam
+           nvidia, "$nvda", "$googl", dax, "dow futures"]
+  rates:  ["central banks", "interest rate", "interest rates", "financial markets", "analysts' views"]
   risk:   [hezbollah, israel, israeli, lebanon, "lebanon's", beirut, "beirut's", houthi, houthis, yemen,
            "yemen's", riyadh, saudi, iraq, "iraq's", iranian, cuba, "cuba's", cuban, cubans, havana,
            tanker, missile, missiles, drone, drones, warship, warfare, airspace, nato, taiwan, "general caine",
            "chip bill", "chip bills", "chip export", "chip-export", "chip curbs", "chip exports", "ai chips",
            "export control", "export controls", "export bill", "trade truce", "trade barrier", "rare earth",
-           "rare earths", "1260h", megaspeed, china, "china's", "force is necessary", "all the way", rubio, hegseth, "before strikes"]
+           "rare earths", "1260h", megaspeed, china, "china's", "force is necessary", "all the way", rubio, hegseth, "before strikes",
+           "us military base", "cuban president", "díaz-canel", "diaz-canel"]
 
 # ==========================================================
 # FRED SERIES  —  Phase 2
@@ -842,6 +848,8 @@ stale_outlets:
   - "INDIA New England News"
   - "Mahomet Daily"
   - "Stocktwits"
+  - "Fana News -"   # 29 Dec: "Ahead of Fed Meeting", jabke meeting ho chuki thi
+  - "Fana News"
 
 # Ye market ke kaam ke nahi.
 blocked_outlets:
@@ -928,6 +936,11 @@ always_keep:
   - "(?i)\\b(among )?key (u\\.?s\\.? )?(economic )?data (due|this week|ahead)\\b"
   # 2. US-China trade
   - "(?=.*\\b(US|U\\.S\\.|Trump|Washington|America\\w*))(?=.*\\b(China|Chinese|Beijing)\\b)(?=.*\\b([Tt]rade|[Tt]ariffs?|[Cc]hips?|[Ee]xports?|[Rr]are [Ee]arths?|[Ss]anctions?|[Rr]etaliat\\w*)\\b)"
+  # 4. Central bank ke bare ohdedar ka jana (30 Dec: Schnabel ki khabar
+  #    Howl.Link se aayi thi aur outlet ki wajah se chhup gayi)
+  - "(?i)\\b(ecb|fed|boe|boj|snb|rba|rbnz|boc|bank of (england|japan|canada))\\b.*\\b(official|governor|president|chair|board member|policymaker)\\b.*\\b(quits?|resigns?|steps? down|stepping down|to leave)\\b"
+  # 5. German Bund yield (EUR ka bara driver)
+  - "(?i)\\b(german (federal )?bonds?|bunds?)\\b.*\\byields?\\b"
   # 3. Market band hone ke auqat
   - "(?i)\\b(bond|stock|treasury|futures|forex|fx|financial) markets?\\b.*\\bclose[sd]?\\b.*\\b(early|holiday|new year|christmas|thanksgiving|good friday|p\\.m)"
 
@@ -997,6 +1010,25 @@ soft_noise:
   - "(?i)\\bCLO market\\b|\\bbuybacks and dividend growth\\b|\\bSusquehanna|\\bGemini safeguards\\b|\\bAI bubble needs a monopoly\\b|\\bAmerica the unexceptional\\b|\\bthe fall will continue\\b|\\bInsights from Fortrade\\b|\\bchip stocks offer AI\\b|^\\d{4}-\\d\\d-\\d\\d - Data portal\\b"
   - "(?i)\\b(SK Hynix|Dejan Soskic|copper mine (spill|halt)|major copper mine|licen[cs]e to thrill|energy-transition stocks|year of resilience|reasons to be cheerful|five themes for investors|wisdom of the crowd|who's treating in cyprus|crown(s|ed)? AI giants|tech stocks are back on top)\\b"
 
+  # 9. 29 Dec ki 889 khabrein parh kar (30 Dec, paanchwan audit)
+  # broker / prop firm / software ki mashhoori
+  - "(?i)\\b(AFC LIVE|Bitrue|Launchpool|EyeAlgo|silver sponsor|prop trading (fees|explained)|indicator repaint|price of flexibility)\\b"
+  - "(?i)\\bfiles for nasdaq ipo\\b|\\bpenny stocks\\b|\\bbooted from the s&p\\b|^Aptiv\\b|\\b(Marelli|Xinyi Solar|Kingdom Holding|Goldstone Resources|China Vanke|Panda Bond|Ripple National Trust)\\b"
+  # gold ke sikke, dukan ke rate, khali safhe
+  - "(?i)\\b(gold eagle proof|1-ounce gold bar|performance over 1, 5|most popular stories of|real-time exchange rate trend|correction: monthly letter)\\b|^gold price today on\\b"
+  # aam qarz, mortgage, bachat
+  - "(?i)\\b(cash isa|mortgages? cost the most|euro-area mortgage|lowers mortgage rates|mortgage pain|paid a loan late|cost of living increases debt|ibex banks|invoice for the ecb|new loan rates|travellers' pockets|local expert explains|real estate approaching)\\b"
+  # chhote mulkon ka data (Case-Shiller ki naqlein InstaForex se bhi: asal number financialjuice deta hai)
+  - "(?i)^(Lithuania|Thai|Swedish|Austria|Norway|Brazil|Russia|Polish|Poland)('s)?\\b.*\\b(retail sales|industrial (output|production)|exports accelerate|private consumption|household lending|manufacturing|IGP-M|fuel price shield)\\b"
+  - "(?i)^U\\.S\\. (house|home) price\\b|^AAA: "
+  - "(?i)^Speculators .*\\b(corn|aluminium|brazilian real|mexican peso)\\b|\\b(ringgit ends|turkey plans to curb fuel|won per 100 yen|taiwan overnight interbank)\\b"
+  # dur-daraz ki energy khabrein, jin se WTI/Brent nahi hilta
+  - "(?i)\\b(Dangote|Aghajari|Reshadat|Colombia turns to|Argentina set to resume|world's power grids)\\b"
+  # crypto ki chhoti khabrein
+  - "(?i)\\b(Metaplanet|Brasil Bitcoin|crypto payments for citizenship|attester slashing|mined bitcoin)\\b"
+  # siyasat aur mutafarriq
+  - "(?i)\\b(impotent clown|will trump bomb the federal reserve|claude ai predicts|biggest news stories|gig economy|lebanon's second airport|british couple imprisoned|to testify feb|phone call with sheinbaum|tusk addresses audience|ai data center bid|key question for markets in 2027)\\b"
+
 # ==========================================================
 # DOHRAO (repeat_topics) — ek hi baat darjano outlets se
 # ----------------------------------------------------------
@@ -1012,8 +1044,15 @@ repeat_topics:
     keep: 2
   - name: "Cuba hamla: bayanat aur naqlein"
     match: "(?i)\\b(cuba|cuba's|cuban|havana|caine|torpedoes|diaz-canel|díaz-can\\w*)\\b"
-    unless: "(?i)\\b(more (us )?(strikes|severe|attacks|action)|further (us )?(attacks|strikes)|retaliat\\w*|all the way|not finished|phase|severs|ready to (talk|respond|repel)|talks?|talking|willing|patience|not looking|force is necessary|remain overhead|respond(s|ed)?|peace|mediate|escalation|relations|sanctions|embargo|blockade|warships?|warns?|warned|weigh(s|ing)?|threat(s|en|ens|ened)?|bracing|possible|troops|killed|casualt\\w*|invasion|guantanamo|cuba (launch|fires|attack)\\w*|stocks?|futures|wall st(reet)?|dollar|gold|silver|oil|wti|brent|yields?|yen|euro|pound|bitcoin|btc|nasdaq|s&p|risk|sentiment|markets?|commodit\\w*|press conference|fed|china|russia|kremlin|moscow|beijing)\\b"
+    unless: "(?i)\\b(more (us )?(strikes|severe|attacks|action)|further (us )?(attacks|strikes)|retaliat\\w*|all the way|not finished|phase|severs|ready to (talk|respond|repel)|talks?|talking|willing|patience|not looking|force is necessary|remain overhead|respond(s|ed)?|peace|mediate|escalation|relations|sanctions|embargo|blockade|warships?|warns?|warned|weigh(s|ing)?|threat(s|en|ens|ened)?|bracing|possible|troops|killed|casualt\\w*|invasion|guantanamo|cuba (launch|fires|attack)\\w*|stocks?|futures|wall st(reet)?|dollar|gold|silver|oil|wti|brent|yields?|yen|euro|pound|bitcoin|btc|nasdaq|s&p|risk|sentiment|markets?|escalat\\w*|nikkei|equities|currenc\\w*|negotiat\\w*|into war|next moves?|commodit\\w*|press conference|fed|china|russia|kremlin|moscow|beijing)\\b"
     keep: 5
+  - name: "China ke wazir-e-kharija ki taqreer"
+    match: "(?i)^China's foreign minister:"
+    unless: "(?i)\\b(us|u\\.s\\.|taiwan|cross-strait|cuba|japan|tariffs?|chips?|retaliat\\w*|sanctions?|economic and trade)\\b"
+    keep: 1
+  - name: "Mansoor Gandhi aur Irani tanker"
+    match: "(?i)\\bGandhi\\b.*\\b(Iran|Iranian)\\b.*\\b(oil|tankers?)\\b"
+    keep: 1
   - name: "Megaspeed ka Nvidia chip muqadma"
     match: "(?i)\\bmegaspeed\\b"
     keep: 1
@@ -1038,12 +1077,15 @@ strict_terms:
   - "fed|fomc|warsh|powell|treasur(y|ies)|yields?|bonds?|t-notes?|inflation|cpi|pce|ppi|gdp|jobless|payrolls?|durable goods|home sales|rate (hike|cut)s?|interest rates?|central bank|imf|recession|econom(y|ic)|fiscal|budget|debt"
   - "ecb|schnabel|lagarde|boe|bank of (england|japan|canada|korea)|boj|ueda|snb|rba|rbnz|pboc"
   - "dollar|usd|euro|eurozone|sterling|pound|yen|yuan|loonie|aussie|franc|currenc(y|ies)|fx"
+  # 30 Dec: "EUR/JPY Price Forecast" block ho rahi thi, jore ke naam list mein nahi thay
+  - "eur|jpy|gbp|chf|cad|aud|nzd|eurusd|gbpusd|usdjpy|xauusd|dxy"
+  - "pmi|ism|retail sales|auctions?|norges bank|consumer confidence"
   - "gold|silver|bullion|platinum|precious metals|copper"
   - "oil|crude|brent|wti|opec|petroleum|diesel|lng|natural gas|tankers?|hormuz|rig count|refiner(y|ies)"
   - "iran|iranian|irgc|tehran|houthis?|riyadh|kataib|hezbollah|saudi"
   - "nasdaq|s&p 500|wall street|wall st|stock futures|stock market|stocks|equities|nikkei|dax|ftse|santa (claus )?rally|vix|hedge funds?"
   - "tariffs?|sanctions?|trade (truce|deal|war)|chips?|export (curbs|controls|ban|bill)|rare earth|taiwan|nvidia"
-  - "warships?|nato|ceasefire|cuba|missile|iraq|lebanon|yemen|airspace|fuel"
+  - "warships?|nato|ceasefire|cuba|cuban president|missile|iraq|lebanon|yemen|airspace|fuel"
   - "bitcoin|btc|ether|ethereum"
 
 # ==========================================================
