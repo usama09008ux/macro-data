@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 29 Dec 2026
 
-- Banaya gaya: **29 Dec 2026 03:30 PKT**
+- Banaya gaya: **29 Dec 2026 18:59 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -11,7 +11,7 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-28 |
+| Fed funds target (upper) <br>`DFEDTARU` | **4.25%** | 0.0 | 0.0 | +0.25 | 37 | 2026-12-29 |
 | US 2Y yield <br>`DGS2` | **4.85%** | -0.01 | +0.04 | +0.24 | 95 | 2026-12-24 |
 | US 10Y yield <br>`DGS10` | **5.04%** | +0.01 | +0.05 | +0.19 | 96 | 2026-12-24 |
 | US 30Y yield <br>`DGS30` | **5.43%** | +0.01 | +0.05 | +0.19 | 97 | 2026-12-24 |
