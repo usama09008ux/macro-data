@@ -136,7 +136,7 @@
 		<date><![CDATA[12-30-2026]]></date>
 		<time><![CDATA[7:00am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-0.1%]]></forecast>
 		<previous><![CDATA[-0.2%]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm]]></url>
 	</event>
@@ -186,7 +186,7 @@
 		<date><![CDATA[12-30-2026]]></date>
 		<time><![CDATA[2:45pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[56.1]]></forecast>
+		<forecast><![CDATA[56.2]]></forecast>
 		<previous><![CDATA[57.4]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/189-us-chicago-pmi]]></url>
 	</event>
@@ -226,7 +226,7 @@
 		<date><![CDATA[12-31-2026]]></date>
 		<time><![CDATA[1:30am]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[49.3]]></forecast>
+		<forecast><![CDATA[49.4]]></forecast>
 		<previous><![CDATA[49.4]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/449-ch-manufacturing-pmi]]></url>
 	</event>
@@ -256,7 +256,7 @@
 		<date><![CDATA[12-31-2026]]></date>
 		<time><![CDATA[1:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[189K]]></forecast>
+		<forecast><![CDATA[188K]]></forecast>
 		<previous><![CDATA[181K]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/11-us-unemployment-claims]]></url>
 	</event>
