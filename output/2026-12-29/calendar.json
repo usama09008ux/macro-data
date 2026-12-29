@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "29 Dec 2026 18:49",
+  "generated_pkt": "30 Dec 2026 00:26",
   "trading_day": "2026-12-29",
   "feed_sources": {
     "thisweek": "live"
@@ -256,7 +256,7 @@
       "title": "Crude Oil Inventories",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-0.5M",
       "previous": "0.8M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
       "all_day": false,
@@ -500,5 +500,20 @@
       "trading_day": "2027-01-01"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "actual_raw": "+0.2%",
+      "forecast_raw": "0.1%",
+      "beat": true,
+      "raw_diff": "+0.10pp",
+      "sign_flip": false,
+      "diff_pct": 100.0,
+      "when_pkt": "29 Dec 19:27",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }
