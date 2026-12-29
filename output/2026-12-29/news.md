@@ -1,8 +1,8 @@
 # News Pack — Trading Day 29 Dec 2026
 
 - Trading day: **29 Dec 03:00 -> 30 Dec 02:59 PKT**
-- Aakhri update: **30 Dec 01:46 PKT**
-- Kul khabrein: **910**
+- Aakhri update: **30 Dec 01:54 PKT**
+- Kul khabrein: **921**
 - Feeds: 52/56 OK
 
 ---
@@ -432,6 +432,11 @@ Gold hold below $3,600, silver loses nearly 2% as USD strengthens following stri
 Silver remains under short-term selling pressure, but critical Fibonacci and long-term moving average support continue to hold, preserving the potential for a larger bullish reversal.
 
 ### USD
+
+**Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says**
+`30 Dec 01:47 PKT` · pehli baar dekhi `30 Dec 01:54` · bloomberg_markets
+
+Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed's 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on "Bloomberg Markets," Timmer argues even two additional rate hikes could merely bring policy to neutral, not restrictive. (Source: Bloomberg)
 
 **Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W - The Economic Times**
 `30 Dec 01:34 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_fed
@@ -1738,6 +1743,14 @@ The last two cargoes of liquefied natural gas from Novatek's Yamal LNG facility 
 
 ### INDICES
 
+**MOC Imbalance**
+`30 Dec 01:50 PKT` · pehli baar dekhi `30 Dec 01:54` · financialjuice
+
+S&P 500: +2717 mln Nasdaq 100: +1587 mln Dow 30: +830 mln Mag 7: +824 mln
+
+**Kratos vs Rocket Lab: how the two space stocks compare**
+`30 Dec 01:40 PKT` · pehli baar dekhi `30 Dec 01:54` · investing_news
+
 **Dow and S&P 500 are on track for their first 'death crosses' since April 2025**
 `30 Dec 00:41 PKT` · pehli baar dekhi `30 Dec 01:37` · mw_topstories
 
@@ -2230,13 +2243,19 @@ Plus, Iran rebuffed Washington's latest effort to end the war, and municipal bon
 
 Mexican Peso weakens as US strikes on Cuba turns market mood sour FXStreet
 
+### BINA TAG (1)
+
+*In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
+
+- `30 Dec 01:46` **investing_news** — AI chip equipment leaders: fundamentals and valuations across regions
+
 ---
 
-## Shor — 403 khabrein hatai gayin
+## Shor — 410 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_geopolitics (33), instaforex (29), gnews_fxstreet (21), gnews_centralbanks (17), bloomberg_markets (15), kitco_general (13), wsj_world (13), cointelegraph (12), gnews_xauusd (12), oilprice (10), mw_topstories (9), axios (7), investing_commodities (7), wsj_markets (6), investinglive (4), investing_econ_data (4), gnews_eia_crude (4), bbc_business (3), goldsilver (3), mining_com (2), bloomberg_economics (2), fxempire_forecasts (2), ft_commodities (1), wsj_economy (1), ft_us_economy (1)
+aljazeera (57), financialjuice (46), investing_news (40), gnews_fed (36), gnews_geopolitics (33), instaforex (29), gnews_fxstreet (21), gnews_centralbanks (17), bloomberg_markets (15), kitco_general (13), wsj_world (13), cointelegraph (12), gnews_xauusd (12), oilprice (10), mw_topstories (9), axios (7), investing_commodities (7), wsj_markets (6), investinglive (4), investing_econ_data (4), gnews_eia_crude (4), bbc_business (3), goldsilver (3), mining_com (2), bloomberg_economics (2), fxempire_forecasts (2), ft_commodities (1), wsj_economy (1), ft_us_economy (1)
 
 ---
 
@@ -2251,8 +2270,8 @@ aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 6.0 |
 | instaforex | OK | 25 | 25 | 0 | 25 | 0 | -0.1 |
 | wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.3 |
-| financialjuice | OK | 100 | 100 | 2 | 98 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
+| financialjuice | OK | 100 | 100 | 1 | 99 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 20 | 1 | 19 | 0 | 0.0 |
 | bloomberg_economics | OK | 6 | 6 | 0 | 6 | 0 | 0.2 |
 | fxempire_forecasts | OK | 20 | 20 | 0 | 20 | 0 | 0.0 |
 | axios | OK | 100 | 9 | 0 | 9 | 91 | 0.1 |
@@ -2264,7 +2283,7 @@ aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_
 | atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 6.2 |
 | ft_us_economy | OK | 25 | 3 | 0 | 3 | 22 | 0.1 |
 | ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
-| investing_forex | OK | 10 | 5 | 0 | 5 | 5 | 0.0 |
+| investing_forex | OK | 10 | 5 | 0 | 5 | 5 | 0.1 |
 | investing_econ_data | OK | 10 | 5 | 0 | 5 | 5 | 0.1 |
 | investinglive_cb | OK | 25 | 3 | 0 | 3 | 22 | 0.8 |
 | whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.1 |
@@ -2275,11 +2294,11 @@ aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_
 | cme_daily_commentary | OK | 10 | 4 | 0 | 4 | 6 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.1 |
 | kitco_general | OK | 55 | 30 | 0 | 30 | 25 | 0.0 |
-| gnews_fxstreet | OK | 93 | 91 | 1 | 90 | 2 | 0.0 |
-| gnews_xauusd | OK | 43 | 40 | 1 | 39 | 3 | 0.1 |
+| gnews_fxstreet | OK | 92 | 91 | 0 | 91 | 1 | 0.0 |
+| gnews_xauusd | OK | 43 | 40 | 0 | 40 | 3 | 0.1 |
 | gnews_eia_crude | OK | 18 | 9 | 0 | 9 | 9 | 0.1 |
-| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
-| gnews_geopolitics | OK | 94 | 93 | 12 | 81 | 1 | 0.0 |
+| gnews_fed | OK | 100 | 94 | 0 | 94 | 6 | 0.0 |
+| gnews_geopolitics | OK | 80 | 80 | 0 | 80 | 0 | 0.0 |
 | gnews_centralbanks | OK | 50 | 48 | 0 | 48 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.2 |
@@ -2288,19 +2307,19 @@ aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.9 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.6 |
 | mining_com | OK | 36 | 3 | 0 | 3 | 33 | 0.2 |
-| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.0 |
+| oilprice | OK | 15 | 15 | 0 | 15 | 0 | 0.0 |
 | investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 6.5 |
 | bbc_business | OK | 50 | 3 | 0 | 3 | 47 | 0.2 |
-| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.5 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.5 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 6.3 |
-| wsj_world | OK | 73 | 18 | 1 | 17 | 55 | 0.0 |
+| wsj_world | OK | 73 | 18 | 0 | 18 | 55 | 0.0 |
 | wsj_markets | OK | 61 | 18 | 0 | 18 | 43 | 0.1 |
-| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.7 |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
 | cointelegraph | OK | 30 | 16 | 0 | 16 | 14 | 0.0 |
 
 **Jo feeds nahi aaye:**

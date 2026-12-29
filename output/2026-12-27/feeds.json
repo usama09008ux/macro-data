@@ -1,5 +1,5 @@
 {
-  "updated_pkt": "30 Dec 01:46",
+  "updated_pkt": "30 Dec 01:54",
   "feeds": [
     {
       "name": "investinglive",
@@ -63,19 +63,19 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 100,
-      "new": 2,
-      "seen_before": 98,
+      "new": 1,
+      "seen_before": 99,
       "out_of_window": 0
     },
     {
       "name": "bloomberg_markets",
       "status": "OK",
       "fetched": 20,
-      "newest_age_days": 0.1,
+      "newest_age_days": 0.0,
       "note": "",
       "in_window": 20,
-      "new": 0,
-      "seen_before": 20,
+      "new": 1,
+      "seen_before": 19,
       "out_of_window": 0
     },
     {
@@ -203,7 +203,7 @@
       "name": "investing_forex",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
       "in_window": 5,
       "new": 0,
@@ -323,13 +323,13 @@
     {
       "name": "gnews_fxstreet",
       "status": "OK",
-      "fetched": 93,
+      "fetched": 92,
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 91,
-      "new": 1,
-      "seen_before": 90,
-      "out_of_window": 2
+      "new": 0,
+      "seen_before": 91,
+      "out_of_window": 1
     },
     {
       "name": "gnews_xauusd",
@@ -338,8 +338,8 @@
       "newest_age_days": 0.1,
       "note": "",
       "in_window": 40,
-      "new": 1,
-      "seen_before": 39,
+      "new": 0,
+      "seen_before": 40,
       "out_of_window": 3
     },
     {
@@ -360,20 +360,20 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 94,
-      "new": 2,
-      "seen_before": 92,
+      "new": 0,
+      "seen_before": 94,
       "out_of_window": 6
     },
     {
       "name": "gnews_geopolitics",
       "status": "OK",
-      "fetched": 94,
+      "fetched": 80,
       "newest_age_days": 0.0,
       "note": "",
-      "in_window": 93,
-      "new": 12,
-      "seen_before": 81,
-      "out_of_window": 1
+      "in_window": 80,
+      "new": 0,
+      "seen_before": 80,
+      "out_of_window": 0
     },
     {
       "name": "gnews_centralbanks",
@@ -470,8 +470,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 15,
-      "new": 1,
-      "seen_before": 14,
+      "new": 0,
+      "seen_before": 15,
       "out_of_window": 0
     },
     {
@@ -514,8 +514,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 25,
-      "new": 1,
-      "seen_before": 24,
+      "new": 0,
+      "seen_before": 25,
       "out_of_window": 0
     },
     {
@@ -558,8 +558,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 18,
-      "new": 1,
-      "seen_before": 17,
+      "new": 0,
+      "seen_before": 18,
       "out_of_window": 55
     },
     {
@@ -580,8 +580,8 @@
       "newest_age_days": 0.0,
       "note": "",
       "in_window": 10,
-      "new": 0,
-      "seen_before": 10,
+      "new": 9,
+      "seen_before": 1,
       "out_of_window": 0
     },
     {
@@ -599,7 +599,7 @@
       "name": "mw_topstories",
       "status": "OK",
       "fetched": 10,
-      "newest_age_days": 0.0,
+      "newest_age_days": 0.1,
       "note": "",
       "in_window": 10,
       "new": 0,
