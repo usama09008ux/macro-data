@@ -1,8 +1,8 @@
 # News Pack — Trading Day 29 Dec 2026
 
 - Trading day: **29 Dec 03:00 -> 30 Dec 02:59 PKT**
-- Aakhri update: **30 Dec 01:37 PKT**
-- Kul khabrein: **889**
+- Aakhri update: **30 Dec 01:46 PKT**
+- Kul khabrein: **910**
 - Feeds: 52/56 OK
 
 ---
@@ -124,11 +124,6 @@ $3,600 gives way as gold slides and US Dollar reaches new 2026 high www.tmgm.com
 Gold price sinks below $3,600 as US Dollar hits fresh 2026 high FXStreet
   - `29 Dec 23:20` *gnews_xauusd* — Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - www.tmgm.com
 
-**Why a 1-Ounce Gold Bar Takes Up Less Space Than a 1-Ounce Silver Bar**
-`29 Dec 22:42 PKT` · pehli baar dekhi `29 Dec 23:58` · goldsilver
-
-One troy ounce of pure silver occupies about 84% more volume than the same weight of pure gold. See the numbers and how bar shape and packaging change the footprint. The post Why a 1-Ounce Gold Bar Takes Up Less Space Than a 1-Ounce Silver Bar appeared first on GoldSilver.
-
 **Gold Price Forecast — XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes - TradingNEWS**
 `29 Dec 22:13 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd
 
@@ -143,11 +138,6 @@ Silver's $40 floor meets a Fed signaling two more hikes next year FXStreet
 `29 Dec 22:07 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
 
 Gold slips with stronger US dollar and Federal Reserve policy in focus Traders Union
-
-**Gold vs. Silver Performance Over 1, 5, and 10 Years**
-`29 Dec 21:10 PKT` · pehli baar dekhi `29 Dec 23:58` · goldsilver
-
-Gold fell less than silver over one year and gained more over five and ten years through December 28, 2026. See the matched closes behind the comparison. The post Gold vs. Silver Performance Over 1, 5, and 10 Years appeared first on GoldSilver.
 
 **Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts - TradingView**
 `29 Dec 21:01 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd
@@ -174,11 +164,6 @@ China's net gold imports via Hong Kong fall 18% in November, but inventories rem
 `29 Dec 20:11 PKT` · pehli baar dekhi `29 Dec 23:58` · goldsilver
 
 Money returned to precious-metals funds in the week through December 23. Separate holdings data show what gold and silver owners can track next. The post Precious-Metals Funds Took In $1.7 Billion. Is Investor Demand Coming Back? appeared first on GoldSilver.
-
-**Gold Prices Rise Ahead of US Federal Reserve Meeting - Fana News -**
-`29 Dec 19:58 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
-
-Gold Prices Rise Ahead of US Federal Reserve Meeting Fana News -
 
 **Silver Climbs 1.3% While Gold Holds $3,600 as a Firm Dollar and 5% Yields Cap the Year-End Bounce**
 `29 Dec 19:37 PKT` · pehli baar dekhi `29 Dec 23:58` · usagold
@@ -224,11 +209,6 @@ The Shanghai Futures Exchange will skip its New Year's Eve night session. Here's
 
 Gold steady as market waits on Fed minutes Kitco
 
-**2027 Gold Eagle Proof Pricing: What Are You Paying Above the Gold Value?**
-`29 Dec 17:56 PKT` · pehli baar dekhi `29 Dec 23:58` · goldsilver
-
-At a hypothetical $3,600 gold benchmark, the Mint grid lists a one-ounce proof at $4,500. Here's how to compare the $900 gap with the cost of a bullion Eagle. The post 2027 Gold Eagle Proof Pricing: What Are You Paying Above the Gold Value? appeared first on GoldSilver.
-
 **Gold and Silver break out, joining Copper and Bitcoin - FXStreet**
 `29 Dec 17:42 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fxstreet · **2 feeds mein**
 
@@ -255,11 +235,6 @@ Gold & Silver Rebound on Bargain Hunting in Year-End Trade Rediff MoneyWiz
 
 Experts agree: $3,580 is Gold's key floor as "buyers are struggling to regain control" FXStreet
 
-**Gold Price Today on December 29, 2026 - Detroit Free Press**
-`29 Dec 16:11 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd
-
-Gold Price Today on December 29, 2026 Detroit Free Press
-
 **Gold struggles near $3,600 amid strong US Dollar, rising yields - FXStreet**
 `29 Dec 16:06 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
 
@@ -284,11 +259,6 @@ South Africa's currency is tracking gold prices more closely than ever.
 `29 Dec 15:33 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
 
 Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates Livemint
-
-**IUX Officially Participates as Silver Sponsor of RUN BGC 2026 in the Philippines - FXStreet**
-`29 Dec 14:39 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
-
-IUX Officially Participates as Silver Sponsor of RUN BGC 2026 in the Philippines FXStreet
 
 **Silver price today: rises on December 29 - FXStreet**
 `29 Dec 14:33 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
@@ -356,11 +326,6 @@ Gold (XAUUSD) and silver price forecast: hike odds ease to 83% before Fed minute
 
 $3,600 gives way as gold slumps on bets of further Fed hikes www.tmgm.com
 
-**Flexible Trading Accounts: How AFC LIVE Gives Traders More Control Over Costs and Leverage**
-`29 Dec 11:09 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
-
-No two traders approach financial markets in the same way. An active forex trader, an investor seeking exposure to gold and a trader using automated strategies may all access the same global markets, but their trading objectives, strategies and risk profiles can be very different.
-
 **Gold chart of the day: Going nowhere at $3,600 but sellers still have the upper hand**
 `29 Dec 10:10 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive · **2 feeds mein**
 
@@ -403,9 +368,10 @@ Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Lim
 Can gold reignite its bull market in 2027? Experts: Limited room for Federal Reserve rate hikes fuels new upward momentum! Moomoo
 
 **Gold advances beyond $3,600 on softer USD; Fed hike bets to curb gains - FXStreet**
-`29 Dec 06:50 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fxstreet
+`29 Dec 06:50 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fxstreet · **2 feeds mein**
 
 Gold advances beyond $3,600 on softer USD; Fed hike bets to curb gains FXStreet
+  - `29 Dec 13:44` *gnews_xauusd* — Gold advances beyond $3,600 on softer USD; Fed hike bets to curb gains - www.tmgm.com
 
 **Gold edges higher amid geopolitical risks, but Fed hike bets cap upside**
 `29 Dec 06:49 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_commodities
@@ -440,11 +406,6 @@ Bullish sentiment in the U.S. silver futures market eased as speculative net pos
 
 Gold was among top losers in 2026, falling almost 20% for the year, in the biggest annual drop since 2013. The yellow metal hit new record high at $5598 in January (missing forecast for $6000 per ounce in 2026) and remained constructive through February, but failure to regain January's peak, prompted traders to collect profits [&#8230;] The post Gold Is on Track for the Biggest Yearly Loss in Over a Decade in 2026 appeared first on ActionForex.
 
-**XAU/USD Real-time Exchange Rate Trend Today - Moomoo**
-`29 Dec 06:14 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd
-
-XAU/USD Real-time Exchange Rate Trend Today Moomoo
-
 **Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP - Kitco**
 `29 Dec 05:26 PKT` · pehli baar dekhi `29 Dec 08:16` · kitco_general
 
@@ -460,11 +421,6 @@ Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. CEOWORLD magazin
 
 Gold rose modestly as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba.
 
-**The big squeeze, train robberies and acid tests: Copper's most popular stories of 2026**
-`29 Dec 03:44 PKT` · pehli baar dekhi `29 Dec 08:16` · mining_com
-
-Two records, a bear market, bandits in the Atacama and Bill Gates at Chuquicamata. Then came the spill above Santiago.
-
 **Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report - Kitco**
 `29 Dec 03:09 PKT` · pehli baar dekhi `29 Dec 08:16` · kitco_general
 
@@ -476,6 +432,11 @@ Gold hold below $3,600, silver loses nearly 2% as USD strengthens following stri
 Silver remains under short-term selling pressure, but critical Fibonacci and long-term moving average support continue to hold, preserving the potential for a larger bullish reversal.
 
 ### USD
+
+**Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W - The Economic Times**
+`30 Dec 01:34 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_fed
+
+Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W The Economic Times
 
 **US 10-Year Treasury Yield Highest in Nearly a Month - Newsmax**
 `30 Dec 01:27 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_fed
@@ -502,10 +463,20 @@ The Nasdaq fell for a second day as tech stocks sold off and the 10-year Treasur
 
 The yield on the United States 7-year Treasury note rose to 4.985% at the latest auction, up from a previous level of 4.708%. The move underscores a meaningful increase in medium-term borrowing costs for the U.S. government as of the latest data update on 29 December 2026. The higher auction yield suggests investors are demanding a larger premium to hold 7-year U.S. debt, which can reflect shifting expectations for interest rates, inflation, or fiscal conditions.
 
+**Texas Services Sector Sentiment Worsens in December, Outlook Index Falls to -3.5**
+`29 Dec 23:58 PKT` · instaforex
+
+Business sentiment in the Texas services sector deteriorated in December 2026, as the Texas Services Sector Outlook indicator slipped further into negative territory. The index declined to -3.5 in December from -2.1 in November 2026, according to data updated on 29 December 2026.
+
 **U.S. Dallas Fed Services Revenues Cool in December, Point to Slower Sector Expansion**
 `29 Dec 23:58 PKT` · instaforex
 
 The Dallas Fed Services Revenues index for the United States eased in December 2026, signaling a moderation in the pace of growth for the regional services sector. The indicator slipped to 3.0 in December from 4.5 in November 2026, according to data updated on 29 December 2026. While the positive reading still points to expanding revenues, the weaker print suggests that momentum in the services industry has softened compared with the previous month.
+
+**U.S. Redbook Index Shows Stronger Holiday Momentum as Year‑Over‑Year Growth Ticks Up**
+`29 Dec 23:55 PKT` · pehli baar dekhi `29 Dec 23:58` · instaforex
+
+The latest U.S. Redbook data point to a firmer retail backdrop as the year draws to a close, with same-store sales growth accelerating on an annual basis. As of 29 December 2026, the Redbook index shows a 12.1% increase in sales compared with the same period a year earlier, up from a previously reported 11.6% year-over-year gain.
 
 **Net-zero economy? GDP could show no growth at the end of 2026 — but don't be fooled.**
 `29 Dec 23:43 PKT` · pehli baar dekhi `29 Dec 23:58` · mw_topstories
@@ -532,6 +503,9 @@ Gold is under pressure today, with the fundamental winds blowing in the directio
 
 High yield 4.985%, 1.5bp tail (WI 4.970%) Bid-to-cover 2.30 Sells $44B Awarded at high 88.76% Primary dealers 15.46% Direct 34.01% Indirect 50.53%
 
+**US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)**
+`29 Dec 23:01 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
 **Treasury WI 7y yield 4.970% before the $44 billion auction**
 `29 Dec 23:00 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
@@ -543,15 +517,18 @@ High yield 4.985%, 1.5bp tail (WI 4.970%) Bid-to-cover 2.30 Sells $44B Awarded a
 
 The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.
 
-**19.6% of Families Told the Fed They'd Paid a Loan Late, Up From 12.2% in 2022. Payday Borrowing Rose Too - 24/7 Wall St.**
-`29 Dec 22:12 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
+**'Doomspending' gives the US economy a bittersweet boost**
+`29 Dec 22:28 PKT` · pehli baar dekhi `29 Dec 23:58` · ft_us_economy
 
-19.6% of Families Told the Fed They'd Paid a Loan Late, Up From 12.2% in 2022. Payday Borrowing Rose Too 24/7 Wall St.
+Lower-income households now lead total credit and debit card spending growth despite consumer pessimism
 
 **Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check**
 `29 Dec 21:17 PKT` · pehli baar dekhi `29 Dec 23:58` · fxempire_forecasts
 
 Gold struggled to hold a rally as the 10-year Treasury yield stayed above 5% and the dollar paused near recent highs ahead of Fed minutes.
+
+**US to sell $90 bln 4-Week bills on December 31, to settle on January 5.**
+`29 Dec 21:00 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
 **Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains - Mining.com**
 `29 Dec 20:34 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_fed
@@ -573,11 +550,6 @@ Wall Street churns, US bonds fall as Fed minutes awaited AFR
 
 Federal Reserve 2027 Outlook: Sticky Inflation Keeps US Interest Rates in Focus kalkine.ca
 
-**Bitrue AI Launches Real-Time News Terminal to Help Traders Navigate Federal Reserve Volatility - FF News**
-`29 Dec 19:33 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
-
-Bitrue AI Launches Real-Time News Terminal to Help Traders Navigate Federal Reserve Volatility FF News
-
 **Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.**
 `29 Dec 19:27 PKT` · pehli baar dekhi `29 Dec 23:58` · investinglive
 
@@ -588,13 +560,31 @@ National Home Price Index YoY: +1.9%. Prior +2.1%. 10-City Composite YoY: +3.4%.
 
 The AI boom is showing up in consumer prices but it will fade by this time next year and that's another reason to be optimistic abotu Fed rate cuts. Goldman Sachs estimates it's currently adding about 0.5 percentage points to core PCE inflation, with 0.3pp of that genuine and 0.2pp a statistical quirk. The mismeasurement is in computer software and accessories, where the PCE methodology exaggerates the effect of rising memory prices.
 
+**SOFR rises above 4.2% as pressure builds in US bank funding - International Business Times**
+`29 Dec 19:12 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
+
+SOFR rises above 4.2% as pressure builds in US bank funding International Business Times
+
 **Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq**
 `29 Dec 19:05 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_fed
 
 Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. Nasdaq
 
+**US House Price Index YoY Actual 1.5% (Forecast -, Previous 2.5%)**
+`29 Dec 19:00 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice · **2 feeds mein**
+  - `29 Dec 19:00` *financialjuice* — US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)
+
+**S&P/Case-Shiller Index Holds Steady, Aligns with Forecasts**
+`29 Dec 19:00 PKT` · pehli baar dekhi `29 Dec 23:58` · investing_econ_data
+
+**US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)**
+`29 Dec 19:00 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
 **Effective Fed Funds Rate 4.14% Dec. 28 vs 4.14% Dec. 24.**
 `29 Dec 18:59 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
+**US Redbook YoY Actual 12.1% (Forecast, Previous 11.6%)**
+`29 Dec 18:55 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
 **Fed Rate Hike Odds Hold at 87% Despite White House Blast - FinanceFeeds**
 `29 Dec 18:44 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
@@ -656,30 +646,15 @@ Mexico's central bank is losing its most outspoken hawk at a time when investors
 US Treasury yields rise as 10-year tops 5.09% ahead of $44 billion auction, Fed minutes | Hindustan Times Hindustan Times
   - `29 Dec 14:23` *gnews_fed* — Treasury yields rise as investors await Fed Minutes - CNBC
 
+**Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis**
+`29 Dec 17:06 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_fed
+
+Beyond Fed Expectations: What Drives Treasury Yields? Federal Reserve Bank of St. Louis
+
 **Goldman Sachs Identifies Potential Federal Reserve Policy Shift as Key Driver of Equity Gains in 2027 - Yahoo Finance**
 `29 Dec 17:04 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
 
 Goldman Sachs Identifies Potential Federal Reserve Policy Shift as Key Driver of Equity Gains in 2027 Yahoo Finance
-
-**Local Expert Explains Increased Interest Rate From Federal Reserve - Raccoon Valley Radio**
-`29 Dec 16:35 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
-
-Local Expert Explains Increased Interest Rate From Federal Reserve Raccoon Valley Radio
-
-**Will Trump Bomb the Federal Reserve? - Paul Krugman | Substack**
-`29 Dec 16:28 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
-
-Will Trump Bomb the Federal Reserve? Paul Krugman | Substack
-
-**Austria's Manufacturing Growth Cools as Bank Austria PMI Slips to 51.7 in December**
-`29 Dec 16:20 PKT` · instaforex
-
-Austria's manufacturing sector lost some momentum in December, with the Bank Austria Manufacturing Purchasing Managers' Index (PMI) easing to 51.7, down from 54.2 in November 2026. The latest reading, updated on 29 December 2026, indicates that while the sector remains in expansion territory, the pace of growth has clearly moderated. The decline from November's stronger 54.2 level suggests that manufacturing activity is still growing but at a slower rate heading into year-end.
-
-**Lithuania's Retail Sales Growth Cools to 3.5% in November, Easing from October High**
-`29 Dec 16:20 PKT` · instaforex
-
-Lithuania's retail sector showed signs of cooling in November 2026, as year-over-year sales growth slowed to 3.5%, down from 4.2% in October 2026. The latest figures, updated on 29 December 2026, indicate that while consumer activity remains in positive territory, the pace of expansion has moderated. Both the current and previous readings reflect year-over-year comparisons, measuring how much retail sales changed relative to the same month a year earlier.
 
 **Norway's Core Retail Sales Accelerate in November, Pointing to Stronger Consumer Momentum**
 `29 Dec 16:20 PKT` · instaforex
@@ -734,18 +709,13 @@ United States Dollar Index holds near 21-month highs as FOMC Meeting Minutes app
 
 World stocks under pressure, dollar gains after US strike on Cuba Awani International
 
-**Prop trading explained. What happens when your margin level drops from 200% to 100%?**
-`29 Dec 11:40 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
+**Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet**
+`29 Dec 12:15 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
 
-What happens when a prop trader's margin level hits 100%? Nine profitable Nasdaq trades leave $1,202.96 in free margin. A hypothetical 50-point reversal shows how a trader could breach a challenge limit long before free margin runs out. At a 200% margin level, you have $2 of equity for every $1 of margin your trades require. At 100%, you have $1 for every $1. Free margin falls to zero. You still have equity, and your account's rules determine whether any trades close automatically.
+Forex Today: Major currency pairs stabilize following Monday's choppy action FXStreet
 
 **Fed Interest Rate Probabilities**
 `29 Dec 11:27 PKT` · pehli baar dekhi `29 Dec 16:20` · financialjuice
-
-**Fed rate hike, Amazon layoffs, OpenAI IPO and Trump impeachment: 18 things Claude AI predicts for 2027 - Livemint**
-`29 Dec 11:02 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
-
-Fed rate hike, Amazon layoffs, OpenAI IPO and Trump impeachment: 18 things Claude AI predicts for 2027 Livemint
 
 **Connecting the dots: Why weak Treasury auctions could become a problem for Wall Street**
 `29 Dec 10:35 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
@@ -812,15 +782,15 @@ Reserve balances held by financial institutions at the Federal Reserve climbed t
 
 The U.S. Federal Reserve's balance sheet rose modestly to $6,758 billion (6.758 trillion dollars), up from a previous level of $6,750 billion, according to data updated on 28 December 2026. The incremental increase of $8 billion underscores that the Fed is still actively managing its portfolio even as markets scrutinize every move for clues on future monetary policy.
 
-**Quantitative Easing Lowers Mortgage Rates – Other Fed Bond Buying Doesn't - Money Crashers**
-`29 Dec 07:20 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fed
-
-Quantitative Easing Lowers Mortgage Rates – Other Fed Bond Buying Doesn't Money Crashers
-
 **Investors eye Fed minutes as US stock market closes out year - IDNFinancials**
 `29 Dec 07:20 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fed
 
 Investors eye Fed minutes as US stock market closes out year IDNFinancials
+
+**Asian Currencies Consolidate as Traders Assess U.S. Strike on Cuba**
+`29 Dec 06:27 PKT` · pehli baar dekhi `29 Dec 08:16` · wsj_markets
+
+Asian currencies consolidated against the dollar as traders assess the U.S. strike on Cuba.
 
 **PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)**
 `29 Dec 06:16 PKT` · pehli baar dekhi `29 Dec 08:16` · investinglive
@@ -882,6 +852,16 @@ Trump calls the Fed the 'biggest and most dangerous enemy' and demands lower rat
 
 ### EUR
 
+**Forex Today: Euro and Pound hit fresh 2026 lows ahead of Fed minutes - FXStreet**
+`30 Dec 01:40 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_fxstreet
+
+Forex Today: Euro and Pound hit fresh 2026 lows ahead of Fed minutes FXStreet
+
+**ECB official quits early, warns of inflation missteps and looming risks - Howl.Link**
+`30 Dec 00:52 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_centralbanks
+
+ECB official quits early, warns of inflation missteps and looming risks Howl.Link
+
 **European stocks close mostly higher as US equities drift lower and yields rise**
 `29 Dec 22:08 PKT` · pehli baar dekhi `29 Dec 23:58` · investinglive
 
@@ -912,6 +892,14 @@ Chicago PMI in year-end trading: EUR/USD's day has been smaller than normal 9 ti
 
 EUR/USD Price Forecast: Euro edges up but remains capped below 1.0700 FXStreet
 
+**Italian parliament gives final approval to government's 2027 budget**
+`29 Dec 17:36 PKT` · pehli baar dekhi `29 Dec 23:58` · investing_commodities
+
+**Italy's Senate Passes Meloni's Final Budget Ahead of Elections**
+`29 Dec 17:19 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_economics
+
+Italy's Senate approved Prime Minister Giorgia Meloni's 2027 budget, paving the way for a raft of tax breaks and incentives ahead of next year's general election.
+
 **Euro struggles against British Pound amid thin trading conditions - FXStreet**
 `29 Dec 17:12 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fxstreet
 
@@ -927,34 +915,19 @@ ECB Rate Outlook 2027: Inflation and Hernández de Cos www.equiti.com
 
 EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss Forex.com
 
-**Regulatory risk: How much do the ECB's monetary policy income weigh in the profits of the six Ibex banks - Demócrata**
-`29 Dec 15:35 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_centralbanks
-
-Regulatory risk: How much do the ECB's monetary policy income weigh in the profits of the six Ibex banks Demócrata
-
-**The invoice for the ECB's monetary policy: how much banks have earned (and how much European states have lost) - Demócrata**
-`29 Dec 15:22 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_centralbanks
-
-The invoice for the ECB's monetary policy: how much banks have earned (and how much European states have lost) Demócrata
-
 **Eurozone bond yields climb despite US airstrikes in Cuba - NewsBytes**
 `29 Dec 15:02 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks · **2 feeds mein**
 
 Eurozone bond yields climb despite US airstrikes in Cuba NewsBytes
   - `29 Dec 14:47` *gnews_centralbanks* — Eurozone bond yields rise as investors shrug off geopolitical risks after US attacks on Cuba - The Economic Times
 
-**Does your indicator repaint? Three causes, measured on EUR/USD - FXStreet**
-`29 Dec 14:42 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
-
-Does your indicator repaint? Three causes, measured on EUR/USD FXStreet
-
 **Euro yields edge higher toward 1-month peaks as Cuba risks fades**
 `29 Dec 14:34 PKT` · pehli baar dekhi `29 Dec 16:20` · investing_forex
 
-**ECB hikes lift euro-area mortgage average, with Baltic states paying most - dukagjini.com**
-`29 Dec 14:08 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
+**German Federal Bonds: Ten-Year Yield Jumps to 3.32 Percent, Highest Level Since Early December – Is ECB Rate Fear Returning? - AktienCheck.de**
+`29 Dec 14:15 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
 
-ECB hikes lift euro-area mortgage average, with Baltic states paying most dukagjini.com
+German Federal Bonds: Ten-Year Yield Jumps to 3.32 Percent, Highest Level Since Early December – Is ECB Rate Fear Returning? AktienCheck.de
 
 **EUR/USD Daily Outlook**
 `29 Dec 14:01 PKT` · pehli baar dekhi `29 Dec 16:20` · actionforex
@@ -970,11 +943,6 @@ EUR/USD, FTSE 100 Forecast: Two trades to watch Forex.com
 `29 Dec 13:45 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
 
 Eurostoxx +0.3% Germany DAX +0.3% France CAC 40 +0.2% UK FTSE +0.3% Spain IBEX +0.2% Italy FTSE MIB +0.5% It's a modestly positive start for European stocks, with US futures also nudging higher. S&P 500 futures are up by 0.1% while Nasdaq futures are up by 0.2% on the day. With just a couple of trading days left in the year, I wouldn't want to put too much stock into the price action we're seeing for now. One thing to be mindful of is year-end portfolio rebalancing and window dressing.
-
-**Three ECB hikes later: Where in Europe do mortgages cost the most now? - Euronews.com**
-`29 Dec 13:39 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
-
-Three ECB hikes later: Where in Europe do mortgages cost the most now? Euronews.com
 
 **EUR/JPY Daily Outlook**
 `29 Dec 13:39 PKT` · pehli baar dekhi `29 Dec 16:20` · actionforex
@@ -1024,6 +992,11 @@ Euro posts modest gains as easing Cuba fears weigh on US Dollar www.tmgm.com
 
 EUR/USD Forecast: Bears eye fresh lows as USD strength persists FXStreet
 
+**EUR/JPY Price Forecast: Tests 173.50 support near nine-day EMA - FXStreet**
+`29 Dec 09:46 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
+
+EUR/JPY Price Forecast: Tests 173.50 support near nine-day EMA FXStreet
+
 **Euro firms as Cuba fears ease and US Dollar retreats - www.tmgm.com**
 `29 Dec 07:53 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks · **tareekh khud check karein**
 
@@ -1071,6 +1044,11 @@ British Pound rises as US Consumer Confidence slips ahead of Fed minutes FXStree
 
 Sterling edges up as market reaction to Cuba strike eases Kitco
 
+**UK Jobs Are Being Devoured by AI's Advance, Recruiter Warns**
+`29 Dec 16:50 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_economics
+
+British jobs are being "devoured" by the rise in artificial intelligence as the emerging technology continues to have a huge impact on the labor market, one of the UK's top recruiters said.
+
 **Sterling today: Pound inches up as Fed outlook and global tensions cap gains**
 `29 Dec 15:34 PKT` · pehli baar dekhi `29 Dec 16:20` · investing_forex
 
@@ -1089,11 +1067,6 @@ GBP/USD edged higher to 1.2777 on Tuesday. The currency pair continues to trade 
 `29 Dec 14:18 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
 
 British Pound edges up within range with geopolitical tensions limiting risk appetite FXStreet
-
-**Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027 - kalkine.co.uk**
-`29 Dec 14:08 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
-
-Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027 kalkine.co.uk
 
 **GBP/USD Daily Outlook**
 `29 Dec 13:57 PKT` · pehli baar dekhi `29 Dec 16:20` · actionforex
@@ -1146,20 +1119,10 @@ Japanese Yen hovers near a five-month low at 162.91 and 164 is next FXStreet
 
 Bond markets are ending 2026 with renewed signs of selling pressure, just as governments and corporations prepare for another year of substantial borrowing. Following lukewarm demand at Monday's US Treasury auctions, yields are rising across major economies today, from the US and Europe to Japan. Meanwhile, the currency attracting particular attention is Yen. Japanese yields are climbing alongside their international counterparts, yet Yen continues to lose ground across the board.
 
-**Japanese yen exchange rate at 824.50 won per 100 yen… down 2.29 won from the previous day - 재경일보**
-`29 Dec 16:15 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_centralbanks
-
-Japanese yen exchange rate at 824.50 won per 100 yen… down 2.29 won from the previous day 재경일보
-
 **Yen nears 163 per dollar as markets weigh intervention risk - jiji press**
 `29 Dec 15:55 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
 
 Yen nears 163 per dollar as markets weigh intervention risk jiji press
-
-**Japan new loan rates climb 85% in November 2026 - CEO Magazyn**
-`29 Dec 15:41 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
-
-Japan new loan rates climb 85% in November 2026 CEO Magazyn
 
 **Japanese Yen holds losses around 162.80 amid high intervention risks - FXStreet**
 `29 Dec 15:26 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
@@ -1235,9 +1198,6 @@ Japanese authorities will likely wait for the yen to weaken further before stepp
 **China's foreign minister: firmly oppose Japan's mistaken words and actions on Taiwan**
 `29 Dec 07:03 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
-**Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan**
-`29 Dec 07:01 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
 **Sayuri Shirai, Professor at Keio University and Former Bank of Japan Policy Board Member: "Policymakers Must Have the Courage to Change Their Minds" - CEO저널**
 `29 Dec 06:56 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
 
@@ -1252,6 +1212,11 @@ Speculative interest in the Japanese yen strengthened notably, with CFTC JPY spe
 `29 Dec 06:26 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
 
 'At This Rate, It Could Hit 170 Yen per Dollar': Japan on Alert After US Attack on Cuba bloomingbit
+
+**Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won't Escalate**
+`29 Dec 06:24 PKT` · pehli baar dekhi `29 Dec 08:16` · wsj_markets
+
+The Nikkei Stock Average rose 0.7% in early trade on hopes that the U.S. strike on Cuba won't escalate into a larger conflict.
 
 **Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers**
 `29 Dec 06:06 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_forex
@@ -1354,11 +1319,6 @@ Australian Dollar corrects after seven-day winning streak at start of FOMC minut
 
 Intraday bias in AUD/USD stays neutral for the moment. Further decline is expected as long as 0.6558 support turned resistance holds. On the downside, firm break of 0.6374 will target 261.8% projection of 0.7237 to 0.6893 from 0.7067 at 0.6166 next. Nevertheless, break of 0.6558 will suggest short term bottoming, and turn bias back to [&#8230;] The post AUD/USD Daily Report appeared first on ActionForex.
 
-**'Perfect storm' for Aussie dollar hits travellers' pockets - ABC News & Headlines – Australian Broadcasting Corporation**
-`29 Dec 13:31 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
-
-'Perfect storm' for Aussie dollar hits travellers' pockets ABC News & Headlines – Australian Broadcasting Corporation
-
 **AUD/USD Price Forecast: Aussie bulls struggle to find acceptance above 0.6500 - FXStreet**
 `29 Dec 12:14 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
 
@@ -1404,10 +1364,10 @@ Speculative sentiment toward the New Zealand dollar showed a marginal improvemen
 
 ### OIL
 
-**Colombia Turns to More Imported LNG as Domestic Production Falls**
-`30 Dec 01:30 PKT` · pehli baar dekhi `30 Dec 01:37` · oilprice
+**Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City**
+`30 Dec 01:39 PKT` · pehli baar dekhi `30 Dec 01:46` · oilprice
 
-Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is increasingly turning to imported natural gas as its own production declines, with another dry season threatening to push gas demand even higher.
+Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fact that rescue teams have been continuously digging through rubble in the aftermath.
 
 **Oil falls for the fourth day as a confounding year winds down**
 `30 Dec 00:46 PKT` · pehli baar dekhi `30 Dec 01:37` · investinglive
@@ -1417,7 +1377,13 @@ WTI crude settled at $79.93 on Tuesday, down 96 cents. The decline came despite 
 **Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%**
 `30 Dec 00:40 PKT` · pehli baar dekhi `30 Dec 01:37` · financialjuice
 
+**NYMEX Nat Gas January futures settle at $3.0800/MMBtu**
+`30 Dec 00:31 PKT` · pehli baar dekhi `30 Dec 01:37` · financialjuice
+
 **NYMEX diesel January futures settle at $3.0788 a gallon**
+`30 Dec 00:31 PKT` · pehli baar dekhi `30 Dec 01:37` · financialjuice
+
+**NYMEX gasoline January futures settle at $2.4194 a gallon**
 `30 Dec 00:31 PKT` · pehli baar dekhi `30 Dec 01:37` · financialjuice
 
 **NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%**
@@ -1433,20 +1399,15 @@ FOMC minutes and oil inventories among key data due Wednesday Investing.com
 
 Federal Reserve independence remains a key market consideration heading into 2027 Oil & Gas 360
 
-**Gandhi Keeps Iranian Oil Tankers Supplied Near Singapore - BeritaJejaring.co.id**
-`29 Dec 23:43 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
+**Dollar Strength and Robust Middle East Crude Supplies Weigh on Oil Prices - Nasdaq**
+`29 Dec 23:27 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_geopolitics
 
-Gandhi Keeps Iranian Oil Tankers Supplied Near Singapore BeritaJejaring.co.id
+Dollar Strength and Robust Middle East Crude Supplies Weigh on Oil Prices Nasdaq
 
 **Iran to deploy 'oil specialists' across all embassies in defiance of US naval blockade - thecradle.co**
 `29 Dec 23:00 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
 
 Iran to deploy 'oil specialists' across all embassies in defiance of US naval blockade thecradle.co
-
-**The Trillion-Dollar Race to Fix the World's Power Grids**
-`29 Dec 23:00 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
-
-Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These losses are far higher in some regions than others, particularly in countries that cannot afford to invest in modernising grid infrastructure.
 
 **Oil Prices Today December 29, 2026: Brent Rises Above $91 as Hormuz Tanker Attacks Revive Supply Fears - The Eastern Herald**
 `29 Dec 22:55 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics · **4 feeds mein**
@@ -1465,11 +1426,6 @@ Some Russian crude is now selling for less than $50 a barrel, despite Brent trad
 `29 Dec 22:00 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
 
 Much like the buildup to US military operations in Venezuela, which essentially ended Nicolás Maduro's illegitimate presidency overnight, there has been a parade of doomsday predictions made by pro-Cuba elements in the event that regime change is attempted within the communist country. The question is, is there any validity to the warnings of a quagmire should the US invade?
-
-**Dangote Refinery Increasingly Relies on Domestic Nigerian Crude**
-`29 Dec 21:30 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
-
-The Dangote refinery in Nigeria, Africa's newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) showed. Crude oil receipts by all active domestic refineries inched down to 732,000 barrels per day (bpd) in November, down by 0.5% from October.
 
 **Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts**
 `29 Dec 21:22 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_economics
@@ -1490,11 +1446,6 @@ Persistent drone strikes in the Strait of Hormuz limited Brent's downside in thi
 `29 Dec 20:30 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
 
 The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUAE said in its Quarterly Economic Review.
-
-**Iran installs 2,300-ton Q4 residential platform at Reshadat oil field, targets 35,000 bpd - Tehran Times**
-`29 Dec 20:23 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
-
-Iran installs 2,300-ton Q4 residential platform at Reshadat oil field, targets 35,000 bpd Tehran Times
 
 **Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes**
 `29 Dec 20:21 PKT` · pehli baar dekhi `29 Dec 23:58` · wsj_world
@@ -1525,10 +1476,10 @@ Europe's phase-out of Russian gas affects U.S. LNG exports, with weather and pro
 
 Oil futures were little changed with the market digesting implications of U.S. strikes on a Cuban military facility and Iran's rejection of direct talks with the U.S. to end the Middle East conflict.
 
-**Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure**
-`29 Dec 18:33 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_economics
+**TSX Futures Fall As Investors Weigh Cuba Strikes, Oil Supply Risks - Arise News**
+`29 Dec 18:30 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_geopolitics
 
-The Polish government will extend most measures designed to shield consumers against high fuel prices, a move which is set to reduce pressure on policymakers to raise interest rates in an election year.
+TSX Futures Fall As Investors Weigh Cuba Strikes, Oil Supply Risks Arise News
 
 **US Crude Stocks Rise 828,000 Barrels as SPR Falls to 259.4M - JournalArta**
 `29 Dec 18:22 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_eia_crude
@@ -1558,6 +1509,9 @@ US Strategic Petroleum Reserve at 255.7m Barrels, 1982 Low Admirals
 `29 Dec 17:30 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
 
 Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export. One Aframax tanker, the Minerva Pelagia, departed from the Syrian port of Tartus earlier this month, fully laden with Iraq's Basrah Heavy crude, Bloomberg reported on Tuesday, citing ship-tracking data.
+
+**UKMTO received a report of an incident 42 nm south of Al Faw, Iraq. No damage, casualties or environmental impact reported**
+`29 Dec 16:50 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
 **Cuba tensions, higher oil prices and Fed rate bets - what's moving markets - StreetInsider**
 `29 Dec 16:19 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
@@ -1622,15 +1576,17 @@ WTI OIl steadies around $80 with Hormuz attacks limiting losses FXStreet
 
 European stocks erased earlier gains on Tuesday as oil prices climbed. Year-end trading volumes were thin, at about one quarter of the three-month average.
 
-**Argentina Set to Resume Oil Imports Despite Record Production**
-`29 Dec 13:30 PKT` · pehli baar dekhi `29 Dec 16:20` · oilprice
-
-An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, citing unnamed sources. The cargo was purchased by Mercuria, which acquired the Dock Sud refinery earlier this year.
-
 **Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı**
 `29 Dec 13:24 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
 
 Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns Anadolu Ajansı
+
+**Near $80.50: WTI advances on Strait of Hormuz strikes and stalled US-Iran talks - www.tmgm.com**
+`29 Dec 13:17 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_geopolitics · **tareekh khud check karein** · **3 feeds mein**
+
+Near $80.50: WTI advances on Strait of Hormuz strikes and stalled US-Iran talks www.tmgm.com
+  - `29 Dec 08:47` *gnews_geopolitics* — Strait of Hormuz strikes and stalled US-Iran talks lift WTI to near $80.50 - www.tmgm.com
+  - `29 Dec 07:47` *gnews_geopolitics* — Strait of Hormuz strikes and stalled US-Iran talks lift WTI to around $80.50 - www.tmgm.com
 
 **Another Qatari LNG Carrier Hit in the Strait of Hormuz**
 `29 Dec 12:30 PKT` · pehli baar dekhi `29 Dec 16:20` · oilprice
@@ -1641,11 +1597,6 @@ A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait
 `29 Dec 12:28 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
 
 Iran claims three oil tankers struck mines in Strait of Hormuz AzerNews
-
-**Iran invests €277M in development of Reshadat oil field - Trend News Agency**
-`29 Dec 12:24 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
-
-Iran invests €277M in development of Reshadat oil field Trend News Agency
 
 **Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria**
 `29 Dec 11:47 PKT` · pehli baar dekhi `29 Dec 16:20` · bloomberg_markets
@@ -1672,11 +1623,6 @@ Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the St
 
 Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude was trading at $91.21 per barrel, and West Texas Intermediate was trading at $80.88 per barrel, with both set to end the year with sizable, double-digit gains.
 
-**Iran announces completion of key stages in Reshadat oil field's development - Trend News Agency**
-`29 Dec 11:24 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
-
-Iran announces completion of key stages in Reshadat oil field's development Trend News Agency
-
 **Natural Gas and Oil Forecast: US Reserve Hits Record Low, Can WTI Hold $80.23?**
 `29 Dec 11:07 PKT` · pehli baar dekhi `29 Dec 16:20` · fxempire_forecasts
 
@@ -1686,6 +1632,11 @@ Natural gas and oil forecast: the US oil reserve hits a record low as WTI holds 
 `29 Dec 10:45 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
 
 Crude oil prices fall as prospects of US-Iran talks offset supply risks Business Standard
+
+**Oil Prices Rise Again After Brief Cuba-Driven Spike Fades - WE News English**
+`29 Dec 10:14 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_geopolitics
+
+Oil Prices Rise Again After Brief Cuba-Driven Spike Fades WE News English
 
 **Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal**
 `29 Dec 10:00 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
@@ -1701,11 +1652,6 @@ Oil prices recover as Middle East supply risks increase, but WTI and Brent face 
 `29 Dec 07:55 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
 
 Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories BigGo Finance
-
-**Strait of Hormuz strikes and stalled US-Iran talks lift WTI to around $80.50 - www.tmgm.com**
-`29 Dec 07:47 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics · **tareekh khud check karein**
-
-Strait of Hormuz strikes and stalled US-Iran talks lift WTI to around $80.50 www.tmgm.com
 
 **WTI climbs to near $80.50 on Strait of Hormuz strikes, stalled US-Iran talks - FXStreet**
 `29 Dec 07:43 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fxstreet · **3 feeds mein**
@@ -1732,6 +1678,11 @@ Oil rose in the Asian session. Iran has dismissed a diplomatic effort launched b
 **Oil edges up as Hormuz attacks stoke supply concern**
 `29 Dec 06:48 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_commodities · **2 feeds mein**
   - `29 Dec 07:07` *gnews_geopolitics* — Oil edges up as Hormuz attacks stoke supply concern - The Economic Times
+
+**UKMTO: Unknown projectiles strike two tankers near Oman - FXStreet**
+`29 Dec 06:44 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fxstreet
+
+UKMTO: Unknown projectiles strike two tankers near Oman FXStreet
 
 **Speculators Lift Bullish Bets on U.S. Crude as Net Longs Edge Higher**
 `29 Dec 06:30 PKT` · pehli baar dekhi `29 Dec 08:16` · instaforex
@@ -1770,9 +1721,10 @@ Oil gained as US-Iran diplomacy remained deadlocked against a backdrop of sustai
 Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in November, is already close to the most it can sustain by the International Energy Agency's count, and is trying to pass a 2027 budget that is at least $28 billion short.
 
 **125 years after D'Arcy: Could Tehran cede oil control to China to survive? - Iran International**
-`29 Dec 03:37 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
+`29 Dec 03:37 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics · **2 feeds mein**
 
 125 years after D'Arcy: Could Tehran cede oil control to China to survive? Iran International
+  - `29 Dec 03:28` *gnews_geopolitics* — 125 years after D'Arcy: Could Tehran cede oil control to China to survive? - Iran International
 
 **Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Nasdaq**
 `29 Dec 03:08 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_geopolitics
@@ -1785,9 +1737,6 @@ Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength Nasdaq
 The last two cargoes of liquefied natural gas from Novatek's Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday. The timing could not have been worse. According to ship-tracking data compiled by Bloomberg, one of the tankers is nearly there: the Georgiy Ushakov recently passed France and is expected to reach its final destination on Sunday.
 
 ### INDICES
-
-**A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI**
-`30 Dec 01:34 PKT` · pehli baar dekhi `30 Dec 01:37` · investing_news
 
 **Dow and S&P 500 are on track for their first 'death crosses' since April 2025**
 `30 Dec 00:41 PKT` · pehli baar dekhi `30 Dec 01:37` · mw_topstories
@@ -1805,6 +1754,9 @@ S&P 500 Index outlook: Zweig Breadth thrust could trigger by Dec. 30, but 2011 a
 
 Stocks little changed in US, Europe a day after Cuba strike Kitco
 
+**FBI investigates theft of Google's state-of-the-art AI model - FT $GOOGL**
+`30 Dec 00:12 PKT` · pehli baar dekhi `30 Dec 01:37` · financialjuice
+
 **What if there's no 'Santa Claus rally' again this year? Why investors shouldn't panic about 2027.**
 `29 Dec 23:05 PKT` · pehli baar dekhi `29 Dec 23:58` · mw_topstories
 
@@ -1815,10 +1767,16 @@ Stock-market declines between Christmas and New Year's aren't the kiss of death
 
 Traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year.
 
-**Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike**
-`29 Dec 22:10 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_markets
+**Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL**
+`29 Dec 22:01 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
-Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms' fortunes there.
+**Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA**
+`29 Dec 22:01 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
+**Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against**
+`29 Dec 21:45 PKT` · pehli baar dekhi `29 Dec 23:58` · investinglive
+
+Nvidia shares moved higher at the open today and extended above a topside trend line on the 5-minute chart. The price reached $143.15, but the momentum on the break faded fast (within the first 5 minute bar). The price has since rotated back to the downside, bringing a key technical area into play for short-term traders. Buyers have a level to lean against The 100-bar moving average on the 5-minute chart (blue line) comes in at $140.74.
 
 **Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba**
 `29 Dec 20:55 PKT` · pehli baar dekhi `29 Dec 23:58` · bloomberg_markets
@@ -1837,6 +1795,14 @@ The major US stock indices are opening little changed after yesterday's declines
 `29 Dec 19:38 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fxstreet
 
 Stocks move sideways - Is this just a pause within the uptrend? FXStreet
+
+**Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL**
+`29 Dec 19:14 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
+**Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th $GOOGL**
+`29 Dec 19:14 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
+No customer or training data accessed.
 
 **US Sentiment: Thin Volume & Light Calendar, But Plenty of Risk - FJElite**
 `29 Dec 18:53 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
@@ -1872,11 +1838,6 @@ Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027. The Globe a
 
 Nasdaq futures followed Asia and European markets higher, after closing the previous session lower following the U.S. strike on Cuba.
 
-**Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini**
-`29 Dec 13:32 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
-
-Prop trading: Should you open two small positions or one larger trade? The fees may surprise you Two 0.01-lot positions can offer more flexibility than a single 0.02-lot position without increasing forex commissions. But with Nasdaq futures, the price of that flexibility can be considerably higher. When participating in a prop trading challenge, even small decisions about how you structure your trades can affect your profitability and risk management.
-
 **Why predicting the economy and predicting the stock market are two different things**
 `29 Dec 11:50 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
 
@@ -1886,6 +1847,19 @@ You: The US economy is going to boom and grow strongly next year.Somebody: Surel
 `29 Dec 10:33 PKT` · pehli baar dekhi `29 Dec 16:20` · investinglive
 
 Nasdaq futures look sleepy. I'd rather buy a dip than go short My Nasdaq futures analysis for prop traders and day traders also points to a level worth watching for a bigger rally. A hold above 28,283 could put 28,355 in play. Some traders may look at a sleepy Nasdaq futures market and be tempted to short it. I lean long. Buyers held on to more than half the overnight rally, and I see two potential price magnets above us. The first is near 28,272. The more interesting one is 28,355.
+
+**Elliott Wave View: Dow Futures (Ym) Impulsive Advance Points to Higher Levels**
+`29 Dec 09:31 PKT` · pehli baar dekhi `29 Dec 16:20` · actionforex
+
+Short answer: Short Term rally from December 16, 2026 low in Dow Futures (YM) is impulsive, suggesting the Index has potentially entered a new bullish cycle. Dow Futures (YM) reached an all-time high at 54,884 on August 5, 2026, before entering an extended wave IV correction. The subsequent decline brought the Index to a low [&#8230;] The post Elliott Wave View: Dow Futures (Ym) Impulsive Advance Points to Higher Levels appeared first on ActionForex.
+
+**Singapore charges Megaspeed over alleged Nvidia chip smuggling**
+`29 Dec 07:15 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_news
+
+**Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate**
+`29 Dec 07:09 PKT` · pehli baar dekhi `29 Dec 08:16` · wsj_markets
+
+Asian equities rose Tuesday morning amid hopes that the U.S. attack on Cuba will not escalate into a broader conflict.
 
 **Speculators Deepen Bearish Bets on S&P 500 Futures as Net Shorts More Than Double**
 `29 Dec 06:30 PKT` · pehli baar dekhi `29 Dec 08:16` · instaforex
@@ -1897,6 +1871,11 @@ Speculative positioning in S&P 500 futures turned markedly more bearish, with ne
 
 Speculative investors have sharply increased their bullish exposure to the Nasdaq 100, according to the latest Commitments of Traders data from the U.S. Commodity Futures Trading Commission (CFTC). As of 28 December 2026, speculative net positions in Nasdaq 100 futures rose to 41.2K, up from 22.3K previously. The jump in net long positions indicates a significant rise in optimism among traders toward U.S. technology and growth stocks, which dominate the Nasdaq 100 index.
 
+**DAX Breaks 26000 Resistance**
+`29 Dec 06:26 PKT` · pehli baar dekhi `29 Dec 08:16` · actionforex
+
+DAX Index: ⬆️ Buy – DAX Index broke resistance level 26000.00 – Likely to rise to resistance level 27000.00 DAX Index recently broke the round resistance level 26000.00, which reversed the price several times since August and stopped the short-term impulse wave i in the middle of December. The breakout followed the sharp upward reversal [&#8230;] The post DAX Breaks 26000 Resistance appeared first on ActionForex.
+
 **Five companies are driving 55% of America's investment surge. History has seen the like**
 `29 Dec 03:23 PKT` · pehli baar dekhi `29 Dec 08:16` · investinglive
 
@@ -1904,30 +1883,15 @@ Market impact: Reliance on so few spenders makes capital expenditure guidance fr
 
 ### CRYPTO
 
-**Ethereum to pause attester slashing amid AI security concerns**
-`30 Dec 01:35 PKT` · pehli baar dekhi `30 Dec 01:37` · cointelegraph
-
-The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.
-
 **Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K**
 `30 Dec 00:33 PKT` · pehli baar dekhi `30 Dec 01:37` · fxempire_forecasts
 
 Bitcoin risks sliding back toward $40K on thin holiday volumes and weak ETF inflows. following a clear rejection of the $50,000 resistance.
 
-**Argentina rules out crypto payments for citizenship amid economic recession**
-`30 Dec 00:07 PKT` · pehli baar dekhi `30 Dec 01:37` · cointelegraph
-
-The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.
-
 **Ethereum Price Forecast: Whales accumulate 537K ETH as US demand remains weak - FXStreet**
 `29 Dec 23:55 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_fxstreet
 
 Ethereum Price Forecast: Whales accumulate 537K ETH as US demand remains weak FXStreet
-
-**Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack**
-`29 Dec 22:41 PKT` · pehli baar dekhi `29 Dec 23:58` · cointelegraph
-
-The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.
 
 **Bitcoin faces $45K downside risk as US Treasury yields climb**
 `29 Dec 21:52 PKT` · pehli baar dekhi `29 Dec 23:58` · cointelegraph
@@ -1937,20 +1901,10 @@ Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary polic
 **Crypto Fear and Greed Index: 12/100 = Extreme Fear**
 `29 Dec 20:18 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
-**Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card**
-`29 Dec 18:46 PKT` · pehli baar dekhi `29 Dec 23:58` · cointelegraph
-
-The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.
-
 **Cryptocurrencies Price Prediction: Ripple, ICON & Bitcoin – European Wrap 29 December - FXStreet**
 `29 Dec 17:34 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fxstreet
 
 Cryptocurrencies Price Prediction: Ripple, ICON & Bitcoin – European Wrap 29 December FXStreet
-
-**Kazakhstan adds mined Bitcoin to crypto reserve, minister says**
-`29 Dec 17:11 PKT` · pehli baar dekhi `29 Dec 23:58` · cointelegraph
-
-Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.
 
 **Ethereum Weekly Forecast: Oversold Weekly RSI Sets Stage for a Strong Rebound**
 `29 Dec 17:11 PKT` · pehli baar dekhi `29 Dec 23:58` · fxempire_forecasts
@@ -1961,9 +1915,6 @@ In hindsight, this moment will probably be viewed as a great opportunity to buy 
 `29 Dec 16:00 PKT` · pehli baar dekhi `29 Dec 16:20` · cointelegraph
 
 Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.
-
-**MEXC Launches VVIP-Exclusive BTC Launchpool With 1.1 BTC Prize Pool for USDT Staking**
-`29 Dec 15:29 PKT` · pehli baar dekhi `29 Dec 16:20` · investing_news
 
 **Bitcoin down 44.45% YTD, Gold stalls above $3,500, and why the next Fed hike could test $32K–$38K - FXStreet**
 `29 Dec 15:01 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fxstreet
@@ -2015,10 +1966,10 @@ Fed Minutes Will Offer Clues on Possible January Rate Hike Barron's
 **US 7-Year Bid-to-Cover Actual 2.3 (Forecast -, Previous 2.430)**
 `29 Dec 23:01 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
 
-**The interest rate and mortgage pain that awaits in 2027 - City AM**
-`29 Dec 18:09 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_centralbanks
+**Analysts' views: hopes high for better performance in 2027 after difficult year - Financial Times**
+`29 Dec 10:34 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
 
-The interest rate and mortgage pain that awaits in 2027 City AM
+Analysts' views: hopes high for better performance in 2027 after difficult year Financial Times
 
 **Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - 富途牛牛**
 `29 Dec 08:12 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
@@ -2032,27 +1983,31 @@ Speculative positioning in U.S. natural gas futures turned modestly less bearish
 
 ### RISK
 
-**Mansoor Gandhi Keeps Iran Oil Tankers Supplied Despite US Sanctions - Peradaban.id**
-`30 Dec 00:03 PKT` · pehli baar dekhi `30 Dec 01:37` · gnews_geopolitics · **3 feeds mein**
+**Yemen's Houthis: Attacked Aramco pumping station east of Yanbu**
+`30 Dec 01:42 PKT` · pehli baar dekhi `30 Dec 01:46` · financialjuice
 
-Mansoor Gandhi Keeps Iran Oil Tankers Supplied Despite US Sanctions Peradaban.id
-  - `29 Dec 23:54` *gnews_geopolitics* — Mansoor Gandhi Sustains Iran Oil Shipping Despite U.S. Sanctions - Demokratis.co.id
-  - `29 Dec 23:39` *gnews_geopolitics* — Mansoor Gandhi Keeps Iran Oil Tankers Supplied Despite US Sanctions - bsinews.id
+**Yemen's Houthis: Attacked energy storage facility in Saudi Arabia's Najran and Jazan**
+`30 Dec 01:41 PKT` · pehli baar dekhi `30 Dec 01:46` · financialjuice
+
+**Trump faces mounting questions over Cuba strikes as US considers next moves - Kitco**
+`30 Dec 00:55 PKT` · pehli baar dekhi `30 Dec 01:37` · kitco_general
+
+Trump faces mounting questions over Cuba strikes as US considers next moves Kitco
 
 **Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran**
 `29 Dec 23:46 PKT` · pehli baar dekhi `29 Dec 23:58` · axios
 
 Vice President Vance is expected to meet with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues, according to two U.S. sources with direct knowledge of the matter. Why it matters: President Trump is still considering resuming major combat operations in Iran in the next few weeks, the sources say. At the same time, he told Axios last week that Iran is in bad shape and he's in no rush to make his next move.
 
+**Mansoor Gandhi Keeps Iran Oil Tankers Supplied Despite US Sanctions - bsinews.id**
+`29 Dec 23:39 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
+
+Mansoor Gandhi Keeps Iran Oil Tankers Supplied Despite US Sanctions bsinews.id
+
 **Years of U.S. Sanctions Didn't Stop This Man From Helping Iran**
 `29 Dec 22:31 PKT` · pehli baar dekhi `29 Dec 23:58` · wsj_world
 
 Mansoor Gandhi's business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.
-
-**Aptiv investors get more bad news. Wall Street still thinks the stock can take off.**
-`29 Dec 22:26 PKT` · pehli baar dekhi `29 Dec 23:58` · mw_topstories
-
-Aptiv's stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.
 
 **Fed wins war of independence, but criticisms persists - Kuwait Times**
 `29 Dec 22:16 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed · **2 feeds mein**
@@ -2079,11 +2034,6 @@ NATO member Finland buys $85m advanced drone detection radar after intercepting 
 
 Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study Middle East Monitor
 
-**This Year's Biggest News Stories, From Artificial Intelligence to the Iran War to America's 250th, as Told by WSJ**
-`29 Dec 20:37 PKT` · pehli baar dekhi `29 Dec 23:58` · wsj_world
-
-The world outdid itself, again, with triumph and tragedy. Here's a timeline of some of the most important news stories, including some of the year's best photos.
-
 **Iran sees 'misunderstandings' with Baghdad on militia control**
 `29 Dec 20:32 PKT` · pehli baar dekhi `29 Dec 23:58` · aljazeera
 
@@ -2102,6 +2052,9 @@ TSX opens lower as technology, healthcare drag, Cuba tensions weigh Kitco
 
 Iran says it seized 2 foreign vessels carrying 60,000 liters of smuggled fuel in Gulf of Oman Anadolu Ajansı
 
+**US extends ban on American flights over Cuba until 7pm GMT - AFP**
+`29 Dec 18:56 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
+
 **Trump snubs AI chip curbs, calls Taiwan part of China: What's behind it?**
 `29 Dec 18:49 PKT` · pehli baar dekhi `29 Dec 23:58` · aljazeera
 
@@ -2112,28 +2065,18 @@ China has warned of retaliation and Taiwan has hit back, as new US chip rules ar
 
 The Islamic Republic Draws Lessons: What Iran's Force Buildup Will Look Like in the Coming Years www.inss.org.il
 
-**Lebanon's second airport brings optimism over potential economic boost**
-`29 Dec 18:00 PKT` · pehli baar dekhi `29 Dec 23:58` · aljazeera
-
-Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.
-
 **What ties does Cuba have to Russia and China, and could they act?**
 `29 Dec 17:46 PKT` · pehli baar dekhi `29 Dec 23:58` · aljazeera
 
 Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.
 
-**Iran's Aghajari restores 566,000 cubic meters of gas per day - Trend News Agency**
-`29 Dec 17:01 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
-
-Iran's Aghajari restores 566,000 cubic meters of gas per day Trend News Agency
-
-**UKMTO received a report of an incident 42 nm south of Al Faw, Iraq. No damage, casualties or environmental impact reported**
-`29 Dec 16:50 PKT` · pehli baar dekhi `29 Dec 23:58` · financialjuice
-
 **Cuba strike deflates markets - FXStreet**
 `29 Dec 16:41 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fxstreet
 
 Cuba strike deflates markets FXStreet
+
+**Tusk: Poland prepared to host US military base at any time**
+`29 Dec 16:18 PKT` · pehli baar dekhi `29 Dec 16:20` · financialjuice
 
 **Tusk expresses concern that Russia aims to divide NATO members**
 `29 Dec 16:13 PKT` · pehli baar dekhi `29 Dec 16:20` · financialjuice
@@ -2143,6 +2086,11 @@ Cuba strike deflates markets FXStreet
 
 **Tusk: drone that crashed in Poland was Russian**
 `29 Dec 16:09 PKT` · pehli baar dekhi `29 Dec 16:20` · financialjuice
+
+**Oil holds above $90 on US-Iran deadlock: What the escalating tanker war means for India - The Financial Express**
+`29 Dec 15:55 PKT` · pehli baar dekhi `30 Dec 01:46` · gnews_geopolitics
+
+Oil holds above $90 on US-Iran deadlock: What the escalating tanker war means for India The Financial Express
 
 **The Cuba attack: A desperate attempt to distract**
 `29 Dec 15:53 PKT` · pehli baar dekhi `29 Dec 16:20` · aljazeera
@@ -2178,9 +2126,6 @@ Dow Jones futures decline as geopolitical tensions, AI chip curbs weigh on senti
 
 President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island's fledgling drone program posed a serious danger to the US. (Source: Bloomberg)
 
-**Russia manufacturing PMI rises to 51.9 in December**
-`29 Dec 11:32 PKT` · pehli baar dekhi `29 Dec 16:20` · investing_econ_data
-
 **China's Wang slams US attack on Cuba but hails 'historic' year in US ties**
 `29 Dec 11:31 PKT` · pehli baar dekhi `29 Dec 16:20` · aljazeera
 
@@ -2190,12 +2135,6 @@ Foreign minister&#039;s yearend speech on US-China relations includes criticism 
 `29 Dec 11:23 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_geopolitics
 
 US/Israel-Iran War: 9 things UAE residents need to know today (Dec. 29, 2026) Gulf News
-
-**Russia's manufacturing grows in December for first time in five months - PMI**
-`29 Dec 11:06 PKT` · pehli baar dekhi `29 Dec 16:20` · investing_econ_data
-
-**Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November**
-`29 Dec 11:00 PKT` · pehli baar dekhi `29 Dec 16:20` · financialjuice
 
 **Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit**
 `29 Dec 10:45 PKT` · pehli baar dekhi `29 Dec 16:20` · aljazeera
@@ -2233,63 +2172,15 @@ Global leaders have condemned US airstrikes on Cuba with governments from China 
 
 Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.
 
-**China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop**
-`29 Dec 07:37 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_news
+**Cuban President Warns of Being Dragged Into War**
+`29 Dec 07:19 PKT` · pehli baar dekhi `29 Dec 08:16` · bloomberg_markets
 
-**Hong Kong's MTR Seeks $2.2 Billion in Debut Panda Bond Offering**
-`29 Dec 07:37 PKT` · pehli baar dekhi `29 Dec 08:16` · bloomberg_markets
-
-Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China's debt market for cheaper funding.
-
-**Singapore charges Megaspeed over alleged Nvidia chip smuggling**
-`29 Dec 07:15 PKT` · pehli baar dekhi `29 Dec 08:16` · investing_news
-
-**China's foreign minister: boost collaboration with law enforcement and security agencies**
-`29 Dec 07:12 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we will enhance quality and impact of personnel protection**
-`29 Dec 07:12 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: persistently pursue solutions to hotspot issues, with Chinese characteristics**
-`29 Dec 07:11 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we will actively advance peace and settle international and regional disputes**
-`29 Dec 07:10 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we will resist any violation and provocation in South China Sea**
-`29 Dec 07:10 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
+President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack "unjustified," and denied American assertions of ongoing talks. He accused Washington politicians of trying to drag Cuba into a war. (Source: Bloomberg)
 
 **China's foreign minister: we will advance peaceful growth of cross-strait ties and national unification strategy**
 `29 Dec 07:09 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
-**China's foreign minister: we will connect China's order with the global order, and establish a new model of opening up to the world**
-`29 Dec 07:08 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: will uphold self-reliance principles, firmly protect China's sovereignty, security and development interests**
-`29 Dec 07:06 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: to support China's extensive strategic partnership of coordination in new era**
-`29 Dec 07:05 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: will actively maintain stability in major-country relations**
-`29 Dec 07:05 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we will perform well as BRICS president**
-`29 Dec 07:04 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: continue to erect barriers to safeguard overseas interests and security**
-`29 Dec 07:04 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: helped over 18,000 Chinese evacuate safely from conflict zones**
-`29 Dec 07:04 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we have actively preserved peace in South China Sea**
-`29 Dec 07:03 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
 **China's foreign minister: we keep countering provocations by Taiwan independence groups and firmly protect national unity and stability in the Taiwan Strait**
-`29 Dec 07:02 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we denounce all blatant breaches of international law**
 `29 Dec 07:02 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
 **China's foreign minister: We oppose US arbitrary use of force against Cuba**
@@ -2298,44 +2189,8 @@ Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yua
 **China's foreign minister: we oppose US move against Cuba**
 `29 Dec 07:01 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
-**China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues**
-`29 Dec 07:01 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
 **China's foreign minister: China, EU cooperated to settle economic and trade issues**
 `29 Dec 07:00 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: China, EU sustain close high-level talks, advance multilateralism**
-`29 Dec 06:59 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: China firmly supports multilateral trading system, acknowledges progress in FTA talks with Singapore, S. Korea and others**
-`29 Dec 06:56 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: China committed to steady growth and sustained development**
-`29 Dec 06:55 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: China has served as key stabilizer of global economy**
-`29 Dec 06:54 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: Beijing has consistently upheld the banner of openness and collaboration**
-`29 Dec 06:54 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: more than 450 proposals put forward to reform and enhance global governance**
-`29 Dec 06:52 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we should genuinely assist global south in boosting agricultural development, keeping pace with technological revolution trends**
-`29 Dec 06:51 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: AI should be advanced as people-focused, inclusive, safe and structured**
-`29 Dec 06:51 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: pursuing and looking forward to replacing alliances with partnerships and coordinating with the international community**
-`29 Dec 06:48 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: we must uphold mutual respect, peaceful coexistence and dialogue**
-`29 Dec 06:48 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**China's foreign minister: today we must address how major powers can cooperate and jointly build the foundation for global peace**
-`29 Dec 06:47 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
 **China's foreign minister: coordination and collaboration among major nations vital to tackle global challenges**
 `29 Dec 06:47 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
@@ -2343,14 +2198,16 @@ Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yua
 **China's foreign minister: China-US summit was unprecedented, shaping new model for major power relations**
 `29 Dec 06:47 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
+**Cuban President Díaz-Canel: Won't negotiate with US 'under coercion or intimidation' - FXStreet**
+`29 Dec 06:34 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fxstreet
+
+Cuban President Díaz-Canel: Won't negotiate with US 'under coercion or intimidation' FXStreet
+
 **China cbank injects 103 billion yuan via overnight reverse repos at 1.25%: statement**
 `29 Dec 06:22 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
 **China sets yuan mid-point at strongest level since July 11, 2022**
 `29 Dec 06:16 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**Taiwan overnight interbank rate opens at 0.930% versus previous session**
-`29 Dec 06:03 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
 
 **Oil Settles Lower as Traders Shrug Off Cuba Strike, Focus on Iran and Russia - BigGo Finance**
 `29 Dec 04:55 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
@@ -2359,11 +2216,6 @@ Oil Settles Lower as Traders Shrug Off Cuba Strike, Focus on Iran and Russia Big
 
 **American Airlines suspends flights to Cuba through January 1 amid US military strikes**
 `29 Dec 04:52 PKT` · pehli baar dekhi `29 Dec 08:16` · financialjuice
-
-**British couple imprisoned in Iran plead for international help**
-`29 Dec 04:34 PKT` · pehli baar dekhi `29 Dec 08:16` · aljazeera
-
-Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.
 
 **Trump Calls Cuba Strike "Phase One" as Officials Question the Drone Rationale**
 `29 Dec 04:14 PKT` · pehli baar dekhi `29 Dec 08:16` · wsj_world
@@ -2378,80 +2230,13 @@ Plus, Iran rebuffed Washington's latest effort to end the war, and municipal bon
 
 Mexican Peso weakens as US strikes on Cuba turns market mood sour FXStreet
 
-### BINA TAG (62)
-
-*In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
-
-- `30 Dec 00:31` **financialjuice** — NYMEX Nat Gas January futures settle at $3.0800/MMBtu
-- `30 Dec 00:31` **financialjuice** — NYMEX gasoline January futures settle at $2.4194 a gallon
-- `30 Dec 00:12` **financialjuice** — FBI investigates theft of Google's state-of-the-art AI model - FT $GOOGL
-- `30 Dec 00:00` **instaforex** — U.S. Home Price Slide Eases in October as S&P/Case‑Shiller 20-City Index Narrows Decline
-- `30 Dec 00:00` **instaforex** — U.S. House Price Index Dips in October, Marking First Pullback from September Peak
-- `30 Dec 00:00` **instaforex** — U.S. House Price Growth Cools in October, Year-on-Year Gain Slows to 1.5%
-- `30 Dec 00:00` **instaforex** — U.S. Home Price Growth Cools in October as S&P/CS 20-City Index Slips to 2.4%
-- `30 Dec 00:00` **instaforex** — U.S. House Price Index Posts Surprise Monthly Decline in October 2026
-- `29 Dec 23:58` **instaforex** — Texas Services Sector Sentiment Worsens in December, Outlook Index Falls to -3.5
-- `29 Dec 23:55` **instaforex** — U.S. Redbook Index Shows Stronger Holiday Momentum as Year‑Over‑Year Growth Ticks Up
-- `29 Dec 23:01` **financialjuice** — US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)
-- `29 Dec 22:31` **gnews_fed** — A Key Question for Markets in 2027 - Bloomberg.com
-- `29 Dec 22:28` **ft_us_economy** — 'Doomspending' gives the US economy a bittersweet boost
-- `29 Dec 22:01` **financialjuice** — Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL
-- `29 Dec 22:01` **financialjuice** — Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA
-- `29 Dec 21:45` **investinglive** — Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against
-- `29 Dec 21:00` **financialjuice** — US to sell $90 bln 4-Week bills on December 31, to settle on January 5.
-- `29 Dec 20:45` **gnews_xauusd** — Correction: Monthly letter November 2026 - TradingView
-- `29 Dec 20:36` **financialjuice** — Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify.
-- `29 Dec 20:06` **financialjuice** — Italy drops planned EU AI data center bid on demand concerns.
-- `29 Dec 19:15` **gnews_eia_crude** — AAA: National Average 50 Cents Higher Than Last Year - exploreClarion
-- `29 Dec 19:14` **financialjuice** — Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL
-- `29 Dec 19:14` **financialjuice** — Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th $GOOGL
-- `29 Dec 19:12` **gnews_fed** — SOFR rises above 4.2% as pressure builds in US bank funding - International Business Times
-- `29 Dec 19:00` **financialjuice** — US House Price Index YoY Actual 1.5% (Forecast -, Previous 2.5%)
-- `29 Dec 19:00` **investing_econ_data** — S&P/Case-Shiller Index Holds Steady, Aligns with Forecasts
-- `29 Dec 19:00` **financialjuice** — US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)
-- `29 Dec 19:00` **financialjuice** — US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)
-- `29 Dec 18:55` **financialjuice** — US Redbook YoY Actual 12.1% (Forecast, Previous 11.6%)
-- `29 Dec 18:30` **gnews_xauusd** — Eye Chop Regime [EyeAlgo] — Indicator by eyealgo - TradingView
-- `29 Dec 18:00` **gnews_fed** — Bitrue AI Adds a Real-Time News Terminal to the Chart - TradingView
-- `29 Dec 17:42` **gnews_fed** — Markets see Trump as an 'impotent clown': Nobel economist - Alternet
-- `29 Dec 17:36` **investing_commodities** — Italian parliament gives final approval to government's 2027 budget
-- `29 Dec 17:19` **bloomberg_economics** — Italy's Senate Passes Meloni's Final Budget Ahead of Elections
-- `29 Dec 16:50` **bloomberg_economics** — UK Jobs Are Being Devoured by AI's Advance, Recruiter Warns
-- `29 Dec 16:20` **instaforex** — Lithuania's Industrial Output Slides 3.3% in November, Reversing October Gain
-- `29 Dec 16:20` **instaforex** — Lithuania's Industrial Production Growth Cools Sharply to 2.8% in November
-- `29 Dec 16:20` **instaforex** — Thai Exports Accelerate in November, Posting 35% Year‑on‑Year Surge
-- `29 Dec 16:20` **instaforex** — Swedish Household Lending Growth Edges Higher to 3.6% in November
-- `29 Dec 16:20` **instaforex** — Thai Private Consumption Rebounds in November, Snapping October Slump
-- `29 Dec 16:19` **financialjuice** — Diaz-Canel holds phone call with Sheinbaum
-- `29 Dec 16:18` **financialjuice** — Tusk: Poland prepared to host US military base at any time
-- `29 Dec 16:10` **financialjuice** — Polish Premier Tusk addresses audience in Warsaw
-- `29 Dec 16:06` **financialjuice** — Xinyi Solar joint announcement: renewal of connected transactions' 2026 sales framework agreements
-- `29 Dec 16:02` **financialjuice** — Brazil Dec. IGP-M price index climbs 0.43% m/m; est. 0.37%
-- `29 Dec 16:02` **financialjuice** — Brazil Dec. IGP-M price gauge increases 6.73% y/y; est. 6.66%
-- `29 Dec 15:49` **gnews_fed** — Ripple National Trust Bank Listed as Active by US Banking Regulator - CryptoPotato
-- `29 Dec 14:00` **bloomberg_economics** — Turkey Plans to Curb Fuel Tax Hikes to Ease Price Pressures
-- `29 Dec 12:15` **gnews_fxstreet** — Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet
-- `29 Dec 12:00` **gnews_xauusd** — REG - Goldstone Resources - Homase Mine – Operational and Drilling Update - TradingView
-- `29 Dec 11:28` **bbc_business** — Cost of living increases debt concerns
-- `29 Dec 11:00` **gnews_centralbanks** — Look Ahead 2027: Real estate approaching its 'destination point,' says DRC Savills IM's Korat - PEI PERE
-- `29 Dec 10:34` **gnews_centralbanks** — Analysts' views: hopes high for better performance in 2027 after difficult year - Financial Times
-- `29 Dec 10:01` **financialjuice** — Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica
-- `29 Dec 09:31` **actionforex** — Elliott Wave View: Dow Futures (Ym) Impulsive Advance Points to Higher Levels
-- `29 Dec 06:44` **gnews_fxstreet** — UKMTO: Unknown projectiles strike two tankers near Oman - FXStreet
-- `29 Dec 06:30` **instaforex** — Speculators Deepen Bearish Bets on U.S. Corn, CFTC Data Show
-- `29 Dec 06:30` **instaforex** — Speculators Hold Steady in Aluminium Futures as CFTC Net Positions Remain Unchanged
-- `29 Dec 06:30` **instaforex** — Speculators Extend Bullish Bets on Brazilian Real as Net Longs Climb to 20.5K
-- `29 Dec 06:30` **instaforex** — Speculators Deepen Bearish Bets on Mexican Peso as CFTC MXN Net Shorts Widen
-- `29 Dec 06:26` **actionforex** — DAX Breaks 26000 Resistance
-- `29 Dec 05:00` **wsj_world** — The Online Gig Economy Is Supercharging Organized Crime
-
 ---
 
-## Shor — 286 khabrein hatai gayin
+## Shor — 403 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (54), investing_news (30), gnews_fed (24), gnews_fxstreet (21), gnews_geopolitics (21), bloomberg_markets (14), kitco_general (14), instaforex (13), wsj_world (10), financialjuice (10), gnews_centralbanks (10), wsj_markets (9), mw_topstories (8), cointelegraph (7), axios (7), investing_commodities (7), gnews_xauusd (7), oilprice (6), gnews_eia_crude (3), investing_econ_data (2), bbc_business (2), fxempire_forecasts (2), investinglive (1), ft_commodities (1), wsj_economy (1), mining_com (1), ft_us_economy (1)
+aljazeera (57), financialjuice (46), gnews_fed (36), investing_news (33), gnews_geopolitics (33), instaforex (29), gnews_fxstreet (21), gnews_centralbanks (17), bloomberg_markets (15), kitco_general (13), wsj_world (13), cointelegraph (12), gnews_xauusd (12), oilprice (10), mw_topstories (9), axios (7), investing_commodities (7), wsj_markets (6), investinglive (4), investing_econ_data (4), gnews_eia_crude (4), bbc_business (3), goldsilver (3), mining_com (2), bloomberg_economics (2), fxempire_forecasts (2), ft_commodities (1), wsj_economy (1), ft_us_economy (1)
 
 ---
 
@@ -2461,17 +2246,17 @@ aljazeera (54), investing_news (30), gnews_fed (24), gnews_fxstreet (21), gnews_
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 2 | 23 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 0 | 25 | 0 | 0.0 |
 | actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.3 |
 | marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 6.0 |
 | instaforex | OK | 25 | 25 | 0 | 25 | 0 | -0.1 |
 | wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.3 |
-| financialjuice | OK | 100 | 100 | 7 | 93 | 0 | 0.0 |
+| financialjuice | OK | 100 | 100 | 2 | 98 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 20 | 0 | 20 | 0 | 0.1 |
 | bloomberg_economics | OK | 6 | 6 | 0 | 6 | 0 | 0.2 |
-| fxempire_forecasts | OK | 20 | 20 | 4 | 16 | 0 | 0.0 |
-| axios | OK | 100 | 9 | 1 | 8 | 91 | 0.0 |
-| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.7 |
+| fxempire_forecasts | OK | 20 | 20 | 0 | 20 | 0 | 0.0 |
+| axios | OK | 100 | 9 | 0 | 9 | 91 | 0.1 |
+| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.8 |
 | ft_commodities | OK | 25 | 3 | 0 | 3 | 22 | 0.7 |
 | usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.3 |
 | goldsilver | OK | 10 | 6 | 0 | 6 | 4 | 0.1 |
@@ -2483,40 +2268,40 @@ aljazeera (54), investing_news (30), gnews_fed (24), gnews_fxstreet (21), gnews_
 | investing_econ_data | OK | 10 | 5 | 0 | 5 | 5 | 0.1 |
 | investinglive_cb | OK | 25 | 3 | 0 | 3 | 22 | 0.8 |
 | whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.1 |
-| cme_metals_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
 | cme_fx_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
 | cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
-| cme_energy_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
-| cme_daily_commentary | OK | 10 | 4 | 3 | 1 | 6 | 0.0 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.0 |
+| cme_daily_commentary | OK | 10 | 4 | 0 | 4 | 6 | 0.0 |
 | cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.1 |
-| kitco_general | OK | 55 | 30 | 4 | 26 | 25 | 0.0 |
-| gnews_fxstreet | OK | 93 | 90 | 2 | 88 | 3 | 0.0 |
-| gnews_xauusd | OK | 43 | 40 | 4 | 36 | 3 | 0.1 |
-| gnews_eia_crude | OK | 18 | 9 | 1 | 8 | 9 | 0.1 |
-| gnews_fed | OK | 100 | 94 | 11 | 83 | 6 | 0.0 |
-| gnews_geopolitics | OK | 81 | 80 | 8 | 72 | 1 | 0.0 |
-| gnews_centralbanks | OK | 50 | 48 | 2 | 46 | 2 | 0.0 |
+| kitco_general | OK | 55 | 30 | 0 | 30 | 25 | 0.0 |
+| gnews_fxstreet | OK | 93 | 91 | 1 | 90 | 2 | 0.0 |
+| gnews_xauusd | OK | 43 | 40 | 1 | 39 | 3 | 0.1 |
+| gnews_eia_crude | OK | 18 | 9 | 0 | 9 | 9 | 0.1 |
+| gnews_fed | OK | 100 | 94 | 2 | 92 | 6 | 0.0 |
+| gnews_geopolitics | OK | 94 | 93 | 12 | 81 | 1 | 0.0 |
+| gnews_centralbanks | OK | 50 | 48 | 0 | 48 | 2 | 0.0 |
 | fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.1 |
 | fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.2 |
 | ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 5.6 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.4 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.5 |
 | boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.9 |
 | rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.6 |
 | mining_com | OK | 36 | 3 | 0 | 3 | 33 | 0.2 |
-| oilprice | OK | 15 | 15 | 3 | 12 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 6.5 |
 | bbc_business | OK | 50 | 3 | 0 | 3 | 47 | 0.2 |
-| aljazeera | OK | 25 | 25 | 7 | 18 | 0 | 0.0 |
+| aljazeera | OK | 25 | 25 | 1 | 24 | 0 | 0.0 |
 | snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.5 |
 | boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.5 |
 | bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 6.3 |
-| wsj_world | OK | 73 | 17 | 0 | 17 | 56 | 0.1 |
+| wsj_world | OK | 73 | 18 | 1 | 17 | 55 | 0.0 |
 | wsj_markets | OK | 61 | 18 | 0 | 18 | 43 | 0.1 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| investing_news | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
 | cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.7 |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 16 | 2 | 14 | 14 | 0.0 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 16 | 0 | 16 | 14 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 110d purana
