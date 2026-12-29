@@ -1079,6 +1079,7 @@ strict_terms:
   - "dollar|usd|euro|eurozone|sterling|pound|yen|yuan|loonie|aussie|franc|currenc(y|ies)|fx"
   # 30 Dec: "EUR/JPY Price Forecast" block ho rahi thi, jore ke naam list mein nahi thay
   - "eur|jpy|gbp|chf|cad|aud|nzd|eurusd|gbpusd|usdjpy|xauusd|dxy"
+  - "pmi|ism|retail sales|auctions?|norges bank|consumer confidence"
   - "gold|silver|bullion|platinum|precious metals|copper"
   - "oil|crude|brent|wti|opec|petroleum|diesel|lng|natural gas|tankers?|hormuz|rig count|refiner(y|ies)"
   - "iran|iranian|irgc|tehran|houthis?|riyadh|kataib|hezbollah|saudi"
