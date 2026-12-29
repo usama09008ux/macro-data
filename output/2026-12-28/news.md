@@ -1,9 +1,9 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **29 Dec 08:16 PKT**
-- Kul khabrein: **1133**
-- Feeds: 51/56 OK
+- Aakhri update: **29 Dec 16:20 PKT**
+- Kul khabrein: **1159**
+- Feeds: 50/56 OK
 
 ---
 
@@ -470,6 +470,11 @@ Gold weakens as US inflation keeps rate hikes in play Bangkok Post
 
 ### USD
 
+**Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas**
+`29 Dec 02:24 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
+
+Texas manufacturing activity accelerates despite weakening perceptions of general business activity Federal Reserve Bank of Dallas
+
 **Alphabet faces U.S. inflation risk as traders watch Federal Reserve signals on future interest rates - Traders Union**
 `29 Dec 01:58 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_fed
 
@@ -893,6 +898,11 @@ S'pore investors, home owners can look to upcoming Fed minutes for clues on furt
 
 ECB Interest Rates: February 2027 Odds & Prediction Market Analysis CryptoSlate
 
+**Why is the euro under pressure near 21-month lows ahead of year-end? - www.tmgm.com**
+`28 Dec 19:28 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks · **tareekh khud check karein**
+
+Why is the euro under pressure near 21-month lows ahead of year-end? www.tmgm.com
+
 **EURUSD tests the floor. Can buyers hold 1.06626?**
 `28 Dec 19:21 PKT` · pehli baar dekhi `28 Dec 21:28` · investinglive
 
@@ -1054,6 +1064,11 @@ Euro moves little as Fed outlook, chip tensions weigh on sentiment FXStreet
 
 Speculative traders have increased their bearish positions on the British pound, according to the latest Commitments of Traders data. The CFTC's GBP speculative net positions fell from -10.1K contracts previously to -20.9K, highlighting a marked shift toward stronger net short exposure to sterling. The move indicates that market participants are increasingly positioning for potential downside in the pound, with short positions now more than doubling in net terms compared with the prior reading.
 
+**GBP/USD Price Forecast — GBPUSD (1.2768) 1.2925 Upside Target on 5–4 BoE Vote and February Hike Bets - TradingNEWS**
+`28 Dec 23:28 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
+
+GBP/USD Price Forecast — GBPUSD (1.2768) 1.2925 Upside Target on 5–4 BoE Vote and February Hike Bets TradingNEWS
+
 **Pound Sterling Price News and Forecast: GBP/USD slides as US strikes on Cuba fuel USD demand - FXStreet**
 `28 Dec 21:25 PKT` · pehli baar dekhi `28 Dec 21:39` · gnews_fxstreet
 
@@ -1099,6 +1114,11 @@ Six days in 2027 could transform the Bank of England The Telegraph
 
 Market impact: South Korean chipmakers have been the clearest pressure point in Asia, with SK Hynix down almost 4% and Samsung Electronics nearly 3% lower on Monday, while the Shanghai Composite slipped just 0.1%. The main risk for traders is a sudden announcement from Beijing in thin year-end trade. Confirmation that rare earths will keep flowing could take some heat out of US miners and help chip sentiment.
 
+**Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg**
+`29 Dec 02:30 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
+
+Yen Slides to Weakest Since July in Thin Holiday Trading Bloomberg
+
 **Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5% - InsuranceNewsNet**
 `29 Dec 02:25 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_centralbanks
 
@@ -1108,6 +1128,11 @@ Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5% In
 `29 Dec 01:22 PKT` · pehli baar dekhi `29 Dec 01:43` · financialjuice
 
 USD/BRL: 5.4100 ($447.9m) AUD/USD: 0.6565 (AUD322.9m) USD/JPY: 162.00 ($367.8m), 160.40 ($316m) USD/MXN: 18.89 ($319.8m)
+
+**Dollar rises against yen as traders watch Japan - Azat TV**
+`28 Dec 23:00 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
+
+Dollar rises against yen as traders watch Japan Azat TV
 
 **Yen Slide Unstoppable as 160-Level Takes Hold; ¥15 Trillion Intervention Falls Flat, Market Eyes BOJ's "Next Move" on Rate Hikes - BigGo Finance**
 `28 Dec 22:05 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_centralbanks
@@ -1623,6 +1648,13 @@ U.S. Strategic Petroleum Reserve Hits Record Low for Fourth… Longbridge
 
 Markets treated the US strike on Cuba as a reason to buy dollars and sell cruise lines, not as a threat to oil supply. Kickstart: US dollar rises and stocks slide as US strikes Cuba The data agenda in Asia today is basically blank, the attack will be the focus. -- The US military strike on Havana lifted the dollar and knocked travel stocks on Monday, but oil finished lower and the wider reaction was restrained.
 
+**Brent and WTI weaken as Middle East tensions cool slightly - rajasthan.economictimes.indiatimes.com**
+`29 Dec 01:54 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics · **3 feeds mein**
+
+Brent and WTI weaken as Middle East tensions cool slightly rajasthan.economictimes.indiatimes.com
+  - `28 Dec 18:18` *gnews_geopolitics* — Oil Falls as US Push for Direct Talks with Iran Reduces Middle East Tensions - ASHARQ AL-AWSAT English
+  - `28 Dec 10:55` *gnews_geopolitics* — Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC
+
 **Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Barchart.com**
 `29 Dec 01:17 PKT` · pehli baar dekhi `29 Dec 01:43` · gnews_geopolitics
 
@@ -1667,6 +1699,11 @@ Iran Is In Deep Trouble Now: Its Next Budget Assumes No Oil Revenue at All, and 
 
 With liquefied natural gas (LNG) having become the world's top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for Washington to combine the two elements wherever possible. That is, to bring U.S.
   - `28 Dec 23:00` *gnews_geopolitics* — Trump's LNG Play to Pull Iraq Out of Iran's Orbit - Crude Oil Prices Today | OilPrice.com
+
+**Can Brent crude oil maintain stability with US-Iran negotiations and regional security risk ahead? - Traders Union**
+`28 Dec 22:32 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
+
+Can Brent crude oil maintain stability with US-Iran negotiations and regional security risk ahead? Traders Union
 
 **War and Sanctions Are Driving Iran Into the Arms of the Taliban**
 `28 Dec 22:00 PKT` · pehli baar dekhi `29 Dec 01:43` · oilprice
@@ -1858,10 +1895,9 @@ Oil prices steady as US-Iran talks prospects offset Middle East supply concerns 
 Iran launches plan to boost refining capacity, diesel output up 11%: NIORDC CEO IranOilGas
 
 **Oil prices fall as U.S. push for Iran talks eases supply fears - سانا**
-`28 Dec 11:17 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics · **4 feeds mein**
+`28 Dec 11:17 PKT` · pehli baar dekhi `28 Dec 14:57` · gnews_geopolitics · **3 feeds mein**
 
 Oil prices fall as U.S. push for Iran talks eases supply fears سانا
-  - `28 Dec 10:55` *gnews_geopolitics* — Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC
   - `28 Dec 07:47` *gnews_geopolitics* — Oil Prices Slip As US Push For Direct Talks With Iran Eases Supply Fears - BusinessToday Malaysia
   - `28 Dec 06:35` *gnews_geopolitics* — Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says "No Negotiations," Supply Glut Fears Weigh - BigGo Finance
 
@@ -1993,6 +2029,11 @@ When picking dividend stocks, look beyond simply the yield
 `28 Dec 23:58 PKT` · pehli baar dekhi `29 Dec 01:43` · bloomberg_markets
 
 Kim Forrest, founder and chief investment officer at Bokeh Capital Partners, expects 2027 to be rocky, similar to the second half of 2026, with substantial market volatility. Still, she says a longer investment horizon may reveal bargains. (Source: Bloomberg)
+
+**Why Goldman isn't sweating one of the stock market's biggest hurdles heading into 2027 - Business Insider Africa**
+`28 Dec 22:53 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_fed
+
+Why Goldman isn't sweating one of the stock market's biggest hurdles heading into 2027 Business Insider Africa
 
 **Hedge Funds Privately Meet Trump Officials While Betting on Deals**
 `28 Dec 22:10 PKT` · pehli baar dekhi `29 Dec 01:43` · bloomberg_markets
@@ -2212,6 +2253,11 @@ Cuba attack unlikely to roil markets, but could impact trade deals and spur Dem 
 
 Major-General Hamdi Shukri was described as &#039;leading the battle to break the siege of Taiz&#039; by the Yemeni presidency.
 
+**Trump's Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny**
+`29 Dec 00:49 PKT` · pehli baar dekhi `29 Dec 16:20` · wsj_world
+
+There was no clear intelligence that Havana planned an attack or could carry one out, current and former officials say.
+
 **Wall Street dips as China chip curbs, Cuba attack dampen risk appetite**
 `29 Dec 00:37 PKT` · pehli baar dekhi `29 Dec 01:43` · investing_news
 
@@ -2332,6 +2378,11 @@ Trump says US struck Cuba, warns Havana against retaliation FXStreet
 
 Trump speaking on the Cuba strike: Strikes were a complete success Cuba was a direct threat to the homeland Operation destroyed all targeted buildings Military objective has been accomplished Don't think more action would be necessary If Cuba retaliates, they will be met with force like they've never seen Rubio outlined the US vision for future to Cuban leaders Cuba has been buildin a weapons program that was unbelievable sophisticated.
 
+**Iran war triggers global energy crisis, reshapes 2026 energy landscape - Crypto Briefing**
+`28 Dec 20:02 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_geopolitics
+
+Iran war triggers global energy crisis, reshapes 2026 energy landscape Crypto Briefing
+
 **Trump: We're not fighting now with Iran, we're just waiting around to see.**
 `28 Dec 20:00 PKT` · pehli baar dekhi `28 Dec 21:28` · financialjuice
 
@@ -2414,6 +2465,11 @@ Trump's protest against legislation intended to keep China from getting advanced
 `28 Dec 17:09 PKT` · pehli baar dekhi `28 Dec 18:33` · axios
 
 The Chinese and Russian governments roundly condemned Monday's U.S. attack on Cuban drone facilities, calling it a violation of international law. Why it matters: The island has long provided Washington's geopolitical rivals a strategic foothold in its own backyard. Both countries have allegedly used it for intelligence operations. What they're saying: " The U.S. again used force against a sovereign state.
+
+**US strikes Cuba: what we know and market reaction - RankiaPro**
+`28 Dec 16:43 PKT` · pehli baar dekhi `29 Dec 16:20` · gnews_centralbanks
+
+US strikes Cuba: what we know and market reaction RankiaPro
 
 **Iran's Gachsaran meets over 90% of equipment needs domestically - Trend News Agency**
 `28 Dec 16:20 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_geopolitics
@@ -2665,11 +2721,11 @@ Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions bloom
 
 ---
 
-## Shor — 475 khabrein hatai gayin
+## Shor — 489 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (89), aljazeera (68), financialjuice (53), investing_news (36), gnews_geopolitics (30), bloomberg_markets (29), gnews_fxstreet (24), gnews_xauusd (17), mw_topstories (16), instaforex (14), cointelegraph (12), axios (12), kitco_general (12), wsj_markets (10), wsj_world (9), gnews_eia_crude (7), gnews_centralbanks (7), oilprice (7), bloomberg_economics (4), fxempire_forecasts (4), investinglive (3), bbc_business (2), cnbc_economy (2), mining_com (2), cme_daily_commentary (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1)
+gnews_fed (90), aljazeera (68), financialjuice (53), gnews_geopolitics (40), investing_news (36), bloomberg_markets (29), gnews_fxstreet (24), gnews_xauusd (17), mw_topstories (16), instaforex (14), cointelegraph (12), axios (12), kitco_general (12), wsj_markets (10), wsj_world (9), gnews_centralbanks (9), gnews_eia_crude (8), oilprice (7), bloomberg_economics (4), fxempire_forecasts (4), investinglive (3), bbc_business (2), cnbc_economy (2), mining_com (2), cme_daily_commentary (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1)
 
 ---
 
@@ -2679,64 +2735,64 @@ gnews_fed (89), aljazeera (68), financialjuice (53), investing_news (36), gnews_
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 12 | 13 | 0 | 0.0 |
-| actionforex | OK | 20 | 20 | 4 | 16 | 0 | 0.1 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.3 |
-| instaforex | OK | 25 | 25 | 22 | 3 | 0 | -0.1 |
-| wsj_economy | OK | 36 | 0 | 0 | 0 | 36 | 1.3 |
-| financialjuice | OK | 100 | 100 | 45 | 55 | 0 | 0.0 |
+| investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.1 |
+| actionforex | OK | 20 | 20 | 15 | 5 | 0 | 0.1 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.6 |
+| instaforex | OK | 25 | 25 | 13 | 12 | 0 | -0.2 |
+| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.7 |
+| financialjuice | OK | 100 | 100 | 33 | 67 | 0 | 0.0 |
 | bloomberg_markets | OK | 20 | 20 | 11 | 9 | 0 | 0.0 |
-| bloomberg_economics | OK | 6 | 6 | 0 | 6 | 0 | 0.6 |
-| fxempire_forecasts | OK | 20 | 20 | 3 | 17 | 0 | 0.2 |
-| axios | OK | 100 | 15 | 2 | 13 | 85 | 0.1 |
-| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 1.0 |
-| ft_commodities | OK | 25 | 2 | 1 | 1 | 23 | 0.1 |
-| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.5 |
-| goldsilver | OK | 10 | 7 | 1 | 6 | 3 | 0.3 |
-| treasury_auctions | OK | 20 | 4 | 0 | 4 | 16 | 0.4 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.4 |
-| ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.9 |
-| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.9 |
-| investing_forex | OK | 10 | 3 | 1 | 2 | 7 | 0.1 |
-| investing_econ_data | OK | 10 | 7 | 0 | 7 | 3 | 0.5 |
-| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 0.1 |
-| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.4 |
-| cme_metals_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 8 | 3 | 5 | 2 | 0.2 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 109.4 |
-| kitco_general | OK | 34 | 28 | 12 | 16 | 6 | 0.1 |
-| gnews_fxstreet | OK | 93 | 93 | 16 | 77 | 0 | 0.0 |
-| gnews_xauusd | OK | 44 | 44 | 9 | 35 | 0 | 0.2 |
-| gnews_eia_crude | OK | 17 | 11 | 2 | 9 | 6 | 0.3 |
-| gnews_fed | OK | 100 | 100 | 24 | 76 | 0 | 0.0 |
-| gnews_geopolitics | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_centralbanks | OK | 47 | 47 | 14 | 33 | 0 | 0.2 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 19.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.5 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 4.8 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 5.6 |
-| boj_whatsnew | OK | 50 | 2 | 1 | 1 | 48 | 0.1 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 18.9 |
-| mining_com | OK | 36 | 4 | 2 | 2 | 32 | 0.2 |
-| oilprice | OK | 15 | 15 | 3 | 12 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 9 | 3 | 6 | 1 | 0.1 |
-| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 50 | 5 | 0 | 5 | 45 | 0.7 |
-| aljazeera | OK | 25 | 25 | 19 | 6 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.8 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 19.7 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.6 |
-| wsj_world | OK | 71 | 21 | 8 | 13 | 50 | 0.0 |
-| wsj_markets | OK | 61 | 27 | 9 | 18 | 34 | 0.0 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 1.0 |
-| mw_topstories | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 20 | 4 | 16 | 10 | 0.1 |
+| bloomberg_economics | OK | 4 | 4 | 1 | 3 | 0 | 0.1 |
+| fxempire_forecasts | OK | 20 | 20 | 5 | 15 | 0 | 0.1 |
+| axios | OK | 100 | 20 | 5 | 15 | 80 | 0.0 |
+| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 1.4 |
+| ft_commodities | OK | 25 | 4 | 2 | 2 | 21 | 0.3 |
+| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
+| goldsilver | OK | 10 | 7 | 0 | 7 | 3 | 0.6 |
+| treasury_auctions | OK | 18 | 4 | 0 | 4 | 14 | 0.7 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.8 |
+| ft_us_economy | OK | 25 | 3 | 1 | 2 | 22 | 0.3 |
+| ft_central_banks | OK | 25 | 1 | 1 | 0 | 24 | 0.2 |
+| investing_forex | OK | 10 | 6 | 3 | 3 | 4 | 0.0 |
+| investing_econ_data | OK | 10 | 10 | 3 | 7 | 0 | 0.2 |
+| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 0.4 |
+| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.7 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
+| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.6 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 109.7 |
+| kitco_general | OK | 29 | 27 | 1 | 26 | 2 | 0.5 |
+| gnews_fxstreet | OK | 96 | 96 | 50 | 46 | 0 | 0.0 |
+| gnews_xauusd | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_eia_crude | OK | 20 | 15 | 5 | 10 | 5 | 0.1 |
+| gnews_fed | OK | 100 | 100 | 29 | 71 | 0 | 0.0 |
+| gnews_geopolitics | OK | 91 | 91 | 49 | 42 | 0 | 0.0 |
+| gnews_centralbanks | OK | 53 | 53 | 41 | 12 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 19.7 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.8 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 5.2 |
+| boe_news | OK | 50 | 1 | 1 | 0 | 49 | 0.1 |
+| boj_whatsnew | OK | 49 | 2 | 0 | 2 | 47 | 0.5 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.2 |
+| mining_com | OK | 36 | 4 | 0 | 4 | 32 | 0.5 |
+| oilprice | OK | 15 | 15 | 5 | 10 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
+| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 6.1 |
+| bbc_business | OK | 50 | 7 | 2 | 5 | 43 | 0.2 |
+| aljazeera | OK | 25 | 25 | 22 | 3 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 1.1 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.1 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.9 |
+| wsj_world | OK | 71 | 23 | 2 | 21 | 48 | 0.0 |
+| wsj_markets | OK | 61 | 29 | 5 | 24 | 32 | 0.0 |
+| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 1.3 |
+| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 26 | 6 | 20 | 4 | 0.0 |
 
 **Jo feeds nahi aaye:**
-- cme_risk_management — STALE, cadence 10d, magar 109d purana
-- gnews_geopolitics — FAIL, HTTP 429
-- ing_think — FAIL, ConnectTimeout
+- cme_risk_management — STALE, cadence 10d, magar 110d purana
+- gnews_xauusd — FAIL, HTTP 429
+- ing_think — STALE, cadence 1d, magar 6d purana
