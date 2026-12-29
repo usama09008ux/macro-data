@@ -1,9 +1,9 @@
 # News Pack — Trading Day 28 Dec 2026
 
 - Trading day: **28 Dec 03:00 -> 29 Dec 02:59 PKT**
-- Aakhri update: **29 Dec 16:20 PKT**
-- Kul khabrein: **1159**
-- Feeds: 50/56 OK
+- Aakhri update: **29 Dec 23:58 PKT**
+- Kul khabrein: **1167**
+- Feeds: 52/56 OK
 
 ---
 
@@ -119,6 +119,12 @@ Key Highlights EUR/USD extended losses and tested the 1.0665 support zone. A new
 
 China's November net gold imports via Hong Kong fall 17.8% m/m Kitco
 
+**Bets on further Fed rate hikes send gold tumbling below $3,600 - www.tmgm.com**
+`29 Dec 02:47 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd · **tareekh khud check karein** · **2 feeds mein**
+
+Bets on further Fed rate hikes send gold tumbling below $3,600 www.tmgm.com
+  - `29 Dec 01:07` *gnews_xauusd* — Gold sinks below $3,600 as bets signal further Fed rate hikes - www.tmgm.com
+
 **Gold Price Today on December 28, 2026 - USA Today**
 `29 Dec 02:04 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_xauusd · **2 feeds mein**
 
@@ -150,11 +156,6 @@ Speculative bullish positions in U.S. gold futures and options inched higher in 
 
 Speculative interest in U.S. copper futures inched higher, according to the latest figures on CFTC Copper speculative net positions updated on 28 December 2026. Net positions rose to 13.8K, up slightly from the previous reading of 13.7K. The marginal increase suggests that speculative traders are maintaining a cautiously optimistic stance toward copper, with positioning remaining in net-long territory.
 
-**Gold sinks below $3,600 as bets signal further Fed rate hikes - www.tmgm.com**
-`29 Dec 01:07 PKT` · pehli baar dekhi `29 Dec 08:16` · gnews_xauusd · **tareekh khud check karein**
-
-Gold sinks below $3,600 as bets signal further Fed rate hikes www.tmgm.com
-
 **Gold vs. Inflation: What an Ounce Bought Through November**
 `29 Dec 01:02 PKT` · pehli baar dekhi `29 Dec 01:43` · goldsilver
 
@@ -181,10 +182,11 @@ Money will flow to metals as US economy and dollar weaken, with silver poised fo
 Standard Chartered expects gold to average $4,5... Pluang
 
 **Gold tumbles below $3,600 as Fed bets point to more hikes - FXStreet**
-`28 Dec 23:30 PKT` · pehli baar dekhi `29 Dec 01:43` · gnews_fxstreet · **2 feeds mein**
+`28 Dec 23:30 PKT` · pehli baar dekhi `29 Dec 01:43` · gnews_fxstreet · **3 feeds mein**
 
 Gold tumbles below $3,600 as Fed bets point to more hikes FXStreet
   - `28 Dec 14:24` *gnews_fxstreet* — Gold bears eye deeper losses below $3,600 as Fed bets lift USD - FXStreet
+  - `29 Dec 01:10` *gnews_xauusd* — Gold tumbles below $3,600 as Fed bets point to more hikes - www.tmgm.com
 
 **Two-Year Treasury Auction Yield Rose to 4.864%. What Should Bullion Buyers Watch?**
 `28 Dec 23:07 PKT` · pehli baar dekhi `29 Dec 01:43` · goldsilver
@@ -1589,9 +1591,10 @@ Canadian Dollar edges down against US Dollar at start of FOMC minutes week FXStr
 ### AUD
 
 **Australian Dollar corrects after seven-day winning streak at start of FOMC minutes week - FXStreet**
-`28 Dec 16:38 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet
+`28 Dec 16:38 PKT` · pehli baar dekhi `28 Dec 18:33` · gnews_fxstreet · **2 feeds mein**
 
 Australian Dollar corrects after seven-day winning streak at start of FOMC minutes week FXStreet
+  - `29 Dec 02:19` *gnews_fed* — Seven-day winning streak: Australian Dollar pulls back as FOMC minutes week begins - www.tmgm.com
 
 **RBA Interest Rate Probabilities**
 `28 Dec 12:29 PKT` · pehli baar dekhi `28 Dec 14:57` · financialjuice
@@ -2000,6 +2003,11 @@ Iran's plan to sell oil to its own people may barely dent revenue losses Iran In
 
 U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won't evolve into a bigger conflict.
 
+**Trump Wants Lower Interest Rates. Wall Street Is Debating How High They'll Go. - Barron's**
+`29 Dec 02:21 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
+
+Trump Wants Lower Interest Rates. Wall Street Is Debating How High They'll Go. Barron's
+
 **European stocks starts final week of year higher as energy, defensives gain - Kitco**
 `29 Dec 02:20 PKT` · pehli baar dekhi `29 Dec 08:16` · kitco_general
 
@@ -2218,6 +2226,11 @@ Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over
 Asian stocks were poised for a subdued start to the holiday-shortened week as investors remained wary of the fallout from the US move to impose tighter restrictions on chip exports to China. Bitcoin climbed toward $50,000.
 
 ### RATES
+
+**'Country's biggest and most dangerous enemy': Donald Trump attacks central bank over interest rates despite misleading claims about global borrowing costs - AOL.co.uk**
+`29 Dec 00:11 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
+
+'Country's biggest and most dangerous enemy': Donald Trump attacks central bank over interest rates despite misleading claims about global borrowing costs AOL.co.uk
 
 **US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)**
 `28 Dec 23:02 PKT` · pehli baar dekhi `29 Dec 01:43` · financialjuice
@@ -2721,11 +2734,11 @@ Israel Kills Hezbollah Military Commander, Reigniting Middle East Tensions bloom
 
 ---
 
-## Shor — 489 khabrein hatai gayin
+## Shor — 492 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-gnews_fed (90), aljazeera (68), financialjuice (53), gnews_geopolitics (40), investing_news (36), bloomberg_markets (29), gnews_fxstreet (24), gnews_xauusd (17), mw_topstories (16), instaforex (14), cointelegraph (12), axios (12), kitco_general (12), wsj_markets (10), wsj_world (9), gnews_centralbanks (9), gnews_eia_crude (8), oilprice (7), bloomberg_economics (4), fxempire_forecasts (4), investinglive (3), bbc_business (2), cnbc_economy (2), mining_com (2), cme_daily_commentary (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1)
+gnews_fed (91), aljazeera (68), financialjuice (53), gnews_geopolitics (40), investing_news (36), bloomberg_markets (29), gnews_fxstreet (24), gnews_xauusd (17), mw_topstories (16), instaforex (14), cointelegraph (12), axios (12), kitco_general (12), wsj_markets (10), wsj_world (9), gnews_eia_crude (9), gnews_centralbanks (9), oilprice (7), bloomberg_economics (4), fxempire_forecasts (4), investinglive (3), mining_com (3), bbc_business (2), cnbc_economy (2), cme_daily_commentary (2), ft_us_economy (1), snb_press (1), investing_econ_data (1), usagold (1)
 
 ---
 
@@ -2735,64 +2748,63 @@ gnews_fed (90), aljazeera (68), financialjuice (53), gnews_geopolitics (40), inv
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 14 | 11 | 0 | 0.1 |
-| actionforex | OK | 20 | 20 | 15 | 5 | 0 | 0.1 |
-| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.6 |
-| instaforex | OK | 25 | 25 | 13 | 12 | 0 | -0.2 |
-| wsj_economy | WARN | 36 | 0 | 0 | 0 | 36 | 1.7 |
-| financialjuice | OK | 100 | 100 | 33 | 67 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 20 | 11 | 9 | 0 | 0.0 |
-| bloomberg_economics | OK | 4 | 4 | 1 | 3 | 0 | 0.1 |
-| fxempire_forecasts | OK | 20 | 20 | 5 | 15 | 0 | 0.1 |
-| axios | OK | 100 | 20 | 5 | 15 | 80 | 0.0 |
-| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 1.4 |
-| ft_commodities | OK | 25 | 4 | 2 | 2 | 21 | 0.3 |
-| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
-| goldsilver | OK | 10 | 7 | 0 | 7 | 3 | 0.6 |
-| treasury_auctions | OK | 18 | 4 | 0 | 4 | 14 | 0.7 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 5.8 |
-| ft_us_economy | OK | 25 | 3 | 1 | 2 | 22 | 0.3 |
-| ft_central_banks | OK | 25 | 1 | 1 | 0 | 24 | 0.2 |
-| investing_forex | OK | 10 | 6 | 3 | 3 | 4 | 0.0 |
-| investing_econ_data | OK | 10 | 10 | 3 | 7 | 0 | 0.2 |
-| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 0.4 |
-| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 4.7 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.6 |
-| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.6 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 109.7 |
-| kitco_general | OK | 29 | 27 | 1 | 26 | 2 | 0.5 |
-| gnews_fxstreet | OK | 96 | 96 | 50 | 46 | 0 | 0.0 |
-| gnews_xauusd | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| gnews_eia_crude | OK | 20 | 15 | 5 | 10 | 5 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 29 | 71 | 0 | 0.0 |
-| gnews_geopolitics | OK | 91 | 91 | 49 | 42 | 0 | 0.0 |
-| gnews_centralbanks | OK | 53 | 53 | 41 | 12 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 19.7 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 10.8 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 5.2 |
-| boe_news | OK | 50 | 1 | 1 | 0 | 49 | 0.1 |
-| boj_whatsnew | OK | 49 | 2 | 0 | 2 | 47 | 0.5 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.2 |
-| mining_com | OK | 36 | 4 | 0 | 4 | 32 | 0.5 |
-| oilprice | OK | 15 | 15 | 5 | 10 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 6.1 |
-| bbc_business | OK | 50 | 7 | 2 | 5 | 43 | 0.2 |
-| aljazeera | OK | 25 | 25 | 22 | 3 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 1.1 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.1 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 5.9 |
-| wsj_world | OK | 71 | 23 | 2 | 21 | 48 | 0.0 |
-| wsj_markets | OK | 61 | 29 | 5 | 24 | 32 | 0.0 |
+| investinglive | OK | 25 | 25 | 7 | 18 | 0 | 0.1 |
+| actionforex | OK | 20 | 20 | 1 | 19 | 0 | 0.3 |
+| marketpulse | WARN | 2 | 0 | 0 | 0 | 2 | 5.9 |
+| instaforex | OK | 25 | 25 | 11 | 14 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 1 | 1 | 0 | 35 | 0.2 |
+| financialjuice | OK | 100 | 100 | 31 | 69 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 20 | 14 | 6 | 0 | 0.0 |
+| bloomberg_economics | OK | 6 | 6 | 5 | 1 | 0 | 0.1 |
+| fxempire_forecasts | OK | 20 | 20 | 12 | 8 | 0 | 0.1 |
+| axios | OK | 100 | 22 | 2 | 20 | 78 | 0.0 |
+| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 1.7 |
+| ft_commodities | OK | 25 | 4 | 0 | 4 | 21 | 0.6 |
+| usagold | OK | 10 | 3 | 1 | 2 | 7 | 0.2 |
+| goldsilver | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
+| treasury_auctions | OK | 20 | 6 | 0 | 6 | 14 | 0.0 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 6.1 |
+| ft_us_economy | OK | 25 | 5 | 2 | 3 | 20 | 0.0 |
+| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 0.6 |
+| investing_forex | OK | 10 | 6 | 0 | 6 | 4 | 0.2 |
+| investing_econ_data | OK | 10 | 10 | 2 | 8 | 0 | 0.0 |
+| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 0.7 |
+| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.1 |
+| cme_metals_video | OK | 10 | 3 | 1 | 2 | 7 | 0.1 |
+| cme_fx_video | OK | 10 | 3 | 0 | 3 | 7 | 0.1 |
+| cme_rates_video | OK | 10 | 3 | 0 | 3 | 7 | 0.1 |
+| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.1 |
+| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.1 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.0 |
+| kitco_general | OK | 50 | 47 | 21 | 26 | 3 | 0.0 |
+| gnews_fxstreet | OK | 94 | 94 | 26 | 68 | 0 | 0.0 |
+| gnews_xauusd | OK | 44 | 44 | 32 | 12 | 0 | 0.0 |
+| gnews_eia_crude | OK | 22 | 22 | 7 | 15 | 0 | 0.2 |
+| gnews_fed | OK | 100 | 100 | 53 | 47 | 0 | 0.0 |
+| gnews_geopolitics | OK | 75 | 75 | 26 | 49 | 0 | 0.0 |
+| gnews_centralbanks | OK | 51 | 51 | 12 | 39 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.1 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 5.5 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.4 |
+| boj_whatsnew | OK | 49 | 2 | 0 | 2 | 47 | 0.8 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.6 |
+| mining_com | OK | 36 | 6 | 2 | 4 | 30 | 0.1 |
+| oilprice | OK | 15 | 15 | 10 | 5 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 50 | 8 | 1 | 7 | 42 | 0.1 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 1.4 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.4 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 6.2 |
+| wsj_world | OK | 73 | 31 | 8 | 23 | 42 | 0.1 |
+| wsj_markets | OK | 61 | 32 | 6 | 26 | 29 | 0.0 |
 | investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 1.3 |
-| mw_topstories | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 26 | 6 | 20 | 4 | 0.0 |
+| cnbc_economy | OK | 30 | 2 | 0 | 2 | 28 | 1.6 |
+| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 30 | 6 | 24 | 0 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - cme_risk_management — STALE, cadence 10d, magar 110d purana
-- gnews_xauusd — FAIL, HTTP 429
-- ing_think — STALE, cadence 1d, magar 6d purana
+- ing_think — FAIL, ConnectTimeout
