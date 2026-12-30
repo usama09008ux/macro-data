@@ -1,6 +1,6 @@
 # Calendar — Trading Day 30 Dec 2026
 
-- Banaya gaya: **30 Dec 2026 07:57 PKT**
+- Banaya gaya: **30 Dec 2026 18:00 PKT**
 - Trading day: **30 Dec 03:00 -> 31 Dec 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,17 +12,13 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 12:00 | GBP | low | Nationwide HPI m/m | -0.1% | -0.2% |
-| 13:00 | CHF | low | KOF Economic Barometer | 105.6 | 106.1 |
-| 13:00 | EUR | low | Spanish Flash CPI y/y | 3.7% | 4.1% |
-| 14:00 | EUR | low | M3 Money Supply y/y | 3.5% | 3.6% |
-| 14:00 | EUR | low | Private Loans y/y | 3.1% | 3.1% |
 | 19:45 | USD | low | Chicago PMI | 56.2 | 57.4 |
 | 20:30 | USD | low | Crude Oil Inventories | 0.5M | 0.8M |
 | **31 Dec** 00:00 | USD | **HIGH** | FOMC Meeting Minutes | - | - |
 | **31 Dec** 05:00 | JPY | chhutti | Bank Holiday | - | - |
 | **31 Dec** 06:30 | CNY | low | Manufacturing PMI | 49.4 | 49.4 |
 | **31 Dec** 06:30 | CNY | low | Non-Manufacturing PMI | 49.7 | 49.7 |
+| **31 Dec** 12:02 | EUR | chhutti | German Bank Holiday | - | - |
 
 **NO-TRADE windows** — in se 30 minute pehle aur 30 minute baad haath rok kar rakhen:
 
