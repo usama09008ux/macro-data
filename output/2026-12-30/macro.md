@@ -1,6 +1,6 @@
 # Macro Pack — Trading Day 30 Dec 2026
 
-- Banaya gaya: **30 Dec 2026 18:11 PKT**
+- Banaya gaya: **31 Dec 2026 00:35 PKT**
 - Series: 25/25 mili
 
 *Har number ke sath uski tabdeeli aur uska muqam bhi hai. Percentile = pichhle 3 saal mein aaj kahan khare hain — 0 matlab sab se neeche, 100 matlab sab se ooper.*
@@ -36,9 +36,9 @@
 
 | Series | Aaj | 1d | 5d | 20d | %ile (3y) | Tareekh |
 |---|---|---|---|---|---|---|
-| VIX <br>`VIXCLS` | **15.43** | +0.61 | -1.96 | -8.33 | 32 | 2026-12-28 |
-| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.52%** | -0.01 | -0.13 | -0.16 | 91 | 2026-12-28 |
-| Financial stress index <br>`STLFSI4` | **-0.24** | -0.0115 | +0.6299 | +0.2666 | 92 | 2026-12-18 |
+| VIX <br>`VIXCLS` | **15.55** | +0.12 | -1.45 | -6.3 | 33 | 2026-12-29 |
+| High-yield credit spread <br>`BAMLH0A0HYM2` | **3.51%** | -0.01 | -0.06 | -0.09 | 90 | 2026-12-29 |
+| Financial stress index <br>`STLFSI4` | **-0.72** | -0.4894 | -0.6554 | +0.0411 | 35 | 2026-12-25 |
 
 ---
 
