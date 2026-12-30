@@ -196,7 +196,7 @@
 		<date><![CDATA[12-30-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast><![CDATA[-0.5M]]></forecast>
+		<forecast><![CDATA[0.5M]]></forecast>
 		<previous><![CDATA[0.8M]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/10-us-crude-oil-inventories]]></url>
 	</event>
@@ -266,7 +266,7 @@
 		<date><![CDATA[12-31-2026]]></date>
 		<time><![CDATA[3:30pm]]></time>
 		<impact><![CDATA[Low]]></impact>
-		<forecast />
+		<forecast><![CDATA[-92B]]></forecast>
 		<previous><![CDATA[-101B]]></previous>
 		<url><![CDATA[https://www.forexfactory.com/calendar/26-us-natural-gas-storage]]></url>
 	</event>

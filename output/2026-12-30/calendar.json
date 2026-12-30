@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "30 Dec 2026 03:32",
+  "generated_pkt": "30 Dec 2026 07:57",
   "trading_day": "2026-12-30",
   "feed_sources": {
     "thisweek": "live"
@@ -256,7 +256,7 @@
       "title": "Crude Oil Inventories",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "-0.5M",
+      "forecast": "0.5M",
       "previous": "0.8M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
       "all_day": false,
@@ -347,7 +347,7 @@
       "title": "Natural Gas Storage",
       "ccy": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-92B",
       "previous": "-101B",
       "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
       "all_day": false,
