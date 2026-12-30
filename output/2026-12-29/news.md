@@ -1,8 +1,8 @@
 # News Pack — Trading Day 29 Dec 2026
 
 - Trading day: **29 Dec 03:00 -> 30 Dec 02:59 PKT**
-- Aakhri update: **30 Dec 05:22 PKT**
-- Kul khabrein: **1070**
+- Aakhri update: **30 Dec 11:58 PKT**
+- Kul khabrein: **1100**
 - Feeds: 52/56 OK
 
 ---
@@ -120,6 +120,16 @@ Crude's modest rise points to a risk premium that is holding rather than growing
 
 Wall Street's Gold Comeback Bet Hinges on One Big Risk TradingView
 
+**Gold and silver rose in early U.S. trading afte... - Pluang**
+`30 Dec 02:33 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_xauusd
+
+Gold and silver rose in early U.S. trading afte... Pluang
+
+**Gold rebounded 0.78% to $3,646.70 as buyers def... - Pluang**
+`30 Dec 01:33 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_xauusd
+
+Gold rebounded 0.78% to $3,646.70 as buyers def... Pluang
+
 **Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise**
 `30 Dec 01:22 PKT` · pehli baar dekhi `30 Dec 01:37` · fxempire_forecasts
 
@@ -160,6 +170,11 @@ $3,600 gives way as gold slides and US Dollar reaches new 2026 high www.tmgm.com
 
 Gold price sinks below $3,600 as US Dollar hits fresh 2026 high FXStreet
   - `29 Dec 23:20` *gnews_xauusd* — Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - www.tmgm.com
+
+**Spot Gold Falls More Than 1%, Set for Worst Annual Performance Since 2013 - TradingView**
+`29 Dec 22:55 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_xauusd
+
+Spot Gold Falls More Than 1%, Set for Worst Annual Performance Since 2013 TradingView
 
 **Gold Price Forecast — XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes - TradingNEWS**
 `29 Dec 22:13 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_xauusd
@@ -485,6 +500,11 @@ Market impact: Bonds go into the release on the back foot, with the US 10-year y
 
 The Federal Reserve's 2027 test: inflation, interest rates and jobs dukagjini.com
 
+**Dollar Index Headed for 8.6% Annual Gain; Euro Hits 1-Year-10-Month Low as Market Awaits FOMC Minutes - BigGo Finance**
+`30 Dec 01:55 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_fed
+
+Dollar Index Headed for 8.6% Annual Gain; Euro Hits 1-Year-10-Month Low as Market Awaits FOMC Minutes BigGo Finance
+
 **Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says**
 `30 Dec 01:47 PKT` · pehli baar dekhi `30 Dec 01:54` · bloomberg_markets
 
@@ -504,6 +524,11 @@ US 10-Year Treasury Yield Highest in Nearly a Month Newsmax
 `30 Dec 01:05 PKT` · pehli baar dekhi `30 Dec 05:22` · gnews_fed
 
 The Fed's Pollyanna economics could lead America into stagflation Washington Times
+
+**Gold slips as Treasury yields stay above 5% and the dollar remains near recent highs. - Pluang**
+`30 Dec 00:58 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_xauusd
+
+Gold slips as Treasury yields stay above 5% and the dollar remains near recent highs. Pluang
 
 **FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex Factory**
 `30 Dec 00:50 PKT` · pehli baar dekhi `30 Dec 05:22` · gnews_fed
@@ -604,6 +629,16 @@ Lower-income households now lead total credit and debit card spending growth des
 
 Weave-8B's creator reports a 51-cent tab for ranking 3,931 Fed speeches Digg
 
+**Bahrain's Monthly Inflation Eases in November as CPI Growth Slows to 0.60%**
+`29 Dec 21:30 PKT` · pehli baar dekhi `30 Dec 11:58` · instaforex
+
+Bahrain's consumer price inflation decelerated in November 2026, with the month-over-month Consumer Price Index (CPI) rising 0.60%, down from 0.90% in October 2026. The latest data, updated on 29 December 2026, indicate a moderation in price pressures compared with the previous month. On a month-over-month basis, the "actual" November reading of 0.60% reflects a slower pace of price increases than in October, when the CPI had climbed 0.90% versus September.
+
+**Bahrain Inflation Holds Steady at 4.0% Year-on-Year in November**
+`29 Dec 21:30 PKT` · pehli baar dekhi `30 Dec 11:58` · instaforex
+
+Bahrain's consumer price inflation remained unchanged in November 2026, holding at 4.00% year-on-year, according to data updated on 29 December 2026. The November reading matches October 2026's annual rate of 4.00%, indicating a period of stability in price growth. The figures are based on a year-over-year comparison, measuring how consumer prices in November 2026 changed relative to November 2025. Similarly, the previous reading reflected the change in October 2026 compared with October 2025.
+
 **Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check**
 `29 Dec 21:17 PKT` · pehli baar dekhi `29 Dec 23:58` · fxempire_forecasts
 
@@ -683,6 +718,11 @@ Fed Rate Hike Odds Hold at 87% Despite White House Blast FinanceFeeds
 `29 Dec 18:43 PKT` · pehli baar dekhi `29 Dec 23:58` · gnews_fed
 
 Why Did the US Dollar Index Strengthen More Than Expected? Key Drivers, Market Impacts & Economic Insights 36Kr
+
+**Fed's Four Most Hawkish Voters Lose FOMC Votes in 2027 as Dot Plot Shows Two More Rate Hikes - TradingView**
+`29 Dec 18:39 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_fed
+
+Fed's Four Most Hawkish Voters Lose FOMC Votes in 2027 as Dot Plot Shows Two More Rate Hikes TradingView
 
 **Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry**
 `29 Dec 18:32 PKT` · pehli baar dekhi `29 Dec 23:58` · investinglive
@@ -1499,7 +1539,8 @@ WTI crude oil triggers a bearish reversal as trendline resistance returns, raisi
 `30 Dec 02:48 PKT` · pehli baar dekhi `30 Dec 05:22` · investing_econ_data
 
 **US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)**
-`30 Dec 02:42 PKT` · pehli baar dekhi `30 Dec 05:22` · financialjuice
+`30 Dec 02:42 PKT` · pehli baar dekhi `30 Dec 05:22` · financialjuice · **2 feeds mein**
+  - `30 Dec 02:42` *financialjuice* — US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)
 
 **Wars Cost Energy Importers $680 Billion in Extra Fuel Costs**
 `30 Dec 02:00 PKT` · pehli baar dekhi `30 Dec 05:22` · oilprice
@@ -1510,6 +1551,16 @@ Energy importers have paid $680 billion more on buying crude oil, natural gas, a
 `30 Dec 01:39 PKT` · pehli baar dekhi `30 Dec 01:46` · oilprice
 
 Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fact that rescue teams have been continuously digging through rubble in the aftermath.
+
+**Crude Oil Prices Decline on Dollar Strength and Ample Supplies - TradingView**
+`30 Dec 01:15 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_eia_crude
+
+Crude Oil Prices Decline on Dollar Strength and Ample Supplies TradingView
+
+**Oil prices dip despite Gulf tanker attacks - Yahoo Finance**
+`30 Dec 00:53 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_geopolitics
+
+Oil prices dip despite Gulf tanker attacks Yahoo Finance
 
 **Oil falls for the fourth day as a confounding year winds down**
 `30 Dec 00:46 PKT` · pehli baar dekhi `30 Dec 01:37` · investinglive
@@ -1590,6 +1641,11 @@ Oil Steady But Hormuz Attacks Stoke Supply Fears Newsmax
 
 Persistent drone strikes in the Strait of Hormuz limited Brent's downside in thin holiday trading as oil markets largely shrugged off Trump's attack on Cuba. Russia's LNG Turns East as Europe Shuts the Door to Moscow - The European Union's ban on Russian liquefied natural gas is taking full effect on 1 January 2027, removing 25-30 bcm of supply annually, while Russian pipeline imports will continue until September 2027.
 
+**WTI Crude Oil Stays Below $80 as Slide Extends Into Fifth Session - Markets.com**
+`29 Dec 21:01 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_eia_crude
+
+WTI Crude Oil Stays Below $80 as Slide Extends Into Fifth Session Markets.com
+
 **UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps**
 `29 Dec 20:30 PKT` · pehli baar dekhi `29 Dec 23:58` · oilprice
 
@@ -1613,6 +1669,11 @@ Oil prices steady, though Hormuz tanker attacks revive supply concerns Kitco
   - `29 Dec 14:44` *gnews_geopolitics* — Oil prices rise as Hormuz tanker attacks revive supply concerns - Dawn
   - `29 Dec 14:21` *gnews_geopolitics* — Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters
   - ... aur 5 jagah yahi khabar
+
+**Strategic Petroleum Reserve Falls to 255.7 Million Barrels, Its Lowest Since 1982 - Energy News Beat**
+`29 Dec 19:46 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_eia_crude
+
+Strategic Petroleum Reserve Falls to 255.7 Million Barrels, Its Lowest Since 1982 Energy News Beat
 
 **Natural Gas Price Outlook: Gas Plummets as Weather Doesn't Cooperate**
 `29 Dec 19:44 PKT` · pehli baar dekhi `29 Dec 23:58` · fxempire_forecasts
@@ -2167,7 +2228,8 @@ Speculative positioning in U.S. natural gas futures turned modestly less bearish
 Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.
 
 **Russia's Putin sends letter to North Korean leader Kim Jong Un - KCNA**
-`30 Dec 02:08 PKT` · pehli baar dekhi `30 Dec 05:22` · financialjuice
+`30 Dec 02:08 PKT` · pehli baar dekhi `30 Dec 05:22` · financialjuice · **2 feeds mein**
+  - `30 Dec 02:08` *financialjuice* — Russia's Putin sends letter to North Korean leader Kim Jong Un - KCNA
 
 **Yemen's Houthis: Attacked Aramco pumping station east of Yanbu**
 `30 Dec 01:42 PKT` · pehli baar dekhi `30 Dec 01:46` · financialjuice · **2 feeds mein**
@@ -2429,25 +2491,31 @@ Plus, Iran rebuffed Washington's latest effort to end the war, and municipal bon
 
 Mexican Peso weakens as US strikes on Cuba turns market mood sour FXStreet
 
-### BINA TAG (7)
+### BINA TAG (13)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
 - `30 Dec 02:51` **gnews_fed** — Five Numbers That Could Define 2027 For Credit Unions - CU Today
 - `30 Dec 02:43` **financialjuice** — US API Gasoline Stock Change Actual -2.1M (Forecast -, Previous 4.06M)
+- `30 Dec 02:43` **financialjuice** — US API Gasoline Stock Change Actual -2.1M (Forecast -, Previous 4.06M)
 - `30 Dec 02:43` **financialjuice** — US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)
+- `30 Dec 02:43` **financialjuice** — US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)
+- `30 Dec 02:42` **financialjuice** — US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)
 - `30 Dec 02:42` **financialjuice** — US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)
 - `30 Dec 02:34` **gnews_fed** — FedNow Cross-Border Payments Go Live January 4 for US Banks - Cryptonews.net
 - `30 Dec 02:29` **gnews_fed** — GRIFFIN: Lisa Cook is a daughter of Milledgeville and a test of American justice - The Union-Recorder
+- `30 Dec 02:00` **ft_us_economy** — From The Economics Show: The right way to tax the rich
 - `30 Dec 01:46` **investing_news** — AI chip equipment leaders: fundamentals and valuations across regions
+- `30 Dec 00:51` **gnews_xauusd** — NY金先物2月限終値 3564.2ドル -38.9 - TradingView
+- `29 Dec 18:33` **gnews_xauusd** — Saad4472(@Saads-gold09)'s insights - Binance
 
 ---
 
-## Shor — 471 khabrein hatai gayin
+## Shor — 481 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-financialjuice (74), aljazeera (62), gnews_geopolitics (41), investing_news (40), gnews_fed (37), instaforex (29), kitco_general (22), gnews_fxstreet (21), gnews_centralbanks (17), bloomberg_markets (15), gnews_xauusd (15), wsj_world (14), cointelegraph (14), oilprice (10), mw_topstories (9), axios (7), investing_commodities (7), wsj_markets (6), gnews_eia_crude (6), investinglive (4), investing_econ_data (4), bbc_business (3), fxempire_forecasts (3), goldsilver (3), mining_com (2), bloomberg_economics (2), ft_commodities (1), wsj_economy (1), cme_daily_commentary (1), ft_us_economy (1)
+financialjuice (74), aljazeera (62), gnews_geopolitics (45), gnews_fed (42), investing_news (40), instaforex (29), kitco_general (22), gnews_fxstreet (21), gnews_centralbanks (17), gnews_xauusd (16), bloomberg_markets (15), wsj_world (14), cointelegraph (14), oilprice (10), mw_topstories (9), axios (7), investing_commodities (7), wsj_markets (6), gnews_eia_crude (6), investinglive (4), investing_econ_data (4), bbc_business (3), fxempire_forecasts (3), goldsilver (3), mining_com (2), bloomberg_economics (2), ft_commodities (1), wsj_economy (1), cme_daily_commentary (1), ft_us_economy (1)
 
 ---
 
@@ -2457,64 +2525,64 @@ financialjuice (74), aljazeera (62), gnews_geopolitics (41), investing_news (40)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 8 | 17 | 0 | 0.0 |
-| actionforex | OK | 20 | 20 | 1 | 19 | 0 | 0.0 |
-| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.1 |
-| instaforex | OK | 25 | 25 | 6 | 19 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.4 |
-| financialjuice | OK | 100 | 100 | 100 | 0 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 20 | 4 | 16 | 0 | 0.0 |
-| bloomberg_economics | OK | 6 | 6 | 0 | 6 | 0 | 0.3 |
-| fxempire_forecasts | OK | 20 | 20 | 4 | 16 | 0 | 0.1 |
-| axios | OK | 100 | 10 | 1 | 9 | 90 | 0.1 |
-| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.9 |
-| ft_commodities | OK | 25 | 3 | 0 | 3 | 22 | 0.8 |
-| usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.4 |
-| goldsilver | OK | 10 | 6 | 0 | 6 | 4 | 0.2 |
-| treasury_auctions | OK | 20 | 2 | 0 | 2 | 18 | 0.3 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 6.3 |
-| ft_us_economy | OK | 25 | 3 | 0 | 3 | 22 | 0.3 |
-| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 0.8 |
-| investing_forex | OK | 10 | 5 | 0 | 5 | 5 | 0.1 |
-| investing_econ_data | OK | 10 | 7 | 2 | 5 | 3 | 0.0 |
-| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 0.1 |
-| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.3 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_rates_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.2 |
-| cme_daily_commentary | OK | 10 | 8 | 2 | 6 | 2 | 0.1 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.2 |
-| kitco_general | OK | 69 | 44 | 16 | 28 | 25 | 0.1 |
-| gnews_fxstreet | OK | 94 | 94 | 5 | 89 | 0 | 0.0 |
-| gnews_xauusd | OK | 45 | 45 | 6 | 39 | 0 | 0.1 |
-| gnews_eia_crude | OK | 20 | 13 | 3 | 10 | 7 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 17 | 83 | 0 | 0.0 |
-| gnews_geopolitics | OK | 62 | 62 | 11 | 51 | 0 | 0.1 |
-| gnews_centralbanks | OK | 52 | 52 | 5 | 47 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.2 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.3 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 5.7 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.6 |
-| boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 1.0 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 19.8 |
-| mining_com | OK | 36 | 3 | 0 | 3 | 33 | 0.4 |
-| oilprice | OK | 15 | 15 | 5 | 10 | 0 | 0.0 |
-| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 6.7 |
-| bbc_business | OK | 50 | 3 | 0 | 3 | 47 | 0.3 |
-| aljazeera | OK | 25 | 25 | 14 | 11 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.6 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.6 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 6.5 |
-| wsj_world | OK | 74 | 20 | 7 | 13 | 54 | 0.1 |
-| wsj_markets | OK | 61 | 18 | 1 | 17 | 43 | 0.1 |
-| investing_news | OK | 10 | 10 | 10 | 0 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.9 |
-| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 21 | 5 | 16 | 9 | 0.1 |
+| investinglive | OK | 25 | 25 | 12 | 13 | 0 | 0.1 |
+| actionforex | OK | 20 | 20 | 7 | 13 | 0 | 0.0 |
+| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.4 |
+| instaforex | OK | 25 | 25 | 4 | 21 | 0 | -0.2 |
+| wsj_economy | OK | 36 | 1 | 0 | 1 | 35 | 0.7 |
+| financialjuice | OK | 100 | 100 | 59 | 41 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 20 | 11 | 9 | 0 | 0.0 |
+| bloomberg_economics | OK | 6 | 6 | 0 | 6 | 0 | 0.6 |
+| fxempire_forecasts | OK | 20 | 20 | 5 | 15 | 0 | 0.0 |
+| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.2 |
+| ft_gold | OK | 25 | 1 | 1 | 0 | 24 | 0.1 |
+| ft_commodities | OK | 25 | 5 | 1 | 4 | 20 | 0.1 |
+| usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
+| goldsilver | OK | 10 | 6 | 0 | 6 | 4 | 0.5 |
+| treasury_auctions | OK | 19 | 2 | 0 | 2 | 17 | 0.5 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 6.6 |
+| ft_us_economy | OK | 25 | 7 | 4 | 3 | 18 | 0.1 |
+| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 1.1 |
+| investing_forex | OK | 10 | 6 | 1 | 5 | 4 | 0.1 |
+| investing_econ_data | OK | 10 | 10 | 3 | 7 | 0 | 0.0 |
+| investinglive_cb | OK | 25 | 6 | 0 | 6 | 19 | 0.2 |
+| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.6 |
+| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.4 |
+| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.4 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.5 |
+| kitco_general | OK | 73 | 49 | 5 | 44 | 24 | 0.2 |
+| gnews_fxstreet | OK | 100 | 100 | 33 | 67 | 0 | 0.0 |
+| gnews_xauusd | OK | 48 | 48 | 16 | 32 | 0 | 0.0 |
+| gnews_eia_crude | OK | 23 | 18 | 5 | 13 | 5 | 0.1 |
+| gnews_fed | OK | 100 | 100 | 36 | 64 | 0 | 0.0 |
+| gnews_geopolitics | OK | 65 | 65 | 14 | 51 | 0 | 0.1 |
+| gnews_centralbanks | OK | 50 | 50 | 8 | 42 | 0 | 0.0 |
+| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.5 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 11.6 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 6.0 |
+| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 0.9 |
+| boj_whatsnew | OK | 49 | 2 | 1 | 1 | 47 | 0.2 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 20.1 |
+| mining_com | OK | 36 | 3 | 0 | 3 | 33 | 0.6 |
+| oilprice | OK | 15 | 15 | 1 | 14 | 0 | 0.0 |
+| investing_commodities | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 49 | 6 | 3 | 3 | 43 | 0.0 |
+| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.9 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 20.9 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 6.7 |
+| wsj_world | OK | 75 | 23 | 3 | 20 | 52 | 0.2 |
+| wsj_markets | OK | 61 | 24 | 7 | 17 | 37 | 0.0 |
+| investing_news | OK | 10 | 10 | 7 | 3 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 2.1 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.2 |
+| cointelegraph | OK | 30 | 23 | 2 | 21 | 7 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - marketpulse — STALE, cadence 2d, magar 6d purana
-- cme_risk_management — STALE, cadence 10d, magar 110d purana
-- ing_think — STALE, cadence 1d, magar 7d purana
+- cme_risk_management — STALE, cadence 10d, magar 111d purana
+- ing_think — FAIL, ConnectTimeout
