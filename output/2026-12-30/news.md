@@ -1,13 +1,43 @@
 # News Pack — Trading Day 30 Dec 2026
 
 - Trading day: **30 Dec 03:00 -> 31 Dec 02:59 PKT**
-- Aakhri update: **30 Dec 19:58 PKT**
-- Kul khabrein: **676**
-- Feeds: 52/56 OK
+- Aakhri update: **31 Dec 02:14 PKT**
+- Kul khabrein: **999**
+- Feeds: 53/56 OK
 
 ---
 
 ## Sarkari / Exchange
+
+**E-mini Nasdaq-100 futures fell for third straight session.**
+`31 Dec 01:39 PKT` · pehli baar dekhi `31 Dec 02:14` · cme_daily_commentary
+
+The Nasdaq-100 declined for a third straight session, with each loss larger than the last: down 0.31% on Monday, down 0.58% on Tuesday and down 1.12% late in Wednesday's session, trading near the day's lows. Minutes from the Federal Reserve's December meeting, released Wednesday afternoon, showed most participants saw progress toward the 2% inflation target as stalled, and a couple of officials saw merit in a 50 basis point hike in December.
+
+**Gold futures slip below $3,560 after 2-day drop of 2.6%.**
+`31 Dec 00:46 PKT` · pehli baar dekhi `31 Dec 02:14` · cme_metals_video
+
+Feb Gold futures slipped below the $3,560 level after a two-day decline of about 2.6%, pressured by U.S.-Cuba tensions, U.S.-China trade concerns, a stronger dollar and rising Treasury yields. Gold is down roughly 18% this year, its weakest annual performance since 2013, as surging energy prices and hawkish Fed policy weighed on the metal. The CME FedWatch Tool shows about an 85% probability of a 25 bps rate hike at the Jan.
+
+**Japanese Yen futures post first gain in 6 sessions.**
+`31 Dec 00:46 PKT` · pehli baar dekhi `31 Dec 02:14` · cme_fx_video
+
+Japanese Yen futures posted their first up session in the last six, rising as much as 0.44% before paring the gain to 0.22% near the close of the New York cash FX session. Japan's Ministry of Finance reported it spent nothing on currency intervention between Nov. 27 and Dec. 28, after a record 27.13 trillion yen this year, while Monday's Bank of Japan summary of opinions showed official concern about yen weakness and its effect on inflation.
+
+**WTI Crude Oil futures drop below $77 on inventory build.**
+`31 Dec 00:46 PKT` · pehli baar dekhi `31 Dec 02:14` · cme_energy_video
+
+WTI Crude Oil futures fell about 2.5% below $77 in the Feb contract as U.S. crude inventories rose 4.96 million barrels for the week ending Dec. 25, well above the 500,000-barrel forecast and the largest build since early August. Prices declined despite renewed tensions in the Persian Gulf and Red Sea region, as regional supply continued to flow.
+
+**Minutes of the Federal Open Market Committee, December 8-9, 2026**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · fed_monetary
+
+Minutes of the Federal Open Market Committee, December 8-9, 2026
+
+**Stocks slip as FOMC minutes and holiday hours loom.**
+`30 Dec 21:19 PKT` · pehli baar dekhi `31 Dec 02:14` · cme_metals_video
+
+U.S. stock index futures trade mostly lower, with only Nasdaq futures in positive territory while Russell futures lead the declines. The 10-Year yield rises for a third straight session, copper climbs 1.73% and crude oil extends its slide, down 2.5%, while bitcoin gains about 1.6%. The CME FedWatch Tool shows an 85% probability of a January rate hike and a 62% probability of an additional hike in March as traders await minutes from the December FOMC meeting, due at 2 p.m. ET.
 
 **Payment and Settlement Statistics (Nov.)**
 `30 Dec 07:00 PKT` · pehli baar dekhi `30 Dec 11:58` · boj_whatsnew
@@ -17,6 +47,16 @@
 ## Khabrein
 
 ### MARKET WRAP
+
+**Thursday FX Options Expiries**
+`31 Dec 01:22 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+EUR/USD: 1.0900 (EU579.8m), 1.1330 (EU494.3m), 1.0750 (EU400m) USD/JPY: 160.00 ($554.5m) AUD/USD: 0.7300 (AUD384.9m), 0.7500 (AUD346.7m)
+
+**Oil shocks, AI jitters and a crypto crash — 2026 in charts**
+`30 Dec 20:27 PKT` · pehli baar dekhi `31 Dec 02:14` · ft_gold
+
+War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom
 
 **What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF**
 `30 Dec 19:40 PKT` · pehli baar dekhi `30 Dec 19:58` · fxempire_forecasts
@@ -73,6 +113,76 @@ Market impact: A weaker euro helps European exporters when overseas sales are co
 
 ### GOLD
 
+**Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet**
+`31 Dec 01:28 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Gold price tests $3,500 as Fed minutes fuel more rate hike bets FXStreet
+
+**Gold vs. the S&P 500 in 2027: What the Forecasts Imply**
+`31 Dec 01:23 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+UBS gives gold and U.S. stocks the same December 2027 deadline. Compare the implied gains and see what each could mean for a hypothetical $10,000 investment. The post Gold vs. the S&#038;P 500 in 2027: What the Forecasts Imply appeared first on GoldSilver.
+
+**Fed Minutes Reveal a Bigger-Hike Risk for Gold and Silver**
+`31 Dec 00:51 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+December's Fed minutes reveal a debate over bigger rate increases and give bullion owners new signals to watch before the January meeting. The post Fed Minutes Reveal a Bigger-Hike Risk for Gold and Silver appeared first on GoldSilver.
+
+**Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco**
+`31 Dec 00:22 PKT` · pehli baar dekhi `31 Dec 02:14` · kitco_general
+
+Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank Kitco
+
+**Silver Price Forecast: $40 support faces test as MACD stays bearish - FXStreet**
+`30 Dec 23:25 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Silver Price Forecast: $40 support faces test as MACD stays bearish FXStreet
+
+**Gold Coin and Bar Demand Could Rise 10% in 2027**
+`30 Dec 22:56 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+A year-end forecast points to more global bullion buying in 2027. U.S. buyers and sellers can compare product availability, delivered prices and net offers. The post Gold Coin and Bar Demand Could Rise 10% in 2027 appeared first on GoldSilver.
+
+**Gold Price faces 17% annual loss as Fed minutes come into focus - www.tmgm.com**
+`30 Dec 22:41 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_xauusd · **tareekh khud check karein**
+
+Gold Price faces 17% annual loss as Fed minutes come into focus www.tmgm.com
+
+**17% annual loss looms for gold as attention turns to Fed minutes - www.tmgm.com**
+`30 Dec 22:36 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_xauusd · **tareekh khud check karein**
+
+17% annual loss looms for gold as attention turns to Fed minutes www.tmgm.com
+
+**Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation's Morrison - Kitco**
+`30 Dec 21:49 PKT` · pehli baar dekhi `31 Dec 02:14` · kitco_general
+
+Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation's Morrison Kitco
+
+**What Silver Price Would Make Waiting to Sell Worth It?**
+`30 Dec 21:22 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+A 100-ounce silver bar example shows how a future spot price, dealer bid and shipping costs determine whether waiting improves your payout. The post What Silver Price Would Make Waiting to Sell Worth It? appeared first on GoldSilver.
+
+**Australian Gold Kangaroo Coin (Nugget): Value, Premiums, and Buying Guide (2026)**
+`30 Dec 21:11 PKT` · pehli baar dekhi `31 Dec 02:14` · usagold
+
+Australian Gold Kangaroo coin guide:.9999 fine specs, Nugget history, premiums, and how it compares to the Gold Eagle. Call USAGOLD at 1-800-869-5115. <p>The post Australian Gold Kangaroo Coin (Nugget): Value, Premiums, and Buying Guide (2026) first appeared on USAGOLD.</p>
+
+**How Much Would Gold Need to Rise to Beat a One-Year Treasury Bill?**
+`30 Dec 21:05 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+A Treasury auction and three gold-price scenarios show how purchase premiums, holding costs and resale bids change the return comparison. The post How Much Would Gold Need to Rise to Beat a One-Year Treasury Bill? appeared first on GoldSilver.
+
+**Gold could reclaim $4,500 in 2027 even as silver's recovery potential builds – Saxo Bank - Kitco**
+`30 Dec 21:00 PKT` · pehli baar dekhi `31 Dec 02:14` · kitco_general
+
+Gold could reclaim $4,500 in 2027 even as silver's recovery potential builds – Saxo Bank Kitco
+
+**Silver Is Near $41. What Would It Take to Average $54 in Late 2027?**
+`30 Dec 20:24 PKT` · pehli baar dekhi `31 Dec 02:14` · goldsilver
+
+Silver traded near $41 on December 30. Here's what would have to change for it to average $54 in the fourth quarter of 2027. The post Silver Is Near $41. What Would It Take to Average $54 in Late 2027? appeared first on GoldSilver.
+
 **Gold Steadies at $3,558 After One-Month Low as Markets Await Fed Minutes; Silver Up 0.7%**
 `30 Dec 19:38 PKT` · pehli baar dekhi `30 Dec 19:58` · usagold
 
@@ -125,6 +235,11 @@ BMI analysts forecast that gold will start a downward trajectory next year as th
 Elliott Wave outlook: Platinum correction nearing its final stage FXStreet
   - `30 Dec 13:48` *actionforex* — Elliott Wave Outlook: Platinum Correction Nearing Its Final Stage
 
+**Gold Is Down 16% As Governments Borrow $5.2 Trillion — Is the Debasement Trade Hiding in Plain Sight? - TradingView**
+`30 Dec 17:48 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_xauusd
+
+Gold Is Down 16% As Governments Borrow $5.2 Trillion — Is the Debasement Trade Hiding in Plain Sight? TradingView
+
 **Gold slips to fresh monthly low ahead of Fed meeting minutes - FXStreet**
 `30 Dec 17:36 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet · **2 feeds mein**
 
@@ -151,6 +266,11 @@ XAU/USD Forecast – 30/12: Gold Risks Breaking Support DailyForex.com
 `30 Dec 16:31 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
 
 Silver Price Forecast: XAG/USD turns upside down ahead of FOMC minutes FXStreet
+
+**Gold struggles near monthly lows ahead of Fed meeting minutes - www.tmgm.com**
+`30 Dec 15:53 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_xauusd · **tareekh khud check karein**
+
+Gold struggles near monthly lows ahead of Fed meeting minutes www.tmgm.com
 
 **Silver price today: rises on December 30 - FXStreet**
 `30 Dec 14:31 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
@@ -235,9 +355,10 @@ Gold and silver face renewed selling pressure as expectations of further Fed rat
 Gold recovers from monthly low; Fed bets and USD strength pose headwinds www.tmgm.com
 
 **Gold rebounds from monthly low; faces headwinds from Fed bets and bullish USD - www.tmgm.com**
-`30 Dec 08:59 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_xauusd · **tareekh khud check karein**
+`30 Dec 08:59 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_xauusd · **tareekh khud check karein** · **2 feeds mein**
 
 Gold rebounds from monthly low; faces headwinds from Fed bets and bullish USD www.tmgm.com
+  - `30 Dec 08:59` *gnews_xauusd* — Gold rebounds from monthly low; faces headwinds from Fed bets and bullish USD - www.tmgm.com
 
 **Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes - jiji press**
 `30 Dec 08:16 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_fed
@@ -291,10 +412,16 @@ Gold was steady. The yellow metal appears to be unable to attract significant sa
 
 Gold, EURUSD & Nasdaq: What Would Confirm a 2027 Reversal? Daily Price Action
 
+**Gold slides below $3,550 ahead of Fed Minutes: Weakest year since 2013 in sight? - www.tmgm.com**
+`30 Dec 04:03 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_xauusd · **tareekh khud check karein**
+
+Gold slides below $3,550 ahead of Fed Minutes: Weakest year since 2013 in sight? www.tmgm.com
+
 **Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes - FXStreet**
-`30 Dec 03:58 PKT` · pehli baar dekhi `30 Dec 05:22` · gnews_fxstreet · **2 feeds mein**
+`30 Dec 03:58 PKT` · pehli baar dekhi `30 Dec 05:22` · gnews_fxstreet · **3 feeds mein**
 
 Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes FXStreet
+  - `30 Dec 07:41` *gnews_xauusd* — Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes - Mitrade
   - `30 Dec 04:05` *gnews_xauusd* — Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes - www.tmgm.com
 
 **Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco**
@@ -324,6 +451,270 @@ Gold faces renewed downside risk after a rising wedge breakdown, with $3,568 sup
 Gold faces a year of two halves in 2027, with $3,300 as the floor to watch – BCA Research Kitco
 
 ### USD
+
+**Fed officials worry cyberattacks could hurt the U.S. economy - The Washington Post**
+`31 Dec 02:11 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed officials worry cyberattacks could hurt the U.S. economy The Washington Post
+
+**Wall Street ends lower after FOMC minutes land - TradingView**
+`31 Dec 02:05 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Wall Street ends lower after FOMC minutes land TradingView
+
+**'Almost all' US Fed officials see more interest rate increases needed, minutes show - www.thenationalnews.com**
+`31 Dec 01:58 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+'Almost all' US Fed officials see more interest rate increases needed, minutes show www.thenationalnews.com
+
+**Federal Reserve minutes offer insight into inflation concerns - Fox Business**
+`31 Dec 01:56 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Federal Reserve minutes offer insight into inflation concerns Fox Business
+
+**Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes**
+`31 Dec 01:54 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive · **2 feeds mein**
+
+The minutes of the Federal Reserve's December 8-9 meeting, released on Wednesday, landed on the hawkish side. All participants backed the 25 basis point rate hike, and almost all saw further increases as likely to be appropriate. A couple were open to moves larger than 25 basis points if inflation does not show convincing progress towards 2%. Most judged that such progress had stalled.
+  - `31 Dec 01:54` *gnews_fed* — Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes - investingLive
+
+**Minutes from the Federal Reserve meeting indicate that upside risks to inflation remain elevated, with nearly all officials supporting further interest rate hikes. - 富途牛牛**
+`31 Dec 01:45 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Minutes from the Federal Reserve meeting indicate that upside risks to inflation remain elevated, with nearly all officials supporting further interest rate hikes. 富途牛牛
+
+**Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases - U.S. News & World Report**
+`31 Dec 01:45 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases U.S. News & World Report
+  - `31 Dec 01:20` *gnews_fed* — Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's
+
+**Fed Minutes Show All Officials Supported December Rate Hike**
+`31 Dec 01:42 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. "Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks," minutes of the Federal Open Market Committee's Dec. 8-9 meeting released Wednesday revealed.
+
+**Fed minutes point to greater reliance on repo operations for money market pressure - Reuters**
+`31 Dec 01:37 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed minutes point to greater reliance on repo operations for money market pressure Reuters
+  - `31 Dec 01:42` *investing_news* — Fed minutes point to greater reliance on repo operations for money market pressure
+
+**Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves - CEO Economy**
+`31 Dec 01:23 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves CEO Economy
+  - `31 Dec 00:12` *gnews_fed* — Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC
+
+**Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - The Lufkin Daily News**
+`31 Dec 01:11 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern The Lufkin Daily News
+  - `30 Dec 16:02` *gnews_fed* — Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Belleville News-Democrat
+
+**Fed minutes signal further interest rate increases in 2027 amid persistent inflation - Economies.com**
+`31 Dec 01:07 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed minutes signal further interest rate increases in 2027 amid persistent inflation Economies.com
+
+**FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December - Kitco**
+`31 Dec 01:00 PKT` · pehli baar dekhi `31 Dec 02:14` · kitco_general · **2 feeds mein**
+
+FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December Kitco
+  - `31 Dec 00:50` *gnews_fed* — Fed minutes signal more rate hikes ahead in 2027 - Proactive financial news
+
+**Fed signals more US interest rate rises to keep inflation in check - The Times**
+`31 Dec 01:00 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed signals more US interest rate rises to keep inflation in check The Times
+  - `30 Dec 18:58` *gnews_fed* — US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca
+
+**Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says**
+`31 Dec 00:58 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)
+
+**Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance**
+`31 Dec 00:56 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 Yahoo Finance
+
+**The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say**
+`31 Dec 00:54 PKT` · pehli baar dekhi `31 Dec 02:14` · wsj_economy
+
+Minutes of the central bank's December meeting signal officials' concerns that two 2026 rate hikes haven't done enough to tame rising prices.
+
+**Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ**
+`31 Dec 00:54 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Fed Officials Worried This Month That Inflation Progress Has Stalled WSJ
+  - `31 Dec 00:49` *gnews_fed* — Fed Officials Said Progress on Taming Inflation Had 'Stalled' - The New York Times
+
+**Fed worries businesses are getting comfortable raising prices - Axios**
+`31 Dec 00:51 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed worries businesses are getting comfortable raising prices Axios
+
+**Fed officials backed more aggressive rate hikes in 2027 after inflation fight 'stalled' - MarketWatch**
+`31 Dec 00:42 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **3 feeds mein**
+
+Fed officials backed more aggressive rate hikes in 2027 after inflation fight 'stalled' MarketWatch
+  - `30 Dec 11:05` *gnews_centralbanks* — Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook - Equiti Global
+  - `31 Dec 00:42` *mw_topstories* — Fed officials backed more aggressive rate hikes in 2027 after inflation fight 'stalled'
+
+**The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here's how stocks have typically performed.**
+`31 Dec 00:41 PKT` · pehli baar dekhi `31 Dec 02:14` · mw_topstories
+
+10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.
+
+**FOMC minutes show Fed going full hawk; Nasdaq sinks to session low - CoinDesk**
+`31 Dec 00:37 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+FOMC minutes show Fed going full hawk; Nasdaq sinks to session low CoinDesk
+
+**Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times**
+`31 Dec 00:36 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show International Business Times
+
+**All Fed Officials Supported December Rate Hike, FOMC Minutes Show**
+`31 Dec 00:30 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets · **2 feeds mein**
+
+All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Market Committee's Dec. 8-9 meeting. Matthew Boesler has more. (Source: Bloomberg)
+  - `31 Dec 00:32` *gnews_fed* — All Fed Officials Supported December Rate Hike, FOMC Minutes Show - Bloomberg
+
+**The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation - Oninvest**
+`31 Dec 00:28 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation Oninvest
+
+**Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.**
+`31 Dec 00:28 PKT` · pehli baar dekhi `31 Dec 02:14` · mw_topstories
+
+Handling high housing costs and annoying co-workers were prominent themes in this year's questions
+
+**FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside - Seeking Alpha**
+`31 Dec 00:26 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside Seeking Alpha
+
+**BREAKING: FED Releases Minutes from December Meeting! - Cryptonews.net**
+`31 Dec 00:23 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+BREAKING: FED Releases Minutes from December Meeting! Cryptonews.net
+
+**Breaking: FOMC minutes show progress on lowering inflation stalled - FXStreet**
+`31 Dec 00:15 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Breaking: FOMC minutes show progress on lowering inflation stalled FXStreet
+
+**Fed Minutes Reveal "Almost All" Participants Favor Further Rate Hikes - Nasdaq**
+`31 Dec 00:13 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed Minutes Reveal "Almost All" Participants Favor Further Rate Hikes Nasdaq
+
+**Fed minutes: Almost all participants see further rate hikes as appropriate**
+`31 Dec 00:05 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive · **2 feeds mein**
+
+The minutes from the Federal Reserve's December 8–9 FOMC meeting have been released: Almost all participants judged further rate hikes would likely be appropriate under their baseline outlooks. All participants supported a 25-basis-point rate hike. Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation.
+  - `31 Dec 00:05` *gnews_fed* — Fed minutes: Almost all participants see further rate hikes as appropriate - investingLive
+
+**Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes**
+`31 Dec 00:05 PKT` · pehli baar dekhi `31 Dec 02:14` · fxempire_forecasts
+
+The Dow fell more than 400 points as tech stocks extended losses, while traders awaited Fed minutes for clues on the pace of 2027 rate hikes.
+
+**Will the Fed Raise Rates in January? What the December Minutes Say - StockTitan**
+`31 Dec 00:04 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Will the Fed Raise Rates in January? What the December Minutes Say StockTitan
+
+**Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger**
+`31 Dec 00:02 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand**
+`31 Dec 00:02 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice · **2 feeds mein**
+  - `31 Dec 00:20` *gnews_fed* — FOMC MINUTES: Almost all participants at the December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks - Newsquawk
+
+**Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.**
+`30 Dec 23:55 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+Traders will be looking for more clues on the pace of Fed rate hikes in 2027. The minutes from the December 8–9 FOMC meeting will be released at the top of the hour (2 PM ET). Recall, the Fed raised rates by 25 basis points at that meeting, bringing the target range to 4.00% to 4.25%. There were no dissenters, with the vote coming in at 12-0. Looking ahead to 2027, the question is not so much whether the Fed will raise rates again, but how far and how fast they are prepared to go.
+
+**Democrats to Take Control of Congress in January; Washington Think Tank Says Risk of Trump Pressuring Fed Independence Has Fallen Sharply - BigGo Finance**
+`30 Dec 23:55 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Democrats to Take Control of Congress in January; Washington Think Tank Says Risk of Trump Pressuring Fed Independence Has Fallen Sharply BigGo Finance
+
+**Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times**
+`30 Dec 23:01 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U The Economic Times
+
+**Fed Dot Plot, Futures and Polymarket Split on 2027 Rate Hikes: Two More, Maybe Three - BigGo Finance**
+`30 Dec 22:55 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed Dot Plot, Futures and Polymarket Split on 2027 Rate Hikes: Two More, Maybe Three BigGo Finance
+
+**US Dollar: What a March Fed hike would mean for the Greenback's breakout - FXStreet**
+`30 Dec 22:53 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+US Dollar: What a March Fed hike would mean for the Greenback's breakout FXStreet
+
+**FOMC minutes may offer fresh insights into 2027 monetary policy outlook - Forex Factory**
+`30 Dec 22:23 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+FOMC minutes may offer fresh insights into 2027 monetary policy outlook Forex Factory
+
+**First Mid Bancshares Wins Federal Reserve Approval for Evergreen Merger - TradingView**
+`30 Dec 22:00 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+First Mid Bancshares Wins Federal Reserve Approval for Evergreen Merger TradingView
+
+**South African Rand Breaches 18 Per Dollar, Weakest in 16 Months**
+`30 Dec 21:51 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets · **2 feeds mein**
+
+South Africa's rand weakened above 18 per dollar for the first time in more than a year, as the US currency advanced amid bets on further interest-rate hikes by the Federal Reserve.
+  - `30 Dec 22:18` *gnews_fed* — South African Rand Breaches 18 Per Dollar, Weakest in 16 Months - Bloomberg
+
+**Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes**
+`30 Dec 21:44 PKT` · pehli baar dekhi `31 Dec 02:14` · fxempire_forecasts
+
+Gold struggled as the dollar held near a 22-month high and the 10-year Treasury yield stayed above 5% ahead of the Fed minutes.
+
+**US stocks slide for third straight day ahead of the release of Fed minutes - The Korea Times**
+`30 Dec 21:28 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+US stocks slide for third straight day ahead of the release of Fed minutes The Korea Times
+
+**US stocks and Treasurys mixed ahead of the release of Fed minutes - crossroadstoday.com**
+`30 Dec 20:22 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+US stocks and Treasurys mixed ahead of the release of Fed minutes crossroadstoday.com
 
 **Greek Producer Price Inflation Eases to 20.7% YoY in November**
 `30 Dec 20:00 PKT` · pehli baar dekhi `30 Dec 19:58` · instaforex
@@ -365,6 +756,11 @@ Latvia's retail sector showed stronger momentum in November 2026, with year-on-y
 
 Latvia's retail sales turned positive in November 2026, offering a tentative signal of improving consumer activity after a weak autumn. Month-over-month retail volumes rose by 0.40% in November, reversing a 0.30% decline recorded in October 2026, according to data updated on 30 December 2026. The latest figure shows that, on a month-over-month basis, Latvian retailers managed to regain lost ground as spending picked up compared with October.
 
+**Trump's Fight With The Federal Reserve Is About To Get More Complicated - www.thewealthadvisor.com**
+`30 Dec 19:49 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Trump's Fight With The Federal Reserve Is About To Get More Complicated www.thewealthadvisor.com
+
 **S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes**
 `30 Dec 19:46 PKT` · pehli baar dekhi `30 Dec 19:58` · fxempire_forecasts
 
@@ -377,9 +773,12 @@ Nasdaq-100 futures led gains as the S&P 500 edged higher, with traders awaiting 
 `30 Dec 19:45 PKT` · pehli baar dekhi `30 Dec 19:58` · financialjuice
 
 **S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Wichita Eagle**
-`30 Dec 19:42 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
+`30 Dec 19:42 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed · **4 feeds mein**
 
 S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes Wichita Eagle
+  - `30 Dec 19:42` *gnews_fed* — S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Tri-City Herald
+  - `30 Dec 19:42` *gnews_fed* — S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Lexington Herald Leader
+  - `30 Dec 19:35` *gnews_fed* — S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Idaho Statesman
 
 **Event contracts for macro watchers: How Kalshi markets price Fed decisions and inflation - FXStreet**
 `30 Dec 19:40 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
@@ -396,6 +795,11 @@ Federal Reserve data reveals the 401(k) risk savers ignore TheStreet
 
 Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target Yahoo Finance
 
+**Morgan Stanley Raises 2027 Fed Rate Forecast, Expects Three Quarter-Point Increases by April - Yahoo Finance UK**
+`30 Dec 19:23 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Morgan Stanley Raises 2027 Fed Rate Forecast, Expects Three Quarter-Point Increases by April Yahoo Finance UK
+
 **Treasury yields rise for second day as investors brace for Fed minutes**
 `30 Dec 19:20 PKT` · pehli baar dekhi `30 Dec 19:58` · investing_forex
 
@@ -409,6 +813,11 @@ Nigeria's central bank expects yields on government bonds to fall and the naira 
 
 Intercontinental Exchange Inc. is starting up a new futures market tied to the world's most important economic data releases, joining the race to attract institutional investors who want to bet directly on US inflation and jobs reports.
 
+**Fed minutes due as officials weigh two or three more rate hikes through 2027 - CEO Economy**
+`30 Dec 19:13 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed minutes due as officials weigh two or three more rate hikes through 2027 CEO Economy
+
 **10-year Treasury yield hits rare year-end milestone - TheStreet**
 `30 Dec 19:00 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
 
@@ -416,11 +825,6 @@ Intercontinental Exchange Inc. is starting up a new futures market tied to the w
 
 **Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28**
 `30 Dec 18:59 PKT` · pehli baar dekhi `30 Dec 19:58` · financialjuice
-
-**US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca**
-`30 Dec 18:58 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
-
-US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer kalkine.ca
 
 **Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times**
 `30 Dec 18:36 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
@@ -480,10 +884,17 @@ Treasury Yields Rise Before Federal Reserve Minutes Oz Arab Media
 The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming. MarketWatch
   - `30 Dec 16:47` *mw_topstories* — The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.
 
-**Sterling slips as dollar firms ahead of Fed minutes - Devdiscourse**
-`30 Dec 16:26 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
+**Federal Reserve minutes to detail debate over inflation, longer-term economic changes - The Business Times**
+`30 Dec 16:46 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
 
-Sterling slips as dollar firms ahead of Fed minutes Devdiscourse
+Federal Reserve minutes to detail debate over inflation, longer-term economic changes The Business Times
+  - `30 Dec 16:03` *gnews_fed* — Fed minutes to detail debate over inflation, longer-term economic changes - Reuters
+
+**Sterling slips as dollar firms ahead of Fed minutes - AOL.com**
+`30 Dec 16:30 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_centralbanks · **2 feeds mein**
+
+Sterling slips as dollar firms ahead of Fed minutes AOL.com
+  - `30 Dec 16:26` *gnews_centralbanks* — Sterling slips as dollar firms ahead of Fed minutes - Devdiscourse
 
 **US dollar approaches 22-month high ahead of Federal Reserve minutes - Economies.com**
 `30 Dec 16:22 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed · **5 feeds mein**
@@ -499,15 +910,15 @@ US dollar approaches 22-month high ahead of Federal Reserve minutes Economies.co
 
 Morning in New York: The Fed's Final Word of the Year Oninvest
 
-**Fed minutes to detail debate over inflation, longer-term economic changes - Reuters**
-`30 Dec 16:03 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
-
-Fed minutes to detail debate over inflation, longer-term economic changes Reuters
-
 **Broadcom emerges as Oracle's $15.7B lender ahead of Fed minutes - FXStreet**
 `30 Dec 15:51 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
 
 Broadcom emerges as Oracle's $15.7B lender ahead of Fed minutes FXStreet
+
+**US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com**
+`30 Dec 15:45 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_centralbanks · **tareekh khud check karein**
+
+US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold Forex.com
 
 **All the Reasons the Dollar Kept Its Crown in 2026**
 `30 Dec 15:39 PKT` · pehli baar dekhi `30 Dec 19:58` · bloomberg_markets
@@ -538,16 +949,18 @@ Gold prices edged higher on Wednesday after hitting a fresh monthly low of aroun
 The Dollar's new high is right below Its 61.8% retracement FXStreet
   - `30 Dec 14:44` *fxempire_forecasts* — The Dollar's New High Is Right Below Its 61.8% Retracement
 
+**Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Globe and Mail**
+`30 Dec 14:29 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **4 feeds mein**
+
+Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. The Globe and Mail
+  - `30 Dec 14:26` *gnews_fed* — Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Yahoo Finance
+  - `30 Dec 14:26` *gnews_fed* — Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Nasdaq
+  - `30 Dec 11:54` *gnews_fed* — Fed Minutes Today: How Many More Hikes in 2027? - FinanceFeeds
+
 **Spain's annual inflation slows to 6-month low of 3.5% in December - US Muslims**
 `30 Dec 14:27 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
 
 Spain's annual inflation slows to 6-month low of 3.5% in December US Muslims
-
-**Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Nasdaq**
-`30 Dec 14:26 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed · **2 feeds mein**
-
-Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. Nasdaq
-  - `30 Dec 11:54` *gnews_fed* — Fed Minutes Today: How Many More Hikes in 2027? - FinanceFeeds
 
 **Treasury yields jump to one-month high as weak bond auctions, AI worries rattle Wall Street - CEO Economy**
 `30 Dec 14:23 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
@@ -624,11 +1037,6 @@ Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes WSJ
 `30 Dec 11:08 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
 
 Fed's Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027. Barron's
-
-**Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook - Equiti Global**
-`30 Dec 11:05 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
-
-Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook Equiti Global
 
 **Finnish November GDP rises 0.4% year on year: Statistics Finland**
 `30 Dec 11:00 PKT` · pehli baar dekhi `30 Dec 11:58` · financialjuice
@@ -816,10 +1224,30 @@ Equities end lower as AI worries, rising yields stir caution Kitco
 
 ### EUR
 
+**Euro tests 1.0600 as Fed minutes signal more rate hikes ahead - FXStreet**
+`31 Dec 00:13 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Euro tests 1.0600 as Fed minutes signal more rate hikes ahead FXStreet
+
+**European stocks rise as US stocks slide**
+`30 Dec 22:11 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+s London/European traders head for the exits, the major European stock indices are closing higher, with the German DAX leading the way. In contrast, the major US indices are lower, with the Russell 2000 leading the declines and the AI/chip sector once again under pressure. The divergence between European and US stocks continues as investors rotate away from some of the more highly valued US technology shares.
+
+**Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB - JournalArta**
+`30 Dec 20:24 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_centralbanks
+
+Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB JournalArta
+
 **France Jobseekers Edge Higher in November, Topping 3.17 Million**
 `30 Dec 19:58 PKT` · instaforex
 
 France saw a modest rise in the number of registered jobseekers in November 2026, with the total climbing to 3,175.9K from 3,160.4K in October 2026. The latest figures, updated on 30 December 2026, signal a slight deterioration in labour market conditions after the previous month's lower reading. The increase of 15.5K jobseekers over the month suggests mounting pressure on the French employment landscape, even as the overall level remains broadly in line with recent trends.
+
+**EURUSD breaks the floor. Sellers take control.**
+`30 Dec 19:11 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+The EURUSD moved higher yesterday, but the rally stalled against the falling 200-hour MA (green line on the chart below). The buyers had their opportunity to take back some control. They could not get the job done. The subsequent move lower took the price back toward the floor that had been developed near 1.0662 going back to December 16 (see the green numbered circles on the hourly chart). There had been five separate tests of that floor.
 
 **Euro extends losses as markets expect more rate hikes from Fed than ECB - FXStreet**
 `30 Dec 19:10 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet · **2 feeds mein**
@@ -896,9 +1324,10 @@ Lending jumped in November despite rising borrowing costs as the European Centra
 EUR/USD&#8217;s down trend resumed by braking through 1.0661 and intraday bias is back on the downside. Next target is 138.2% projection of 1.1710 to 1.1113 from 1.1272 at 1.0447. Risk will now stay on the downside as long as 1.0896 resistance holds, in case of recovery. In the bigger picture, fall from 1.2081 is seen [&#8230;] The post EUR/USD Daily Outlook appeared first on ActionForex.
 
 **ECB official quits early, warns of inflation missteps and looming risks - The Brussels Times**
-`30 Dec 14:54 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
+`30 Dec 14:54 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks · **2 feeds mein**
 
 ECB official quits early, warns of inflation missteps and looming risks The Brussels Times
+  - `30 Dec 14:54` *gnews_centralbanks* — ECB official quits early, warns of inflation missteps and looming risks - The Brussels Times
 
 **ECB tightening peak and rising French fiscal risks weigh on Euro against Canadian Dollar - www.tmgm.com**
 `30 Dec 14:29 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks · **tareekh khud check karein**
@@ -1016,6 +1445,26 @@ Year-End Tokyo Session Closes; FOMC Minutes and Eurozone Money Supply Among Key 
 
 ### GBP
 
+**British Pound tests 1.2700 as bears gain momentum after Fed minutes - FXStreet**
+`31 Dec 00:49 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+British Pound tests 1.2700 as bears gain momentum after Fed minutes FXStreet
+
+**Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs - FXStreet**
+`30 Dec 22:47 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs FXStreet
+
+**US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says - BOE Report**
+`30 Dec 21:01 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says BOE Report
+
+**British Pound tests 2026 lows as US Dollar hits fresh highs - FXStreet**
+`30 Dec 20:12 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+British Pound tests 2026 lows as US Dollar hits fresh highs FXStreet
+
 **Bank of England CPI Letter Flags February Rate Rise Risk - JournalArta**
 `30 Dec 18:37 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
 
@@ -1081,15 +1530,29 @@ British Pound holds modest losses below 1.2750 as Fed minutes loom FXStreet
 
 ### JPY
 
+**Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Japanese Yen trims gains as hawkish Fed minutes boost the USD - FXStreet**
+`31 Dec 00:22 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet · **2 feeds mein**
+
+Japanese Yen trims gains as hawkish Fed minutes boost the USD FXStreet
+  - `30 Dec 18:04` *gnews_fxstreet* — Japanese Yen trims gains with Fed meeting minutes in focus - FXStreet
+
+**USD/JPY Price Forecast: Upside momentum moderates but broader uptrend remains intact - FXStreet**
+`30 Dec 20:07 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+USD/JPY Price Forecast: Upside momentum moderates but broader uptrend remains intact FXStreet
+
+**USDJPY races lower on intervention fears, but bounces. The 100-hour MA is now the next battle zone.**
+`30 Dec 19:47 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+The USDJPY took a tumble lower overnight, falling from 162.79 to 162.05 (74 pips) in a short time before bouncing back higher. The sharp move fueled speculation that Japanese authorities may have intervened to support the yen. However, there has been no confirmation of intervention. The move comes at a time when liquidity is thin heading into year-end. Reported USDJPY options trading volume was 72% below comparable recent Wednesday levels.
+
 **From dusty govt lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026**
 `30 Dec 19:28 PKT` · pehli baar dekhi `30 Dec 19:58` · mining_com
 
 Washington went shopping, Beijing tightened its grip and Japan dug six kilometers under the sea. The year in rare earths and other critical minerals.
-
-**Japanese Yen trims gains with Fed meeting minutes in focus - FXStreet**
-`30 Dec 18:04 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
-
-Japanese Yen trims gains with Fed meeting minutes in focus FXStreet
 
 **Nikkei Ends 2026 Up 20% as Yen Slides to 40-Year Low, JGB Yields Hit 1995 Highs - BigGo Finance**
 `30 Dec 15:35 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks
@@ -1194,6 +1657,16 @@ Japanese Yen hovers near multi-month low as intervention risks loom ahead of FOM
 
 ### CHF
 
+**Switzerland offers to negotiate US-Cuba crisis as European criticism grows**
+`30 Dec 21:51 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.
+
+**USDCHF moves above key hourly moving averages. Stay above keeps the buyers in control.**
+`30 Dec 20:18 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+The USDCHF moved back above its 100- and 200-hour moving averages yesterday, and in trading today, the price has been able to stay above the area on the dips. That keeps the buyers more in control in the short term. Can they build on that momentum? Looking at the hourly chart, the pair reached a high of 0.87403 earlier this month before rotating back to the downside. The decline found buyers near 0.86110 on both Friday and Monday, helping to establish a floor.
+
 **Swiss Franc holds steady as traders await Fed meeting minutes - FXStreet**
 `30 Dec 16:59 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fxstreet
 
@@ -1247,6 +1720,16 @@ Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes F
 
 ### AUD
 
+**AUDUSD Technicals: AUDUSD sellers take back control**
+`31 Dec 01:04 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+The AUDUSD is moving lower today, with the technicals tilting more in favor of the sellers. Looking at the hourly chart above, the rebound off the December 16 low saw the price move back above the 100- and 200-hour moving averages. However, the buyers ran into problems at the 50% midpoint of the move down from the November 27 high. That level comes in at 0.65280. The buyers tried to extend above that level on two occasions but failed quickly on both attempts.
+
+**Australian Dollar recovery stalls as doubts over further RBA rate hikes linger - FXStreet**
+`30 Dec 21:08 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+Australian Dollar recovery stalls as doubts over further RBA rate hikes linger FXStreet
+
 **AUD/USD: Sellers Target 0.6400 as Rally Fades Before FOMC Minutes - Forex Factory**
 `30 Dec 14:54 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
 
@@ -1282,6 +1765,213 @@ Australian Dollar hovers around 0.6500 as a hack fuels risk aversion FXStreet
 
 ### OIL
 
+**U.S. Baker Hughes Rig Count Holds Steady at 614, Signaling Pause in Drilling Momentum**
+`31 Dec 02:14 PKT` · instaforex · **2 feeds mein**
+
+The U.S. Baker Hughes Total Rig Count remained unchanged at 614 rigs, according to the latest data updated on 30 December 2026. The figure matches the previous reading of 614, indicating a period of stability in U.S. drilling activity. A flat rig count suggests that operators are maintaining current production and exploration plans rather than ramping up or cutting back.
+  - `31 Dec 02:14` *instaforex* — U.S. Baker Hughes Oil Rig Count Holds Steady at 477, Signaling Pause in Drilling Momentum
+
+**U.S. Heating Oil Inventories Swing Into Deficit, Falling 0.785M Barrels**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. heating oil stockpiles unexpectedly declined in the latest reading, reversing their previous build and signaling tighter near-term supply conditions. According to data updated on 30 December 2026, inventories fell by 0.785 million barrels, compared with a prior increase of 0.438 million barrels. The shift from a stock build to a draw suggests that demand has outpaced supply in the most recent period, or that refiners and distributors have adjusted output and logistics into year-end.
+
+**U.S. Distillate Inventories Surge as EIA Reports Sharp Weekly Build**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. distillate fuel stocks recorded a sharp rise in the latest reporting week, according to data released by the Energy Information Administration (EIA) on 30 December 2026. Inventories increased by 4.383 million barrels, a significant jump from the previous reading of 1.661 million barrels. The marked acceleration in stock build suggests that supply has outpaced demand in the short term, or that refiners have ramped up output into year-end.
+
+**U.S. Distillate Fuel Production Swings Back into Decline as Stocks Slip by 0.028M**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. distillate fuel production has shifted back into negative territory, with the latest reading showing a decrease of 0.028 million on 30 December 2026. This marks a reversal from the previous period, when the indicator was slightly positive at 0.027 million, signaling modest growth.
+
+**Cushing Crude Stocks Slip Back Into Red, Signaling Tighter U.S. Oil Hub Supply**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+Cushing crude oil inventories in the United States have inched back into negative territory, with the latest reading showing a draw of -0.039 million barrels, compared with the previous build of 1.218 million barrels. The updated data, released on 30 December 2026, suggests a marginal tightening in stock levels at the key Oklahoma storage hub.
+
+**U.S. Crude Oil Imports Swing Into Decline, Posting 0.335M Barrel Drop**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. crude oil imports have reversed direction, moving from an increase to a decline in the latest reporting period. According to the most recent data updated on 30 December 2026, crude imports fell by 0.335 million barrels, compared with the previous reading of a 1.276 million barrel increase. The shift from a positive to a negative reading suggests a notable cooling in inbound crude flows into the United States.
+
+**U.S. Refinery Crude Runs Turn Negative Week-on-Week, Signaling Softer Throughput**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. refinery crude runs declined in the latest reporting week, with the indicator falling to -0.225 million barrels on a week-over-week basis, according to data updated on 30 December 2026. This marks a reversal from the previous reading of +0.313 million barrels, which had reflected an increase in refinery throughput versus the week before. The week-over-week comparison shows that refineries moved from ramping up activity to cutting back crude processing volumes.
+
+**U.S. Crude Oil Inventories Jump to 4.96M Barrels, Signaling Softer Demand or Stronger Supply Flows**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. crude oil inventories climbed sharply in the latest reporting period, with stockpiles rising to 4.960 million barrels, up from the previous level of 0.828 million barrels. The data, updated on 30 December 2026, point to a substantial build in crude supplies on a week-over-week basis. The scale of the increase suggests a noticeable shift in the balance between supply and demand in the U.S. oil market.
+
+**China's Diesel Exports Set for 40% Jump in January**
+`31 Dec 01:00 PKT` · pehli baar dekhi `31 Dec 02:14` · oilprice
+
+China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have told Reuters. Supportive export margins for diesel are set to hike China's exports of the fuel. Diesel exports are estimated to range between 1.3 million tons and 1.5 million tons in January, up from estimated 900,000 tons of diesel shipments that have loaded in December.
+
+**Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%**
+`31 Dec 00:43 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**EIA: US refinery rates fall 225,000 b/d - Oil & Gas Journal**
+`31 Dec 00:33 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA: US refinery rates fall 225,000 b/d Oil & Gas Journal
+
+**NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU**
+`31 Dec 00:32 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**NYMEX diesel Jan. futures settle at $2.9876 a gallon**
+`31 Dec 00:31 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice · **2 feeds mein**
+  - `31 Dec 00:31` *financialjuice* — NYMEX gasoline Jan. futures settle at $2.3985 a gallon
+
+**NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%**
+`31 Dec 00:31 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**EIA: US crude stocks hit 4-mth high as refiners reduce runs - Quantum Commodity Intelligence**
+`30 Dec 23:42 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA: US crude stocks hit 4-mth high as refiners reduce runs Quantum Commodity Intelligence
+
+**Crude Prices Slump as Weekly EIA Inventories Build - Nasdaq**
+`30 Dec 23:19 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+Crude Prices Slump as Weekly EIA Inventories Build Nasdaq
+
+**WTI falls for fifth straight day as US crude stockpiles surge - FXStreet**
+`30 Dec 23:15 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fxstreet
+
+WTI falls for fifth straight day as US crude stockpiles surge FXStreet
+
+**US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 477)**
+`30 Dec 23:02 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Russia's Biggest Arctic LNG Plant Slows Before EU Ban**
+`30 Dec 23:00 PKT` · pehli baar dekhi `31 Dec 02:14` · oilprice
+
+Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, down from six in the same week last year, and none had been recorded since, German campaign group Urgewald said on Wednesday. Only four of the 29 tankers serving the plant were carrying gas on Tuesday, and two of those had not declared a destination.
+
+**Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - gCaptain**
+`30 Dec 22:47 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_geopolitics · **2 feeds mein**
+
+Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks gCaptain
+  - `30 Dec 21:05` *gnews_geopolitics* — Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg
+
+**Oil Price Slides After API Reports an 8.5 Million-Barrel US Crude Build as EIA Confirms Inventory Rise - FinanceFeeds**
+`30 Dec 22:31 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+Oil Price Slides After API Reports an 8.5 Million-Barrel US Crude Build as EIA Confirms Inventory Rise FinanceFeeds
+
+**EIA Reports 5 Million-Barrel Crude Build, Pushing U.S. Inventories Above Seasonal Norm - BigGo Finance**
+`30 Dec 22:25 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA Reports 5 Million-Barrel Crude Build, Pushing U.S. Inventories Above Seasonal Norm BigGo Finance
+
+**U.S. Crude Oil Stockpiles Post Large Weekly Increase - WSJ**
+`30 Dec 21:11 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude · **2 feeds mein**
+
+U.S. Crude Oil Stockpiles Post Large Weekly Increase WSJ
+  - `30 Dec 21:11` *wsj_markets* — U.S. Crude Oil Stockpiles Post Large Weekly Increase
+
+**US crude stocks rise 5 million barrels as oil falls 2.6% to $76.89 - MLQ.ai**
+`30 Dec 21:10 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US crude stocks rise 5 million barrels as oil falls 2.6% to $76.89 MLQ.ai
+
+**EIA: U.S. crude stocks rise, gasoline inventories fall - Investing.com**
+`30 Dec 21:07 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA: U.S. crude stocks rise, gasoline inventories fall Investing.com
+
+**Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk**
+`30 Dec 21:05 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.
+
+**US Petroleum Inventories See Major Growth As Year Ends**
+`30 Dec 20:56 PKT` · pehli baar dekhi `31 Dec 02:14` · oilprice
+
+Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to government data, which is 1% above the five-year average for this time of year.
+
+**EIA: US crude inventories up 5 million barrels - Forex Factory**
+`30 Dec 20:53 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude · **3 feeds mein**
+
+EIA: US crude inventories up 5 million barrels Forex Factory
+  - `30 Dec 20:32` *gnews_eia_crude* — EIA: US crude inventories up 5 million barrels - Breakingthenews.net
+  - `30 Dec 20:30` *gnews_eia_crude* — US EIA CRUDE OIL INVENTORIES +5.0 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +0.5 MLN MARKETS EXPECTED) - TradingView
+
+**EIA Cushing Crude Oil Stocks Change (Dec/25) -0.039M (Prev. 1.218M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA Cushing Crude Oil Stocks Change (Dec/25) -0.039M (Prev. 1.218M) Newsquawk
+
+**US EIA Crude Oil Stocks Change (Dec/25) 4.960M vs. Exp. -0.5M (Prev. 0.828M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Crude Oil Stocks Change (Dec/25) 4.960M vs. Exp. -0.5M (Prev. 0.828M) Newsquawk
+
+**US EIA Weekly Crude Exports 3876K b/d (Prev. 3961K b/d) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Weekly Crude Exports 3876K b/d (Prev. 3961K b/d) Newsquawk
+
+**US EIA Crude Oil Imports Change (Dec/25) -0.335M (Prev. 1.276M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Crude Oil Imports Change (Dec/25) -0.335M (Prev. 1.276M) Newsquawk
+
+**US EIA Heating Oil Stocks Change (Dec/25) -0.785M (Prev. 0.438M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Heating Oil Stocks Change (Dec/25) -0.785M (Prev. 0.438M) Newsquawk
+
+**US EIA Weekly Crude Production 14156K b/d (Prev. 14194K b/d) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Weekly Crude Production 14156K b/d (Prev. 14194K b/d) Newsquawk
+
+**US EIA Weekly Crude Imports 6033K b/d (Prev. 6453K b/d) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Weekly Crude Imports 6033K b/d (Prev. 6453K b/d) Newsquawk
+
+**US EIA Refinery Crude Runs Change (Dec/25) -0.225M (Prev. 0.313M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Refinery Crude Runs Change (Dec/25) -0.225M (Prev. 0.313M) Newsquawk
+
+**US crude oil inventories rise 4.960M vs -2.100M expected**
+`30 Dec 20:39 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive · **2 feeds mein**
+
+Crude oil: +4.960M vs -2.100M expected. Prior +0.828M. Distillates: +4.383M vs +2.562M expected. Prior +1.661M. Gasoline: -0.463M vs +3.258M expected. Prior +0.877M. The private American Petroleum Institute (API) data released yesterday, as reported by Julianne Geiger, showed: Crude oil: +8.5M barrels Distillates: +1.1M barrels Gasoline: -2.1M barrels Cushing: -400K barrels Today's official EIA data confirms the direction of inventory changes reported in yesterday's private data.
+  - `30 Dec 20:39` *gnews_eia_crude* — US crude oil inventories rise 4.960M vs -2.100M expected - investingLive
+
+**U.S. Crude Oil Inventories Unexpectedly Jump By 5.0 Million Barrels - Nasdaq**
+`30 Dec 20:35 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+U.S. Crude Oil Inventories Unexpectedly Jump By 5.0 Million Barrels Nasdaq
+
+**Crude Oil Inventories Surge, Exceeding Expectations**
+`30 Dec 20:32 PKT` · pehli baar dekhi `31 Dec 02:14` · investing_econ_data
+
+**EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)**
+`30 Dec 20:31 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Crude inventory rises by 5M barrels for the week ended December 25 – EIA (CL1:COM) - Seeking Alpha**
+`30 Dec 20:30 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude · **2 feeds mein**
+
+Crude inventory rises by 5M barrels for the week ended December 25 – EIA (CL1:COM) Seeking Alpha
+  - `30 Dec 20:30` *gnews_eia_crude* — Crude inventory rises by 5M barrels for the week ended December 25 – EIA - TradingView
+
+**EIA Crude Oil Inventories Actual 4.96M (Forecast 0.5M, Previous 0.828M)**
+`30 Dec 20:30 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year**
+`30 Dec 20:30 PKT` · pehli baar dekhi `31 Dec 02:14` · oilprice
+
+Nigeria's crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily level this year at 1.91 million bpd on May 4, "showing the sector's potential to hit its target of 2mbpd by 2027," the regulator said in a statement.
+
 **U.S. Natural Gas Futures Steady With February As Front Month**
 `30 Dec 19:30 PKT` · pehli baar dekhi `30 Dec 19:58` · wsj_markets
 
@@ -1313,6 +2003,11 @@ Two LNG tankers have altered course away from Florida Straits, a major conduit f
 
 US stocks opened little changed Wednesday, with volume light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.
 
+**US Fuel Prices Hit Records as Oil Crisis Disrupts Global Supplies - gadget.qoo10.co.id**
+`30 Dec 17:37 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_geopolitics
+
+US Fuel Prices Hit Records as Oil Crisis Disrupts Global Supplies gadget.qoo10.co.id
+
 **Oil Supply Shocks Drive Fuel Prices Higher Across 2026 - Limapagi**
 `30 Dec 17:34 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics
 
@@ -1332,6 +2027,11 @@ Iran warns that South Korea will face &#039;consequences&#039; for expanding nav
 `30 Dec 15:45 PKT` · pehli baar dekhi `30 Dec 19:58` · oilprice
 
 The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a "theatre of military operations", amid ongoing hostilities and threats to the Middle East's oil supply. The Houthis have attacked two energy storage facilities at Jazan and Najran in southwestern Saudi Arabia, Houthi military spokesman Yahya Saree said, as carried by Al Jazeera.
+
+**Brent Falls to $88.15 as US Stockpiles Overshadow Geopolitical Risks - energynews.pro**
+`30 Dec 15:39 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+Brent Falls to $88.15 as US Stockpiles Overshadow Geopolitical Risks energynews.pro
 
 **Brent and WTI fall after large US crude stock build - Invezz**
 `30 Dec 15:05 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_eia_crude
@@ -1353,9 +2053,10 @@ Two oil tankers that had used a route through the Strait of Hormuz without autho
   - `30 Dec 14:30` *gnews_geopolitics* — Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com
 
 **Iran's Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz - Anadolu Ajansı**
-`30 Dec 13:41 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics
+`30 Dec 13:41 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics · **2 feeds mein**
 
 Iran's Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz Anadolu Ajansı
+  - `30 Dec 13:41` *gnews_geopolitics* — Iran's Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz - Anadolu Ajansı
 
 **UKMTO has received a report of an incident 5NM east of Fujairah.**
 `30 Dec 13:33 PKT` · pehli baar dekhi `30 Dec 19:58` · financialjuice
@@ -1426,6 +2127,11 @@ Crude has kept moving through the Strait of Hormuz—and surpluses are projected
 `30 Dec 07:35 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_eia_crude
 
 Crude Oil Futures Extend Losses as Surge in U.S. Inventories Weighs; Middle East Tensions Fail to Sustain Buying BigGo Finance
+
+**Oil prices slip despite fresh Houthi strikes on Saudi energy facilities - Business Standard**
+`30 Dec 07:25 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_geopolitics
+
+Oil prices slip despite fresh Houthi strikes on Saudi energy facilities Business Standard
 
 **WTI slips below $78.50 on surprise US inventory build despite Strait of Hormuz risks - FXStreet**
 `30 Dec 06:46 PKT` · pehli baar dekhi `30 Dec 11:58` · gnews_fxstreet
@@ -1499,6 +2205,72 @@ Natural gas remains locked in a large rectangle pattern after a failed breakout,
 The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export terminals. Energy analysts have doubts—and some see a motive in critical minerals.
 
 ### INDICES
+
+**Stocks drop as AI uncertainty mounts - Reuters**
+`31 Dec 02:01 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Stocks drop as AI uncertainty mounts Reuters
+
+**MOC Imbalance**
+`31 Dec 01:50 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+S&P 500: +4702 mln Nasdaq 100: +1848 mln Dow 30: +1719 mln Mag 7: +1249 mln
+
+**U.S. Gasoline Stockpiles Slip Back Into Decline After Prior Build**
+`31 Dec 01:30 PKT` · pehli baar dekhi `31 Dec 02:14` · instaforex
+
+U.S. gasoline inventories have reversed course, moving back into negative territory after a previous increase, according to the latest data released on 30 December 2026. The indicator, which had previously shown a build of 0.877 million barrels, now stands at -0.463 million barrels, signaling a drawdown in gasoline stocks.
+
+**Stocks got cheaper in 2026 without falling. But don't get too excited yet.**
+`31 Dec 01:21 PKT` · pehli baar dekhi `31 Dec 02:14` · mw_topstories
+
+Surprisingly, the stock market became more overvalued this year despite posting a decent gain
+
+**Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is**
+`31 Dec 00:39 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+Google's Gemini AI code was stolen. The market still doesn't know how bad it is. Alphabet faces a new source of uncertainty following a Christmas cyberattack. Whether hackers obtained software code or the underlying AI model weights could make an enormous difference, not just for Google, but for the entire AI industry. Google has confirmed that a hacker stole code associated with two of its Gemini 4 artificial intelligence models. What the company has not disclosed is precisely what was taken.
+
+**Stocks fall for a third day as Nasdaq, S&P 500 and Dow slide - Quartz**
+`31 Dec 00:24 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Stocks fall for a third day as Nasdaq, S&P 500 and Dow slide Quartz
+
+**Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago**
+`31 Dec 00:06 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Is the stock market open on New Year's Eve, and is the day a federal holiday? NBC 5 Chicago
+
+**Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT**
+`30 Dec 23:32 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**How the Democrats Plan to Level Their Sights on Wall Street**
+`30 Dec 21:29 PKT` · pehli baar dekhi `31 Dec 02:14` · wsj_markets
+
+Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.
+
+**Cybersecurity Stocks Lift Tech After Google Gemini Hack**
+`30 Dec 21:18 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than "Bloomberg Surveillance." (Source: Bloomberg)
+
+**Mercati globali, Wall Street in calo in attesa del verbale della Federal Reserve - TradingView**
+`30 Dec 21:13 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Mercati globali, Wall Street in calo in attesa del verbale della Federal Reserve TradingView
+
+**US EIA Distillate Stocks Change (Dec/25) 4.383M vs. Exp. 2.6M (Prev. 1.661M) - Newsquawk**
+`30 Dec 20:50 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+US EIA Distillate Stocks Change (Dec/25) 4.383M vs. Exp. 2.6M (Prev. 1.661M) Newsquawk
+
+**Fear and Greed Index: 51/100 = Neutral**
+`30 Dec 20:17 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Stocks edge higher as investors eye US rates - Yahoo Finance Singapore**
+`30 Dec 19:47 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Stocks edge higher as investors eye US rates Yahoo Finance Singapore
 
 **US Sentiment: 2 Sessions Left for 2026, Volumes Thin, Risks are Live - FJElite**
 `30 Dec 18:33 PKT` · pehli baar dekhi `30 Dec 19:58` · financialjuice
@@ -1574,6 +2346,30 @@ Market impact: Nvidia is the obvious pressure point, but weaker AI spending woul
 Asian stocks declined, tracking losses on Wall Street after the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the durability of one of the year's hottest trades. Treasuries held their losses.
 
 ### CRYPTO
+
+**Fed officials say progress on reducing inflation has stalled - Crypto Briefing**
+`31 Dec 00:57 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Fed officials say progress on reducing inflation has stalled Crypto Briefing
+
+**Ethereum researcher claims AI advance that could weaken crypto wallet security**
+`31 Dec 00:09 PKT` · pehli baar dekhi `31 Dec 02:14` · cointelegraph
+
+Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.
+
+**Why Coinbase may need a new clearinghouse for Bitcoin perpetuals**
+`30 Dec 21:21 PKT` · pehli baar dekhi `31 Dec 02:14` · cointelegraph
+
+A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.
+
+**Bitcoin price tests $49K as markets brace for Fed minutes - TradingView**
+`30 Dec 20:59 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Bitcoin price tests $49K as markets brace for Fed minutes TradingView
+  - `30 Dec 20:59` *cointelegraph* — Bitcoin price tests $49K as markets brace for Fed minutes
+
+**Crypto Fear and Greed Index: 10/100 = Extreme Fear**
+`30 Dec 20:18 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
 
 **Would Bitcoin survive a zombie apocalypse? Big Questions**
 `30 Dec 18:03 PKT` · pehli baar dekhi `30 Dec 19:58` · cointelegraph
@@ -1655,6 +2451,33 @@ Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more th
 
 ### RATES
 
+**Stocks decline intraday as markets await Federal Reserve meeting minutes - 富途牛牛**
+`31 Dec 00:42 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **2 feeds mein**
+
+Stocks decline intraday as markets await Federal Reserve meeting minutes 富途牛牛
+  - `30 Dec 21:37` *gnews_fed* — US Stocks Slip As Investors Await Federal Reserve Minutes - Finimize
+
+**Minutes of the Federal Open Market Committee - Forex Factory**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed
+
+Minutes of the Federal Open Market Committee Forex Factory
+
+**Fed Minutes: All participants supported a 25-basis-point rate hike**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Fed Minutes Show All Officials Supported December Rate Hike**
+`31 Dec 00:00 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_economics · **2 feeds mein**
+
+All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks.
+  - `31 Dec 00:53` *gnews_fed* — Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg
+
+**Global, Wall Street shares slip ahead of Federal Reserve minutes - Euronext Markets: Real-time Stock Market Data | live**
+`30 Dec 21:12 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_fed · **3 feeds mein**
+
+Global, Wall Street shares slip ahead of Federal Reserve minutes Euronext Markets: Real-time Stock Market Data | live
+  - `30 Dec 21:12` *gnews_fed* — Global, Wall Street shares slip ahead of Federal Reserve minutes - The Lufkin Daily News
+  - `30 Dec 21:12` *gnews_fed* — Global, Wall Street shares slip ahead of Federal Reserve minutes - TradingView
+
 **Federal Reserve Meeting Minutes Become the Global Market's Next Major Catalyst - kalkine.ca**
 `30 Dec 18:21 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
 
@@ -1666,9 +2489,10 @@ Federal Reserve Meeting Minutes Become the Global Market's Next Major Catalyst k
 The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%. 富途牛牛
 
 **ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Nasdaq**
-`30 Dec 17:08 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
+`30 Dec 17:08 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed · **2 feeds mein**
 
 ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation Nasdaq
+  - `30 Dec 17:08` *gnews_fed* — ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - TradingView
 
 **Wall Street looks for clues on next rate hike - CNBC**
 `30 Dec 16:43 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_fed
@@ -1696,6 +2520,91 @@ Fed minutes preview: three things to watch as markets bet on a January rate hike
 Asian Shares Slip as Investors Await Federal Reserve Minutes Global Banking & Finance Review
 
 ### RISK
+
+**Trump's meeting on Iran expected Wednesday evening - Axios, citing two US officials**
+`31 Dec 02:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Will the US strike on Cuba bolster China's claim on Taiwan?**
+`31 Dec 02:00 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Trump seems to have thrown his weight behind Beijing on the issue.
+
+**Trump convenes Iran meeting as he considers fresh strikes**
+`31 Dec 01:57 PKT` · pehli baar dekhi `31 Dec 02:14` · axios
+
+President Trump is expected to hold a meeting on Wednesday evening with his national security team about Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitzan Alon.
+
+**Israeli strike in Tripoli marks first attack in northern Lebanon since June**
+`31 Dec 01:40 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.
+
+**US official confirms Trump cabinet-level meeting on Iran today - Axios**
+`31 Dec 01:19 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**Trump cabinet-level meeting on Iran today - CBS**
+`31 Dec 01:10 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**In Lebanon's capital, one crisis bleeds into the next**
+`31 Dec 00:59 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.
+
+**Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
+
+**The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year**
+`31 Dec 00:01 PKT` · pehli baar dekhi `31 Dec 02:14` · mw_topstories
+
+Wall Street's 'fear index' is flashing complacency just as a flood of economic data approaches
+
+**Oil Analyst Who Nailed Iran War Impact Sees Massive Glut Next Year - 파이낸셜뉴스**
+`30 Dec 23:26 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_geopolitics
+
+Oil Analyst Who Nailed Iran War Impact Sees Massive Glut Next Year 파이낸셜뉴스
+
+**Aclara Delays Rare Earth Production in Chile, US Pending Funding**
+`30 Dec 23:24 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+Aclara Resources Inc. is pushing back the targeted start of rare earth operations in Chile and the US as it works to secure financing and binding supply agreements as an alternative to Chinese production.
+
+**Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay**
+`30 Dec 23:14 PKT` · pehli baar dekhi `31 Dec 02:14` · wsj_world
+
+"Mayberry with palm trees" has a bowling alley, suburban-style homes and high school alums shaped by a nuclear standoff.
+
+**EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels - Quantum Commodity Intelligence**
+`30 Dec 22:35 PKT` · pehli baar dekhi `31 Dec 02:14` · gnews_eia_crude
+
+EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels Quantum Commodity Intelligence
+
+**Cuba's UN Ambassador Says No Talks With US Took Place**
+`30 Dec 22:30 PKT` · pehli baar dekhi `31 Dec 02:14` · bloomberg_markets
+
+Ernesto Soberón Guzmán, Cuba's ambassador to the United Nations, says that Cuban and US officials have not spoken before, during or after what he called the United States' illegal attack on Cuba. Asked about his earlier categorical denial that talks had taken place and whether discussions are now underway, he said Cuba does not negotiate under pressure. He speaks with Tyler Kendall & Paul Sweeney on "Bloomberg Markets." (Source: Bloomberg)
+
+**Cuban president says US claims of drone threat 'completely ridiculous'**
+`30 Dec 21:57 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.
+
+**How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?**
+`30 Dec 20:56 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.
+
+**Kremlin: New round of Ukraine talks in Abu Dhabi as early as January**
+`30 Dec 20:37 PKT` · pehli baar dekhi `31 Dec 02:14` · investinglive
+
+Trump and Putin spoke by phone today and the headlines are constructive. Trump said Russia has released 1,000 prisoners and that another 1,404 will be swapped tomorrow, 702 from each side. "I get the strong feeling that President Putin would like to end the War, and see PEACE!" he wrote on Truth Social.
+
+**Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire**
+`30 Dec 20:31 PKT` · pehli baar dekhi `31 Dec 02:14` · aljazeera
+
+Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.
+
+**Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.**
+`30 Dec 20:08 PKT` · pehli baar dekhi `31 Dec 02:14` · financialjuice
 
 **INSIDE TRUMP'S DECEPTIVE WAR ON IRAN - The Washington Post**
 `30 Dec 19:32 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics
@@ -1737,14 +2646,16 @@ Follow the latest impact of tariffs amid the president's ongoing trade war
 `30 Dec 17:48 PKT` · pehli baar dekhi `30 Dec 19:58` · financialjuice
 
 **Iran War Sends US Fuel Prices Soaring Through 2026 - Demokratis.co.id**
-`30 Dec 17:37 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics
+`30 Dec 17:37 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_geopolitics · **2 feeds mein**
 
 Iran War Sends US Fuel Prices Soaring Through 2026 Demokratis.co.id
+  - `30 Dec 17:36` *gnews_geopolitics* — Iran War Sends US Fuel Prices Soaring Throughout 2026 - BeritaJejaring.co.id
 
 **UK House Price Growth Flatlined in 2026 As War on Iran Drove Up Borrowing Costs - Tasnim**
-`30 Dec 17:31 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks · **2 feeds mein**
+`30 Dec 17:31 PKT` · pehli baar dekhi `30 Dec 19:58` · gnews_centralbanks · **3 feeds mein**
 
 UK House Price Growth Flatlined in 2026 As War on Iran Drove Up Borrowing Costs Tasnim
+  - `30 Dec 17:22` *gnews_centralbanks* — UK House Price Growth Flatlined in 2026 As War on Iran Drove|تسنیم - خبرپو
   - `30 Dec 13:52` *gnews_centralbanks* — UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - AOL.co.uk
 
 **Tensions flare in Beirut as Hezbollah supporters block major roads**
@@ -1913,10 +2824,25 @@ Iran's Gachsaran meets over 90% of equipment needs domestically Trend News Agenc
 `30 Dec 03:02 PKT` · pehli baar dekhi `30 Dec 05:22` · financialjuice · **2 feeds mein**
   - `30 Dec 03:02` *financialjuice* — Yemen's Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement
 
-### BINA TAG (60)
+### BINA TAG (77)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `31 Dec 02:14` **instaforex** — Brazil's FX Outflows Ease as Foreign Exchange Flows Improve in Latest Reading
+- `31 Dec 01:30` **instaforex** — U.S. Refinery Utilization Slips Week-on-Week, Signaling Softer Throughput into Year-End
+- `31 Dec 01:30` **instaforex** — U.S. Gasoline Production More Than Doubles, Signals Stronger Refining Activity
+- `31 Dec 01:29` **financialjuice** — Trump signs bill extending foreign intel authority - White House
+- `31 Dec 01:18` **gnews_fed** — Dow drops below 50,000 as AI trade faces fresh doubts - Honolulu Star-Advertiser
+- `31 Dec 00:47` **gnews_fed** — Prediction market traders are split on rate outlook for 2027 - CNBC
+- `30 Dec 23:18` **financialjuice** — Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over "tainted data" dispute. $TSLA $SPCX $ANT
+- `30 Dec 23:01` **financialjuice** — US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 614)
+- `30 Dec 21:41` **bloomberg_markets** — CFTC Clarity to Fuel Prediction-Market Growth
+- `30 Dec 21:37` **bloomberg_economics** — Chicago's 'Band-Aid' Budget Dares Rating Firms to Cut Credit
+- `30 Dec 20:34` **financialjuice** — Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA
+- `30 Dec 20:32` **financialjuice** — SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA
+- `30 Dec 20:30` **financialjuice** — EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)
+- `30 Dec 20:30` **financialjuice** — EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)
+- `30 Dec 20:08` **financialjuice** — Kremlin: Witkoff and Kushner will work to organise a new round of talks in Abu Dhabi as early as January.
 - `30 Dec 19:58` **instaforex** — Brazil's Labor Market Turns Negative as CAGED Net Payroll Jobs Fall in November
 - `30 Dec 19:58` **instaforex** — South Africa Swings to Budget Surplus in November After Deep October Deficit
 - `30 Dec 19:58` **instaforex** — Brazil's Budget Gap Widens Sharply in October, Deepening to BRL 113.4 Billion
@@ -1929,6 +2855,7 @@ Iran's Gachsaran meets over 90% of equipment needs domestically Trend News Agenc
 - `30 Dec 19:00` **instaforex** — Italian Consumer Confidence Slips in December, Signalling Softer Sentiment Ahead
 - `30 Dec 19:00` **instaforex** — Italian Business Confidence Slips Again in December, Hitting 90.4
 - `30 Dec 18:19` **financialjuice** — Citigroup cuts BofA target price to $57 from $60
+- `30 Dec 17:51` **mining_com** — Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies
 - `30 Dec 17:40` **gnews_fed** — Sahm Rule Creator Warns: Credibility of U.S. Economic Data Faces Triple Test in 2027 - BigGo Finance
 - `30 Dec 16:00` **ft_us_economy** — US debt crisis may be only way to force fiscal reform, warns senator
 - `30 Dec 16:00` **ft_us_economy** — US solar industry fights back against Trump's renewables crackdown
@@ -1947,6 +2874,7 @@ Iran's Gachsaran meets over 90% of equipment needs domestically Trend News Agenc
 - `30 Dec 13:00` **financialjuice** — Swiss KOF Indicator Actual 103.9 (Forecast 105.5, Previous 106.1)
 - `30 Dec 12:26` **gnews_fxstreet** — CNH rises, Yuan's mid-point was fixed stronger than 6.70 - FXStreet
 - `30 Dec 11:45` **actionforex** — NZDJPY Reversed from 87.70 Resistance
+- `30 Dec 11:23` **gnews_centralbanks** — BoG governor Stournaras: Greece aims to regain an A-category credit rating - Μακεδονικό Πρακτορείο Ειδήσεων
 - `30 Dec 10:57` **gnews_centralbanks** — UK Capital Issuance November 2026: Net Bonds Rise 180% - JournalArta
 - `30 Dec 10:00` **ft_gold** — Wild swings in metals markets leave traders bracing for turbulence ahead
 - `30 Dec 08:45` **gnews_geopolitics** — 2026- A Year Of Conflict And Intense Human Suffering - The Citizen - Independent Journalism | Indian News | The Citizen
@@ -1980,11 +2908,11 @@ Iran's Gachsaran meets over 90% of equipment needs domestically Trend News Agenc
 
 ---
 
-## Shor — 172 khabrein hatai gayin
+## Shor — 251 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (36), investing_news (20), gnews_fxstreet (13), bloomberg_markets (12), gnews_fed (11), wsj_world (10), cointelegraph (9), gnews_geopolitics (9), financialjuice (7), axios (6), gnews_centralbanks (6), kitco_general (5), bbc_business (5), gnews_xauusd (4), wsj_markets (4), mw_topstories (3), instaforex (3), oilprice (3), bloomberg_economics (2), investing_commodities (2), ft_commodities (1), investinglive (1)
+aljazeera (54), investing_news (28), gnews_fed (19), bloomberg_markets (17), gnews_fxstreet (14), gnews_geopolitics (14), wsj_world (12), cointelegraph (12), axios (8), gnews_xauusd (8), financialjuice (8), gnews_centralbanks (8), oilprice (8), mw_topstories (6), bbc_business (6), wsj_markets (6), kitco_general (5), instaforex (4), bloomberg_economics (2), investing_commodities (2), wsj_economy (2), fxempire_forecasts (2), mining_com (2), ft_commodities (1), investinglive (1), gnews_eia_crude (1), whitehouse_actions (1)
 
 ---
 
@@ -1994,64 +2922,64 @@ aljazeera (36), investing_news (20), gnews_fxstreet (13), bloomberg_markets (12)
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 8 | 17 | 0 | 0.1 |
-| actionforex | OK | 20 | 20 | 16 | 4 | 0 | 0.1 |
-| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 6.7 |
-| instaforex | OK | 25 | 25 | 25 | 0 | 0 | -0.2 |
-| wsj_economy | OK | 36 | 3 | 2 | 1 | 33 | 0.1 |
-| financialjuice | OK | 100 | 100 | 24 | 76 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 20 | 13 | 7 | 0 | 0.0 |
-| bloomberg_economics | OK | 11 | 11 | 9 | 2 | 0 | 0.0 |
-| fxempire_forecasts | OK | 20 | 20 | 11 | 9 | 0 | 0.0 |
-| axios | OK | 100 | 15 | 5 | 10 | 85 | 0.0 |
-| ft_gold | OK | 25 | 1 | 0 | 1 | 24 | 0.4 |
-| ft_commodities | OK | 25 | 5 | 0 | 5 | 20 | 0.4 |
-| usagold | OK | 10 | 2 | 1 | 1 | 8 | 0.0 |
-| goldsilver | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| treasury_auctions | OK | 19 | 2 | 0 | 2 | 17 | 0.9 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 6.9 |
-| ft_us_economy | OK | 25 | 10 | 3 | 7 | 15 | 0.0 |
-| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 1.4 |
-| investing_forex | OK | 10 | 8 | 2 | 6 | 2 | 0.0 |
-| investing_econ_data | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
-| investinglive_cb | OK | 25 | 6 | 0 | 6 | 19 | 0.6 |
-| whitehouse_actions | OK | 30 | 0 | 0 | 0 | 30 | 5.9 |
-| cme_metals_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
-| cme_fx_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
-| cme_rates_video | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
-| cme_energy_video | OK | 10 | 2 | 0 | 2 | 8 | 0.8 |
-| cme_daily_commentary | OK | 10 | 8 | 0 | 8 | 2 | 0.7 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 110.8 |
-| kitco_general | OK | 63 | 41 | 1 | 40 | 22 | 0.0 |
-| gnews_fxstreet | OK | 81 | 81 | 32 | 49 | 0 | 0.0 |
-| gnews_xauusd | OK | 43 | 43 | 12 | 31 | 0 | 0.1 |
-| gnews_eia_crude | OK | 20 | 18 | 3 | 15 | 2 | 0.1 |
-| gnews_fed | OK | 100 | 100 | 56 | 44 | 0 | 0.0 |
-| gnews_geopolitics | OK | 58 | 58 | 19 | 39 | 0 | 0.0 |
-| gnews_centralbanks | OK | 48 | 48 | 32 | 16 | 0 | 0.0 |
-| fed_monetary | WARN | 15 | 0 | 0 | 0 | 15 | 20.8 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 12.0 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 6.3 |
-| boe_news | OK | 50 | 1 | 0 | 1 | 49 | 1.2 |
-| boj_whatsnew | OK | 49 | 2 | 0 | 2 | 47 | 0.5 |
-| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 20.4 |
-| mining_com | OK | 36 | 6 | 3 | 3 | 30 | 0.0 |
-| oilprice | OK | 15 | 15 | 5 | 10 | 0 | 0.1 |
-| investing_commodities | OK | 10 | 10 | 2 | 8 | 0 | 0.1 |
-| ing_think | STALE | 10 | 0 | 0 | 0 | 10 | 7.3 |
-| bbc_business | OK | 49 | 8 | 2 | 6 | 41 | 0.0 |
+| investinglive | OK | 25 | 25 | 11 | 14 | 0 | 0.0 |
+| actionforex | OK | 20 | 20 | 0 | 20 | 0 | 0.4 |
+| marketpulse | STALE | 2 | 0 | 0 | 0 | 2 | 7.0 |
+| instaforex | OK | 25 | 25 | 14 | 11 | 0 | -0.1 |
+| wsj_economy | OK | 36 | 5 | 3 | 2 | 31 | 0.1 |
+| financialjuice | OK | 100 | 100 | 39 | 61 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 20 | 14 | 6 | 0 | 0.0 |
+| bloomberg_economics | OK | 12 | 12 | 2 | 10 | 0 | 0.1 |
+| fxempire_forecasts | OK | 20 | 20 | 4 | 16 | 0 | 0.1 |
+| axios | OK | 100 | 11 | 3 | 8 | 89 | 0.0 |
+| ft_gold | OK | 25 | 2 | 1 | 1 | 23 | 0.2 |
+| ft_commodities | OK | 25 | 3 | 0 | 3 | 22 | 0.2 |
+| usagold | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
+| goldsilver | OK | 10 | 10 | 6 | 4 | 0 | 0.0 |
+| treasury_auctions | OK | 20 | 1 | 0 | 1 | 19 | 0.2 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 7.2 |
+| ft_us_economy | OK | 25 | 6 | 0 | 6 | 19 | 0.3 |
+| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.7 |
+| investing_forex | OK | 10 | 4 | 0 | 4 | 6 | 0.1 |
+| investing_econ_data | OK | 10 | 9 | 1 | 8 | 1 | 0.2 |
+| investinglive_cb | OK | 25 | 5 | 0 | 5 | 20 | 0.0 |
+| whitehouse_actions | OK | 30 | 1 | 1 | 0 | 29 | 0.1 |
+| cme_metals_video | OK | 10 | 2 | 2 | 0 | 8 | 0.1 |
+| cme_fx_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| cme_rates_video | OK | 10 | 1 | 0 | 1 | 9 | 0.2 |
+| cme_energy_video | OK | 10 | 2 | 1 | 1 | 8 | 0.1 |
+| cme_daily_commentary | OK | 10 | 5 | 1 | 4 | 5 | 0.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 111.1 |
+| kitco_general | OK | 68 | 17 | 4 | 13 | 51 | 0.1 |
+| gnews_fxstreet | OK | 81 | 81 | 13 | 68 | 0 | 0.0 |
+| gnews_xauusd | OK | 39 | 36 | 11 | 25 | 3 | 0.0 |
+| gnews_eia_crude | OK | 42 | 34 | 28 | 6 | 8 | 0.1 |
+| gnews_fed | OK | 100 | 100 | 73 | 27 | 0 | 0.0 |
+| gnews_geopolitics | OK | 61 | 58 | 12 | 46 | 3 | 0.1 |
+| gnews_centralbanks | OK | 45 | 45 | 8 | 37 | 0 | 0.2 |
+| fed_monetary | OK | 15 | 1 | 1 | 0 | 14 | 0.1 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 12.2 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 6.6 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 1.5 |
+| boj_whatsnew | OK | 49 | 1 | 0 | 1 | 48 | 0.8 |
+| rba_media | OK | 1 | 0 | 0 | 0 | 1 | 20.6 |
+| mining_com | OK | 36 | 6 | 3 | 3 | 30 | 0.2 |
+| oilprice | OK | 15 | 15 | 9 | 6 | 0 | 0.1 |
+| investing_commodities | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 49 | 6 | 1 | 5 | 43 | 0.2 |
 | aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.2 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 21.2 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 7.1 |
-| wsj_world | OK | 75 | 27 | 4 | 23 | 48 | 0.1 |
-| wsj_markets | OK | 61 | 28 | 7 | 21 | 33 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 2.5 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 21.5 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 7.3 |
+| wsj_world | OK | 75 | 17 | 3 | 14 | 58 | 0.1 |
+| wsj_markets | OK | 61 | 19 | 4 | 15 | 42 | 0.0 |
 | investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 2.5 |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 30 | 9 | 21 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 2.7 |
+| mw_topstories | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 21 | 6 | 15 | 9 | 0.0 |
 
 **Jo feeds nahi aaye:**
 - marketpulse — STALE, cadence 2d, magar 7d purana
 - cme_risk_management — STALE, cadence 10d, magar 111d purana
-- ing_think — STALE, cadence 1d, magar 7d purana
+- ing_think — FAIL, ConnectTimeout
