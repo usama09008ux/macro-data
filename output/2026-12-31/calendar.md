@@ -1,6 +1,6 @@
 # Calendar — Trading Day 31 Dec 2026
 
-- Banaya gaya: **31 Dec 2026 18:21 PKT**
+- Banaya gaya: **01 Jan 2027 00:16 PKT**
 - Trading day: **31 Dec 03:00 -> 01 Jan 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,19 +12,17 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 18:30 | USD | low | Unemployment Claims | 188K | 181K |
-| 20:30 | USD | low | Natural Gas Storage | -92B | -101B |
-| **01 Jan** 01:00 | NZD | chhutti | Bank Holiday | - | - |
-| **01 Jan** 02:00 | AUD | chhutti | Bank Holiday | - | - |
-| **01 Jan** 05:00 | JPY | chhutti | Bank Holiday | - | - |
-| **01 Jan** 05:01 | CNY | chhutti | Bank Holiday | - | - |
-| **01 Jan** 12:00 | CHF | chhutti | Bank Holiday | - | - |
-| **01 Jan** 12:01 | EUR | chhutti | French Bank Holiday | - | - |
-| **01 Jan** 12:02 | EUR | chhutti | German Bank Holiday | - | - |
-| **01 Jan** 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
-| **01 Jan** 13:00 | GBP | chhutti | Bank Holiday | - | - |
-| **01 Jan** 18:00 | CAD | chhutti | Bank Holiday | - | - |
-| **01 Jan** 18:00 | USD | chhutti | Bank Holiday | - | - |
+| 01:00 | NZD | chhutti | Bank Holiday | - | - |
+| 02:00 | AUD | chhutti | Bank Holiday | - | - |
+| 05:00 | JPY | chhutti | Bank Holiday | - | - |
+| 05:01 | CNY | chhutti | Bank Holiday | - | - |
+| 12:00 | CHF | chhutti | Bank Holiday | - | - |
+| 12:01 | EUR | chhutti | French Bank Holiday | - | - |
+| 12:02 | EUR | chhutti | German Bank Holiday | - | - |
+| 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
+| 13:00 | GBP | chhutti | Bank Holiday | - | - |
+| 18:00 | CAD | chhutti | Bank Holiday | - | - |
+| 18:00 | USD | chhutti | Bank Holiday | - | - |
 
 *Agle 24 ghante mein koi HIGH impact event nahi.*
 
@@ -40,5 +38,9 @@
 
 ## Aaj ke surprises — actual banaam forecast
 
-*Aaj abhi tak koi actual-vs-forecast number nahi mila.*
+*Ye numbers khabron ke unwaan se nikale gaye hain. Market number par nahi, forecast se farq par chalta hai.*
+
+| Waqt PKT | Event | Actual | Forecast | Farq | Rukh |
+|---|---|---|---|---|---|
+| 31 Dec 18:30 | US initial jobless claims | 188K | 190K | -2.0K (-1%) | neeche |
 

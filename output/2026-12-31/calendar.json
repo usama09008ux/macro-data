@@ -1,5 +1,5 @@
 {
-  "generated_pkt": "31 Dec 2026 18:21",
+  "generated_pkt": "01 Jan 2027 00:16",
   "trading_day": "2026-12-31",
   "feed_sources": {
     "thisweek": "live"
@@ -500,5 +500,20 @@
       "trading_day": "2027-01-01"
     }
   ],
-  "surprises": []
+  "surprises": [
+    {
+      "title": "US initial jobless claims 188K vs 190K estimate",
+      "actual_raw": "188K",
+      "forecast_raw": "190K",
+      "beat": false,
+      "raw_diff": "-2.0K",
+      "sign_flip": false,
+      "diff_pct": -1.1,
+      "when_pkt": "31 Dec 18:30",
+      "source": "investinglive",
+      "tags": [
+        "usd"
+      ]
+    }
+  ]
 }
