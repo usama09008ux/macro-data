@@ -1,6 +1,6 @@
 # Calendar — Trading Day 01 Jan 2027
 
-- Banaya gaya: **01 Jan 2027 08:09 PKT**
+- Banaya gaya: **01 Jan 2027 18:51 PKT**
 - Trading day: **01 Jan 03:00 -> 02 Jan 02:59 PKT**
 - Feed: thisweek=live
 
@@ -10,17 +10,7 @@
 
 ## Aane wale 24 ghante
 
-| Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
-|---|---|---|---|---|---|
-| 12:00 | CHF | chhutti | Bank Holiday | - | - |
-| 12:01 | EUR | chhutti | French Bank Holiday | - | - |
-| 12:02 | EUR | chhutti | German Bank Holiday | - | - |
-| 12:03 | EUR | chhutti | Italian Bank Holiday | - | - |
-| 13:00 | GBP | chhutti | Bank Holiday | - | - |
-| 18:00 | CAD | chhutti | Bank Holiday | - | - |
-| 18:00 | USD | chhutti | Bank Holiday | - | - |
-
-*Agle 24 ghante mein koi HIGH impact event nahi.*
+*Agle 24 ghante mein kuch nahi.*
 
 ---
 
