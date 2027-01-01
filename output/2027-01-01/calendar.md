@@ -1,6 +1,6 @@
 # Calendar — Trading Day 01 Jan 2027
 
-- Banaya gaya: **01 Jan 2027 18:51 PKT**
+- Banaya gaya: **02 Jan 2027 00:15 PKT**
 - Trading day: **01 Jan 03:00 -> 02 Jan 02:59 PKT**
 - Feed: thisweek=live
 
