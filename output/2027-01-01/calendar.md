@@ -1,6 +1,6 @@
 # Calendar — Trading Day 01 Jan 2027
 
-- Banaya gaya: **01 Jan 2027 03:25 PKT**
+- Banaya gaya: **01 Jan 2027 08:09 PKT**
 - Trading day: **01 Jan 03:00 -> 02 Jan 02:59 PKT**
 - Feed: thisweek=live
 
@@ -12,8 +12,6 @@
 
 | Waqt PKT | Ccy | Impact | Event | Forecast | Previous |
 |---|---|---|---|---|---|
-| 05:00 | JPY | chhutti | Bank Holiday | - | - |
-| 05:01 | CNY | chhutti | Bank Holiday | - | - |
 | 12:00 | CHF | chhutti | Bank Holiday | - | - |
 | 12:01 | EUR | chhutti | French Bank Holiday | - | - |
 | 12:02 | EUR | chhutti | German Bank Holiday | - | - |
