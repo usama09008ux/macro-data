@@ -1,8 +1,8 @@
 # News Pack — Trading Day 31 Dec 2026
 
 - Trading day: **31 Dec 03:00 -> 01 Jan 02:59 PKT**
-- Aakhri update: **01 Jan 07:58 PKT**
-- Kul khabrein: **891**
+- Aakhri update: **01 Jan 15:54 PKT**
+- Kul khabrein: **922**
 - Feeds: 53/56 OK
 
 ---
@@ -131,6 +131,11 @@ Spot Gold Could Fall More Than 16% in 2026, Its Worst Annual Performance Since 2
 
 U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 Kitco
 
+**Wall Street Sees Gold Rebounding 20% in 2027 - Newsmax**
+`31 Dec 22:56 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+Wall Street Sees Gold Rebounding 20% in 2027 Newsmax
+
 **Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times**
 `31 Dec 22:49 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed · **3 feeds mein**
 
@@ -173,6 +178,11 @@ Gold and Platinum hit targets: What comes next? FXStreet
 `31 Dec 20:21 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_xauusd
 
 Gold Price Bounces Off Session Lows to Trade at About $3,589 FXDailyReport.Com
+
+**Gold fell to $3,514, testing support near $3,51... - Pluang**
+`31 Dec 20:13 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_xauusd
+
+Gold fell to $3,514, testing support near $3,51... Pluang
 
 **Daily Gold Trading Report - Thursday, December 31, 2026 - Investorideas.com**
 `31 Dec 19:53 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_xauusd
@@ -469,6 +479,17 @@ Gold and EURUSD Remain Bearish: Don't Confuse Internal Swings With a Trend Chang
 
 Fed Seen Raising Rates Three Times in First Half of 2027 as 7% Oil Surge Revives Inflation Fears BigGo Finance
 
+**US Stock Ownership Slips: What the Latest Surveys and Fed Data Show About Income and Investments - AOL.co.uk**
+`01 Jan 01:20 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+US Stock Ownership Slips: What the Latest Surveys and Fed Data Show About Income and Investments AOL.co.uk
+
+**Traders expect three Fed rate hikes by June as inflation risks rise - Reuters**
+`01 Jan 00:20 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **2 feeds mein**
+
+Traders expect three Fed rate hikes by June as inflation risks rise Reuters
+  - `31 Dec 23:23` *gnews_fed* — Traders expect three Fed rate hikes by June as inflation risks rise - Yahoo Finance
+
 **Fed's year-end repo lending falls to $20.5 billion from $74.6 billion - MLQ.ai**
 `01 Jan 00:05 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
 
@@ -484,15 +505,15 @@ Hedge funds are playing a bigger role in the US Treasury market, but does better
 
 The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.
 
-**Traders expect three Fed rate hikes by June as inflation risks rise - Yahoo Finance**
-`31 Dec 23:23 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
-
-Traders expect three Fed rate hikes by June as inflation risks rise Yahoo Finance
-
 **Head of US Economic Council Hassett calls Trump's views on the Fed interesting — The Hill - UA.NEWS**
 `31 Dec 23:22 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
 
 Head of US Economic Council Hassett calls Trump's views on the Fed interesting — The Hill UA.NEWS
+
+**Hassett calls Trump's economic opinions 'interesting' after president labels Fed a US enemy - The Hill**
+`31 Dec 23:10 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+Hassett calls Trump's economic opinions 'interesting' after president labels Fed a US enemy The Hill
 
 **Fed injects $20.5B in repo facility ahead of year-end - Yahoo Finance**
 `31 Dec 23:04 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed · **3 feeds mein**
@@ -518,6 +539,17 @@ Fed signals more rate hikes into 2027 — here's why Investor Junkie
   - `31 Dec 16:00` *gnews_fed* — Here's what could steer the Fed away from more rate hikes in 2027 - Yahoo Finance
   - `31 Dec 09:05` *gnews_fed* — Fed hints at further rate hikes into 2027 in latest meeting minutes - 재경일보
 
+**A man walks by the Federal Reserve Bank of New York Building in New York City - The Daily News | Texas' Oldest Newspaper**
+`31 Dec 22:12 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+A man walks by the Federal Reserve Bank of New York Building in New York City The Daily News | Texas' Oldest Newspaper
+
+**Most Fed policymakers see progress on US inflation as 'stalled' | Gulf Times - Gulf Times**
+`31 Dec 22:02 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **2 feeds mein**
+
+Most Fed policymakers see progress on US inflation as 'stalled' | Gulf Times Gulf Times
+  - `31 Dec 17:04` *gnews_fed* — Most Fed members see US inflation progress as 'stalled' - RTE.ie
+
 **Holiday Shopping Spending and US Consumer Resilience in 2026: Big Take Podcast**
 `31 Dec 22:00 PKT` · pehli baar dekhi `01 Jan 03:20` · bloomberg_economics
 
@@ -525,6 +557,11 @@ Through high gas prices, stubborn inflation and a low-hire, low-fire job market,
 
 **US weekly jobless claims edge up from cyber-attack induced lows**
 `31 Dec 21:42 PKT` · pehli baar dekhi `31 Dec 21:47` · investing_econ_data
+
+**Federal Reserve 2027 Payment Services Fees: 1.4% Increase - JournalArta**
+`31 Dec 21:38 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+Federal Reserve 2027 Payment Services Fees: 1.4% Increase JournalArta
 
 **Forecasting the upcoming week: Dollar's 2026 rally faces first 2027 NFP test - FXStreet**
 `31 Dec 21:35 PKT` · pehli baar dekhi `01 Jan 03:20` · gnews_fxstreet
@@ -555,6 +592,12 @@ Fed Reserve signals gradual interest rate hikes in 2027 Fox Business
   - `31 Dec 08:44` *gnews_fed* — Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix
   - `31 Dec 05:30` *gnews_fed* — Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news
 
+**US Dollar Heads for Best Year Since 2015 - Newsmax**
+`31 Dec 21:05 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **2 feeds mein**
+
+US Dollar Heads for Best Year Since 2015 Newsmax
+  - `31 Dec 16:04` *gnews_centralbanks* — Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound - Investing.com Canada
+
 **US weekly jobless claims climb to 188,000, up 6,000 from prior week - CEO Economy**
 `31 Dec 20:54 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
 
@@ -579,6 +622,11 @@ US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 mi
 `31 Dec 20:28 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fed
 
 RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES Local 3 News
+
+**New York Stocks Fall for Fourth Straight Session at Year-End as Fed's Additional Tightening Signal Sparks Broad Selling - BigGo Finance**
+`31 Dec 20:25 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+New York Stocks Fall for Fourth Straight Session at Year-End as Fed's Additional Tightening Signal Sparks Broad Selling BigGo Finance
 
 **Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations - Vocal**
 `31 Dec 20:20 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
@@ -642,14 +690,14 @@ The number of people who filed for unemployment benefits rose to 188,000 in the 
 
 The final trading day of 2026 is providing a timely reminder of the forces that have shaped financial markets throughout the year. Renewed concerns over military escalation involving Iran have sent Oil prices sharply higher, reopened questions about inflation and helped drive US Treasury yields through a key resistance level. For Dollar, which had already established a fresh breakout earlier this week, rising yields provide another layer of support heading into 2027.
 
-**Data center buildout fuels Fed's inflation worries, minutes show - WBFF**
-`31 Dec 18:50 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fed · **23 feeds mein**
+**Data center buildout fuels Federal Reserve's inflation worries, minutes show - Baltimore Sun**
+`31 Dec 18:55 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **24 feeds mein**
 
-Data center buildout fuels Fed's inflation worries, minutes show WBFF
+Data center buildout fuels Federal Reserve's inflation worries, minutes show Baltimore Sun
+  - `31 Dec 18:50` *gnews_fed* — Data center buildout fuels Fed's inflation worries, minutes show - WBFF
   - `31 Dec 12:15` *gnews_fed* — Data center buildout fuels Fed's inflation worries, minutes show - KPIC
   - `31 Dec 10:31` *gnews_fed* — Data center buildout fuels Fed's inflation worries, minutes show - WPDE
-  - `31 Dec 09:22` *gnews_fed* — Data center buildout fuels Fed's inflation worries, minutes show - WSTM
-  - ... aur 19 jagah yahi khabar
+  - ... aur 20 jagah yahi khabar
 
 **US Initial Jobless Claims Rise to 188k, but Continuing Claims Extend Decline**
 `31 Dec 18:36 PKT` · pehli baar dekhi `31 Dec 21:47` · actionforex
@@ -685,10 +733,11 @@ Initial jobless claims: 188K, up 6K. Prior revised to 182K from 181K. Four-week 
 
 Morgan Stanley sees 3 rate hikes in 4 months – Citi expects Fed's push-pull with tight financial conditions to persist in 2027 MSN
 
-**Federal Reserve worries interest rates have stalled - WISH-TV**
-`31 Dec 18:05 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fed
+**Federal Reserve worries interest rates have stalled - Yahoo Finance**
+`31 Dec 18:05 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **2 feeds mein**
 
-Federal Reserve worries interest rates have stalled WISH-TV
+Federal Reserve worries interest rates have stalled Yahoo Finance
+  - `31 Dec 18:05` *gnews_fed* — Federal Reserve worries interest rates have stalled - WISH-TV
 
 **Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th**
 `31 Dec 18:00 PKT` · pehli baar dekhi `31 Dec 21:47` · financialjuice
@@ -708,11 +757,6 @@ US stocks extended losses on Thursday as investors assessed a fresh spate of inf
 
 Fed Takes Harsher View of 2027 as Concerns Grow Over Bank Liquidity International Business Times
 
-**Most Fed members see US inflation progress as 'stalled' - RTE.ie**
-`31 Dec 17:04 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
-
-Most Fed members see US inflation progress as 'stalled' RTE.ie
-
 **Markets Could Be Fighting the Fed in Early 2027, NewEdge Wealth's Dawson Says**
 `31 Dec 17:01 PKT` · pehli baar dekhi `31 Dec 21:47` · bloomberg_markets
 
@@ -720,6 +764,15 @@ Cameron Dawson, chief investment officer at NewEdge Wealth, makes the argument t
 
 **Breaking down the dollar's future as the world's leading currency**
 `31 Dec 16:56 PKT` · pehli baar dekhi `31 Dec 21:47` · investing_forex
+
+**Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KTVL**
+`31 Dec 16:55 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed · **5 feeds mein**
+
+Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KTVL
+  - `31 Dec 14:12` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KPIC
+  - `31 Dec 07:13` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WATM
+  - `31 Dec 07:07` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WJAC
+  - ... aur 1 jagah yahi khabar
 
 **Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027**
 `31 Dec 16:52 PKT` · pehli baar dekhi `31 Dec 21:47` · wsj_economy · **2 feeds mein**
@@ -731,6 +784,11 @@ The first week of trading in 2027 will bring a raft of U.S. labor market data in
 `31 Dec 16:27 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
 
 AI: Data Centers Complicate the Fed's Fight Against Inflation Idéal Investisseur
+
+**Lou Crandall Says the Fed Spent the 1980s Setting Rates While Pretending It Didn't - BigGo Finance**
+`31 Dec 16:08 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+Lou Crandall Says the Fed Spent the 1980s Setting Rates While Pretending It Didn't BigGo Finance
 
 **How the US Economy, Job Market and Inflation Look Heading Into 2027**
 `31 Dec 16:00 PKT` · pehli baar dekhi `31 Dec 21:47` · bloomberg_economics
@@ -769,14 +827,6 @@ Federal Reserve Interest-Rate Outlook: What the World Economy Must Watch in 2027
 `31 Dec 14:19 PKT` · pehli baar dekhi `31 Dec 21:47` · bloomberg_economics
 
 Zambia's annual inflation rate rose for a third consecutive month in December, as a weaker kwacha and the re-instatement of value-added tax on petroleum products fanned price growth.
-
-**Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KPIC**
-`31 Dec 14:12 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fed · **4 feeds mein**
-
-Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KPIC
-  - `31 Dec 07:13` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WATM
-  - `31 Dec 07:07` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WJAC
-  - `31 Dec 06:47` *gnews_fed* — Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KBAK
 
 **Fed minutes show nearly all officials expect more US rate rises - DNE Africa**
 `31 Dec 14:09 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fed
@@ -1057,11 +1107,12 @@ EUR/USD Price Forecast — EUR/USD (1.0590) 1.0720 Upside Target on 21-Month Low
 The EURUSD continues to trend lower on the last trading day of 2026, with the price reaching a new low of 1.05538. Recall, the pair spent nine trading days consolidating, with most of the price action between 1.0662 and 1.0721 (the two horizontal red lines on the chart above). After the final test on Tuesday, sellers leaned against the falling 200-hour moving average on the corrective bounce before breaking below the floor of that consolidation area with momentum.
 
 **Euro heads for worst year since 2015 amid hawkish Fed outlook - FXStreet**
-`31 Dec 18:52 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fxstreet · **3 feeds mein**
+`31 Dec 18:52 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fxstreet · **4 feeds mein**
 
 Euro heads for worst year since 2015 amid hawkish Fed outlook FXStreet
   - `31 Dec 19:12` *gnews_centralbanks* — Euro on course for worst year since 2015 as hawkish Fed outlook weighs - www.tmgm.com
   - `31 Dec 18:58` *gnews_centralbanks* — Worst year since 2015 looms for euro as hawkish Fed outlook weighs - www.tmgm.com
+  - `31 Dec 18:56` *gnews_centralbanks* — With Fed outlook hawkish, is the euro on course for its worst year since 2015? - www.tmgm.com
 
 **Your money in 2027: What top banks expect for Europe's stock markets - Newswav**
 `31 Dec 18:18 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_centralbanks
@@ -1164,6 +1215,11 @@ Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations FXStreet
   - `31 Dec 05:48` *gnews_centralbanks* — Can the euro hold steady near 1.0600 as Fed Minutes lift rate hike expectations? - www.tmgm.com
 
 ### GBP
+
+**BANK OF ENGLAND GOVERNOR AND COMPANY OF (XP59) Bond Price and Quote - London Stock Exchange**
+`31 Dec 21:45 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
+
+BANK OF ENGLAND GOVERNOR AND COMPANY OF (XP59) Bond Price and Quote London Stock Exchange
 
 **British Pound set for 2026 loss as Fed hike odds increase - FXStreet**
 `31 Dec 20:30 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fxstreet
@@ -1430,9 +1486,10 @@ New Zealand Dollar softens below 0.6500 after China PMI data, hawkish Fed minute
 ### OIL
 
 **Crude Prices Finish Sharply Higher on Iran Risks - Nasdaq**
-`01 Jan 02:45 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_geopolitics
+`01 Jan 02:45 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_geopolitics · **2 feeds mein**
 
 Crude Prices Finish Sharply Higher on Iran Risks Nasdaq
+  - `01 Jan 01:03` *gnews_geopolitics* — Crude Prices Finish Sharply Higher on Iran Risks - TradingView
 
 **Stocks Slide as Oil Surges on Fresh War Worries**
 `01 Jan 02:42 PKT` · pehli baar dekhi `01 Jan 03:20` · bloomberg_markets
@@ -1552,6 +1609,13 @@ Oil Jumps 6% on Reported Trump Strike Plan for Iran as Global Stocks End Choppy 
 
 U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.
 
+**Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı**
+`31 Dec 18:45 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics · **3 feeds mein**
+
+Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz Anadolu Ajansı
+  - `31 Dec 15:27` *gnews_geopolitics* — Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı
+  - `31 Dec 15:27` *gnews_geopolitics* — Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı
+
 **U.S. Crude Stocks Rise 5M Barrels Against Draw Expectations**
 `31 Dec 18:29 PKT` · pehli baar dekhi `31 Dec 21:47` · fxempire_forecasts
 
@@ -1603,6 +1667,11 @@ US Oil Prices Surge 6% as Trump Weighs Iran Strikes, Clouding 2027 Market Outloo
 
 Trump Reportedly Considering Large-Scale Strikes on Iran as Oil Prices Surge Over 5% Intraday VOCO News
 
+**Oil Tops $100 as Fed Rate Hikes and AI Fears Shape 2026 Markets - TOKENPOST**
+`31 Dec 16:37 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
+
+Oil Tops $100 as Fed Rate Hikes and AI Fears Shape 2026 Markets TOKENPOST
+
 **Oil prices seen easing in 2027 as supply set to grow: Reuters poll**
 `31 Dec 16:36 PKT` · pehli baar dekhi `31 Dec 21:47` · investing_commodities
 
@@ -1630,12 +1699,6 @@ The US dollar is finishing the year with strong upward momentum, having climbed 
 `31 Dec 15:36 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_geopolitics
 
 Oil Price Forecast 2027: Can Renewed US-Iran Strikes Push Brent Above $100? Coinpaper
-
-**Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı**
-`31 Dec 15:27 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_geopolitics · **2 feeds mein**
-
-Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz Anadolu Ajansı
-  - `31 Dec 15:27` *gnews_geopolitics* — Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı
 
 **The 'fragile Jenga tower' keeping oil prices below $100 a barrel - CNN**
 `31 Dec 15:06 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_geopolitics
@@ -1895,6 +1958,11 @@ The drop in stocks Thursday has the S&P 500 approaching a large options position
 
 **Fear and Greed Index: 43/100 = Fear**
 `31 Dec 20:20 PKT` · pehli baar dekhi `31 Dec 21:47` · financialjuice
+
+**FTSE 100 Rises 10.3% in 2026, Longest Streak Since 1989 - Global Banking & Finance Review**
+`31 Dec 18:55 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
+
+FTSE 100 Rises 10.3% in 2026, Longest Streak Since 1989 Global Banking & Finance Review
 
 **US Sentiment: Happy NYE! No Santa Rally? - FJElite**
 `31 Dec 18:31 PKT` · pehli baar dekhi `31 Dec 21:47` · financialjuice
@@ -2220,6 +2288,11 @@ Political bloc says Houthi attack hit residential areas in besieged Taiz, killin
 
 Assassinations mark the continuation of Israel's covert operations, alongside open conflict.
 
+**China Growth Slows to 4.6% as Xi Projects Confidence for 2027**
+`31 Dec 16:46 PKT` · pehli baar dekhi `01 Jan 15:54` · bloomberg_economics
+
+President Xi Jinping sought to project confidence in China's economy in his annual New Year's Eve address, even as official estimates suggest growth cooled to the slowest pace since 1990 outside of the pandemic years.
+
 **Iran claims seven tankers struck mines as Trump weighs fresh attacks - FXStreet**
 `31 Dec 16:03 PKT` · pehli baar dekhi `31 Dec 21:47` · gnews_fxstreet
 
@@ -2466,7 +2539,7 @@ As flights pause and Havana vows to cut ties, fears grow over the cash, medicine
 **Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target**
 `31 Dec 03:53 PKT` · pehli baar dekhi `31 Dec 06:45` · financialjuice
 
-### BINA TAG (65)
+### BINA TAG (69)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
@@ -2480,8 +2553,10 @@ As flights pause and Havana vows to cut ties, fears grow over the cash, medicine
 - `01 Jan 00:02` **gnews_fed** — Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List - Cryptonews.net
 - `31 Dec 23:39` **gnews_fed** — I've seen plenty of toddlers, but none throw a wobbly like this one - The Canberra Times
 - `31 Dec 23:33` **gnews_fed** — I've seen plenty of toddlers, but none throw a wobbly like this one - Lismore City News
+- `31 Dec 23:32` **gnews_fed** — I've seen plenty of toddlers, but none throw a wobbly like this one - The Singleton Argus
 - `31 Dec 22:48` **bloomberg_economics** — US to Kick Off New Year With a Shrinking Population, Census Says
 - `31 Dec 22:33` **financialjuice** — Hackers breached Datadog system, accessed partner data - The Information
+- `31 Dec 22:13` **gnews_fed** — Mortgage rates hit 7.25% months after dipping below 6% - Inquisitr
 - `31 Dec 22:00` **financialjuice** — US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac
 - `31 Dec 21:37` **financialjuice** — FCC: Approved Starcloud to operate 88,000 orbital data centers
 - `31 Dec 21:00` **financialjuice** — US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.
@@ -2491,6 +2566,8 @@ As flights pause and Havana vows to cut ties, fears grow over the cash, medicine
 - `31 Dec 20:15` **financialjuice** — WH Sr. Adviser Hassett: CEOs' main cybersecurity concerns seem to be costs.
 - `31 Dec 20:14` **financialjuice** — WH Sr. Adviser Hassett: Risks now seem lower than when Mythos first posed risk.
 - `31 Dec 20:13` **financialjuice** — WH Sr. Adviser Hassett on cybersecurity: We're following as closely as we can.
+- `31 Dec 19:26` **gnews_xauusd** — Macro Insights: The Great Market Reversal Vs. 2027 Crash Risks, And Where Capital Is Heading Next - Seeking Alpha
+- `31 Dec 18:30` **gnews_centralbanks** — BlackRock Smaller Companies Trust Plc - Transaction in Own Shares - Yahoo Finance UK
 - `31 Dec 18:03` **actionforex** — CHFJPY Drops from 187.90 Resistance
 - `31 Dec 17:06` **gnews_centralbanks** — UK sellers face stalled market as asking prices fall 2.9% - PropertyWire
 - `31 Dec 15:32` **gnews_centralbanks** — Major Bank CDs Dec. 30, 2026: Chase and Bank of America - JournalArta
@@ -2538,11 +2615,11 @@ As flights pause and Havana vows to cut ties, fears grow over the cash, medicine
 
 ---
 
-## Shor — 226 khabrein hatai gayin
+## Shor — 231 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (68), bloomberg_markets (18), investing_news (14), wsj_world (13), financialjuice (11), mw_topstories (11), wsj_markets (9), gnews_fxstreet (9), gnews_geopolitics (9), gnews_fed (8), gnews_xauusd (8), bbc_business (7), axios (7), gnews_centralbanks (6), cointelegraph (5), whitehouse_actions (4), instaforex (3), mining_com (3), bloomberg_economics (2), kitco_general (2), snb_press (2), cme_daily_commentary (2), wsj_economy (1), ft_commodities (1), investing_commodities (1), oilprice (1), fxempire_forecasts (1)
+aljazeera (68), bloomberg_markets (18), investing_news (14), wsj_world (13), gnews_geopolitics (13), financialjuice (11), mw_topstories (11), wsj_markets (9), gnews_fxstreet (9), gnews_xauusd (9), gnews_fed (8), bbc_business (7), axios (7), gnews_centralbanks (6), cointelegraph (5), whitehouse_actions (4), instaforex (3), mining_com (3), bloomberg_economics (2), kitco_general (2), snb_press (2), cme_daily_commentary (2), wsj_economy (1), ft_commodities (1), investing_commodities (1), oilprice (1), fxempire_forecasts (1)
 
 ---
 
@@ -2552,63 +2629,63 @@ aljazeera (68), bloomberg_markets (18), investing_news (14), wsj_world (13), fin
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 1 | 24 | 0 | 0.2 |
-| actionforex | OK | 20 | 13 | 1 | 12 | 7 | 0.1 |
+| investinglive | OK | 25 | 25 | 1 | 24 | 0 | 0.1 |
+| actionforex | OK | 20 | 13 | 0 | 13 | 7 | 0.5 |
 | marketpulse | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| instaforex | OK | 25 | 10 | 0 | 10 | 15 | 0.8 |
-| wsj_economy | OK | 36 | 6 | 3 | 3 | 30 | 0.0 |
-| financialjuice | OK | 100 | 100 | 30 | 70 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 15 | 2 | 13 | 5 | 0.1 |
-| bloomberg_economics | OK | 12 | 12 | 1 | 11 | 0 | 0.1 |
-| fxempire_forecasts | OK | 20 | 20 | 1 | 19 | 0 | 0.1 |
-| axios | OK | 100 | 10 | 1 | 9 | 90 | 0.1 |
-| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
-| ft_commodities | OK | 25 | 3 | 0 | 3 | 22 | 0.2 |
-| usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| goldsilver | OK | 10 | 1 | 0 | 1 | 9 | 0.5 |
-| treasury_auctions | OK | 21 | 2 | 0 | 2 | 19 | 0.5 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 8.4 |
-| ft_us_economy | OK | 25 | 4 | 0 | 4 | 21 | 0.1 |
-| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 0.9 |
-| investing_forex | OK | 10 | 7 | 1 | 6 | 3 | 0.2 |
-| investing_econ_data | OK | 10 | 9 | 2 | 7 | 1 | 0.1 |
-| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 1.1 |
-| whitehouse_actions | OK | 30 | 6 | 0 | 6 | 24 | 0.2 |
-| cme_metals_video | OK | 10 | 3 | 0 | 3 | 7 | 0.3 |
-| cme_fx_video | OK | 10 | 3 | 0 | 3 | 7 | 0.4 |
-| cme_rates_video | OK | 10 | 4 | 0 | 4 | 6 | 0.4 |
-| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.4 |
-| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.3 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 112.3 |
-| kitco_general | OK | 89 | 12 | 3 | 9 | 77 | 0.2 |
-| gnews_fxstreet | OK | 64 | 62 | 0 | 62 | 2 | 0.3 |
-| gnews_xauusd | OK | 43 | 43 | 7 | 36 | 0 | 0.0 |
-| gnews_eia_crude | OK | 40 | 10 | 0 | 10 | 30 | 0.5 |
-| gnews_fed | OK | 100 | 100 | 57 | 43 | 0 | 0.1 |
-| gnews_geopolitics | OK | 69 | 69 | 21 | 48 | 0 | 0.1 |
-| gnews_centralbanks | OK | 54 | 54 | 14 | 40 | 0 | 0.1 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 1.3 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 13.5 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 7.8 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 2.7 |
-| boj_whatsnew | OK | 48 | 0 | 0 | 0 | 48 | 2.0 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 21.9 |
-| mining_com | OK | 36 | 6 | 3 | 3 | 30 | 0.1 |
-| oilprice | OK | 15 | 7 | 1 | 6 | 8 | 0.1 |
-| investing_commodities | OK | 10 | 9 | 0 | 9 | 1 | 0.2 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 0.7 |
-| bbc_business | OK | 49 | 12 | 4 | 8 | 37 | 0.1 |
-| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 0.8 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 22.7 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 8.6 |
-| wsj_world | OK | 73 | 26 | 7 | 19 | 47 | 0.0 |
-| wsj_markets | OK | 61 | 26 | 1 | 25 | 35 | 0.0 |
+| instaforex | OK | 25 | 10 | 0 | 10 | 15 | 1.2 |
+| wsj_economy | OK | 36 | 6 | 0 | 6 | 30 | 0.4 |
+| financialjuice | OK | 100 | 100 | 10 | 90 | 0 | 0.0 |
+| bloomberg_markets | OK | 20 | 16 | 4 | 12 | 4 | 0.0 |
+| bloomberg_economics | OK | 13 | 13 | 5 | 8 | 0 | 0.2 |
+| fxempire_forecasts | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
+| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.5 |
+| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.8 |
+| ft_commodities | OK | 25 | 4 | 1 | 3 | 21 | 0.3 |
+| usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.8 |
+| goldsilver | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
+| treasury_auctions | OK | 19 | 2 | 0 | 2 | 17 | 0.8 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 8.8 |
+| ft_us_economy | OK | 25 | 4 | 0 | 4 | 21 | 0.3 |
+| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 1.2 |
+| investing_forex | OK | 10 | 7 | 0 | 7 | 3 | 0.5 |
+| investing_econ_data | OK | 10 | 9 | 0 | 9 | 1 | 0.4 |
+| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 1.4 |
+| whitehouse_actions | OK | 30 | 6 | 0 | 6 | 24 | 0.5 |
+| cme_metals_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
+| cme_fx_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
+| cme_rates_video | OK | 10 | 4 | 0 | 4 | 6 | 0.7 |
+| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
+| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.7 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 112.7 |
+| kitco_general | OK | 82 | 13 | 1 | 12 | 69 | 0.4 |
+| gnews_fxstreet | OK | 28 | 26 | 1 | 25 | 2 | 0.3 |
+| gnews_xauusd | OK | 34 | 34 | 11 | 23 | 0 | 0.1 |
+| gnews_eia_crude | OK | 41 | 11 | 1 | 10 | 30 | 0.2 |
+| gnews_fed | OK | 82 | 82 | 27 | 55 | 0 | 0.1 |
+| gnews_geopolitics | OK | 59 | 59 | 12 | 47 | 0 | 0.0 |
+| gnews_centralbanks | OK | 53 | 53 | 38 | 15 | 0 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 1.7 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 13.8 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 8.2 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.0 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.4 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.2 |
+| mining_com | OK | 36 | 6 | 0 | 6 | 30 | 0.4 |
+| oilprice | OK | 15 | 7 | 0 | 7 | 8 | 0.5 |
+| investing_commodities | OK | 10 | 9 | 0 | 9 | 1 | 0.5 |
+| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 1.0 |
+| bbc_business | OK | 51 | 16 | 3 | 13 | 35 | 0.0 |
+| aljazeera | OK | 25 | 25 | 20 | 5 | 0 | 0.0 |
+| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 1.1 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 23.0 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 8.9 |
+| wsj_world | OK | 72 | 27 | 1 | 26 | 45 | 0.3 |
+| wsj_markets | OK | 60 | 26 | 1 | 25 | 34 | 0.0 |
 | investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 1 | 0 | 1 | 29 | 1.0 |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.1 |
-| cointelegraph | OK | 30 | 12 | 0 | 12 | 18 | 0.4 |
+| cnbc_economy | OK | 30 | 1 | 0 | 1 | 29 | 1.3 |
+| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.5 |
+| cointelegraph | OK | 30 | 12 | 0 | 12 | 18 | 0.7 |
 
 **Jo feeds nahi aaye:**
 - marketpulse — FAIL, koi item nahi
-- cme_risk_management — STALE, cadence 10d, magar 112d purana
+- cme_risk_management — STALE, cadence 10d, magar 113d purana
