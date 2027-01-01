@@ -1,11 +1,11 @@
 {
-  "generated_pkt": "01 Jan 2027 18:58",
+  "generated_pkt": "02 Jan 2027 00:54",
   "trading_day": "2027-01-01",
   "series": {
     "DFEDTARU": {
       "latest": 4.25,
       "latest_date": "2027-01-01",
-      "n_obs": 1106,
+      "n_obs": 1105,
       "changes": {
         "1d": 0.0,
         "5d": 0.0,
@@ -229,7 +229,7 @@
     "ICSA": {
       "latest": 188000.0,
       "latest_date": "2026-12-26",
-      "n_obs": 158,
+      "n_obs": 157,
       "changes": {
         "1w": 6000.0,
         "4w": 7000.0
