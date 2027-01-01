@@ -1,9 +1,9 @@
 # News Pack — Trading Day 01 Jan 2027
 
 - Trading day: **01 Jan 03:00 -> 02 Jan 02:59 PKT**
-- Aakhri update: **01 Jan 15:54 PKT**
-- Kul khabrein: **234**
-- Feeds: 53/56 OK
+- Aakhri update: **01 Jan 23:44 PKT**
+- Kul khabrein: **377**
+- Feeds: 51/56 OK
 
 ---
 
@@ -11,12 +11,72 @@
 
 ### MARKET WRAP
 
+**The US dollar was the runaway winner in the FX market in 2026**
+`01 Jan 19:10 PKT` · pehli baar dekhi `01 Jan 23:44` · investinglive
+
+What a difference a year makes. At this time last year, the US dollar was wrapping up its worst year in nearly a decade and one of the consensus trades for 2026 was to sell the US dollar, particularly against the euro. So much for that. The US dollar index finished the year at 107.00, up 8.9% on the year and nearly erasing the 9.5% decline in 2025. The dollar swept the board against the major currencies with the euro taking the biggest beating, followed by the Swiss franc.
+
 **It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum**
 `01 Jan 03:02 PKT` · pehli baar dekhi `01 Jan 07:58` · investinglive
 
 2026: A year of changing market expectations If there was one development that defined the financial markets in 2026, it was the reversal in interest rate expectations. The year started with expectations for additional Federal Reserve easing. It ended with the Fed raising rates to 4.00%–4.25%, inflation remaining stubbornly high and traders pricing in additional tightening in 2027.
 
 ### GOLD
+
+**Silver Miners vs. Silver Bullion: What 2026 Returns Tell Us About a 2027 Rebound**
+`01 Jan 22:34 PKT` · pehli baar dekhi `01 Jan 23:44` · goldsilver
+
+Silver mining shares fell less than silver spot in 2026. See how mine costs, fund holdings and U.S. taxes shape the comparison if silver rebounds. The post Silver Miners vs. Silver Bullion: What 2026 Returns Tell Us About a 2027 Rebound appeared first on GoldSilver.
+
+**Gold Price Forecast — XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663 - TradingNEWS**
+`01 Jan 22:18 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_xauusd
+
+Gold Price Forecast — XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663 TradingNEWS
+
+**Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union**
+`01 Jan 22:12 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus Traders Union
+
+**How Long Should You Hold Gold? Time Horizon and When Gold Pays Off**
+`01 Jan 21:12 PKT` · pehli baar dekhi `01 Jan 23:44` · usagold
+
+How long should you hold gold? Think in years, not months. Learn why gold rewards patience, how to match your horizon to your goal, and what short holds cost. <p>The post How Long Should You Hold Gold? Time Horizon and When Gold Pays Off first appeared on USAGOLD.</p>
+
+**What Happens to Gold and Silver Between the Fed's Last Hike and Its First Cut?**
+`01 Jan 20:50 PKT` · pehli baar dekhi `01 Jan 23:44` · goldsilver
+
+Gold and silver rose in three past Fed pauses. The World Bank's monthly data show how much each metal gained before the first cut and who led afterward. The post What Happens to Gold and Silver Between the Fed's Last Hike and Its First Cut? appeared first on GoldSilver.
+
+**Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction**
+`01 Jan 19:52 PKT` · pehli baar dekhi `01 Jan 23:44` · fxempire_forecasts
+
+Silver enters 2027 testing key support after a steep 2026 correction, with monthly and weekly charts determining if the long-term uptrend can resume.
+
+**China Keeps Silver Export Licensing in Place for 2027**
+`01 Jan 19:43 PKT` · pehli baar dekhi `01 Jan 23:44` · goldsilver
+
+China kept the same ten silver customs codes under export licensing in its 2027 catalogue. The existing roster of eligible exporters already covers both years. The post China Keeps Silver Export Licensing in Place for 2027 appeared first on GoldSilver.
+
+**Gold Carries $3,590 Into 2027 After Its Worst Year Since 2013 as Silver Reclaims $43**
+`01 Jan 19:39 PKT` · pehli baar dekhi `01 Jan 23:44` · usagold
+
+Daily precious metals market report for January 1, 2027: gold at $3,590.82, silver at $43.00, ratio 83.5 after 2026's steep slide. Physical outlook inside. <p>The post Gold Carries $3,590 Into 2027 After Its Worst Year Since 2013 as Silver Reclaims $43 first appeared on USAGOLD.</p>
+
+**Silver is gaining ground on gold. Is it time to consider a pair trade?**
+`01 Jan 18:47 PKT` · pehli baar dekhi `01 Jan 23:44` · investinglive
+
+Silver futures outperformed gold on nine of the 10 days gold rose in December 2026. On the 12 days gold fell, silver did better just three times. I see early signs of relative strength in silver, mostly on days when both metals rally. Here's how often silver gained more or lost less than gold, based on daily percentage changes in continuous COMEX futures closing prices. Silver's daily returns were about twice as volatile as gold's in December.
+
+**The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching**
+`01 Jan 18:13 PKT` · pehli baar dekhi `01 Jan 23:44` · goldsilver
+
+A 15% U.S. duty on specified refined copper imports is now in effect. Here's how it could influence the mines that also produce silver. The post The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching appeared first on GoldSilver.
+
+**HSBC Private Bank Sees Gold at $4,925 by the End of 2027**
+`01 Jan 17:51 PKT` · pehli baar dekhi `01 Jan 23:44` · goldsilver
+
+Gold entered 2027 well below HSBC Private Bank's year-end target. Here's how far it would have to climb and what could drive the move. The post HSBC Private Bank Sees Gold at $4,925 by the End of 2027 appeared first on GoldSilver.
 
 **Gold Spot (XAU) Price Prediction: Gold holds above $3,550 as bearish momentum meets heavy derivative positioning - Blockchain News**
 `01 Jan 13:49 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_xauusd
@@ -35,6 +95,11 @@ Gold Price Forecast 2027: $3,420 Decides Between $4,050 and $3,125 FXLeaders
 `01 Jan 10:34 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_xauusd
 
 Weekend Gold (XAUUSD247) Live Price and Chart: Trade 24/7 ThinkMarkets
+
+**Gold price steadies ahead of Fed minutes as annual losses mount - Indonesian Mining Association**
+`01 Jan 08:23 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Gold price steadies ahead of Fed minutes as annual losses mount Indonesian Mining Association
 
 **Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com**
 `01 Jan 07:07 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_xauusd · **tareekh khud check karein**
@@ -62,6 +127,39 @@ Over 50% of retail investors see silver prices above $60/oz in 2027, experts pre
 
 ### USD
 
+**RBI: India to sell 70 billion rupees of 182-day treasury bills**
+`01 Jan 22:31 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice · **3 feeds mein**
+  - `01 Jan 20:30` *financialjuice* — RBI: India to sell 50 billion rupees of 364-day treasury bills
+  - `01 Jan 19:04` *financialjuice* — RBI: India to sell 120 billion rupees of 91-day treasury bills
+
+**A strong dollar turns the American war into European inflation - Tomorrow's Affairs**
+`01 Jan 21:13 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+A strong dollar turns the American war into European inflation Tomorrow's Affairs
+
+**Peru Inflation Exceeds All Forecasts After Surprise Rate Hold**
+`01 Jan 19:10 PKT` · pehli baar dekhi `01 Jan 23:44` · bloomberg_economics
+
+Inflation in Peru's capital accelerated more than expected in December, reaching its fastest pace since 2023 and stepping up pressure on the central bank to tighten monetary policy after last month's dovish hold.
+
+**RBI: India to sell 240 billion rupees of treasury bills on Jan. 6**
+`01 Jan 19:04 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun**
+`01 Jan 18:36 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+2026 was eventful year for Federal Reserve; 2027 could be much of the same Baltimore Sun
+
+**Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%? - International Business Times UK**
+`01 Jan 16:23 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%? International Business Times UK
+
+**Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com**
+`01 Jan 15:56 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 immigration-analytics.com
+
 **US mortgage rate hits 7.25% as Treasury yield rises - JournalArta**
 `01 Jan 14:38 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
 
@@ -82,6 +180,11 @@ Forex forecast 2027: DXY eyes 110.15 after the dollar's best year since 2015, EU
 
 Persistent inflation could push the Fed to raise interest rates twice in 2027, supporting the US dollar despite signs of weaker hiring.
 
+**What awaits the global economy in 2027: forecasts for Fed rates and inflation - Baku.ws**
+`01 Jan 11:13 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+What awaits the global economy in 2027: forecasts for Fed rates and inflation Baku.ws
+
 **Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times**
 `01 Jan 11:05 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
 
@@ -92,15 +195,21 @@ Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns The Ec
 
 UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target? JournalArta
 
+**Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound - Investing.com Nigeria**
+`01 Jan 09:57 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks · **2 feeds mein**
+
+Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound Investing.com Nigeria
+  - `01 Jan 06:50` *gnews_centralbanks* — Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound - Investing.com Australia
+
 **Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion - The Economic Times**
 `01 Jan 09:36 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
 
 Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion The Economic Times
 
-**Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound - Investing.com Australia**
-`01 Jan 06:50 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
+**Dollar posts best year in a decade - DD India**
+`01 Jan 09:26 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
 
-Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound Investing.com Australia
+Dollar posts best year in a decade DD India
 
 **Federal Reserve job is no-win as shocks continue, Diane Swonk says - Traders Union**
 `01 Jan 05:10 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_fed
@@ -117,12 +226,47 @@ Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 재경�
 
 The post Eco Data 1/1/27 appeared first on ActionForex.
 
+**U.S. dollar slips against euro ahead of Fed rate decision - Financial Post**
+`01 Jan 04:12 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+U.S. dollar slips against euro ahead of Fed rate decision Financial Post
+
 **Kevin Hassett: WH Respects Fed's Independence - Newsmax**
 `01 Jan 03:26 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
 
 Kevin Hassett: WH Respects Fed's Independence Newsmax
 
+**Most Fed policymake­rs see progress on US inflation as 'stalled' - PressReader**
+`01 Jan 03:09 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Most Fed policymake­rs see progress on US inflation as 'stalled' PressReader
+
 ### EUR
+
+**EUR/USD Price Forecast — Euro Ends 2026 at 1.0540, 1.0759 Target Needs a Close Above 1.0660 - TradingNEWS**
+`01 Jan 22:34 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+EUR/USD Price Forecast — Euro Ends 2026 at 1.0540, 1.0759 Target Needs a Close Above 1.0660 TradingNEWS
+
+**FCNR(B) Deposits Drive Bulk Of $166.88 Billion RBI Swap Inflows; ECB Window Open Till Jan 15 - NDTV Profit**
+`01 Jan 18:21 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+FCNR(B) Deposits Drive Bulk Of $166.88 Billion RBI Swap Inflows; ECB Window Open Till Jan 15 NDTV Profit
+
+**Europe Bent but Didn't Break: Goldman Sachs on the Fault Lines of 2027 - The Dark Side Of The Boom**
+`01 Jan 16:30 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+Europe Bent but Didn't Break: Goldman Sachs on the Fault Lines of 2027 The Dark Side Of The Boom
+
+**This chart shows Europe is (still) in trouble**
+`01 Jan 15:25 PKT` · pehli baar dekhi `01 Jan 23:44` · investinglive
+
+In my opinion, this is one of the most telling charts illustrating why Europe is still in trouble as we enter 2027. What concerns me most is the persistence of the euro's decline and the remarkable inability of buyers to stage a meaningful recovery, reflecting growing concerns about Europe's economic competitiveness and its prospects relative to the United States. EUR/USD has given back 81% of its rally from the January 2025 low.
+
+**EUR/USD forecast: weak PMIs undermine euro | ECB Preview - Forex.com**
+`01 Jan 15:04 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks · **tareekh khud check karein**
+
+EUR/USD forecast: weak PMIs undermine euro | ECB Preview Forex.com
 
 **The euro turns 25: Italy's real pay is 7.3% lower - Il Politico Web**
 `01 Jan 15:00 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
@@ -201,6 +345,11 @@ Why Japan's yen could stage a comeback in 2027 – despite a hawkish Fed South C
 
 ### CAD
 
+**Donald Trump's Auto Parts Tariffs Create Multibillion Dollar Problem for Carney**
+`01 Jan 21:30 PKT` · pehli baar dekhi `01 Jan 23:44` · bloomberg_economics
+
+Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.
+
 **Trump: likely to strike a deal with Canada**
 `01 Jan 06:55 PKT` · pehli baar dekhi `01 Jan 07:58` · financialjuice
 
@@ -233,7 +382,34 @@ The move, while a step back from earlier threats, nevertheless risks major disru
 
 Australia Faces Growing Recession Risks as Economy Weakens BeritaJejaring.co.id
 
+### NZD
+
+**New Zealand SGG Levy 2027: NZ$48.87 Rate vs ETS Floor - JournalArta**
+`01 Jan 06:19 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+New Zealand SGG Levy 2027: NZ$48.87 Rate vs ETS Floor JournalArta
+
 ### OIL
+
+**Ukmto: all crew reported safe, vessel undamaged**
+`01 Jan 23:38 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**UKMTO: unidentified projectile reaches sea near tanker**
+`01 Jan 23:38 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**UKMTO: report of incident 10 nm north of Sohar, Oman received**
+`01 Jan 23:38 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice · **2 feeds mein**
+  - `01 Jan 05:10` *financialjuice* — Ukmto: Report of incident 9 nm north of Sohar, Oman
+
+**Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance**
+`01 Jan 23:00 PKT` · pehli baar dekhi `01 Jan 23:44` · oilprice
+
+Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity.
+
+**U.S. Strategic Petroleum Reserve Hits 44-Year Low at 255.7M Barrels - ClashReport**
+`01 Jan 22:32 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_eia_crude
+
+U.S. Strategic Petroleum Reserve Hits 44-Year Low at 255.7M Barrels ClashReport
 
 **Crude Oil Jumps As Iran Tensions And Saudi Energy Attacks Raise Supply Concerns By Kedia Advisory - Investing.com India**
 `01 Jan 15:07 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics · **2 feeds mein**
@@ -250,6 +426,11 @@ Fed rate futures point to three hikes by June after oil jumps 7% JournalArta
 `01 Jan 14:00 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics
 
 Oil prices seen easing in 2027 as supply set to grow Post and Courier
+
+**Asian Stocks Fall as Trump Weighs Iran Strikes While Oil Prices Retreat on Rising US Inventories - Tekedia**
+`01 Jan 13:24 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_geopolitics
+
+Asian Stocks Fall as Trump Weighs Iran Strikes While Oil Prices Retreat on Rising US Inventories Tekedia
 
 **USA Crude Oil Stocks Rise 5MM Barrels Week on Week - Rigzone**
 `01 Jan 12:00 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_eia_crude
@@ -276,6 +457,11 @@ Oil prices rose on Thursday amid speculation that the US plans a new wave of str
 
 Decades of efficiency gains have cushioned companies and consumers from history's biggest oil shock.
 
+**Crude Prices Soar as the US May Resume Attacks on Iran - TradingView**
+`01 Jan 06:59 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_geopolitics
+
+Crude Prices Soar as the US May Resume Attacks on Iran TradingView
+
 **Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand**
 `01 Jan 05:25 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_geopolitics · **2 feeds mein**
 
@@ -289,9 +475,6 @@ Oil surges as renewed US-Iran tensions revive supply fears Qatar Tribune
 
 **Ukmto: tanker reports explosion from unidentified projectile on port side**
 `01 Jan 05:11 PKT` · pehli baar dekhi `01 Jan 07:58` · financialjuice
-
-**Ukmto: Report of incident 9 nm north of Sohar, Oman**
-`01 Jan 05:10 PKT` · pehli baar dekhi `01 Jan 07:58` · financialjuice
 
 **Libya's Oil Revival Faces a Crisis of Confidence**
 `01 Jan 05:00 PKT` · pehli baar dekhi `01 Jan 07:58` · oilprice
@@ -319,9 +502,10 @@ WTI crude oil formed a higher swing low at $76.45 but faces resistance near $81.
 Oil Prices Surge Amid Rising Tensions With Iran 1310 WIBA - Madison's News/Talk Station
 
 **Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce**
-`01 Jan 03:00 PKT` · pehli baar dekhi `01 Jan 03:20` · fxempire_forecasts
+`01 Jan 03:00 PKT` · pehli baar dekhi `01 Jan 03:20` · fxempire_forecasts · **2 feeds mein**
 
 Natural gas reached a new low of $2.60 near August support amid the most oversold RSI conditions in years, leaving sellers in control while key resistance levels define any rebound.
+  - `01 Jan 11:00` *gnews_xauusd* — Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce - FXEmpire
 
 **Trump's Proposed 50% Tariffs Threaten North America's Auto Industry**
 `01 Jan 03:00 PKT` · pehli baar dekhi `01 Jan 03:20` · oilprice
@@ -329,6 +513,17 @@ Natural gas reached a new low of $2.60 near August support amid the most oversol
 U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump's proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in August to double import duties on Canadian vehicles, auto parts and steel to 50 per cent effective Jan. 1.
 
 ### INDICES
+
+**Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers**
+`01 Jan 21:36 PKT` · pehli baar dekhi `01 Jan 23:44` · investing_news
+
+**D.E. Shaw's Multistrategy Hedge Funds Soar Up to 35.5% in 2026**
+`01 Jan 20:16 PKT` · pehli baar dekhi `01 Jan 23:44` · bloomberg_markets
+
+Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.
+
+**Nvidia sale by Cleo Fields tops reported stock transactions**
+`01 Jan 20:07 PKT` · pehli baar dekhi `01 Jan 23:44` · investing_news
 
 **Wall Street Economists Predict Federal Reserve Interest Rate Cuts in 2027 Despite Officials Expecting Hikes - Asianet Newsable**
 `01 Jan 14:07 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_fed
@@ -360,6 +555,36 @@ Chief economist Lou Crandall recalls the day he saw the stock market crash in 19
 
 ### CRYPTO
 
+**Bitcoin mining difficulty posts first annual decline as AI reshapes the industry**
+`01 Jan 21:14 PKT` · pehli baar dekhi `01 Jan 23:44` · cointelegraph
+
+Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.
+
+**Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats**
+`01 Jan 20:32 PKT` · pehli baar dekhi `01 Jan 23:44` · fxempire_forecasts
+
+Bitcoin could recover toward $60,000 in early 2027 as historical on-chain and technical signals point to a potential cycle bottom despite persistent macroeconomic and quantum-related risks.
+
+**Seven January 2027 Dates That Could Move Crypto Markets - Coindoo**
+`01 Jan 19:24 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+Seven January 2027 Dates That Could Move Crypto Markets Coindoo
+
+**Bitcoin Plunges 42% Year-to-Date: Struggling to Recover by… - Longbridge**
+`01 Jan 18:49 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Bitcoin Plunges 42% Year-to-Date: Struggling to Recover by… Longbridge
+
+**US Bitcoin ETFs post first annual net outflows as investors pull $7.3B**
+`01 Jan 18:33 PKT` · pehli baar dekhi `01 Jan 23:44` · cointelegraph
+
+US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin's price fell more than 43%.
+
+**Bitcoin starts 2027 below $50K as economist warns of familiar risks**
+`01 Jan 17:20 PKT` · pehli baar dekhi `01 Jan 23:44` · cointelegraph
+
+Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.
+
 **Bitcoin pinned below $50k as 2027 heralds more rate pain**
 `01 Jan 13:52 PKT` · pehli baar dekhi `01 Jan 15:54` · investing_news
 
@@ -369,6 +594,11 @@ Chief economist Lou Crandall recalls the day he saw the stock market crash in 19
 Crypto Monthly Recap December 2026: Prices, Hacks, Outlook CryptoTicker.io
 
 ### RATES
+
+**Central Banks Are Buying Insurance. Debtors Will Pay the Premium - Modern Diplomacy**
+`01 Jan 19:39 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_centralbanks
+
+Central Banks Are Buying Insurance. Debtors Will Pay the Premium Modern Diplomacy
 
 **RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027**
 `01 Jan 15:14 PKT` · pehli baar dekhi `01 Jan 15:54` · financialjuice
@@ -387,6 +617,82 @@ Federal Reserve Minutes Show Most Officials Expect More Rate Hikes JournalArta
 India's economy is strong enough to withstand December's jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.
 
 ### RISK
+
+**Government accuses Houthis of shelling mosque in Yemen's Taiz**
+`01 Jan 23:19 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+Yemen's army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.
+
+**UK foreign office: UK personnel in Iran temporarily pulled amid security concerns**
+`01 Jan 23:06 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**Cuba relying on China to develop drones, US intel assessment claims**
+`01 Jan 22:42 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.
+
+**Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran**
+`01 Jan 22:41 PKT` · pehli baar dekhi `01 Jan 23:44` · axios
+
+President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions between Trump and his advisers over whether to resume major combat operations against Iran. If Trump decides to go ahead, Israel is expected to join the strikes, sources say.
+
+**Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran - Axios**
+`01 Jan 22:31 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**U.S. intelligence chiefs warn of Cuba's growing drone capabilities**
+`01 Jan 21:33 PKT` · pehli baar dekhi `01 Jan 23:44` · axios
+
+Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action, according to newly declassified intelligence outlined in a Dec. 31 letter from the heads of four U.S. intelligence agencies to Congress. Why it matters: The letter was sent several days after the U.S. strike in Cuba and amid sharp Democratic criticism of the Trump administration.
+
+**US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East**
+`01 Jan 20:30 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training**
+`01 Jan 20:30 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**Cuban official confirms authenticity of drone photos circulated by US government, source reporter says**
+`01 Jan 20:26 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**Lebanon says 24 soldiers, security personnel, wounded by protesters**
+`01 Jan 19:47 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.
+
+**US chip curbs on China set to become law, risking renewed trade tensions**
+`01 Jan 19:36 PKT` · pehli baar dekhi `01 Jan 23:44` · investing_commodities
+
+**Trump raises Canada car tariffs: Why it's a major escalation of trade war**
+`01 Jan 19:16 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.
+
+**Saudi finance minister approves 2027 borrowing strategy with financing needs of about 253 billion riyals: state news agency**
+`01 Jan 18:42 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
+
+**The new year brings new wages, healthcare cuts and tariffs to the US**
+`01 Jan 18:22 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.
+
+**Iran to host meeting with five regional countries: Why it matters**
+`01 Jan 18:20 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
+
+Qatar's Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.
+
+**US auto suppliers seek a future beyond the car industry as Trump tariffs bite**
+`01 Jan 16:00 PKT` · pehli baar dekhi `01 Jan 23:44` · ft_us_economy
+
+Rising costs and fears of weak demand undermine the president's drive to revive manufacturing
+
+**Oil Prices Surge Nearly 7pc Amid Renewed Iran War Fears - Energy Update**
+`01 Jan 15:53 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_geopolitics
+
+Oil Prices Surge Nearly 7pc Amid Renewed Iran War Fears Energy Update
+
+**Financial experts examine possible bond-equity reshuffling in 2027-News-Radio Taiwan International - Rti 中央廣播電臺**
+`01 Jan 15:35 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_fed
+
+Financial experts examine possible bond-equity reshuffling in 2027-News-Radio Taiwan International Rti 中央廣播電臺
 
 **EU foreign affairs spokesperson: EU committed to one China policy, opposes unilateral change to status quo across Taiwan Strait**
 `01 Jan 15:34 PKT` · pehli baar dekhi `01 Jan 15:54` · financialjuice
@@ -491,11 +797,6 @@ Regional diplomatic efforts are intensifying amid fears of renewed hostilities b
 
 Trump says 'nothing imminent' on Iran, accusing Tehran of 'misbehaving' as US officials weigh their next steps.
 
-**Before the U.S. Strike, Cuba's Tourism Industry Was Already in Free Fall**
-`01 Jan 05:00 PKT` · pehli baar dekhi `01 Jan 07:58` · wsj_world
-
-A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.
-
 **President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%—a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American automotive sector**
 `01 Jan 04:16 PKT` · pehli baar dekhi `01 Jan 07:58` · wsj_economy
 
@@ -524,10 +825,18 @@ Precious metals rally on final trading day of 2026 as copper tariffs and geopoli
 **White House releases presidential memo on probe and enforcement of Communist Control Act against individuals and groups linked to Cuban regime**
 `01 Jan 03:01 PKT` · pehli baar dekhi `01 Jan 03:20` · financialjuice
 
-### BINA TAG (24)
+### BINA TAG (33)
 
 *In par koi keyword nahi laga. Mehfooz hain taake baad mein keywords behtar karte waqt kaam aayen.*
 
+- `01 Jan 21:22` **gnews_xauusd** — Commodity Trading: 2 Cent Spreads and Up to 10:1 Leverage - ThinkMarkets
+- `01 Jan 20:30` **financialjuice** — US intelligence evaluation, provided by a White House official to source, sent to Capitol Hill for review
+- `01 Jan 19:36` **gnews_centralbanks** — I'm an economist – here's what I'll do with my money in 2027 - The i Paper
+- `01 Jan 19:19` **financialjuice** — Indian states likely to raise 4.85 trillion rupees in borrowing in January-March quarter: statement
+- `01 Jan 18:18` **gnews_centralbanks** — High-Yield Business Savings Accounts UK 2027: Rates and Tax - JournalArta
+- `01 Jan 17:44` **financialjuice** — India likely to offload 2.88 trillion rupees of t-bills in jan-march quarter: statement
+- `01 Jan 17:04` **financialjuice** — Tesla leads Norway new vehicle registrations in 2026 for sixth straight year, with 15.9% market share vs 19.1% in 2025
+- `01 Jan 16:14` **financialjuice** — India Cenbank: banks report total forex inflows of $166.88 bln till Dec 31 through swap facility
 - `01 Jan 15:34` **financialjuice** — EU foreign affairs spokesperson: freedom of navigation, overflight and maritime traffic safety must be guaranteed
 - `01 Jan 14:45` **gnews_centralbanks** — Euribor reaches new high since 2024 - The Portugal News
 - `01 Jan 14:32` **gnews_centralbanks** — Desjardins sees no hikes as mortgage rates near 4.5% - JournalArta
@@ -538,6 +847,7 @@ Precious metals rally on final trading day of 2026 as copper tariffs and geopoli
 - `01 Jan 11:00` **gnews_centralbanks** — AI valuations and increased borrowing pose risks to financial stability - Cyprus Mail
 - `01 Jan 11:00` **gnews_centralbanks** — 26 money dates in 2027 that'll affect your bills, wages and tax - Cambridge News
 - `01 Jan 10:56` **gnews_centralbanks** — Flacks Group signs $50M UK mining deal, affecting 550 jobs - JournalArta
+- `01 Jan 08:59` **gnews_centralbanks** — The Sticky Deposit Trap: Why Banks Gain Pricing Power While Loyal Customers Lose Out on Returns - Devdiscourse
 - `01 Jan 08:10` **gnews_fed** — I've seen plenty of toddlers, but none throw a wobbly like this one - South Coast Register
 - `01 Jan 07:36` **financialjuice** — Anthropic's Patil: boosting hiring and infrastructure investments in this area
 - `01 Jan 07:36` **financialjuice** — Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information
@@ -555,11 +865,11 @@ Precious metals rally on final trading day of 2026 as copper tariffs and geopoli
 
 ---
 
-## Shor — 93 khabrein hatai gayin
+## Shor — 158 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (28), investing_news (21), wsj_world (7), gnews_xauusd (6), bbc_business (6), gnews_centralbanks (6), bloomberg_markets (4), wsj_markets (3), wsj_economy (2), investing_econ_data (2), mining_com (2), whitehouse_actions (1), bloomberg_economics (1), axios (1), kitco_general (1), gnews_fxstreet (1), gnews_geopolitics (1)
+aljazeera (47), investing_news (28), wsj_world (10), bloomberg_markets (8), gnews_xauusd (8), gnews_fed (8), gnews_centralbanks (7), bbc_business (6), financialjuice (5), mw_topstories (5), gnews_geopolitics (4), wsj_markets (3), fxempire_forecasts (3), wsj_economy (2), axios (2), investing_econ_data (2), mining_com (2), gnews_fxstreet (2), cointelegraph (2), whitehouse_actions (1), bloomberg_economics (1), kitco_general (1), goldsilver (1)
 
 ---
 
@@ -569,63 +879,64 @@ aljazeera (28), investing_news (21), wsj_world (7), gnews_xauusd (6), bbc_busine
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 25 | 1 | 24 | 0 | 0.1 |
-| actionforex | OK | 20 | 13 | 0 | 13 | 7 | 0.5 |
+| investinglive | OK | 25 | 5 | 3 | 2 | 20 | 0.2 |
+| actionforex | OK | 20 | 1 | 0 | 1 | 19 | 0.8 |
 | marketpulse | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| instaforex | OK | 25 | 10 | 0 | 10 | 15 | 1.2 |
-| wsj_economy | OK | 36 | 6 | 0 | 6 | 30 | 0.4 |
-| financialjuice | OK | 100 | 100 | 10 | 90 | 0 | 0.0 |
-| bloomberg_markets | OK | 20 | 16 | 4 | 12 | 4 | 0.0 |
-| bloomberg_economics | OK | 13 | 13 | 5 | 8 | 0 | 0.2 |
-| fxempire_forecasts | OK | 20 | 20 | 2 | 18 | 0 | 0.1 |
-| axios | OK | 100 | 10 | 0 | 10 | 90 | 0.5 |
-| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 1.8 |
-| ft_commodities | OK | 25 | 4 | 1 | 3 | 21 | 0.3 |
-| usagold | OK | 10 | 1 | 0 | 1 | 9 | 0.8 |
-| goldsilver | OK | 10 | 1 | 0 | 1 | 9 | 0.9 |
-| treasury_auctions | OK | 19 | 2 | 0 | 2 | 17 | 0.8 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 8.8 |
-| ft_us_economy | OK | 25 | 4 | 0 | 4 | 21 | 0.3 |
-| ft_central_banks | OK | 25 | 1 | 0 | 1 | 24 | 1.2 |
-| investing_forex | OK | 10 | 7 | 0 | 7 | 3 | 0.5 |
-| investing_econ_data | OK | 10 | 9 | 0 | 9 | 1 | 0.4 |
-| investinglive_cb | OK | 25 | 4 | 0 | 4 | 21 | 1.4 |
-| whitehouse_actions | OK | 30 | 6 | 0 | 6 | 24 | 0.5 |
-| cme_metals_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
-| cme_fx_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
-| cme_rates_video | OK | 10 | 4 | 0 | 4 | 6 | 0.7 |
-| cme_energy_video | OK | 10 | 3 | 0 | 3 | 7 | 0.7 |
-| cme_daily_commentary | OK | 10 | 9 | 0 | 9 | 1 | 0.7 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 112.7 |
-| kitco_general | OK | 82 | 13 | 1 | 12 | 69 | 0.4 |
-| gnews_fxstreet | OK | 28 | 26 | 1 | 25 | 2 | 0.3 |
-| gnews_xauusd | OK | 34 | 34 | 11 | 23 | 0 | 0.1 |
-| gnews_eia_crude | OK | 41 | 11 | 1 | 10 | 30 | 0.2 |
-| gnews_fed | OK | 82 | 82 | 27 | 55 | 0 | 0.1 |
-| gnews_geopolitics | OK | 59 | 59 | 12 | 47 | 0 | 0.0 |
-| gnews_centralbanks | OK | 53 | 53 | 38 | 15 | 0 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 1.7 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 13.8 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 8.2 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.0 |
-| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.4 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.2 |
-| mining_com | OK | 36 | 6 | 0 | 6 | 30 | 0.4 |
-| oilprice | OK | 15 | 7 | 0 | 7 | 8 | 0.5 |
-| investing_commodities | OK | 10 | 9 | 0 | 9 | 1 | 0.5 |
-| ing_think | OK | 10 | 1 | 0 | 1 | 9 | 1.0 |
-| bbc_business | OK | 51 | 16 | 3 | 13 | 35 | 0.0 |
-| aljazeera | OK | 25 | 25 | 20 | 5 | 0 | 0.0 |
-| snb_press | OK | 20 | 2 | 0 | 2 | 18 | 1.1 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 23.0 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 8.9 |
-| wsj_world | OK | 72 | 27 | 1 | 26 | 45 | 0.3 |
-| wsj_markets | OK | 60 | 26 | 1 | 25 | 34 | 0.0 |
-| investing_news | OK | 10 | 10 | 8 | 2 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 1 | 0 | 1 | 29 | 1.3 |
-| mw_topstories | OK | 10 | 10 | 0 | 10 | 0 | 0.5 |
-| cointelegraph | OK | 30 | 12 | 0 | 12 | 18 | 0.7 |
+| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.7 |
+| financialjuice | OK | 100 | 67 | 23 | 44 | 33 | 0.0 |
+| bloomberg_markets | OK | 20 | 10 | 5 | 5 | 10 | 0.1 |
+| bloomberg_economics | OK | 7 | 7 | 2 | 5 | 0 | 0.1 |
+| fxempire_forecasts | OK | 20 | 11 | 5 | 6 | 9 | 0.1 |
+| axios | OK | 100 | 5 | 3 | 2 | 95 | 0.0 |
+| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 2.1 |
+| ft_commodities | OK | 25 | 2 | 0 | 2 | 23 | 0.7 |
+| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.1 |
+| goldsilver | OK | 10 | 6 | 6 | 0 | 4 | 0.0 |
+| treasury_auctions | OK | 19 | 0 | 0 | 0 | 19 | 1.2 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 9.1 |
+| ft_us_economy | OK | 25 | 2 | 1 | 1 | 23 | 0.3 |
+| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.6 |
+| investing_forex | OK | 10 | 1 | 0 | 1 | 9 | 0.8 |
+| investing_econ_data | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
+| investinglive_cb | WARN | 25 | 0 | 0 | 0 | 25 | 1.7 |
+| whitehouse_actions | OK | 30 | 1 | 0 | 1 | 29 | 0.9 |
+| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 113.0 |
+| kitco_general | OK | 81 | 4 | 0 | 4 | 77 | 0.4 |
+| gnews_fxstreet | OK | 4 | 2 | 1 | 1 | 2 | 0.2 |
+| gnews_xauusd | OK | 21 | 16 | 5 | 11 | 5 | 0.1 |
+| gnews_eia_crude | OK | 35 | 5 | 1 | 4 | 30 | 0.1 |
+| gnews_fed | OK | 44 | 33 | 18 | 15 | 11 | 0.1 |
+| gnews_geopolitics | OK | 32 | 25 | 6 | 19 | 7 | 0.2 |
+| gnews_centralbanks | OK | 48 | 47 | 14 | 33 | 1 | 0.0 |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 2.0 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 14.1 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 8.5 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.4 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.7 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.5 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.8 |
+| oilprice | OK | 15 | 3 | 1 | 2 | 12 | 0.0 |
+| investing_commodities | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
+| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| bbc_business | OK | 51 | 9 | 0 | 9 | 42 | 0.3 |
+| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.4 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 23.4 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 9.2 |
+| wsj_world | OK | 72 | 12 | 2 | 10 | 60 | 0.0 |
+| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.3 |
+| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.7 |
+| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
+| cointelegraph | OK | 30 | 6 | 5 | 1 | 24 | 0.1 |
 
 **Jo feeds nahi aaye:**
 - marketpulse — FAIL, koi item nahi
 - cme_risk_management — STALE, cadence 10d, magar 113d purana
+- ing_think — FAIL, ConnectTimeout
