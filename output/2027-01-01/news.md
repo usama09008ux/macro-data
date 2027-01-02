@@ -1,9 +1,9 @@
 # News Pack — Trading Day 01 Jan 2027
 
 - Trading day: **01 Jan 03:00 -> 02 Jan 02:59 PKT**
-- Aakhri update: **01 Jan 23:44 PKT**
-- Kul khabrein: **377**
-- Feeds: 51/56 OK
+- Aakhri update: **02 Jan 05:16 PKT**
+- Kul khabrein: **439**
+- Feeds: 46/56 OK
 
 ---
 
@@ -78,6 +78,11 @@ A 15% U.S. duty on specified refined copper imports is now in effect. Here's how
 
 Gold entered 2027 well below HSBC Private Bank's year-end target. Here's how far it would have to climb and what could drive the move. The post HSBC Private Bank Sees Gold at $4,925 by the End of 2027 appeared first on GoldSilver.
 
+**Oil leads commodity gains in 2026, precious metals plunge - Profit by Pakistan Today**
+`01 Jan 14:09 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Oil leads commodity gains in 2026, precious metals plunge Profit by Pakistan Today
+
 **Gold Spot (XAU) Price Prediction: Gold holds above $3,550 as bearish momentum meets heavy derivative positioning - Blockchain News**
 `01 Jan 13:49 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_xauusd
 
@@ -126,6 +131,14 @@ Gold rebounds from key Fibonacci support, but bearish chart patterns remain inta
 Over 50% of retail investors see silver prices above $60/oz in 2027, experts predict silver in top spot once rally resumes Kitco
 
 ### USD
+
+**Dow Jones, S&P500 and Nasdaq 100: 2027 Forecast Favors Gains Despite Fed Hikes**
+`02 Jan 00:04 PKT` · pehli baar dekhi `02 Jan 05:16` · fxempire_forecasts
+
+The 2027 forecast favors gains for the Dow, S&P 500 and Nasdaq-100 if consumer spending and earnings hold up against higher rates.
+
+**Manufacturing PMI and Fed's Barr among economic events due Monday**
+`02 Jan 00:00 PKT` · pehli baar dekhi `02 Jan 05:16` · investing_news
 
 **RBI: India to sell 70 billion rupees of 182-day treasury bills**
 `01 Jan 22:31 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice · **3 feeds mein**
@@ -391,6 +404,16 @@ New Zealand SGG Levy 2027: NZ$48.87 Rate vs ETS Floor JournalArta
 
 ### OIL
 
+**Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms - BBN Times**
+`02 Jan 02:38 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms BBN Times
+
+**Oil Set at $90 As Trump Rings In 2027 With Possible Resumption Of Iran Strikes - Ship & Bunker**
+`02 Jan 00:17 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Oil Set at $90 As Trump Rings In 2027 With Possible Resumption Of Iran Strikes Ship & Bunker
+
 **Ukmto: all crew reported safe, vessel undamaged**
 `01 Jan 23:38 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice
 
@@ -400,6 +423,11 @@ New Zealand SGG Levy 2027: NZ$48.87 Rate vs ETS Floor JournalArta
 **UKMTO: report of incident 10 nm north of Sohar, Oman received**
 `01 Jan 23:38 PKT` · pehli baar dekhi `01 Jan 23:44` · financialjuice · **2 feeds mein**
   - `01 Jan 05:10` *financialjuice* — Ukmto: Report of incident 9 nm north of Sohar, Oman
+
+**Brent crude rises 7.1% to close at $90.33 amid US-Iran tensions - International Business Times**
+`01 Jan 23:15 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Brent crude rises 7.1% to close at $90.33 amid US-Iran tensions International Business Times
 
 **Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance**
 `01 Jan 23:00 PKT` · pehli baar dekhi `01 Jan 23:44` · oilprice
@@ -411,11 +439,43 @@ Mexico is getting on track to expand its renewable energy capacity, but after sp
 
 U.S. Strategic Petroleum Reserve Hits 44-Year Low at 255.7M Barrels ClashReport
 
+**Oil jumps as traders weigh risk of renewed US strikes on Iran - Goa Chronicle**
+`01 Jan 21:32 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics · **2 feeds mein**
+
+Oil jumps as traders weigh risk of renewed US strikes on Iran Goa Chronicle
+  - `01 Jan 04:21` *gnews_geopolitics* — Oil Prices Surge as Trump Weighs Renewed Iran Strikes - Limapagi
+
+**Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday - CEO Economy**
+`01 Jan 20:50 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday CEO Economy
+
+**Iran's President Says Oil Sales Halted as Rial Falls Past 3 Million to the Dollar - Energy News Beat**
+`01 Jan 19:59 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Iran's President Says Oil Sales Halted as Rial Falls Past 3 Million to the Dollar Energy News Beat
+
+**U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance**
+`01 Jan 19:05 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf BigGo Finance
+
+**Oil prices surge as US weighs fresh Iran strikes; OMC margins at risk - Business Standard**
+`01 Jan 18:52 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics · **2 feeds mein**
+
+Oil prices surge as US weighs fresh Iran strikes; OMC margins at risk Business Standard
+  - `01 Jan 05:25` *gnews_geopolitics* — Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand
+
 **Crude Oil Jumps As Iran Tensions And Saudi Energy Attacks Raise Supply Concerns By Kedia Advisory - Investing.com India**
 `01 Jan 15:07 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics · **2 feeds mein**
 
 Crude Oil Jumps As Iran Tensions And Saudi Energy Attacks Raise Supply Concerns By Kedia Advisory Investing.com India
   - `01 Jan 03:14` *gnews_geopolitics* — Oil Prices Surge Amid Rising Tensions With Iran - WGY
+
+**Crude jumps nearly 7% on strike reports — Bad news for 2027 fuel bills? - The Financial Express**
+`01 Jan 14:44 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Crude jumps nearly 7% on strike reports — Bad news for 2027 fuel bills? The Financial Express
 
 **Fed rate futures point to three hikes by June after oil jumps 7% - JournalArta**
 `01 Jan 14:26 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
@@ -432,6 +492,11 @@ Oil prices seen easing in 2027 as supply set to grow Post and Courier
 
 Asian Stocks Fall as Trump Weighs Iran Strikes While Oil Prices Retreat on Rising US Inventories Tekedia
 
+**Hormuz Equation: Did Iran's Strategy Backfire? - Politics Today**
+`01 Jan 12:56 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+Hormuz Equation: Did Iran's Strategy Backfire? Politics Today
+
 **USA Crude Oil Stocks Rise 5MM Barrels Week on Week - Rigzone**
 `01 Jan 12:00 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_eia_crude
 
@@ -441,6 +506,11 @@ USA Crude Oil Stocks Rise 5MM Barrels Week on Week Rigzone
 `01 Jan 11:08 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_centralbanks
 
 U.S. Stocks Fall as Iran Strike Concerns Lift Oil Nearly 6% JournalArta
+
+**Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView**
+`01 Jan 10:32 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_eia_crude
+
+Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran TradingView
 
 **Crude Oil Prices Jump 7% Above $90 on Middle East Tensions - HDFC Sky**
 `01 Jan 08:58 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics
@@ -452,6 +522,11 @@ Crude Oil Prices Jump 7% Above $90 on Middle East Tensions HDFC Sky
 
 Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes
 
+**US-Iran War Pushes Oil Prices Higher: Brent Up About 48% for the Year, Biggest Gain Since 2021 - VOCO News**
+`01 Jan 07:46 PKT` · pehli baar dekhi `02 Jan 05:16` · gnews_geopolitics
+
+US-Iran War Pushes Oil Prices Higher: Brent Up About 48% for the Year, Biggest Gain Since 2021 VOCO News
+
 **How the Global Economy Powered Right Through a Historic Oil Shock**
 `01 Jan 07:00 PKT` · pehli baar dekhi `01 Jan 07:58` · wsj_markets
 
@@ -461,12 +536,6 @@ Decades of efficiency gains have cushioned companies and consumers from history'
 `01 Jan 06:59 PKT` · pehli baar dekhi `01 Jan 23:44` · gnews_geopolitics
 
 Crude Prices Soar as the US May Resume Attacks on Iran TradingView
-
-**Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand**
-`01 Jan 05:25 PKT` · pehli baar dekhi `01 Jan 07:58` · gnews_geopolitics · **2 feeds mein**
-
-Oil prices jump 7% as Trump considers fresh strikes on Iran Nation Thailand
-  - `01 Jan 04:21` *gnews_geopolitics* — Oil Prices Surge as Trump Weighs Renewed Iran Strikes - Limapagi
 
 **Oil surges as renewed US-Iran tensions revive supply fears - Qatar Tribune**
 `01 Jan 05:13 PKT` · pehli baar dekhi `01 Jan 15:54` · gnews_geopolitics
@@ -555,6 +624,11 @@ Chief economist Lou Crandall recalls the day he saw the stock market crash in 19
 
 ### CRYPTO
 
+**Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K**
+`02 Jan 00:17 PKT` · pehli baar dekhi `02 Jan 05:16` · fxempire_forecasts
+
+Bitcoin could break above its $50,000 sell wall shortly to start the year with a positive tone, supported by an oversold weekly RSI and an ascending triangle in the daily chart.
+
 **Bitcoin mining difficulty posts first annual decline as AI reshapes the industry**
 `01 Jan 21:14 PKT` · pehli baar dekhi `01 Jan 23:44` · cointelegraph
 
@@ -617,6 +691,14 @@ Federal Reserve Minutes Show Most Officials Expect More Rate Hikes JournalArta
 India's economy is strong enough to withstand December's jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.
 
 ### RISK
+
+**UN peacekeepers begin withdrawal from Lebanon after mandate ends**
+`02 Jan 01:18 PKT` · pehli baar dekhi `02 Jan 05:16` · aljazeera
+
+Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.
+
+**Goldman Sachs names its top copper stock after U.S. announces 15% tariff**
+`02 Jan 00:11 PKT` · pehli baar dekhi `02 Jan 05:16` · investing_news
 
 **Government accuses Houthis of shelling mosque in Yemen's Taiz**
 `01 Jan 23:19 PKT` · pehli baar dekhi `01 Jan 23:44` · aljazeera
@@ -865,11 +947,11 @@ Precious metals rally on final trading day of 2026 as copper tariffs and geopoli
 
 ---
 
-## Shor — 158 khabrein hatai gayin
+## Shor — 202 khabrein hatai gayin
 
 *Ye news.jsonl mein mehfooz hain, bas yahan nahi dikhaya gaya. Wajah: config.yaml mein noise_patterns, soft_noise, repeat_topics, blocked_outlets aur strict_feeds.*
 
-aljazeera (47), investing_news (28), wsj_world (10), bloomberg_markets (8), gnews_xauusd (8), gnews_fed (8), gnews_centralbanks (7), bbc_business (6), financialjuice (5), mw_topstories (5), gnews_geopolitics (4), wsj_markets (3), fxempire_forecasts (3), wsj_economy (2), axios (2), investing_econ_data (2), mining_com (2), gnews_fxstreet (2), cointelegraph (2), whitehouse_actions (1), bloomberg_economics (1), kitco_general (1), goldsilver (1)
+aljazeera (55), investing_news (29), gnews_geopolitics (26), wsj_world (13), bloomberg_markets (9), gnews_xauusd (8), gnews_fed (8), gnews_centralbanks (7), bbc_business (6), mw_topstories (6), financialjuice (5), fxempire_forecasts (5), gnews_eia_crude (4), wsj_markets (3), axios (3), cointelegraph (3), wsj_economy (2), investing_econ_data (2), mining_com (2), gnews_fxstreet (2), whitehouse_actions (1), bloomberg_economics (1), kitco_general (1), goldsilver (1)
 
 ---
 
@@ -879,64 +961,66 @@ aljazeera (47), investing_news (28), wsj_world (10), bloomberg_markets (8), gnew
 
 | Feed | Status | Feed mein | Aaj ki | Nayi | Purani | Bahar | Sab se nayi (din) |
 |---|---|---|---|---|---|---|---|
-| investinglive | OK | 25 | 5 | 3 | 2 | 20 | 0.2 |
-| actionforex | OK | 20 | 1 | 0 | 1 | 19 | 0.8 |
+| investinglive | OK | 25 | 6 | 1 | 5 | 19 | 0.1 |
+| actionforex | OK | 20 | 2 | 1 | 1 | 18 | 0.0 |
 | marketpulse | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| instaforex | OK | 25 | 0 | 0 | 0 | 25 | 1.5 |
-| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.7 |
-| financialjuice | OK | 100 | 67 | 23 | 44 | 33 | 0.0 |
-| bloomberg_markets | OK | 20 | 10 | 5 | 5 | 10 | 0.1 |
-| bloomberg_economics | OK | 7 | 7 | 2 | 5 | 0 | 0.1 |
-| fxempire_forecasts | OK | 20 | 11 | 5 | 6 | 9 | 0.1 |
-| axios | OK | 100 | 5 | 3 | 2 | 95 | 0.0 |
-| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 2.1 |
-| ft_commodities | OK | 25 | 2 | 0 | 2 | 23 | 0.7 |
-| usagold | OK | 10 | 2 | 2 | 0 | 8 | 0.1 |
-| goldsilver | OK | 10 | 6 | 6 | 0 | 4 | 0.0 |
-| treasury_auctions | OK | 19 | 0 | 0 | 0 | 19 | 1.2 |
-| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 9.1 |
-| ft_us_economy | OK | 25 | 2 | 1 | 1 | 23 | 0.3 |
-| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.6 |
-| investing_forex | OK | 10 | 1 | 0 | 1 | 9 | 0.8 |
-| investing_econ_data | OK | 10 | 2 | 0 | 2 | 8 | 0.7 |
-| investinglive_cb | WARN | 25 | 0 | 0 | 0 | 25 | 1.7 |
-| whitehouse_actions | OK | 30 | 1 | 0 | 1 | 29 | 0.9 |
-| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.0 |
-| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 113.0 |
-| kitco_general | OK | 81 | 4 | 0 | 4 | 77 | 0.4 |
-| gnews_fxstreet | OK | 4 | 2 | 1 | 1 | 2 | 0.2 |
-| gnews_xauusd | OK | 21 | 16 | 5 | 11 | 5 | 0.1 |
-| gnews_eia_crude | OK | 35 | 5 | 1 | 4 | 30 | 0.1 |
-| gnews_fed | OK | 44 | 33 | 18 | 15 | 11 | 0.1 |
-| gnews_geopolitics | OK | 32 | 25 | 6 | 19 | 7 | 0.2 |
-| gnews_centralbanks | OK | 48 | 47 | 14 | 33 | 1 | 0.0 |
-| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 2.0 |
-| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 14.1 |
-| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 8.5 |
-| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.4 |
-| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.7 |
-| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.5 |
-| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 0.8 |
-| oilprice | OK | 15 | 3 | 1 | 2 | 12 | 0.0 |
-| investing_commodities | OK | 10 | 2 | 1 | 1 | 8 | 0.2 |
-| ing_think | FAIL | 0 | 0 | 0 | 0 | 0 | - |
-| bbc_business | OK | 51 | 9 | 0 | 9 | 42 | 0.3 |
-| aljazeera | OK | 25 | 25 | 25 | 0 | 0 | 0.0 |
-| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.4 |
-| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 23.4 |
-| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 9.2 |
-| wsj_world | OK | 72 | 12 | 2 | 10 | 60 | 0.0 |
-| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.3 |
-| investing_news | OK | 10 | 10 | 9 | 1 | 0 | 0.0 |
-| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.7 |
-| mw_topstories | OK | 10 | 10 | 5 | 5 | 0 | 0.0 |
-| cointelegraph | OK | 30 | 6 | 5 | 1 | 24 | 0.1 |
+| instaforex | WARN | 25 | 0 | 0 | 0 | 25 | 1.7 |
+| wsj_economy | OK | 36 | 3 | 0 | 3 | 33 | 0.0 |
+| financialjuice | WARN | 1 | 0 | 0 | 0 | 1 | 1.5 |
+| bloomberg_markets | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
+| bloomberg_economics | OK | 7 | 7 | 0 | 7 | 0 | 0.3 |
+| fxempire_forecasts | OK | 20 | 15 | 4 | 11 | 5 | 0.1 |
+| axios | OK | 100 | 11 | 6 | 5 | 89 | 0.0 |
+| ft_gold | OK | 25 | 0 | 0 | 0 | 25 | 2.4 |
+| ft_commodities | OK | 25 | 2 | 0 | 2 | 23 | 0.9 |
+| usagold | OK | 10 | 2 | 0 | 2 | 8 | 0.3 |
+| goldsilver | OK | 10 | 6 | 0 | 6 | 4 | 0.3 |
+| treasury_auctions | OK | 19 | 0 | 0 | 0 | 19 | 1.4 |
+| atlanta_gdpnow | OK | 15 | 0 | 0 | 0 | 15 | 9.3 |
+| ft_us_economy | OK | 25 | 2 | 0 | 2 | 23 | 0.6 |
+| ft_central_banks | OK | 25 | 0 | 0 | 0 | 25 | 1.8 |
+| investing_forex | OK | 10 | 1 | 0 | 1 | 9 | 1.1 |
+| investing_econ_data | OK | 10 | 2 | 0 | 2 | 8 | 1.0 |
+| investinglive_cb | WARN | 25 | 0 | 0 | 0 | 25 | 2.0 |
+| whitehouse_actions | OK | 30 | 1 | 0 | 1 | 29 | 1.1 |
+| cme_metals_video | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
+| cme_fx_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
+| cme_rates_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
+| cme_energy_video | OK | 10 | 0 | 0 | 0 | 10 | 1.3 |
+| cme_daily_commentary | OK | 10 | 0 | 0 | 0 | 10 | 1.2 |
+| cme_risk_management | STALE | 20 | 0 | 0 | 0 | 20 | 113.2 |
+| kitco_general | OK | 73 | 4 | 0 | 4 | 69 | 0.3 |
+| gnews_fxstreet | OK | 2 | 2 | 0 | 2 | 0 | 0.4 |
+| gnews_xauusd | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_eia_crude | OK | 27 | 9 | 5 | 4 | 18 | 0.3 |
+| gnews_fed | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| gnews_geopolitics | OK | 65 | 65 | 39 | 26 | 0 | 0.0 |
+| gnews_centralbanks | FAIL | 0 | 0 | 0 | 0 | 0 | - |
+| fed_monetary | OK | 15 | 0 | 0 | 0 | 15 | 2.2 |
+| fed_speeches | OK | 15 | 0 | 0 | 0 | 15 | 14.3 |
+| ecb_press | OK | 15 | 0 | 0 | 0 | 15 | 8.7 |
+| boe_news | OK | 50 | 0 | 0 | 0 | 50 | 3.6 |
+| boj_whatsnew | OK | 47 | 0 | 0 | 0 | 47 | 2.9 |
+| rba_media | WARN | 1 | 0 | 0 | 0 | 1 | 22.8 |
+| mining_com | OK | 36 | 2 | 0 | 2 | 34 | 1.0 |
+| oilprice | OK | 15 | 5 | 2 | 3 | 10 | 0.1 |
+| investing_commodities | OK | 10 | 2 | 0 | 2 | 8 | 0.1 |
+| ing_think | WARN | 10 | 0 | 0 | 0 | 10 | 1.6 |
+| bbc_business | OK | 51 | 9 | 0 | 9 | 42 | 0.6 |
+| aljazeera | OK | 25 | 25 | 15 | 10 | 0 | 0.0 |
+| snb_press | OK | 20 | 0 | 0 | 0 | 20 | 1.7 |
+| boc_press | OK | 10 | 0 | 0 | 0 | 10 | 23.6 |
+| bea_releases | OK | 52 | 0 | 0 | 0 | 52 | 9.4 |
+| wsj_world | OK | 72 | 14 | 4 | 10 | 58 | 0.0 |
+| wsj_markets | OK | 60 | 5 | 0 | 5 | 55 | 0.6 |
+| investing_news | OK | 10 | 10 | 4 | 6 | 0 | 0.0 |
+| cnbc_economy | OK | 30 | 0 | 0 | 0 | 30 | 1.9 |
+| mw_topstories | OK | 10 | 10 | 1 | 9 | 0 | 0.2 |
+| cointelegraph | OK | 30 | 6 | 1 | 5 | 24 | 0.3 |
 
 **Jo feeds nahi aaye:**
 - marketpulse — FAIL, koi item nahi
 - cme_risk_management — STALE, cadence 10d, magar 113d purana
-- ing_think — FAIL, ConnectTimeout
+- gnews_xauusd — FAIL, HTTP 429
+- gnews_fed — FAIL, HTTP 429
+- gnews_centralbanks — FAIL, HTTP 429
